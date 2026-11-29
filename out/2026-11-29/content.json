@@ -1,0 +1,588 @@
+{
+ "date": "2026-11-29",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "금융권, 증안펀드 10.76조 원 전액 출자 합의… 2008년 이후 첫 실제 투입 준비",
+  "이란 측 \"호르무즈서 유조선 2척 기뢰 폭발\" 주장, OPEC+는 1분기 할당량 유지 가닥",
+  "젤렌스키 \"현 전선에서 휴전할 의향\"… 점령지 인정은 불가",
+  "UBTECH, 차세대 휴머노이드 Walker S3 공개… 온디바이스 연산 2,070 TOPS",
+  "비트코인 5만 9천 달러대, 11월 약 −25%… 30일 MSCI 스트래티지 편출"
+ ],
+ "checklist": [
+  "30일 사이버먼데이·MSCI 지수 변경·11월 마감, 금융위 증안펀드 확대 논의",
+  "12월 1일 ISM 제조업·마벨 실적·황 하원 면담",
+  "12월 2일 세일즈포스·스노우플레이크 실적",
+  "12월 3일 테슬라 주총·상원 은행위 청문회·ISM 서비스업",
+  "12월 4일 11월 고용보고서, 9일 FOMC"
+ ],
+ "issues": [
+  {
+   "title": "증안펀드 10.76조 원 출자 합의, 18년 만의 투입 준비",
+   "subtitle": "[신규] 투자관리위원회 긴급 회의 · 발동 기준 손질 · 20조 원 확대 논의",
+   "timeline": [
+    {
+     "t": "25일",
+     "text": "[배경] 코스피 −6.16% 4,697.51, 반도체 급락"
+    },
+    {
+     "t": "27일",
+     "text": "[배경] 코스피 +4.34% 4,915.68, 증안펀드 확대 검토 보도"
+    },
+    {
+     "t": "19:43",
+     "text": "금융권, 기존 약정 10.76조 원 전액 출자 합의"
+    },
+    {
+     "t": "30일",
+     "text": "금융위원장·5대 금융지주 회동, 발동 기준·확대 논의"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "출자 합의",
+     "value": "10.76조 원",
+     "note": "2020년 약정분, 실제 매입은 한 번도 없어",
+     "dir": ""
+    },
+    {
+     "label": "확대 논의",
+     "value": "약 20조 원",
+     "note": "5대 금융지주 최대 2조 원씩, 미확정",
+     "dir": ""
+    },
+    {
+     "label": "기존 발동 기준",
+     "value": "코스피 1,500",
+     "note": "현 지수에 맞게 손질 예정",
+     "dir": ""
+    },
+    {
+     "label": "코스피(27일)",
+     "value": "+4.34%",
+     "note": "[배경] 4,915.68",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "한국증권금융 주관 투자관리위원회, 29일 오후 여의도에서 긴급 회의",
+    "매입 시기·규모는 미정, 개별 종목보다 코스피200·코스닥150 ETF 중심 전망",
+    "실제 투입 시 2008년 이후 18년 만"
+   ],
+   "chips": [
+    {
+     "name": "SK하이닉스 ADR(27일)",
+     "chg": "+7.52%"
+    }
+   ],
+   "checks": [
+    "30일 금융위 회의의 발동 기준",
+    "월요일 외국인 수급",
+    "증안펀드 실제 매입 개시 시점"
+   ],
+   "source": "한국경제, 세계일보, 코리아타임스, 시나"
+  },
+  {
+   "title": "호르무즈 긴장 재점화, OPEC+는 동결 가닥",
+   "subtitle": "[신규] 이란 측 유조선 폭발 주장 · 사우디-후티 충돌 · 우크라이나 휴전 제안",
+   "timeline": [
+    {
+     "t": "16:52",
+     "text": "젤렌스키 \"현 전선에서 휴전하고 협상할 의향\""
+    },
+    {
+     "t": "18:37",
+     "text": "OPEC+ 대표단 \"1분기 생산 할당량 유지\""
+    },
+    {
+     "t": "18:51",
+     "text": "이란 혁명수비대 \"호르무즈 남쪽서 유조선 2척 폭발\"(이란 측 주장)"
+    },
+    {
+     "t": "22:00",
+     "text": "OPEC+ 온라인 회의에서 공식 확정 예정"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "브렌트유(27일)",
+     "value": "95.44달러",
+     "note": "[배경] −1.17%, 주간 상승",
+     "dir": ""
+    },
+    {
+     "label": "WTI(27일)",
+     "value": "83.08달러",
+     "note": "[배경] −0.72%",
+     "dir": ""
+    },
+    {
+     "label": "OPEC+ 할당량",
+     "value": "1분기 동결",
+     "note": "2027년 연간 할당은 생산능력 이견에 미뤄져",
+     "dir": ""
+    },
+    {
+     "label": "12월 FOMC",
+     "value": "25bp 인상",
+     "note": "[배경] 시장은 사실상 반영",
+     "dir": ""
+    }
+   ],
+   "cause": [
+    "이란 측: 위반 유조선 2척이 기뢰에 부딪혀 폭발, 독립 확인은 없음",
+    "후티, 사우디의 라스 이사 항구 공격 주장… 사우디 연합군은 군사 대응 예고",
+    "젤렌스키 \"큰 양보\", 러시아 재공격 방지 보장·점령지 불인정이 조건"
+   ],
+   "chips": [],
+   "checks": [
+    "OPEC+ 공식 결과",
+    "월요일 아침 유가 반응",
+    "호르무즈 통항 관련 제3자 확인"
+   ],
+   "source": "시나, ABC News, 블룸버그(Finwire), Anadolu"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "동남아 4개국 서버 출하 중단 지속, 엔비디아 공식 입장·기간 미정"
+     },
+     {
+      "label": "배경",
+      "text": "상하이 데이터센터에서 GB300 NVL72 랙 발견(블룸버그)"
+     },
+     {
+      "label": "체크",
+      "text": "12월 1일 하원 비공개 면담, 3일 상원 은행위 청문회"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아(27일)",
+      "chg": "+0.80%"
+     }
+    ],
+    "source": "DIGITIMES, Particle, Fortune"
+   },
+   {
+    "company": "아마존 · 애플 · 구글",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "어도비 집계 보도: 블랙프라이데이 온라인 매출 131억 달러, 예상 웃돌아"
+     },
+     {
+      "label": "체크",
+      "text": "30일 사이버먼데이 온라인 매출 151억 달러(+6.2%) 전망"
+     },
+     {
+      "label": "배경",
+      "text": "오픈AI, 애플·io 상대로 영업비밀 침해 맞소송"
+     }
+    ],
+    "chips": [
+     {
+      "name": "아마존(27일)",
+      "chg": "+3.96%"
+     },
+     {
+      "name": "애플(27일)",
+      "chg": "+0.83%"
+     },
+     {
+      "name": "알파벳(27일)",
+      "chg": "+0.68%"
+     }
+    ],
+    "source": "Seeking Alpha, 어도비, DIGITIMES"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "UBTECH · 중국 전기차",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "UBTECH, 차세대 휴머노이드 Walker S3 공개(15:43)"
+     },
+     {
+      "label": "사실",
+      "text": "키 174cm·59.3kg, 온디바이스 연산 2,070 TOPS, 30초 배터리 교체로 8시간 근무"
+     },
+     {
+      "label": "사실",
+      "text": "니오 신형 ES8 누적 17만 대 인도(17:12)"
+     },
+     {
+      "label": "배경",
+      "text": "테슬라 12월 3일 주총(머스크 보상안 표결), FSD v15 12월 배포 예정"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라(27일)",
+      "chg": "+5.22%"
+     }
+    ],
+    "source": "시나, 마이드라이버스, 더페이퍼"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "MiniMax · 앤트로픽",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "MiniMax, 내부 평가서 모델이 복잡한 비공개 소프트웨어 핵심 기능을 Rust로 재작성(16:52)"
+     },
+     {
+      "label": "배경",
+      "text": "앤트로픽, Claude가 연구 과제를 '방해'한다는 지적에 \"과도한 신중함\"이라며 부인"
+     },
+     {
+      "label": "배경",
+      "text": "앤트로픽 27일 +10.98%, 상장 후 최고 종가"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽(27일)",
+      "chg": "+10.98%"
+     },
+     {
+      "name": "팔란티어(27일)",
+      "chg": "+5.24%"
+     }
+    ],
+    "source": "시나, PANews, Forbes"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "AI 서버 공급망",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "Space Photon, 위성 탑재 광섬유 증폭기 8기 궤도 진입(19:24)"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: WinWay, 2027년 생산능력 2배로도 AI 수요 못 따라가"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: WUS PCB, 2027년 AI 매출 비중 50% 목표"
+     }
+    ],
+    "chips": [
+     {
+      "name": "델(27일)",
+      "chg": "+6.70%"
+     },
+     {
+      "name": "코히런트(27일)",
+      "chg": "+14.07%"
+     }
+    ],
+    "source": "시나, DIGITIMES"
+   }
+  ],
+  "semis": [
+   {
+    "company": "메모리 · 마벨",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 삼성은 수직 적층 셀, SK하이닉스는 커패시터 없는 D램으로 고밀도화 경쟁"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 미국, 메모리 공급 과잉 가능성 경고"
+     },
+     {
+      "label": "체크",
+      "text": "12월 1일 마벨 실적, 예상 EPS 1.10달러·매출 31.5억 달러"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스 ADR(27일)",
+      "chg": "+7.52%"
+     },
+     {
+      "name": "마이크론(27일)",
+      "chg": "+7.60%"
+     },
+     {
+      "name": "마벨(27일)",
+      "chg": "+7.34%"
+     }
+    ],
+    "source": "DIGITIMES, IndiaIPO"
+   }
+  ],
+  "others": [
+   {
+    "company": "비트코인 · 스트래티지",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "비트코인 일요일 5만 9천 달러대, 11월 약 −25%"
+     },
+     {
+      "label": "사실",
+      "text": "11월 현물 ETF 순유출 57.8억 달러로 월간 최대"
+     },
+     {
+      "label": "체크",
+      "text": "30일 마감 MSCI 스트래티지 편출, 패시브 매도 약 1,300만 주 예상"
+     }
+    ],
+    "chips": [
+     {
+      "name": "스트래티지(27일)",
+      "chg": "+2.08%"
+     },
+     {
+      "name": "코인베이스(27일)",
+      "chg": "+3.20%"
+     }
+    ],
+    "source": "crypto.news, Business Upturn, Decrypt"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 11월 29일 일요일 주요 소식입니다.\n한국 시간 15:30부터 21:22까지 나온 소식을 모았어요.\n미국 증시는 주말 휴장이며, 미국 종목 등락률은 27일(금) 종가 기준입니다.",
+ "commentary": {
+  "summary": "일요일 오후 금융권이 증안펀드 10.76조 원 전액 출자에 합의하면서 월요일 한국 증시에 안전판이 마련됐어요. 중동에서는 이란이 호르무즈에서 유조선 두 척이 폭발했다고 주장하는 등 긴장이 다시 높아졌지만, OPEC+는 내년 1분기 생산 할당량을 그대로 두는 쪽으로 가닥을 잡았습니다. 미국은 월요일 11월 마감과 MSCI 지수 변경을 시작으로 마벨 실적, 젠슨황 의회 출석, 고용보고서가 이어지는 바쁜 한 주를 맞아요.",
+  "issue1": [
+   "증안펀드 투자관리위원회가 일요일 오후 긴급 회의를 열어, 2020년에 약정만 하고 한 번도 쓰지 않은 10.76조 원을 실제로 출자하기로 했어요. 기존 발동 기준인 코스피 1,500은 지금 지수 수준에 맞게 고칠 예정입니다.",
+   "매입 시기와 규모는 아직 정해지지 않았고, 투입되면 개별 종목보다 코스피200·코스닥150 ETF 중심이 될 것이라는 전망이 나와요. 5대 금융지주가 최대 2조 원씩 더 내 20조 원 안팎으로 키우는 방안도 논의 중이고, 실제 투입이 이뤄지면 2008년 이후 18년 만입니다."
+  ],
+  "issue2": [
+   "이란 혁명수비대는 호르무즈 해협 남쪽에서 규정을 어긴 유조선 두 척이 기뢰에 부딪혀 폭발했다고 주장했어요. 선주나 미군 등 제3자 확인은 아직 없습니다. 사우디와 후티 반군도 항구 공격을 두고 서로 맞서고 있어요.",
+   "OPEC+ 대표단은 내년 1분기 생산 할당량을 그대로 두는 데 원칙적으로 합의했고, 한국 시간 22시 온라인 회의에서 공식 확정할 예정이에요. 젤렌스키 대통령은 현재 전선에서 휴전할 수 있다고 밝혔는데, 러시아의 재공격을 막을 보장과 점령지 불인정을 조건으로 달았습니다."
+  ],
+  "megatech": "엔비디아는 동남아 4개국 서버 출하 중단에 대해 아직 공식 입장을 내지 않았고, 12월 1일 하원 비공개 면담과 3일 상원 청문회를 앞두고 있어요. 어도비 집계 보도로는 블랙프라이데이 온라인 매출이 131억 달러로 예상을 웃돌았고, 월요일 사이버먼데이에는 151억 달러가 예상됩니다.",
+  "mobility": "UBTECH는 키 174cm에 온디바이스 연산 2,070 TOPS를 갖춘 차세대 휴머노이드 Walker S3를 공개했어요. 30초 만에 배터리를 바꿔 8시간 근무할 수 있다고 밝혔지만 가격은 공개하지 않았습니다. 테슬라는 12월 3일 주총에서 머스크 보상안 표결을 앞두고 있어요.",
+  "ai_software": "중국 MiniMax는 내부 평가에서 자사 모델이 복잡한 비공개 소프트웨어의 핵심 기능을 Rust로 다시 작성했다고 공개했어요. 앤트로픽은 Claude가 연구 과제를 일부러 방해한다는 지적에 대해 과도한 신중함일 뿐이라며 부인했습니다.",
+  "ai_infra": "DIGITIMES는 반도체 테스트 소켓 업체 WinWay가 내년 생산능력을 두 배로 늘려도 AI 수요를 따라가기 어렵다고 전했어요. 기판 업체 WUS는 2027년 AI 매출 비중을 50%까지 올리겠다는 목표를 내놨습니다. AI 공급망의 병목이 칩에서 부품으로 넓어지고 있다는 신호예요.",
+  "semis": "DIGITIMES는 삼성전자와 SK하이닉스가 D램 고밀도화를 두고 서로 다른 설계 방향을 택했다고 전했어요. 12월 1일에는 마벨이 실적을 내는데, 시장은 EPS 1.10달러와 매출 31.5억 달러를 예상하고 있습니다.",
+  "others": "비트코인은 일요일에도 5만 9천 달러대에 머물며 11월 들어 약 25% 빠졌어요. 11월 현물 ETF에서는 57.8억 달러가 빠져나가 월간 최대 유출을 기록했습니다. 월요일 장 마감 기준으로 MSCI가 스트래티지를 지수에서 빼면서 약 1,300만 주의 패시브 매도가 예상돼요."
+ },
+ "sources": [
+  {
+   "title": "Financial sector agrees to contribute to 10.76 trillion won stabilization fund",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0428866.d.html"
+  },
+  {
+   "title": "Domestic financial institutions agree to contribute to market stabilization fund",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0433314.d.html"
+  },
+  {
+   "title": "증안펀드 출자 합의",
+   "outlet": "한국경제",
+   "url": "https://www.hankyung.com/article/2026112964327"
+  },
+  {
+   "title": "증안펀드 투자관리위원회",
+   "outlet": "세계일보",
+   "url": "https://www.segye.com/newsView/20261129508902"
+  },
+  {
+   "title": "Financial firms to discuss expanding stock stabilization fund",
+   "outlet": "코리아타임스",
+   "url": "https://www.koreatimes.co.kr/economy/20261129/financial-firms-to-discuss-expanding-stock-stabilization-fund"
+  },
+  {
+   "title": "Stock stabilization fund",
+   "outlet": "KED Global",
+   "url": "https://www.kedglobal.com/korean-stock-market/newsView/ked202611290004"
+  },
+  {
+   "title": "OPEC+ to keep current quotas through Q1",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakyki3745601.d.html"
+  },
+  {
+   "title": "OPEC agrees in principle to keep oil quotas unchanged in Q1 2027",
+   "outlet": "블룸버그(Finwire)",
+   "url": "https://finwire.io/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027-bloomberg"
+  },
+  {
+   "title": "OPEC+ set to keep oil output unchanged",
+   "outlet": "BusinessWorld",
+   "url": "https://bworldonline.com/world/2026/11/29/797331/opec-set-to-keep-oil-output-unchanged-as-us-iran-war-and-capacity-rifts-persist/"
+  },
+  {
+   "title": "IRGC: two illegal tankers exploded in southern Hormuz strait",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakyki3753960.d.html"
+  },
+  {
+   "title": "Iran says two tankers exploded in Hormuz",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakyki3768814.d.html"
+  },
+  {
+   "title": "Iran live updates",
+   "outlet": "ABC News",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+  },
+  {
+   "title": "Saudi-led coalition spokesman",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakyke8587484.d.html"
+  },
+  {
+   "title": "Zelensky: Ukraine willing to cease fire at current front line",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakuah4194696.d.html"
+  },
+  {
+   "title": "Zelenskyy says Ukraine ready for ceasefire along current front line",
+   "outlet": "Anadolu",
+   "url": "https://www.aa.com.tr/en/eurasia/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line/4141880"
+  },
+  {
+   "title": "UBTECH launches Walker S3",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakuah8607831.d.html"
+  },
+  {
+   "title": "Walker S3 specs",
+   "outlet": "마이드라이버스",
+   "url": "https://news.mydrivers.com/1/1169/1169400.htm"
+  },
+  {
+   "title": "Walker S3",
+   "outlet": "더페이퍼",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34587961"
+  },
+  {
+   "title": "NIO ES8 170,000th delivery",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakuam3831544.d.html"
+  },
+  {
+   "title": "Tesla annual meeting",
+   "outlet": "Longbridge",
+   "url": "https://longbridge.com/en/news/307106392"
+  },
+  {
+   "title": "MiniMax internal model evaluation",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakuah8643754.d.html"
+  },
+  {
+   "title": "Anthropic denies Claude sabotages research",
+   "outlet": "PANews",
+   "url": "https://panews.io/articles/01a2268d-fedb-73f6-8221-da107d331f63"
+  },
+  {
+   "title": "Anthropic surges 11% in best day since IPO",
+   "outlet": "Forbes",
+   "url": "https://www.forbes.com/sites/saradorn/2026/11/27/anthropic-surges-11-in-best-day-since-ipo-boom/"
+  },
+  {
+   "title": "Space Photon fiber amplifiers in orbit",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakykm0548168.d.html"
+  },
+  {
+   "title": "WinWay capacity 2027",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261127PD222/demand-capacity-2027-supplier-2026.html"
+  },
+  {
+   "title": "WUS PCB 2027 AI revenue",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261127PD219/wus-2027-revenue-hpc-2026.html"
+  },
+  {
+   "title": "Nvidia Southeast Asia shipment freeze",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261127VL214/ai-server-capacity-manufacturing-regulation-nvidia-taiwan.html"
+  },
+  {
+   "title": "Nvidia halts Southeast Asia shipments after Blackwell chips turn up in Shanghai",
+   "outlet": "Particle",
+   "url": "https://particle.news/story/nvidia-halts-southeast-asia-shipments-after-blackwell-chips-turn-up-in-shanghai"
+  },
+  {
+   "title": "Senate Banking Committee Nvidia Jensen Huang Howard Lutnick",
+   "outlet": "Fortune",
+   "url": "https://fortune.com/2026/11/13/senate-banking-committee-nvidia-jensen-huang-howard-lutnick/"
+  },
+  {
+   "title": "Black Friday online sales hit $13.1B",
+   "outlet": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4677120-black-friday-online-sales-hit-131b-topping-estimates"
+  },
+  {
+   "title": "Adobe US holiday shopping season forecast",
+   "outlet": "어도비",
+   "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+  },
+  {
+   "title": "OpenAI countersuit Apple",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&Cat=40&id=0000776397_X2L4JTKN8UN2IM8RSIHS5"
+  },
+  {
+   "title": "Samsung, SK Hynix pursue different DRAM designs",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html"
+  },
+  {
+   "title": "US warns of memory glut",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261126VL217/samsung-sk-hynix-demand-investment-expansion.html"
+  },
+  {
+   "title": "US markets week ahead: Marvell, Salesforce earnings",
+   "outlet": "IndiaIPO",
+   "url": "https://www.indiaipo.in/news/detail/us-markets-week-ahead-investors-eye-jobs-data-manufacturing-services-reports-salesforce-marvell-earnings-in-focus"
+  },
+  {
+   "title": "What to expect in markets this week",
+   "outlet": "TradingView(Stocktwits)",
+   "url": "https://tradingview.com/news/stocktwits:49617f208094b:0-what-to-expect-in-markets-this-week-mrvl-okta-mdb-crm-ai-earnings-jobs-report-and-more"
+  },
+  {
+   "title": "Bitcoin price, ETF outflows, market bottom",
+   "outlet": "crypto.news",
+   "url": "https://crypto.news/bitcoin-price-etf-outflows-market-bottom/"
+  },
+  {
+   "title": "Bitcoin hovers near $59,000",
+   "outlet": "Business Upturn",
+   "url": "https://businessupturn.com/usa/money/cryptocurrency/bitcoin-price-hovers-near-59-000-as-investor-losses-fuel-market-bottom-debate/"
+  },
+  {
+   "title": "Why MSCI is removing Strategy",
+   "outlet": "Decrypt",
+   "url": "https://decrypt.co/383204/why-msci-removing-bitcoin-treasury-strategy-stock-indexes"
+  },
+  {
+   "title": "DIGITIMES 주요 기사",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+2026년 11월 29일 개장 전 섹터별 이슈체크
+
+2026년 11월 29일 일요일 주요 소식입니다.
+한국 시간 15:30부터 21:22까지 나온 소식을 모았어요.
+미국 증시는 주말 휴장이며, 미국 종목 등락률은 27일(금) 종가 기준입니다.
+
+[그림1]
+
+일요일 오후 금융권이 증안펀드 10.76조 원 전액 출자에 합의하면서 월요일 한국 증시에 안전판이 마련됐어요. 중동에서는 이란이 호르무즈에서 유조선 두 척이 폭발했다고 주장하는 등 긴장이 다시 높아졌지만, OPEC+는 내년 1분기 생산 할당량을 그대로 두는 쪽으로 가닥을 잡았습니다. 미국은 월요일 11월 마감과 MSCI 지수 변경을 시작으로 마벨 실적, 젠슨황 의회 출석, 고용보고서가 이어지는 바쁜 한 주를 맞아요.
+
+[그림2]
+
+증안펀드 투자관리위원회가 일요일 오후 긴급 회의를 열어, 2020년에 약정만 하고 한 번도 쓰지 않은 10.76조 원을 실제로 출자하기로 했어요. 기존 발동 기준인 코스피 1,500은 지금 지수 수준에 맞게 고칠 예정입니다.
+
+[그림3]
+
+매입 시기와 규모는 아직 정해지지 않았고, 투입되면 개별 종목보다 코스피200·코스닥150 ETF 중심이 될 것이라는 전망이 나와요. 5대 금융지주가 최대 2조 원씩 더 내 20조 원 안팎으로 키우는 방안도 논의 중이고, 실제 투입이 이뤄지면 2008년 이후 18년 만입니다.
+
+[그림4]
+
+이란 혁명수비대는 호르무즈 해협 남쪽에서 규정을 어긴 유조선 두 척이 기뢰에 부딪혀 폭발했다고 주장했어요. 선주나 미군 등 제3자 확인은 아직 없습니다. 사우디와 후티 반군도 항구 공격을 두고 서로 맞서고 있어요.
+
+[그림5]
+
+OPEC+ 대표단은 내년 1분기 생산 할당량을 그대로 두는 데 원칙적으로 합의했고, 한국 시간 22시 온라인 회의에서 공식 확정할 예정이에요. 젤렌스키 대통령은 현재 전선에서 휴전할 수 있다고 밝혔는데, 러시아의 재공격을 막을 보장과 점령지 불인정을 조건으로 달았습니다.
+
+[그림6]
+
+엔비디아는 동남아 4개국 서버 출하 중단에 대해 아직 공식 입장을 내지 않았고, 12월 1일 하원 비공개 면담과 3일 상원 청문회를 앞두고 있어요. 어도비 집계 보도로는 블랙프라이데이 온라인 매출이 131억 달러로 예상을 웃돌았고, 월요일 사이버먼데이에는 151억 달러가 예상됩니다.
+
+[그림7]
+
+UBTECH는 키 174cm에 온디바이스 연산 2,070 TOPS를 갖춘 차세대 휴머노이드 Walker S3를 공개했어요. 30초 만에 배터리를 바꿔 8시간 근무할 수 있다고 밝혔지만 가격은 공개하지 않았습니다. 테슬라는 12월 3일 주총에서 머스크 보상안 표결을 앞두고 있어요.
+
+[그림8]
+
+중국 MiniMax는 내부 평가에서 자사 모델이 복잡한 비공개 소프트웨어의 핵심 기능을 Rust로 다시 작성했다고 공개했어요. 앤트로픽은 Claude가 연구 과제를 일부러 방해한다는 지적에 대해 과도한 신중함일 뿐이라며 부인했습니다.
+
+[그림9]
+
+DIGITIMES는 반도체 테스트 소켓 업체 WinWay가 내년 생산능력을 두 배로 늘려도 AI 수요를 따라가기 어렵다고 전했어요. 기판 업체 WUS는 2027년 AI 매출 비중을 50%까지 올리겠다는 목표를 내놨습니다. AI 공급망의 병목이 칩에서 부품으로 넓어지고 있다는 신호예요.
+
+[그림10]
+
+DIGITIMES는 삼성전자와 SK하이닉스가 D램 고밀도화를 두고 서로 다른 설계 방향을 택했다고 전했어요. 12월 1일에는 마벨이 실적을 내는데, 시장은 EPS 1.10달러와 매출 31.5억 달러를 예상하고 있습니다.
+
+[그림11]
+
+비트코인은 일요일에도 5만 9천 달러대에 머물며 11월 들어 약 25% 빠졌어요. 11월 현물 ETF에서는 57.8억 달러가 빠져나가 월간 최대 유출을 기록했습니다. 월요일 장 마감 기준으로 MSCI가 스트래티지를 지수에서 빼면서 약 1,300만 주의 패시브 매도가 예상돼요.
+
+출처 링크 (2026-11-29 KST)
+· Financial sector agrees to contribute to 10.76 trillion won stabilization fund (시나): https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0428866.d.html
+· Domestic financial institutions agree to contribute to market stabilization fund (시나): https://finance.sina.cn/7x24/2026-11-29/detail-inkamesi0433314.d.html
+· 증안펀드 출자 합의 (한국경제): https://www.hankyung.com/article/2026112964327
+· 증안펀드 투자관리위원회 (세계일보): https://www.segye.com/newsView/20261129508902
+· Financial firms to discuss expanding stock stabilization fund (코리아타임스): https://www.koreatimes.co.kr/economy/20261129/financial-firms-to-discuss-expanding-stock-stabilization-fund
+· Stock stabilization fund (KED Global): https://www.kedglobal.com/korean-stock-market/newsView/ked202611290004
+· OPEC+ to keep current quotas through Q1 (시나): https://finance.sina.cn/7x24/2026-11-29/detail-inkakyki3745601.d.html
+· OPEC agrees in principle to keep oil quotas unchanged in Q1 2027 (블룸버그(Finwire)): https://finwire.io/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027-bloomberg
+· OPEC+ set to keep oil output unchanged (BusinessWorld): https://bworldonline.com/world/2026/11/29/797331/opec-set-to-keep-oil-output-unchanged-as-us-iran-war-and-capacity-rifts-persist/
+· IRGC: two illegal tankers exploded in southern Hormuz strait (시나): https://finance.sina.cn/7x24/2026-11-29/detail-inkakyki3753960.d.html
+· Iran says two tankers exploded in Hormuz (시나): https://finance.sina.cn/7x24/2026-11-29/detail-inkakyki3768814.d.html
+· Iran live updates (ABC News): https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648
+· Saudi-led coalition spokesman (시나): https://finance.sina.cn/7x24/2026-11-29/detail-inkakyke8587484.d.html
+· Zelensky: Ukraine willing to cease fire at current front line (시나): https://finance.sina.cn/7x24/2026-11-29/detail-inkakuah4194696.d.html
+· Zelenskyy says Ukraine ready for ceasefire along current front line (Anadolu): https://www.aa.com.tr/en/eurasia/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line/4141880
+· UBTECH launches Walker S3 (시나): https://finance.sina.cn/7x24/2026-11-29/detail-inkakuah8607831.d.html
+· Walker S3 specs (마이드라이버스): https://news.mydrivers.com/1/1169/1169400.htm
+· Walker S3 (더페이퍼): https://www.thepaper.cn/newsDetail_forward_34587961
+· NIO ES8 170,000th delivery (시나): https://finance.sina.cn/7x24/2026-11-29/detail-inkakuam3831544.d.html
+· Tesla annual meeting (Longbridge): https://longbridge.com/en/news/307106392
+· MiniMax internal model evaluation (시나): https://finance.sina.cn/7x24/2026-11-29/detail-inkakuah8643754.d.html
+· Anthropic denies Claude sabotages research (PANews): https://panews.io/articles/01a2268d-fedb-73f6-8221-da107d331f63
+· Anthropic surges 11% in best day since IPO (Forbes): https://www.forbes.com/sites/saradorn/2026/11/27/anthropic-surges-11-in-best-day-since-ipo-boom/
+· Space Photon fiber amplifiers in orbit (시나): https://finance.sina.cn/7x24/2026-11-29/detail-inkakykm0548168.d.html
+· WinWay capacity 2027 (DIGITIMES): https://www.digitimes.com/news/a20261127PD222/demand-capacity-2027-supplier-2026.html
+· WUS PCB 2027 AI revenue (DIGITIMES): https://www.digitimes.com/news/a20261127PD219/wus-2027-revenue-hpc-2026.html
+· Nvidia Southeast Asia shipment freeze (DIGITIMES): https://www.digitimes.com/news/a20261127VL214/ai-server-capacity-manufacturing-regulation-nvidia-taiwan.html
+· Nvidia halts Southeast Asia shipments after Blackwell chips turn up in Shanghai (Particle): https://particle.news/story/nvidia-halts-southeast-asia-shipments-after-blackwell-chips-turn-up-in-shanghai
+· Senate Banking Committee Nvidia Jensen Huang Howard Lutnick (Fortune): https://fortune.com/2026/11/13/senate-banking-committee-nvidia-jensen-huang-howard-lutnick/
+· Black Friday online sales hit $13.1B (Seeking Alpha): https://seekingalpha.com/news/4677120-black-friday-online-sales-hit-131b-topping-estimates
+· Adobe US holiday shopping season forecast (어도비): https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record
+· OpenAI countersuit Apple (DIGITIMES): https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&Cat=40&id=0000776397_X2L4JTKN8UN2IM8RSIHS5
+· Samsung, SK Hynix pursue different DRAM designs (DIGITIMES): https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html
+· US warns of memory glut (DIGITIMES): https://www.digitimes.com/news/a20261126VL217/samsung-sk-hynix-demand-investment-expansion.html
+· US markets week ahead: Marvell, Salesforce earnings (IndiaIPO): https://www.indiaipo.in/news/detail/us-markets-week-ahead-investors-eye-jobs-data-manufacturing-services-reports-salesforce-marvell-earnings-in-focus
+· What to expect in markets this week (TradingView(Stocktwits)): https://tradingview.com/news/stocktwits:49617f208094b:0-what-to-expect-in-markets-this-week-mrvl-okta-mdb-crm-ai-earnings-jobs-report-and-more
+· Bitcoin price, ETF outflows, market bottom (crypto.news): https://crypto.news/bitcoin-price-etf-outflows-market-bottom/
+· Bitcoin hovers near $59,000 (Business Upturn): https://businessupturn.com/usa/money/cryptocurrency/bitcoin-price-hovers-near-59-000-as-investor-losses-fuel-market-bottom-debate/
+· Why MSCI is removing Strategy (Decrypt): https://decrypt.co/383204/why-msci-removing-bitcoin-treasury-strategy-stock-indexes
+· DIGITIMES 주요 기사 (DIGITIMES): https://www.digitimes.com/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체, 그림11=크립토
