@@ -1,5 +1,5 @@
 {
- "last_ts": 1796026143,
+ "last_ts": 1796029720,
  "posted": [
   {
    "date": "2026-11-22",
@@ -366,6 +366,12 @@
    "ticker": "SKHY",
    "topic": "[후속] 코스피 6.21% 급등 5,221, SK하이닉스 11.44%, 증안기금 확대 기대·자사주 속도 2배·MSCI",
    "url": "https://blog.naver.com/yidiar/224498423769"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "000660.KS",
+   "topic": "SK하이닉스 12월 미국 D램 공장 착공 추진(매경)",
+   "url": "https://blog.naver.com/yidiar/224498589498"
   }
  ]
 }
