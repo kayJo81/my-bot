@@ -1,0 +1,808 @@
+{
+ "date": "2026-11-30",
+ "window": "15:30~21:27 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "코스피 +6.2% 5,221·SK하이닉스 +11.4%, 대만 +4.6%… 증안펀드 확대·외국인 2.9조 원 순매수",
+  "엔비디아 프리마켓 −2%, 청문회 앞두고 반도체 반등에서 소외(마이크론 +4%·마벨 +3%)",
+  "앤트로픽, GS그룹 동해 2.4GW AI 데이터센터 앵커 테넌트 협상… 프리마켓 +5%",
+  "SK하이닉스, 12월 미국 오하이오 D램 팹 착공 추진… ADR 프리마켓 +6%",
+  "비트코인 11월 약 −23%로 2022년 6월 이후 최악, 오늘 마감 MSCI 스트래티지 편출"
+ ],
+ "checklist": [
+  "오늘 11월 마감, MSCI 지수 변경(스트래티지 편출)",
+  "12월 1일 ISM 제조업·마벨·옥타 실적, 황 하원 비공개 면담",
+  "12월 2일 세일즈포스·스노우플레이크 실적",
+  "12월 3일 황 상원 은행위 청문회·테슬라 주총·ISM 서비스업",
+  "12월 4일 11월 고용보고서(예상 9만 명 안팎), 9일 FOMC"
+ ],
+ "issues": [
+  {
+   "title": "코스피 +6.2%·대만 +4.6%, 아시아 반도체 급반등",
+   "subtitle": "[신규] 금요일 미국 반도체 랠리 반영 · 증안펀드 확대 · 외국인 대규모 순매수",
+   "timeline": [
+    {
+     "t": "10:52",
+     "text": "[배경] 금융위·6대 금융지주, 증안펀드 확대·출자 개시 합의"
+    },
+    {
+     "t": "12:16",
+     "text": "[배경] 코스피200 선물 5% 상승에 매수 사이드카"
+    },
+    {
+     "t": "15:30",
+     "text": "코스피 +6.21% 5,221.17, SK하이닉스 +11.44%"
+    },
+    {
+     "t": "20:27",
+     "text": "SK하이닉스 ADR 프리마켓 +7% 127.85달러"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "코스피",
+     "value": "+6.21%",
+     "note": "5,221.17, 외국인 약 2.88조 원 순매수",
+     "dir": "up"
+    },
+    {
+     "label": "SK하이닉스",
+     "value": "+11.44%",
+     "note": "123만 7천 원, 삼성전자 +7.04%",
+     "dir": "up"
+    },
+    {
+     "label": "대만 가권",
+     "value": "+4.61%",
+     "note": "[배경] 41,119.55, 역대 4번째 포인트 상승",
+     "dir": "up"
+    },
+    {
+     "label": "닛케이 225",
+     "value": "+2.32%",
+     "note": "60,070.75, 키옥시아 +12.4%",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "[배경] 금요일 미국 반도체지수 +4.69%를 월요일 아시아가 반영",
+    "[배경] 증안펀드 10.76조 원 출자 개시·확대 합의, 최종 규모는 미정",
+    "마이크론 일본 법인장 \"2027~28년 D램은 2026년보다 더 빡빡\"(15:36)"
+   ],
+   "chips": [
+    {
+     "name": "SK하이닉스",
+     "chg": "+11.44%"
+    },
+    {
+     "name": "삼성전자",
+     "chg": "+7.04%"
+    },
+    {
+     "name": "키옥시아",
+     "chg": "+12.38%"
+    },
+    {
+     "name": "SK하이닉스 ADR",
+     "chg": "+5.99%"
+    }
+   ],
+   "checks": [
+    "증안펀드 실제 매입 개시",
+    "MSCI 리밸런싱 뒤 외국인 수급",
+    "미국 정규장 메모리주 추가 상승 여부"
+   ],
+   "source": "JKN, 코리아타임스, IBTimes, Focus Taiwan, 시나"
+  },
+  {
+   "title": "엔비디아 −2%, 청문회 앞두고 반등에서 소외",
+   "subtitle": "[신규] 반도체 동반 상승 속 엔비디아만 약세 · 상하이 블랙웰 후속 · 12월 1~3일 의회",
+   "timeline": [
+    {
+     "t": "29일",
+     "text": "[배경] 해싯 \"최첨단 칩이 중국에 갔다면 통제 강화해야\""
+    },
+    {
+     "t": "10:40",
+     "text": "[배경] 기가바이트 \"상하이 GB300 랙은 말레이시아 고객용 샘플, 조사 중\""
+    },
+    {
+     "t": "18:33",
+     "text": "엔비디아 프리마켓 −1%"
+    },
+    {
+     "t": "21:27",
+     "text": "엔비디아 −2.14%, AMD +2.58%·마벨 +3.17%"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "엔비디아 프리마켓",
+     "value": "−2.14%",
+     "note": "21:27 KST",
+     "dir": "down"
+    },
+    {
+     "label": "TSMC ADR",
+     "value": "+3.19%",
+     "note": "21:27 KST",
+     "dir": "up"
+    },
+    {
+     "label": "마벨 프리마켓",
+     "value": "+3.17%",
+     "note": "12월 1일 장 마감 후 실적",
+     "dir": "up"
+    },
+    {
+     "label": "나스닥 100 선물",
+     "value": "+0.83%",
+     "note": "21:17 KST, S&P +0.37%",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "12월 1일 하원 비공개 면담, 3일 상원 은행위 '수출통제 감독' 공개 청문회",
+    "상하이 블랙웰 반입 경위와 동남아 출하 중단에 대한 엔비디아 공식 입장 없음",
+    "특정 애널리스트 의견 변화는 확인되지 않아 개별 리스크 회피 성격"
+   ],
+   "chips": [
+    {
+     "name": "엔비디아",
+     "chg": "-2.14%"
+    },
+    {
+     "name": "AMD",
+     "chg": "+2.58%"
+    },
+    {
+     "name": "브로드컴",
+     "chg": "+2.39%"
+    },
+    {
+     "name": "마벨",
+     "chg": "+3.17%"
+    }
+   ],
+   "checks": [
+    "황 하원 면담 뒤 의원들 발언",
+    "상무부 추가 수출통제 여부",
+    "마벨 4분기 가이던스"
+   ],
+   "source": "Forbes, DIGITIMES, TrendForce, 시나"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "힌턴, 젠슨황 반박 \"AI 위협 믿으면서 침묵하는 건 무책임\"(15:32)"
+     },
+     {
+      "label": "사실",
+      "text": "커세어·엔비디아, 기업용 XR·AI 협력(21:00)"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 동남아 4개국 AI 서버 출하 중단, 허가 문제 지속"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아",
+      "chg": "-2.14%"
+     }
+    ],
+    "source": "시나, FinancialJuice, DIGITIMES"
+   },
+   {
+    "company": "구글 · 아마존 · 메타",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "구글, 말레이시아 전력사 TNB와 에너지 전환 협력(17:32)"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 구글, AI 가속기용 HBM5 맞춤 설계에 미디어텍 활용 검토"
+     },
+     {
+      "label": "사실",
+      "text": "EU 집행위, 메타의 디지털서비스법(DSA) 준수 약속안 수용(20:02)"
+     },
+     {
+      "label": "체크",
+      "text": "오늘 사이버먼데이, 온라인 매출 151억 달러(+6.2%) 전망"
+     }
+    ],
+    "chips": [
+     {
+      "name": "아마존",
+      "chg": "+1.53%"
+     },
+     {
+      "name": "알파벳",
+      "chg": "+1.51%"
+     },
+     {
+      "name": "메타",
+      "chg": "+0.77%"
+     },
+     {
+      "name": "애플",
+      "chg": "-0.16%"
+     },
+     {
+      "name": "MSFT",
+      "chg": "-0.14%"
+     }
+    ],
+    "source": "시나, DIGITIMES, 어도비"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라 · 스페이스X",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "WSJ: 전액 주식 합병 연내 합의 가능, 교환비율이 쟁점"
+     },
+     {
+      "label": "배경",
+      "text": "테슬라 주주들은 약 20% 프리미엄 기대(WSJ)"
+     },
+     {
+      "label": "사실",
+      "text": "머스크, 마라라고에서 트럼프와 함께 사진(18:45)"
+     },
+     {
+      "label": "체크",
+      "text": "12월 3일 테슬라 주총, 머스크 보상안 표결"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "+2.98%"
+     },
+     {
+      "name": "스페이스X",
+      "chg": "-2.02%"
+     }
+    ],
+    "source": "WSJ(야후 파이낸스), TipRanks, 시나"
+   },
+   {
+    "company": "로보택시 · 로봇",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "포니AI, 중국 창사에서 로보택시 도로 시험 승인(17:00)"
+     },
+     {
+      "label": "사실",
+      "text": "중국 상무부, 일부 보행 로봇 관련 품목 수출 통제 결정(21:01)"
+     },
+     {
+      "label": "사실",
+      "text": "유니트리, 완성차 업체와 '자동차-로봇' 통합 제품 개발(15:34)"
+     }
+    ],
+    "chips": [],
+    "source": "시나"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "GS그룹 동해 AI 데이터센터 앵커 테넌트로 협상(한국경제)"
+     },
+     {
+      "label": "사실",
+      "text": "2단계 완공 시 2.4GW로 아시아 최대 단일 캠퍼스, 첫 100MW는 2028년 2분기"
+     },
+     {
+      "label": "의미",
+      "text": "서명 임박이라는 보도와 의향서 단계라는 보도가 엇갈리고, 양사 공식 입장 없음"
+     },
+     {
+      "label": "영향",
+      "text": "프리마켓 +5%대, 공모가 83달러 대비 15% 넘게 위"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽",
+      "chg": "+5.24%"
+     }
+    ],
+    "source": "한국경제, 시나"
+   },
+   {
+    "company": "오픈AI · 중국 AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "오픈AI, 인도 법원에 \"해외에서 한 AI 학습엔 인도 저작권법 적용 안 돼\" 판단 요청(17:39)"
+     },
+     {
+      "label": "사실",
+      "text": "알리바바 전자상거래 AI 에이전트 연간반복매출 1억 달러 돌파(19:11)"
+     },
+     {
+      "label": "사실",
+      "text": "샤오미, 4B 멀티모달 모델 Xiaomi-Lens-0 오픈소스 공개(20:14)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "스노우플레이크",
+      "chg": "+2.10%"
+     },
+     {
+      "name": "오라클",
+      "chg": "+1.56%"
+     }
+    ],
+    "source": "시나"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "서버 · 광통신 · 전력",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 컴팔, 세미애널리시스와 공랭식 B300 배치 협력(18:18)"
+     },
+     {
+      "label": "사실",
+      "text": "미디어텍, 14억 달러 신디케이트론 추진(18:07)"
+     },
+     {
+      "label": "영향",
+      "text": "광통신·컴퓨팅 클라우드 관련주 개장 전 전반적 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "코히런트",
+      "chg": "+5.41%"
+     },
+     {
+      "name": "루멘텀",
+      "chg": "+4.54%"
+     },
+     {
+      "name": "블룸에너지",
+      "chg": "+3.66%"
+     },
+     {
+      "name": "델",
+      "chg": "+2.47%"
+     },
+     {
+      "name": "네비우스",
+      "chg": "+2.64%"
+     }
+    ],
+    "source": "DIGITIMES, 시나"
+   }
+  ],
+  "semis": [
+   {
+    "company": "SK하이닉스 · 삼성",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "SK하이닉스, 12월 미국 오하이오(인텔 부지)에서 첫 D램 팹 착공 추진(매일경제)"
+     },
+     {
+      "label": "의미",
+      "text": "미국 투자세액공제 요건을 맞추기 위한 연내 착공, 투자 규모는 미공개"
+     },
+     {
+      "label": "사실",
+      "text": "아셴브레너 펀드 서한 \"하이닉스는 강화학습 시대의 엔비디아\", 최대 보유 종목"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 삼성, 미국 테일러 2공장 착공… 2030년 양산 목표"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "+5.99%"
+     },
+     {
+      "name": "삼성전자",
+      "chg": "+7.04%"
+     }
+    ],
+    "source": "매일경제(FinancialJuice), DIGITIMES, GuruFocus"
+   },
+   {
+    "company": "마이크론 · 마벨 · 유럽",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "마이크론 일본 법인장 \"고객 요청 물량의 절반 정도만 공급 중\"(DIGITIMES)"
+     },
+     {
+      "label": "체크",
+      "text": "마벨 12월 1일 실적, 예상 EPS 1.10달러·매출 31.5억 달러, 관심은 4분기 가이던스"
+     },
+     {
+      "label": "사실",
+      "text": "유럽 반도체 장 초반 강세: ASML +3.3%, 인피니언 +3.5%"
+     },
+     {
+      "label": "사실",
+      "text": "중국-한국 반도체 ETF 이틀 연속 상한가(15:43)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "마이크론",
+      "chg": "+4.18%"
+     },
+     {
+      "name": "마벨",
+      "chg": "+3.17%"
+     },
+     {
+      "name": "램리서치",
+      "chg": "+3.32%"
+     },
+     {
+      "name": "AMAT",
+      "chg": "+2.64%"
+     }
+    ],
+    "source": "DIGITIMES, Chip Dispatch, MLQ, 시나"
+   }
+  ],
+  "others": [
+   {
+    "company": "비트코인 · 스트래티지",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "비트코인 11월 약 −23%, 2022년 6월 이후 최악의 달… 시총 3,500억 달러 넘게 감소"
+     },
+     {
+      "label": "사실",
+      "text": "11월 현물 ETF 순유출 57.8억 달러, 월간 최대"
+     },
+     {
+      "label": "체크",
+      "text": "오늘 마감 MSCI 편출, 스트래티지 추정 패시브 매도 약 28억 달러"
+     }
+    ],
+    "chips": [
+     {
+      "name": "스트래티지",
+      "chg": "-2.84%"
+     },
+     {
+      "name": "코인베이스",
+      "chg": "-1.16%"
+     }
+    ],
+    "source": "CoinDesk, 시나, Bitcoin Magazine"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 11월 30일 월요일 개장 전 주요 소식입니다.\n한국 장 마감(15:30)부터 21:27까지 나온 소식을 모았어요.\n등락률은 금요일(27일) 종가 대비, 21:27 무렵 기준입니다.",
+ "commentary": {
+  "summary": "금요일 미국 반도체 랠리와 증안펀드 확대 합의가 겹치며 코스피가 6% 넘게 올라 5,200선을 회복했고, 대만도 4.6% 뛰었어요. 미국 프리마켓에서도 메모리·장비·광통신이 강하지만, 엔비디아만 의회 출석을 앞두고 2% 넘게 밀리고 있습니다. 오늘은 11월 마지막 거래일이자 MSCI 지수 변경일이라 장 마감 무렵 수급 변동도 클 수 있어요.",
+  "issue1": [
+   "금융위원회와 6대 금융지주는 오전에 증안펀드를 기존 10.76조 원보다 키우고 출자를 시작하기로 합의했어요. 최종 규모는 20조 원 안팎이 거론되지만 아직 정해지지 않았고, 실제 매입이 시작됐다는 보도는 없습니다.",
+   "그래도 외국인이 코스피에서 2.9조 원가량을 사들이며 지수가 6.21% 올랐고, SK하이닉스는 11% 넘게 뛰었어요. 대만은 역대 네 번째로 큰 포인트 상승을 기록했고, 일본에서는 키옥시아가 12% 넘게 올랐습니다. 마이크론 일본 법인장이 내후년까지 D램 공급이 더 빡빡해진다고 말한 것도 메모리 심리를 받쳤어요."
+  ],
+  "issue2": [
+   "반도체 전반이 오르는 가운데 엔비디아만 프리마켓에서 2% 넘게 내리고 있어요. 주말에 해싯 국가경제위원장이 최첨단 칩이 중국에 들어갔다면 통제를 강화해야 한다고 말했고, 기가바이트는 상하이에서 발견된 GB300 랙이 말레이시아 고객에게 보낸 샘플이었다며 경위를 조사 중이라고 밝혔습니다.",
+   "젠슨황은 내일 하원 비공개 면담, 목요일 상원 은행위 공개 청문회에 나서요. 특정 애널리스트 의견 변화는 확인되지 않아, 청문회를 앞두고 엔비디아 개별 리스크를 피하려는 움직임으로 보입니다. 같은 날 장 마감 후 나오는 마벨 실적은 엔비디아 밖 AI 칩 수요를 확인할 기회예요."
+  ],
+  "megatech": "제프리 힌턴은 AI의 위협을 믿으면서도 침묵하는 것은 무책임하다며 젠슨황의 입장을 반박했어요. 구글은 말레이시아 전력사 TNB와 에너지 전환 협력을 발표했고, DIGITIMES는 구글이 차세대 HBM5 맞춤 설계에 미디어텍을 활용할 수 있다고 전했습니다. 오늘 사이버먼데이 온라인 매출은 151억 달러로 예상돼요.",
+  "mobility": "WSJ는 테슬라와 스페이스X의 합병이 연내 합의될 수 있으며, 교환비율이 가장 큰 쟁점이라고 보도했어요. 테슬라는 프리마켓에서 3% 가까이 오르고 스페이스X는 2% 내리고 있습니다. 중국에서는 포니AI가 창사에서 로보택시 시험 승인을 받았고, 상무부는 일부 보행 로봇 관련 품목의 수출을 통제하기로 했어요.",
+  "ai_software": "한국경제는 앤트로픽이 GS그룹이 강원도 동해에 짓는 AI 데이터센터의 앵커 테넌트로 협상 중이라고 보도했어요. 2단계까지 완공되면 2.4GW로 아시아 최대 단일 캠퍼스가 되지만, 협상 단계에 대한 보도가 엇갈리고 양사 공식 입장은 없습니다. 앤트로픽은 프리마켓에서 5% 넘게 오르고 있어요.",
+  "ai_infra": "광통신과 전력기기, 서버주가 프리마켓에서 2~5% 오르며 지난주 반등을 이어가고 있어요. 대만 컴팔은 세미애널리시스와 공랭식 B300 서버 배치에서 협력하기로 했고, 미디어텍은 14억 달러 규모 신디케이트론을 추진합니다.",
+  "semis": [
+   "SK하이닉스는 미국 투자세액공제 요건을 맞추기 위해 12월 중 오하이오의 인텔 부지에서 첫 미국 D램 팹 착공을 추진하고 있어요. 투자 규모는 공개되지 않았습니다. 레오폴드 아셴브레너의 펀드는 투자자 서한에서 SK하이닉스를 강화학습 시대의 엔비디아라고 부르며 최대 보유 종목으로 소개했어요.",
+   "마이크론 일본 법인장은 고객이 요청한 물량의 절반 정도만 공급하고 있다고 말했어요. 내일 실적을 내는 마벨은 3분기 매출을 이미 예고한 만큼, 4분기 가이던스가 시장 예상인 37.4억 달러를 넘을지가 관건입니다. 유럽에서도 ASML과 인피니언이 3% 넘게 오르고 있어요."
+  ],
+  "others": "비트코인은 11월 한 달 동안 약 23% 빠져 2022년 6월 이후 가장 나쁜 달을 보내고 있어요. 현물 ETF에서는 11월에만 57.8억 달러가 빠져 월간 최대 유출을 기록했습니다. 오늘 장 마감 기준으로 MSCI가 스트래티지를 지수에서 빼면서, 스트래티지 프리마켓도 3% 가까이 내리고 있어요."
+ },
+ "sources": [
+  {
+   "title": "Seoul stocks surge more than 6% on foreign buying, stabilization fund hopes",
+   "outlet": "코리아타임스",
+   "url": "https://www.koreatimes.co.kr/economy/others/20261130/seoul-stocks-surge-more-than-6-on-foreign-buying-stabilization-fund-hopes"
+  },
+  {
+   "title": "KOSPI close 11/30",
+   "outlet": "JKN",
+   "url": "https://news.jkn.co.kr/editions/english/post/1134577"
+  },
+  {
+   "title": "Samsung, SK hynix close",
+   "outlet": "JKN",
+   "url": "https://news.jkn.co.kr/editions/english/post/1134549"
+  },
+  {
+   "title": "South Korea KOSPI surges on chip stocks, foreign buying",
+   "outlet": "IBTimes",
+   "url": "https://www.ibtimes.com.au/south-korea-kospi-surges-chip-stocks-foreign-buying-1879572"
+  },
+  {
+   "title": "Korea's financial firms start funding stock stabilization",
+   "outlet": "서울경제",
+   "url": "https://en.sedaily.com/market/2026/11/30/koreas-financial-firms-start-funding-stock-stabilization"
+  },
+  {
+   "title": "Korea's top financial groups move to double stock market rescue fund",
+   "outlet": "코리아중앙데일리",
+   "url": "https://www.koreajoongangdaily.com/business/koreas-top-financial-groups-move-to-double-stock-market-rescue-fund/12998294"
+  },
+  {
+   "title": "Nikkei 225 closes above 60,000",
+   "outlet": "IBTimes",
+   "url": "https://www.ibtimes.com.au/nikkei-225-closes-above-60000-semiconductor-rally-1879570"
+  },
+  {
+   "title": "Taiex closes up 4.61%",
+   "outlet": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202611300012"
+  },
+  {
+   "title": "Taiwan foreign net buying",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcim0027337.d.html"
+  },
+  {
+   "title": "Hong Kong close",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcii3263823.d.html"
+  },
+  {
+   "title": "MSCI Asia Pacific +3%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapira7952561.d.html"
+  },
+  {
+   "title": "European shares gain on tech boost, Spain election optimism",
+   "outlet": "로이터(Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/european-shares-gain-on-tech-boost-spain-election-optimism-5055112"
+  },
+  {
+   "title": "German, Swiss, Austrian chip stocks rise",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcii3260689.d.html"
+  },
+  {
+   "title": "Spain's IBEX jumps; European chip stocks",
+   "outlet": "MLQ",
+   "url": "https://mlq.ai/news/spains-ibex-jumps-15-as-banks-rally-after-the-rights-election-win/"
+  },
+  {
+   "title": "Stock futures rise as AI shares extend recovery but Nvidia dips",
+   "outlet": "Forbes",
+   "url": "https://forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony"
+  },
+  {
+   "title": "Markets brace for Huang's testimony and jobs report",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+  },
+  {
+   "title": "Nvidia slips premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapira7894732.d.html"
+  },
+  {
+   "title": "Gigabyte says Shanghai GB300 rack was Malaysian customer sample",
+   "outlet": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen"
+  },
+  {
+   "title": "Gigabyte, Shanghai, Bloomberg, Nvidia data center",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261130PD211/gigabyte-shanghai-bloomberg-nvidia-data-center.html"
+  },
+  {
+   "title": "US to tighten controls if chips reached China: Hassett",
+   "outlet": "Spokesman-Review",
+   "url": "https://www.spokesman.com/stories/2026/nov/29/us-to-tighten-controls-if-chips-reached-china-hass/"
+  },
+  {
+   "title": "Nvidia halts Asia shipping, licensing",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261130VL206/nvidia-chips-asia-shipping-licensing.html"
+  },
+  {
+   "title": "Hinton rebuts Jensen Huang",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzm3309406.d.html"
+  },
+  {
+   "title": "Corsair, NVIDIA pact on enterprise XR and AI",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9872668/Corsair--NVIDIA-report-pact-to-deliver-enterprise-XR--AI.aspx?xy=rss"
+  },
+  {
+   "title": "Tenaga Nasional and Google energy transition",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcie3535938.d.html"
+  },
+  {
+   "title": "Google could tap MediaTek for HBM design",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html"
+  },
+  {
+   "title": "EU accepts Meta DSA commitments",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapirf3259457.d.html"
+  },
+  {
+   "title": "Adobe US holiday shopping season forecast",
+   "outlet": "어도비",
+   "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+  },
+  {
+   "title": "SpaceX, Tesla could reach stock merger deal",
+   "outlet": "WSJ(야후 파이낸스)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-could-reach-stock-111910910.html"
+  },
+  {
+   "title": "Board ties complicate potential SpaceX-Tesla merger",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/board-ties-complicate-potential-spacex-tesla-merger-wsj-reports-thefly-news"
+  },
+  {
+   "title": "Musk at Mar-a-Lago with Trump",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapirh9980127.d.html"
+  },
+  {
+   "title": "Unitree auto-robot integrated products",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzh8029922.d.html"
+  },
+  {
+   "title": "Pony.ai robotaxi road tests in Changsha",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcii3257638.d.html"
+  },
+  {
+   "title": "China export controls on legged robot items",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkappxe9948047.d.html"
+  },
+  {
+   "title": "Anthropic in talks with GS Group on AI data center lease",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapira7893278.d.html"
+  },
+  {
+   "title": "Anthropic in talks on Asia's largest AI data center in Korea",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapirh9977462.d.html"
+  },
+  {
+   "title": "앤트로픽, GS 동해 데이터센터",
+   "outlet": "한국경제",
+   "url": "https://www.hankyung.com/article/202611309282i"
+  },
+  {
+   "title": "Anthropic premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcie8004901.d.html"
+  },
+  {
+   "title": "OpenAI asks Indian court on copyright and AI training",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcie7989013.d.html"
+  },
+  {
+   "title": "Xiaomi open-sources Xiaomi-Lens-0",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapiri0044314.d.html"
+  },
+  {
+   "title": "Compal AI server cooling partnership",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261130PD233/compal-ai-server-cooling-nvidia-partnership-performance.html"
+  },
+  {
+   "title": "MediaTek syndicated loan",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcim0082961.d.html"
+  },
+  {
+   "title": "US optical stocks rise premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcim0076503.d.html"
+  },
+  {
+   "title": "SK Hynix seeks to begin US DRAM fab construction in December - Maeil",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9872417/SK-Hynix-seeks-to-begin-us-DRAM-fab-construction-in-December---Maeil.aspx?xy=rss"
+  },
+  {
+   "title": "SK hynix DRAM fab USA",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261130VL221/sk-hynix-dram-fab-usa-manufacturing.html"
+  },
+  {
+   "title": "SK hynix ADR premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapira3518371.d.html"
+  },
+  {
+   "title": "SK hynix hailed as Nvidia of the RL era",
+   "outlet": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9229491/sk-hynix-000660-hailed-as-nvidia-of-the-reinforcement-learning-era-by-ai-investor"
+  },
+  {
+   "title": "Samsung Texas fab investment",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261130VL213/samsung-texas-fab-investment-production.html"
+  },
+  {
+   "title": "Micron: DRAM capacity 2027",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261130VL208/micron-dram-capacity-2027.html"
+  },
+  {
+   "title": "Marvell Q4 guide drives Tuesday's reaction",
+   "outlet": "Chip Dispatch",
+   "url": "https://chipdispatch.com/articles/marvell-s-3-75b-question-q4-guide-not-q3-print-drives-tuesday-s-reaction"
+  },
+  {
+   "title": "China-Korea semiconductor ETF limit up",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzh8036073.d.html"
+  },
+  {
+   "title": "Bitcoin set for November drop as stocks rebound",
+   "outlet": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
+  },
+  {
+   "title": "Bitcoin biggest monthly drop in 4 years",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkappxc3166134.d.html"
+  },
+  {
+   "title": "MSCI removes Strategy from USA index",
+   "outlet": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/markets/msci-removes-strategy-mstr-usa-index"
+  },
+  {
+   "title": "DIGITIMES 주요 기사",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+2026년 11월 30일 개장 전 섹터별 이슈체크
+
+2026년 11월 30일 월요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:27까지 나온 소식을 모았어요.
+등락률은 금요일(27일) 종가 대비, 21:27 무렵 기준입니다.
+
+[그림1]
+
+금요일 미국 반도체 랠리와 증안펀드 확대 합의가 겹치며 코스피가 6% 넘게 올라 5,200선을 회복했고, 대만도 4.6% 뛰었어요. 미국 프리마켓에서도 메모리·장비·광통신이 강하지만, 엔비디아만 의회 출석을 앞두고 2% 넘게 밀리고 있습니다. 오늘은 11월 마지막 거래일이자 MSCI 지수 변경일이라 장 마감 무렵 수급 변동도 클 수 있어요.
+
+[그림2]
+
+금융위원회와 6대 금융지주는 오전에 증안펀드를 기존 10.76조 원보다 키우고 출자를 시작하기로 합의했어요. 최종 규모는 20조 원 안팎이 거론되지만 아직 정해지지 않았고, 실제 매입이 시작됐다는 보도는 없습니다.
+
+[그림3]
+
+그래도 외국인이 코스피에서 2.9조 원가량을 사들이며 지수가 6.21% 올랐고, SK하이닉스는 11% 넘게 뛰었어요. 대만은 역대 네 번째로 큰 포인트 상승을 기록했고, 일본에서는 키옥시아가 12% 넘게 올랐습니다. 마이크론 일본 법인장이 내후년까지 D램 공급이 더 빡빡해진다고 말한 것도 메모리 심리를 받쳤어요.
+
+[그림4]
+
+반도체 전반이 오르는 가운데 엔비디아만 프리마켓에서 2% 넘게 내리고 있어요. 주말에 해싯 국가경제위원장이 최첨단 칩이 중국에 들어갔다면 통제를 강화해야 한다고 말했고, 기가바이트는 상하이에서 발견된 GB300 랙이 말레이시아 고객에게 보낸 샘플이었다며 경위를 조사 중이라고 밝혔습니다.
+
+[그림5]
+
+젠슨황은 내일 하원 비공개 면담, 목요일 상원 은행위 공개 청문회에 나서요. 특정 애널리스트 의견 변화는 확인되지 않아, 청문회를 앞두고 엔비디아 개별 리스크를 피하려는 움직임으로 보입니다. 같은 날 장 마감 후 나오는 마벨 실적은 엔비디아 밖 AI 칩 수요를 확인할 기회예요.
+
+[그림6]
+
+제프리 힌턴은 AI의 위협을 믿으면서도 침묵하는 것은 무책임하다며 젠슨황의 입장을 반박했어요. 구글은 말레이시아 전력사 TNB와 에너지 전환 협력을 발표했고, DIGITIMES는 구글이 차세대 HBM5 맞춤 설계에 미디어텍을 활용할 수 있다고 전했습니다. 오늘 사이버먼데이 온라인 매출은 151억 달러로 예상돼요.
+
+[그림7]
+
+WSJ는 테슬라와 스페이스X의 합병이 연내 합의될 수 있으며, 교환비율이 가장 큰 쟁점이라고 보도했어요. 테슬라는 프리마켓에서 3% 가까이 오르고 스페이스X는 2% 내리고 있습니다. 중국에서는 포니AI가 창사에서 로보택시 시험 승인을 받았고, 상무부는 일부 보행 로봇 관련 품목의 수출을 통제하기로 했어요.
+
+[그림8]
+
+한국경제는 앤트로픽이 GS그룹이 강원도 동해에 짓는 AI 데이터센터의 앵커 테넌트로 협상 중이라고 보도했어요. 2단계까지 완공되면 2.4GW로 아시아 최대 단일 캠퍼스가 되지만, 협상 단계에 대한 보도가 엇갈리고 양사 공식 입장은 없습니다. 앤트로픽은 프리마켓에서 5% 넘게 오르고 있어요.
+
+[그림9]
+
+광통신과 전력기기, 서버주가 프리마켓에서 2~5% 오르며 지난주 반등을 이어가고 있어요. 대만 컴팔은 세미애널리시스와 공랭식 B300 서버 배치에서 협력하기로 했고, 미디어텍은 14억 달러 규모 신디케이트론을 추진합니다.
+
+[그림10]
+
+SK하이닉스는 미국 투자세액공제 요건을 맞추기 위해 12월 중 오하이오의 인텔 부지에서 첫 미국 D램 팹 착공을 추진하고 있어요. 투자 규모는 공개되지 않았습니다. 레오폴드 아셴브레너의 펀드는 투자자 서한에서 SK하이닉스를 강화학습 시대의 엔비디아라고 부르며 최대 보유 종목으로 소개했어요.
+
+[그림11]
+
+마이크론 일본 법인장은 고객이 요청한 물량의 절반 정도만 공급하고 있다고 말했어요. 내일 실적을 내는 마벨은 3분기 매출을 이미 예고한 만큼, 4분기 가이던스가 시장 예상인 37.4억 달러를 넘을지가 관건입니다. 유럽에서도 ASML과 인피니언이 3% 넘게 오르고 있어요.
+
+[그림12]
+
+비트코인은 11월 한 달 동안 약 23% 빠져 2022년 6월 이후 가장 나쁜 달을 보내고 있어요. 현물 ETF에서는 11월에만 57.8억 달러가 빠져 월간 최대 유출을 기록했습니다. 오늘 장 마감 기준으로 MSCI가 스트래티지를 지수에서 빼면서, 스트래티지 프리마켓도 3% 가까이 내리고 있어요.
+
+출처 링크 (2026-11-30 KST)
+· Seoul stocks surge more than 6% on foreign buying, stabilization fund hopes (코리아타임스): https://www.koreatimes.co.kr/economy/others/20261130/seoul-stocks-surge-more-than-6-on-foreign-buying-stabilization-fund-hopes
+· KOSPI close 11/30 (JKN): https://news.jkn.co.kr/editions/english/post/1134577
+· Samsung, SK hynix close (JKN): https://news.jkn.co.kr/editions/english/post/1134549
+· South Korea KOSPI surges on chip stocks, foreign buying (IBTimes): https://www.ibtimes.com.au/south-korea-kospi-surges-chip-stocks-foreign-buying-1879572
+· Korea's financial firms start funding stock stabilization (서울경제): https://en.sedaily.com/market/2026/11/30/koreas-financial-firms-start-funding-stock-stabilization
+· Korea's top financial groups move to double stock market rescue fund (코리아중앙데일리): https://www.koreajoongangdaily.com/business/koreas-top-financial-groups-move-to-double-stock-market-rescue-fund/12998294
+· Nikkei 225 closes above 60,000 (IBTimes): https://www.ibtimes.com.au/nikkei-225-closes-above-60000-semiconductor-rally-1879570
+· Taiex closes up 4.61% (Focus Taiwan): https://focustaiwan.tw/business/202611300012
+· Taiwan foreign net buying (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapcim0027337.d.html
+· Hong Kong close (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapcii3263823.d.html
+· MSCI Asia Pacific +3% (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapira7952561.d.html
+· European shares gain on tech boost, Spain election optimism (로이터(Investing.com)): https://www.investing.com/news/stock-market-news/european-shares-gain-on-tech-boost-spain-election-optimism-5055112
+· German, Swiss, Austrian chip stocks rise (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapcii3260689.d.html
+· Spain's IBEX jumps; European chip stocks (MLQ): https://mlq.ai/news/spains-ibex-jumps-15-as-banks-rally-after-the-rights-election-win/
+· Stock futures rise as AI shares extend recovery but Nvidia dips (Forbes): https://forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony
+· Markets brace for Huang's testimony and jobs report (TipRanks): https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report
+· Nvidia slips premarket (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapira7894732.d.html
+· Gigabyte says Shanghai GB300 rack was Malaysian customer sample (TrendForce): https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen
+· Gigabyte, Shanghai, Bloomberg, Nvidia data center (DIGITIMES): https://www.digitimes.com/news/a20261130PD211/gigabyte-shanghai-bloomberg-nvidia-data-center.html
+· US to tighten controls if chips reached China: Hassett (Spokesman-Review): https://www.spokesman.com/stories/2026/nov/29/us-to-tighten-controls-if-chips-reached-china-hass/
+· Nvidia halts Asia shipping, licensing (DIGITIMES): https://www.digitimes.com/news/a20261130VL206/nvidia-chips-asia-shipping-licensing.html
+· Hinton rebuts Jensen Huang (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzm3309406.d.html
+· Corsair, NVIDIA pact on enterprise XR and AI (FinancialJuice): https://www.financialjuice.com/News/9872668/Corsair--NVIDIA-report-pact-to-deliver-enterprise-XR--AI.aspx?xy=rss
+· Tenaga Nasional and Google energy transition (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapcie3535938.d.html
+· Google could tap MediaTek for HBM design (DIGITIMES): https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html
+· EU accepts Meta DSA commitments (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapirf3259457.d.html
+· Adobe US holiday shopping season forecast (어도비): https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record
+· SpaceX, Tesla could reach stock merger deal (WSJ(야후 파이낸스)): https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-could-reach-stock-111910910.html
+· Board ties complicate potential SpaceX-Tesla merger (TipRanks): https://www.tipranks.com/news/the-fly/board-ties-complicate-potential-spacex-tesla-merger-wsj-reports-thefly-news
+· Musk at Mar-a-Lago with Trump (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapirh9980127.d.html
+· Unitree auto-robot integrated products (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzh8029922.d.html
+· Pony.ai robotaxi road tests in Changsha (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapcii3257638.d.html
+· China export controls on legged robot items (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkappxe9948047.d.html
+· Anthropic in talks with GS Group on AI data center lease (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapira7893278.d.html
+· Anthropic in talks on Asia's largest AI data center in Korea (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapirh9977462.d.html
+· 앤트로픽, GS 동해 데이터센터 (한국경제): https://www.hankyung.com/article/202611309282i
+· Anthropic premarket (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapcie8004901.d.html
+· OpenAI asks Indian court on copyright and AI training (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapcie7989013.d.html
+· Xiaomi open-sources Xiaomi-Lens-0 (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapiri0044314.d.html
+· Compal AI server cooling partnership (DIGITIMES): https://www.digitimes.com/news/a20261130PD233/compal-ai-server-cooling-nvidia-partnership-performance.html
+· MediaTek syndicated loan (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapcim0082961.d.html
+· US optical stocks rise premarket (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapcim0076503.d.html
+· SK Hynix seeks to begin US DRAM fab construction in December - Maeil (FinancialJuice): https://www.financialjuice.com/News/9872417/SK-Hynix-seeks-to-begin-us-DRAM-fab-construction-in-December---Maeil.aspx?xy=rss
+· SK hynix DRAM fab USA (DIGITIMES): https://www.digitimes.com/news/a20261130VL221/sk-hynix-dram-fab-usa-manufacturing.html
+· SK hynix ADR premarket (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkapira3518371.d.html
+· SK hynix hailed as Nvidia of the RL era (GuruFocus): https://www.gurufocus.com/news/9229491/sk-hynix-000660-hailed-as-nvidia-of-the-reinforcement-learning-era-by-ai-investor
+· Samsung Texas fab investment (DIGITIMES): https://www.digitimes.com/news/a20261130VL213/samsung-texas-fab-investment-production.html
+· Micron: DRAM capacity 2027 (DIGITIMES): https://www.digitimes.com/news/a20261130VL208/micron-dram-capacity-2027.html
+· Marvell Q4 guide drives Tuesday's reaction (Chip Dispatch): https://chipdispatch.com/articles/marvell-s-3-75b-question-q4-guide-not-q3-print-drives-tuesday-s-reaction
+· China-Korea semiconductor ETF limit up (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzh8036073.d.html
+· Bitcoin set for November drop as stocks rebound (CoinDesk): https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts
+· Bitcoin biggest monthly drop in 4 years (시나): https://finance.sina.cn/7x24/2026-11-30/detail-inkappxc3166134.d.html
+· MSCI removes Strategy from USA index (Bitcoin Magazine): https://bitcoinmagazine.com/markets/msci-removes-strategy-mstr-usa-index
+· DIGITIMES 주요 기사 (DIGITIMES): https://www.digitimes.com/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체(1/2), 그림11=반도체(2/2), 그림12=크립토
