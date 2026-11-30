@@ -1,5 +1,5 @@
 {
- "last_ts": 1796072779,
+ "last_ts": 1796076481,
  "posted": [
   {
    "date": "2026-11-22",
@@ -444,6 +444,12 @@
    "ticker": "ANT",
    "topic": "앤트로픽 15.9% 급등, 상장 후 최고 종가 106.45달러(MSCI 편입 반영일, 아모데이 에세이)",
    "url": "https://blog.naver.com/yidiar/224499170954"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "SPCX",
+   "topic": "스페이스X 스타베이스 AI 데이터센터에 블룸에너지 연료전지 4.3GW 허가 신청(블룸버그), 블룸 +18%",
+   "url": "https://blog.naver.com/yidiar/224499206360"
   }
  ]
 }
