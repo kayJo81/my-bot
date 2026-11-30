@@ -1,5 +1,5 @@
 {
- "last_ts": 1796054913,
+ "last_ts": 1796058506,
  "posted": [
   {
    "date": "2026-11-22",
@@ -420,6 +420,12 @@
    "ticker": "NVDA",
    "topic": "엔비디아 이사회 대폭 개편 검토(세마포), 젠슨 황 GTC DC 불참 예정",
    "url": "https://blog.naver.com/yidiar/224499047534"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "topic": "엔비디아·파트너 이스라엘 AI 팩토리: GPU 20만 개+ 2030년까지 단계적(네비우스·크루소·SDS AI·하이라이즈)",
+   "url": "https://blog.naver.com/yidiar/224499073329"
   }
  ]
 }
