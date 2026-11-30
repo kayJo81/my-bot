@@ -1,5 +1,5 @@
 {
- "last_ts": 1796051292,
+ "last_ts": 1796054913,
  "posted": [
   {
    "date": "2026-11-22",
@@ -404,10 +404,22 @@
    "url": "https://blog.naver.com/yidiar/224498946911"
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "ticker": "NVDA",
    "topic": "마스트 하원 외교위원장 '젠슨 황, 수출통제 피해 가려 했다·상무부 지원 가능성' – 12/1 하원 면담, 3일 상원 은행위 앞두고",
    "url": "https://blog.naver.com/yidiar/224499004609"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "TSLA",
+   "topic": "테슬라·스페이스X 전액 주식 합병 근접(WSJ 11/29), 교환비율·20%+ 프리미엄, CLSA 상향",
+   "url": "https://blog.naver.com/yidiar/224499046477"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NVDA",
+   "topic": "엔비디아 이사회 대폭 개편 검토(세마포), 젠슨 황 GTC DC 불참 예정",
+   "url": "https://blog.naver.com/yidiar/224499047534"
   }
  ]
 }
