@@ -1,5 +1,5 @@
 {
- "last_ts": 1796029720,
+ "last_ts": 1796033338,
  "posted": [
   {
    "date": "2026-11-22",
@@ -372,6 +372,12 @@
    "ticker": "000660.KS",
    "topic": "SK하이닉스 12월 미국 D램 공장 착공 추진(매경)",
    "url": "https://blog.naver.com/yidiar/224498589498"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "ANT",
+   "topic": "앤트로픽, GS 동해 2.4GW AI 데이터센터 입주 협상(한경·KED, LOI·배타적 협상)",
+   "url": "https://blog.naver.com/yidiar/224498658919"
   }
  ]
 }
