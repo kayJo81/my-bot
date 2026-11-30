@@ -1,5 +1,5 @@
 {
- "last_ts": 1796040505,
+ "last_ts": 1796044101,
  "posted": [
   {
    "date": "2026-11-22",
@@ -384,6 +384,12 @@
    "ticker": "META",
    "topic": "EU, 메타 DSA 시정 약속 수용(신고 2클릭·이의 제기 첨부 3개, 4개월 내 적용, 벌금 없이 종료)",
    "url": "https://blog.naver.com/yidiar/224498724197"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "CRWV",
+   "topic": "코어위브, 메타 연계 43억 달러 GPU 담보 대출(DDTL) 판매 시작, 금리 7~7.5% vs 2031년물 17.91%",
+   "url": "https://blog.naver.com/yidiar/224498869796"
   }
  ]
 }
