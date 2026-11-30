@@ -1,5 +1,5 @@
 {
- "last_ts": 1796044101,
+ "last_ts": 1796047688,
  "posted": [
   {
    "date": "2026-11-22",
@@ -390,6 +390,18 @@
    "ticker": "CRWV",
    "topic": "코어위브, 메타 연계 43억 달러 GPU 담보 대출(DDTL) 판매 시작, 금리 7~7.5% vs 2031년물 17.91%",
    "url": "https://blog.naver.com/yidiar/224498869796"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "ANT",
+   "topic": "아모데이 'Pace the Frontier 2': 차기 모델 사전학습 6주+ 연기(11월→1월), AI 입법 5원칙, 보안 문제 1만8천여 건 수정",
+   "url": "https://blog.naver.com/yidiar/224498945439"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "NVDA",
+   "topic": "엔비디아 수출통제 준수 강화: 해외 네오클라우드 Fleet Intelligence 의무화, CCO 신설, 원격 접근 규정 전 세계 적용",
+   "url": "https://blog.naver.com/yidiar/224498946911"
   }
  ]
 }
