@@ -1,5 +1,5 @@
 {
- "last_ts": 1796098167,
+ "last_ts": 1796101771,
  "posted": [
   {
    "date": "2026-11-22",
@@ -456,6 +456,12 @@
    "ticker": "ANT",
    "topic": "앤트로픽 격자 암호 이론 논문 4편 공개(ML-KEM·ML-DSA 갤럭틱 양자 알고리즘, 실제 위협 아님, Lean 4 검증, CIRG 평가)",
    "url": "https://blog.naver.com/yidiar/224499256957"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "OPENAI",
+   "topic": "오픈AI 200억 달러 투자 유치 난항(FT 12/1), 기업가치·현금 소요 의구심, 10월 말 300억→200억·1.4조→1.25조 하향",
+   "url": "https://blog.naver.com/yidiar/224499727477"
   }
  ]
 }
