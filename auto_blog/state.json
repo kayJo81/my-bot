@@ -1,5 +1,5 @@
 {
- "last_ts": 1796134147,
+ "last_ts": 1796137786,
  "posted": [
   {
    "date": "2026-11-22",
@@ -504,6 +504,12 @@
    "ticker": "NVDA",
    "topic": "젠슨 황 하원 면담 성명: 수출통제 준수 믿어, 메가스피드 우회 '내가 아는 한' 없음, 화웨이·5G 논리, 사과",
    "url": "https://blog.naver.com/yidiar/224500426144"
+  },
+  {
+   "date": "2026-12-02",
+   "ticker": "NVDA",
+   "topic": "엔비디아 CFO 크레스 UBS: AI 지출 정점 증거 없음, 수출통제에도 성장 전망 유지, 네오클라우드 선별, 10-Q 곧 제출",
+   "url": "https://blog.naver.com/yidiar/224500489404"
   }
  ]
 }
