@@ -1,0 +1,110 @@
+2026년 12월 1일 개장 전 섹터별 이슈체크
+
+2026년 12월 1일 화요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:27까지 나온 소식을 모았어요.
+등락률은 월요일(30일) 종가 대비, 21:27 무렵 기준입니다.
+
+[그림1]
+
+엔비디아가 젠슨황의 하원 면담 몇 시간 전 워싱턴에서 GTC 행사를 열고 미국 제조 투자와 우주 컴퓨팅, 세레브라스 협력 등 15건을 한꺼번에 발표했어요. 같은 시간 로이터의 메가스피드 거래 기록 보도와 트럼프의 정부 지분 검토 소식도 나왔지만, 프리마켓에서 엔비디아는 4% 가까이 오르고 있습니다. 메모리에서는 NAND 계약가가 23개월 만에 내렸다는 집계가 나와, 오늘 밤 마벨 실적과 함께 반도체 흐름을 가를 변수로 보여요.
+
+[그림2]
+
+엔비디아는 파트너들과 함께 미국에서 최대 5,000억 달러 규모의 컴퓨팅 인프라를 생산하겠다고 밝혔어요. 다만 이 금액은 여러 회사를 합친 상한이고, 마이크론의 2,500억 달러 같은 숫자는 기존 계획을 다시 밝힌 것입니다. 일자리 30만 개 가운데 파트너가 구체적으로 밝힌 건 약 16.6만 개라는 분석도 나왔어요.
+
+[그림3]
+
+새로운 내용은 스페이스X와의 우주 컴퓨팅이에요. Vera Rubin 랙을 개조한 Kyber Galaxy를 태양광 위성에 실어 2027년 저궤도에 띄우겠다는 계획입니다. 세레브라스와는 GB300이 앞단 처리를, 세레브라스 칩이 답변 생성을 맡는 추론 시스템을 함께 만들기로 해, 세레브라스가 프리마켓에서 19% 뛰고 있어요.
+
+[그림4]
+
+로이터는 메가스피드 내부 기록을 검토해 이 회사가 2024~25년 엔비디아 관련 계약 약 133억 달러를 승인했다고 보도했어요. 이 중 알리바바의 싱가포르 법인 아펙스가 약 42억 달러를 선급금과 대출로 넣었고, 미국 서버 업체 Aivres가 56억 달러 넘는 서버를 수출했습니다.
+
+[그림5]
+
+세마포는 트럼프 대통령이 미 정부의 엔비디아 지분 인수를 진지하게 검토하고 있다고 전했고, 폴리티코는 엔비디아가 국방수권법에 담길 수출규제안에 반대 로비를 하지 않기로 했다고 보도했어요. 젠슨황은 한국 시간 오늘 밤 11시 하원 비공개 면담에 이어 목요일 상원 공개 청문회에 나섭니다.
+
+[그림6]
+
+모건스탠리는 하루 전 엔비디아를 최선호주에서 뺐지만, 이번에는 내후년 이익 대비 15배로 매우 싸다며 다시 최선호주로 올릴 수 있다고 했어요. 반면 The Information은 최상위 엔비디아 칩 임대료가 몇 주 새 30~40% 떨어졌다는 업계 발언을 전했습니다. 아마존은 130억 달러 규모 전환사채 발행을 발표하며 프리마켓에서 1% 넘게 내리고 있고, 메타는 스코샤뱅크의 투자의견 상향을 받았어요.
+
+[그림7]
+
+테슬라의 11월 유럽 등록은 프랑스가 다섯 배 넘게, 스페인이 두 배 넘게 늘었지만 노르웨이는 30% 가까이 줄었어요. 스페이스X는 엔비디아와 우주 컴퓨팅 플랫폼을 공개했고, 스타베이스 AI 데이터센터에 블룸 연료전지 약 4.3GW를 쓰겠다는 허가 신청도 알려졌습니다.
+
+[그림8]
+
+베어드와 요크빌이 앤트로픽 분석을 시작하며 '시장수익률 상회' 의견과 120~125달러 목표가를 제시했고, HSBC는 '보유'와 90달러를 내놨어요. 앤트로픽은 전날 16% 가까이 오른 뒤 프리마켓에서 2% 남짓 내리고 있습니다. 전날 급등한 보안주도 되밀리는 가운데, 크라우드스트라이크는 엔비디아와 보안 AI 추론 협력을 발표했어요.
+
+[그림9]
+
+블룸에너지는 스페이스X 데이터센터 연료전지 소식에 이틀째 강세를 이어가며 프리마켓에서 10% 넘게 오르고 있어요. 허트에이트는 최첨단 AI 모델 개발사와 72억 달러 규모 임대 계약을 맺었습니다. DIGITIMES는 GPU 서버 공급이 수요를 앞서면서 판매 가격을 낮추는 업체가 나온다고 전했어요.
+
+[그림10]
+
+코스피는 4거래일 연속 올라 5,284로 마감했지만 장중 5,300은 지키지 못했어요. SK하이닉스는 장중 7% 넘게 올랐다가 1.9% 상승으로 마쳤고, 대만 TSMC는 황의 의회 출석을 앞두고 보합이었습니다. 홍콩에서는 AI 하드웨어와 인터넷주에 차익실현이 나오며 항셍테크가 2% 넘게 내렸어요.
+
+[그림11]
+
+트렌드포스 집계로 11월 NAND 계약가가 8% 내려 23개월 만에 처음 하락했고, 범용 D램은 1.8% 오르며 상승 속도가 느려졌어요. SK하이닉스는 매일경제가 보도한 연내 오하이오 D램 팹 착공에 대해 결정한 바 없다고 공시했습니다. 반면 세계반도체무역통계기구(WSTS)는 내년 반도체 시장이 44% 더 커질 것으로 봤어요.
+
+[그림12]
+
+마벨은 오늘 장 마감 후 실적을 내요. 3분기 매출은 이미 예고한 만큼, 4분기 가이던스가 시장 예상인 37.3억 달러를 넘는지가 관건입니다. 옵션시장은 실적 뒤 10% 안팎의 주가 변동을 예상하고 있어요.
+
+[그림13]
+
+비트코인은 3% 넘게 올라 6만 1천 달러를 되찾았어요. MSCI 지수 편출이 끝난 스트래티지는 프리마켓에서 9% 넘게 오르고, 코인베이스도 7% 넘게 오르고 있습니다.
+
+출처 링크 (2026-12-01 KST)
+· NVIDIA and partners expand US manufacturing, create jobs (엔비디아 뉴스룸): https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers
+· Nvidia and partners plan up to $500 bln in US computing infrastructure (FinancialJuice): https://www.financialjuice.com/News/9874292/Nvidia-Corporation---Co-and-partners-plan-up-to-500-bln-in-US-computing-infrastructure-NVDA.aspx?xy=rss
+· Nvidia's 300,000 jobs pitch: partners name about 165,700 (FourWeekMBA): https://fourweekmba.com/ai-nvidias-300000-jobs-pitch-partners-name-about-165700/
+· Micron increases US investment to over $250 billion by 2035 (Investing.com): https://www.investing.com/news/company-news/micron-increases-us-investment-to-over-250-billion-by-2035-93CH-4784161
+· NVIDIA launches Vera Rubin NVL72 space computing platform with SpaceX (엔비디아 뉴스룸): https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex
+· Nvidia: SpaceX orbit (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarnqa3036065.d.html
+· Cerebras and NVIDIA collaborate to accelerate agentic inference (세레브라스 IR): https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference
+· Cerebras premarket (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarswe9675842.d.html
+· Nvidia unveils Nemotron 4 Super (wccftech): https://wccftech.com/nvidia-unveils-nemotron-4-super-open-models-enterprise-robotics-healthcare/
+· Nvidia premarket +3% (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarnqf3012559.d.html
+· Morgan Stanley: Nvidia very cheap (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarnqh9738196.d.html
+· Trump serious about Nvidia stake as White House monitors Huang (Semafor): https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang
+· Trump raised idea of US government acquiring NVIDIA stake (FinancialJuice): https://www.financialjuice.com/News/9874266/Trump-raised-idea-of-US-government-acquiring-NVIDIA-stake---Semafor.aspx?xy=rss
+· NVIDIA won't lobby against US chip export restrictions - Politico (FinancialJuice): https://www.financialjuice.com/News/9874265/NVIDIA-wont-lobby-against-US-chip-export-restrictions---Politico.aspx?xy=rss
+· No longer a juggernaut: Huang scandal (야후(폴리티코)): https://www.yahoo.com/news/politics/articles/no-longer-juggernaut-huang-scandal-094500126.html
+· Megaspeed approved about $13 billion in AI contracts - documents (FinancialJuice): https://www.financialjuice.com/News/9874127/Megaspeed-once-controlled-by-Chinese-businesswoman-Alice-Huang-approved-about-13-billion-in-AI-equipment-and-data-centre-contracts---Documents.aspx?xy=rss
+· Megaspeed records show $13.3 billion of Nvidia deals - Reuters (MLQ): https://mlq.ai/news/megaspeed-records-show-133-billion-of-nvidia-deals-with-alibabas-apex-reuters-finds/
+· Macron on Huang (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarsvy2979413.d.html
+· Jensen Huang to appear before House Foreign Affairs and Select Committee on CCP (미 하원 외교위): https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp
+· Michael Burry on Nvidia GPU rental prices drop (Benzinga): https://www.benzinga.com/markets/tech/26/11/63732676/michael-burry-nvidia-gpu-rental-prices-drop-the-information-report
+· Amazon announces proposed offering of $13 billion convertible senior notes (FinancialJuice): https://www.financialjuice.com/News/9874430/Amazon-announces-proposed-offering-of-13-billion-convertible-senior-notes-AMZN.aspx?xy=rss
+· Amazon premarket after convertible (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarsvy2985091.d.html
+· Meta upgraded to Outperform at Scotiabank (TipRanks): https://www.tipranks.com/news/the-fly/meta-platforms-upgraded-to-outperform-from-sector-perform-at-scotiabank-thefly-news
+· Tesla registration data shows mixed November sales (로이터(MarketScreener)): https://www.marketscreener.com/news/tesla-registration-data-shows-mixed-november-sales-in-some-european-markets-ce7851dfdb80f327
+· Tesla registrations surge 479% in France (Benzinga): https://www.benzinga.com/markets/tech/26/12/63735402/tesla-registrations-surge-479-in-france-but-norway-sales-drop-30-as-eu-fsd-vote-nears
+· Tesla Denmark November registrations (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhe3037765.d.html
+· SpaceX, Bloom Energy, Starbase AI data center (Tesla North): https://teslanorth.com/2026/11/30/spacex-bloom-energy-starbase-texas-ai-data-center/
+· Bloom Energy jumps on SpaceX permit filing (MLQ): https://mlq.ai/news/bloom-energy-jumps-18-as-a-spacex-permit-filing-lists-43-gw-of-fuel-cells/
+· Bloom premarket on SpaceX (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarnqf2956765.d.html
+· SpaceX cut from Golden Dome interceptor software (MLQ): https://mlq.ai/news/spacex-cut-from-golden-dome-interceptor-software-but-stays-in-hardware-race/
+· Baird initiates Anthropic with Outperform (Investing.com): https://uk.investing.com/news/stock-market-news/baird-initiates-anthropic-stock-with-outperform-on-ai-adoption-outlook-93CH-5010596
+· Yorkville Ives initiates Anthropic with Outperform, $120 target (Investing.com): https://www.investing.com/news/analyst-ratings/yorkville-ives-initiates-anthropic-stock-with-outperform-120-target-93CH-5057018
+· CrowdStrike and NVIDIA Falcon Guardian (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarnqa7487303.d.html
+· Okta, MongoDB set to report earnings Tuesday (Investing.com): https://www.investing.com/news/stock-market-news/okta-mongodb-copart-and-more-set-to-report-earnings-tuesday-93CH-5056583
+· Hut 8 $7.2B lease (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarsvy7424806.d.html
+· Siemens, Nvidia, STULZ 100MW blueprint (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhk9789936.d.html
+· KOSPI extends 4-day winning streak (코리아타임스): https://www.koreatimes.co.kr/economy/20261201/kospi-extends-4-day-winning-streak-as-strong-chip-exports-lift-investor-sentiment
+· KOSPI close, foreign flows (MTN): https://news.mtn.co.kr/article/2026120116280950065
+· Taiex closes up 1.02% (Focus Taiwan): https://focustaiwan.tw/business/202612010014
+· Hong Kong close (더페이퍼): https://thepaper.cn/newsDetail_forward_34601897
+· Japan, South Korea stocks close higher, SoftBank jumps (TradingKey(NewsBreak)): https://www.newsbreak.com/tradingkey-331884976/5040014000416-japan-south-korea-stocks-close-higher-as-kospi-gains-for-fourth-day-softbank-jumps-nearly-5
+· DRAM price growth slows to 1.8% in November as NAND falls (서울경제): https://en.sedaily.com/market/2026/11/30/dram-price-growth-slows-to-18-percent-in-november-as-nand
+· NAND price falls for first time in 23 months (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhk9764083.d.html
+· SK hynix: Ohio DRAM fab start not decided (이데일리): https://en.edaily.co.kr/news/eda202612015644/
+· WSTS autumn forecast (IT之家): https://www.ithome.com/1/035/062.htm
+· Marvell Q3 earnings preview (TipRanks): https://www.tipranks.com/news/marvell-q3-earnings-preview-heres-what-analysts-and-options-traders-expect
+· Bitcoin rises 3.3%, crypto stocks premarket (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarnqh9737485.d.html
+· Bitcoin above $61,000 (시나): https://finance.sina.cn/7x24/2026-12-01/detail-inkarnqf2955702.d.html
+· DIGITIMES 주요 기사 (DIGITIMES): https://www.digitimes.com/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체(1/3), 그림11=반도체(2/3), 그림12=반도체(3/3), 그림13=크립토
