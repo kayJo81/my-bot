@@ -347,12 +347,27 @@ def main() -> None:
         shot(page, "title")
 
         # 본문 첫 칸으로 이동
-        body = fr.locator(".se-component.se-text .se-text-paragraph").first
-        body.click()
+        def click_first_para():
+            # 수정 모드에서 선택 영역(.se-selection) 덮개가 클릭을 가로채는 경우가 있어
+            # 먼저 보통 클릭, 막히면 Esc로 선택을 풀고 다시, 그래도 막히면 강제 클릭합니다.
+            loc = fr.locator(".se-component.se-text .se-text-paragraph").first
+            try:
+                loc.click(timeout=5000)
+                return
+            except Exception:
+                pass
+            page.keyboard.press("Escape")
+            page.wait_for_timeout(500)
+            try:
+                loc.click(timeout=5000)
+            except Exception:
+                loc.click(force=True)
+
+        click_first_para()
         if edit_no:
             # 기존 본문을 모두 지운 뒤 확인: 이미지·문단이 남아 있으면 저장하지 않고 멈춤
             for _ in range(3):
-                fr.locator(".se-component.se-text .se-text-paragraph").first.click()
+                click_first_para()
                 page.keyboard.press("Control+a")
                 page.keyboard.press("Control+a")
                 page.keyboard.press("Backspace")
@@ -368,7 +383,7 @@ def main() -> None:
             else:
                 shot(page, "clear_failed")
                 sys.exit("기존 본문을 비우지 못해 저장하지 않고 멈춥니다.")
-            fr.locator(".se-component.se-text .se-text-paragraph").first.click()
+            click_first_para()
 
         for kind, val in blocks:
             if kind == "text":
