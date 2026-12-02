@@ -1,5 +1,5 @@
 {
- "last_ts": 1796241947,
+ "last_ts": 1796245738,
  "posted": [
   {
    "date": "2026-11-22",
@@ -612,6 +612,18 @@
    "ticker": "OPENAI",
    "topic": "오픈AI 상시 에이전트 닷츠 챗GPT 플러스 확대(EEA·영국·스위스 포함), 주간 12억 명·유료 1억 명+, 엔터프라이즈 1/14 과금",
    "url": "https://blog.naver.com/yidiar/224501954421"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "CRM",
+   "topic": "세일즈포스 3분기 매출 116억$(+13%)·EPS 4.14$, 4분기 가이던스 8~10%로 예상 하회·시간외 -14%, 오픈AI와 챗GPT포스",
+   "url": "https://blog.naver.com/yidiar/224502110402"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "SNOW",
+   "topic": "스노우플레이크 3분기 제품 매출 +45%, 연간 전망 62.32억$로 상향, MS 애저 수십억$ 약정 확대, CFO 교체",
+   "url": "https://blog.naver.com/yidiar/224502111026"
   }
  ]
 }
