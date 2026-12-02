@@ -1,0 +1,93 @@
+2026년 12월 2일 개장 전 섹터별 이슈체크
+
+2026년 12월 2일 수요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:27까지 나온 소식을 모았어요.
+등락률은 화요일(1일) 종가 대비, 21:27 무렵 기준입니다.
+
+[그림1]
+
+사흘 이어진 AI 하드웨어 반등이 오늘 멈춰 서는 모습이에요. 젠슨황이 하원 면담에서 일부 칩이 중국으로 우회된 사실을 인정했다는 보도가 나왔고, 마벨은 좋은 가이던스에도 목표가 하향이 잇따르며 6% 넘게 밀리고 있습니다. 오늘 새벽 워런 버핏 별세 소식이 전해졌고, 한국 증시는 5일 연속 오르며 삼성전자가 장중 20만 원을 넘었어요.
+
+[그림2]
+
+블룸버그와 CNBC는 젠슨황이 약 12시간에 걸친 하원 비공개 면담에서 메가스피드를 통해 일부 칩이 중국으로 넘어간 사실을 인정했다고 보도했어요. 매스트 하원 외교위원장은 '의도적 외면'이라고 비판했고, 루비오 국무장관은 칩이 있어선 안 될 곳에 갔다면 경위를 알아야 한다고 말했습니다.
+
+[그림3]
+
+엔비디아는 프리마켓에서 2% 가까이 내리고 있고, AMD와 네오클라우드는 3~4% 밀리고 있어요. 10년물 금리가 5%대를 유지하는 가운데 다음 주 50bp 인상 가능성도 10% 안팎으로 거론되고 있습니다. 내일 상원 공개 청문회에서 질의가 얼마나 세게 나올지가 다음 관건이에요.
+
+[그림4]
+
+마벨은 4분기 매출 가이던스를 39억 달러로 시장 예상보다 1.7억 달러 높게 내놨고, 2028회계연도 매출 목표도 220억 달러 이상으로 올렸어요. 그런데도 니덤, BofA 등이 목표가를 줄줄이 낮추며 프리마켓에서 6% 넘게 빠지고 있습니다.
+
+[그림5]
+
+가장 큰 이유는 1,150억 달러 규모 루멘텀 인수예요. 전액 주식 교환이라 지분 희석이 크고, BofA는 회사가 제시한 시너지 가정이 공격적이라고 봤습니다. 11월에 26% 빠졌다가 실적 직전 사흘간 반등하며 기대가 먼저 반영된 점도 부담이에요.
+
+[그림6]
+
+엔비디아 문제는 이제 실적보다 국가안보 사안으로 다뤄지고 있어요. DIGITIMES 포럼에서는 맞춤형 칩(ASIC)이 늘면서 구글이 AI 서버 출하에서 엔비디아를 넘어설 수 있다는 전망도 나왔습니다. 애플은 영국 대법원에서 옵티스에 5억 달러를 내라는 판결이 파기돼 재산정을 받게 됐어요.
+
+[그림7]
+
+테슬라는 내일 주총에서 머스크 보상안 권고 표결을 앞두고 프리마켓에서 1% 안쪽으로 내리고 있어요. 중국에서는 광치토요타가 하이랜더 9X에 화웨이 자율주행을 탑재하고, BYD는 시속 120km L3 시험 면허를 받았습니다.
+
+[그림8]
+
+몽고DB는 매출이 예상을 넘고 연간 가이던스도 올렸지만, 성장률이 30%에서 24%로 낮아진 점이 부각되며 12% 급락하고 있어요. 옥타는 다음 분기 이익 전망이 예상에 못 미쳤습니다. 오늘 장 마감 후에는 세일즈포스와 스노우플레이크가 실적을 내는데, 소프트웨어는 숫자보다 가이던스로 평가받는 흐름이 이어지고 있어요.
+
+[그림9]
+
+서버·광통신·네오클라우드가 프리마켓에서 3~5% 내리며 사흘간의 반등을 일부 되돌리고 있어요. 델은 한때 5% 넘게 빠졌는데 회사 고유의 악재는 확인되지 않았습니다. DIGITIMES 포럼에서는 차세대 베라 루빈이 서버 업체 마진을 압박할 수 있다는 지적도 나왔어요.
+
+[그림10]
+
+코스피는 5거래일 연속 올라 5,348로 마감했고, 삼성전자는 장중 20만 원을 처음 넘어섰어요. 외국인은 9,500억 원 넘게 사들였습니다. 대만에서는 외국인이 메모리와 성숙 공정 종목을 팔고 TSMC를 사는 차별화가 나타났어요.
+
+[그림11]
+
+샌디스크는 프리마켓에서 7% 가까이 빠지고 있어요. 카운터포인트는 샌디스크의 3분기 NAND 매출 점유율이 2%p 낮아졌다고 집계했고, 지난달 NAND 계약가가 23개월 만에 하락한 데 이어 트렌드포스는 내년 말까지 20~25% 추가 하락을 예상했습니다. DIGITIMES는 마이크론이 모바일 NAND에서 사실상 손을 떼고 데이터센터 SSD에 집중한다고 전했어요.
+
+[그림12]
+
+AMD는 메모리 부족이 서버 성장을 제약할 수 있지만 2027년 공급은 확보했다며 내년 서버 매출이 두 배로 늘 것으로 봤어요. 다만 PC 출하는 메모리 원가 탓에 두 자릿수 감소를 예상했습니다. 미즈호는 브로드컴 목표가를 낮췄어요.
+
+출처 링크 (2026-12-02 KST)
+· Jensen Huang admits Nvidia AI chips were diverted to China (블룸버그): https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china
+· Jensen Huang Nvidia chips China testimony (CNBC): https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html
+· Rubio: Nvidia told the US government they will be fully cooperative (FinancialJuice): https://www.financialjuice.com/News/9876112/US-Secretary-of-State-Rubio-Nvidia-told-the-US-government-they-will-be-fully-cooperative-NVDA.aspx?xy=rss
+· Rubio: If these chips wound up in places they should not have been (FinancialJuice): https://www.financialjuice.com/News/9876114/US-Secretary-of-State-Rubio-If-these-chips-wound-up-in-places-they-should-not-have-been-we-need-to-know-why-and-how-that-happened.aspx?xy=rss
+· Nasdaq futures slip as AI rebound loses momentum (로이터(Investing.com)): https://www.investing.com/news/economy-news/nasdaq-futures-slip-as-ai-rebound-loses-momentum-5060952
+· US 10-year yield (GSM Global News): https://gsmglobalnews.com/article/d20261202-gap0257-yields1.html
+· ING sees 10-year yield toward 5.25% (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkatvvc2609510.d.html
+· BMO expects two more Fed hikes (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkatvvi0967085.d.html
+· Marvell stock slips after topping Q3 estimates and guidance (TipRanks): https://www.tipranks.com/news/marvell-stock-slips-after-topping-q3-estimates-and-guidance
+· Needham cuts Marvell target (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkatvuy6875329.d.html
+· BofA cuts Marvell target to $180 (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkatvuy6891456.d.html
+· Mizuho cuts Broadcom target to $475 (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkauacf0848745.d.html
+· MongoDB announces Q3 FY2027 results (몽고DB IR): https://investors.mongodb.com/news-releases/news-release-details/mongodb-inc-announces-third-quarter-fiscal-2027-financial
+· MongoDB shares trade lower despite strong Q3 (Investing.com): https://www.investing.com/news/earnings/mongodb-shares-trade-lower-despite-strong-q3-report-5059617
+· Okta Q3 FY2027 earnings (CNBC): https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html
+· Salesforce Q3 earnings preview (MarketBeat): https://marketbeat.com/earnings/reports/2026-12-2-salesforcecom-inc-stock/
+· Warren Buffett dies at age 96 (CNBC): https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html
+· Berkshire Hathaway announcement (BusinessWire): https://www.businesswire.com/news/home/20261201817704/en/
+· Berkshire after Buffett's death (24/7 Wall St): https://247wallst.com/investing/2026/12/02/warren-buffett-expected-berkshire-to-rise-after-his-death-history-shows-what-usually-happens-when-a-legend-leaves/
+· Apple US homepage mourns Buffett (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkatvvi0893325.d.html
+· Apple wins appeal against $502 million lump sum in UK patent dispute with Optis (로이터(The Star)): https://www.thestar.com.my/tech/tech-news/2026/12/02/apple-wins-appeal-against-502-million-lump-sum-in-uk-patent-dispute-with-optis
+· OpenAI and AWS at re:Invent 2026 (오픈AI): https://openai.com/index/openai-aws-reinvent-2026/
+· GAC Toyota Highlander 9X with Huawei smart driving (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkatmfn9622723.d.html
+· Musk on solar-powered AI (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkatrpf2647148.d.html
+· SanDisk premarket -7% (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkatvvc2621745.d.html
+· What's going on with Sandisk stock Wednesday (Benzinga): https://www.benzinga.com/markets/tech/26/12/63782465/whats-going-on-with-sandisk-stock-wednesday-6
+· Dell premarket -5% (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkatvvi0928618.d.html
+· Top 5 NAND brands 3Q26 revenue +25.2% (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkatmfe6973548.d.html
+· AMD growth 2027 revenue DRAM (DIGITIMES): https://www.digitimes.com/news/a20261202VL236/amd-growth-2027-revenue-dram.html
+· European chip stocks mixed after Huang's Capitol appearance (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkatvuy6834193.d.html
+· KOSPI close 12/2 (미디어펜): https://mediapen.com/news/view/1141895
+· Samsung, SK hynix close (비즈니스코리아): https://www.businesskorea.co.kr/news/articleView.html?idxno=282741
+· Taiex close 12/2 (거형망): https://news.cnyes.com/news/id/6678321
+· Taiwan foreign net selling (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkatrpf2557579.d.html
+· Hong Kong close (시나): https://finance.sina.cn/7x24/2026-12-02/detail-inkatrph9384332.d.html
+· DIGITIMES 주요 기사 (DIGITIMES): https://www.digitimes.com/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체(1/3), 그림11=반도체(2/3), 그림12=반도체(3/3)
