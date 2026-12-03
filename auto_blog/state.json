@@ -1,5 +1,5 @@
 {
- "last_ts": 1796296158,
+ "last_ts": 1796299707,
  "posted": [
   {
    "date": "2026-11-22",
@@ -642,6 +642,12 @@
    "ticker": "META",
    "topic": "EU, 메타 사기 광고 방치 DSA 위반 예비 판단(AI 유명인 사칭 투자 광고·가짜 계정·신고 도구), 벌금 최대 매출 6%",
    "url": "https://blog.naver.com/yidiar/224503117422"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "ANT",
+   "topic": "앤트로픽 인도 응용 프런티어 AI 연구소(2027년 초 가동, 정부·공공기관과 시민서비스·사이버방어·의료·농업), NeGD·CERT-In 협력",
+   "url": "https://blog.naver.com/yidiar/224503176155"
   }
  ]
 }
