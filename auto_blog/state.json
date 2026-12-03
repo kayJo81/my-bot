@@ -1,5 +1,5 @@
 {
- "last_ts": 1796256480,
+ "last_ts": 1796260031,
  "posted": [
   {
    "date": "2026-11-22",
@@ -624,6 +624,12 @@
    "ticker": "SNOW",
    "topic": "스노우플레이크 3분기 제품 매출 +45%, 연간 전망 62.32억$로 상향, MS 애저 수십억$ 약정 확대, CFO 교체",
    "url": "https://blog.naver.com/yidiar/224502111026"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "TSLA",
+   "topic": "테슬라 차량용 AI4.5 칩 중단(메모리 대역폭 문제, 디인포메이션), 옵티머스용 AI5·AI6 차량 적용 검토",
+   "url": "https://blog.naver.com/yidiar/224502321444"
   }
  ]
 }
