@@ -1,0 +1,115 @@
+2026년 12월 4일 개장 전 섹터별 이슈체크
+
+2026년 12월 4일 금요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:26까지 나온 소식을 모았어요.
+등락률은 목요일(3일) 종가 대비, 21:26 무렵 기준입니다.
+
+[그림1]
+
+어제 밤 반도체지수가 4% 가까이 오르며 버텼던 AI 하드웨어가 하루 만에 다시 흔들리고 있어요. 오픈AI의 매출이 내부 목표에 20%가량 못 미친다는 WSJ 보도가 나오면서 오늘 한국 증시가 5% 급락했고, 유럽을 거쳐 미국 프리마켓에서도 오라클과 네오클라우드, AI 반도체가 4~8% 밀리고 있습니다. 오늘 밤에는 11월 고용보고서까지 나와 변동성이 커질 수 있어요.
+
+[그림2]
+
+WSJ는 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 두 달 전과 비슷한 수준에 머물러 내부 4분기 목표보다 20%가량 낮다고 보도했어요. GPT-6.2 출시 반응이 기대에 못 미친 것을 주원인으로 꼽았고, 오픈AI는 기술의 경제적 잠재력을 실현하는 데 아직 매우 초기 단계라고만 답했습니다.
+
+[그림3]
+
+시장은 오픈AI와 대형 계약을 맺은 곳부터 팔고 있어요. 오라클이 6% 넘게, 코어위브와 네비우스가 7%대 빠지고 있고 MSFT도 한때 3% 밀렸습니다. 'AI로 얼마 버나'라는 질문이 가장 큰 고객사에서 나왔다는 점에서 정규장에서 낙폭이 줄어드는지가 중요해요.
+
+[그림4]
+
+코스피는 오전만 해도 1.8% 올라 출발했지만 오후 들어 하락으로 돌아섰고, 2시 43분에는 매도 사이드카까지 발동됐어요. 결국 5.01% 내린 5,241로 마감하며 6거래일 연속 상승을 멈췄고, 외국인이 9,500억 원 넘게 팔았습니다.
+
+[그림5]
+
+삼성전자와 SK하이닉스가 6%대 급락했고 일본에서는 소프트뱅크가 장중 15% 상승에서 7% 하락으로 뒤집혔어요. 대만에서도 외국인이 4조 원 넘게 팔며 가권이 2.6% 빠졌습니다. SK하이닉스 ADR도 프리마켓에서 5% 넘게 내리고 있어 메모리주 반응을 지켜봐야 해요.
+
+[그림6]
+
+엔비디아는 어제 청문회 날 0.8% 하락에 그쳤지만, 오늘은 오픈AI 보도에 AI 반도체 전반과 함께 4% 넘게 밀리고 있어요. 골드만삭스는 2028년 글로벌 AI 인프라 투자가 2조 달러에 이르고 엔비디아 몫의 데이터센터 구축도 22GW로 늘 것으로 봤지만, 당장은 수요 의구심이 더 크게 반영되는 모습입니다.
+
+[그림7]
+
+오픈AI 지분을 가진 MSFT는 한때 3% 넘게 빠졌다가 2%대로 줄였어요. 아마존은 트레이니엄4에 들어갈 차세대 HBM을 삼성전자·SK하이닉스와 협상 중이라는 보도가 나왔는데, 아직 계약 전 단계입니다.
+
+[그림8]
+
+프랑스 교통장관이 15일 EU 회의에서 테슬라 자율주행 승인을 지지하겠다고 밝혔어요. 승인에는 15개국이 필요한데 현재 12개국이 네덜란드 승인을 인정하고 있어 세 나라가 더 필요합니다. 충전 업체 차지포인트는 매출이 자체 전망을 넘고 처음으로 조정 EBITDA 흑자를 내며 18% 넘게 뛰고 있어요.
+
+[그림9]
+
+앤트로픽은 오픈AI 보도 여파에 2%대 내리고 있어요. JP모건은 다음 주 11일 발표될 나스닥 100 정기 변경에서 앤트로픽이 편입되고 코어위브는 빠질 것으로 예상했는데, 아직 전망 단계입니다. 실적에서는 도큐사인이 연간 가이던스를 올려 7% 넘게 오르고, 가이드와이어는 매출 범위를 낮춰 12% 가까이 빠지고 있어요.
+
+[그림10]
+
+오픈AI에 컴퓨팅을 공급하는 오라클과 네오클라우드가 가장 크게 밀리고 있어요. 광통신·전력·서버도 4~7% 동반 하락 중입니다. 오라클은 14일 실적 발표가 예정돼 있어 그 전에 오픈AI 계약과 관련한 설명이 나올지 지켜볼 만해요.
+
+[그림11]
+
+아시아 반도체가 일제히 급락했어요. 한국이 5% 넘게 빠졌고 일본은 닛케이가 6만 선 아래로 내려갔으며, 대만 TSMC와 홍콩 SMIC도 약세였습니다.
+
+[그림12]
+
+ARM은 8% 넘게 빠지며 낙폭이 가장 커요. 오픈AI 보도에 더해, 헌터브룩이 '대주주 소프트뱅크가 ARM에 연 8억 달러를 지급하고 이것이 매출로 잡힌다'며 공매도 보고서를 낸 영향이 겹쳤습니다. ARM은 비교가 불완전하다고 반박했어요. 인텔은 삼성·SK하이닉스·마이크론 HBM을 대형 패키지에 인증했다고 밝혔지만 업종 약세에 5% 가까이 내리고 있습니다.
+
+[그림13]
+
+메모리와 장비도 4~5% 약세예요. 도이체방크는 ASML 목표가를 낮추며 업종이 '소화 국면'에 들어섰다고 봤고, 반대로 BofA는 유럽 반도체 업종 의견을 올렸습니다. AMD·마벨·브로드컴도 5% 안팎 밀리며 어제 반등분을 상당 부분 되돌리고 있어요.
+
+[그림14]
+
+비트코인은 어제 양자 암호 우려로 10% 넘게 빠진 뒤 오늘도 5만 1천 달러 아래까지 밀렸어요. 일본 메타플래닛은 보유 비트코인의 최대 15%를 팔 수 있도록 정책을 바꾸고 연말 10만 BTC 목표를 거둬들였는데, 실제 매각은 아직 결정되지 않았습니다. 크립토 관련주는 어제 급락 뒤 오늘 프리마켓에서는 보합권이에요.
+
+출처 링크 (2026-12-04 KST)
+· OpenAI falls short of internal revenue target, WSJ reports (CNBC): https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html
+· OpenAI is falling behind internal revenue target, WSJ says (블룸버그): https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says
+· Oracle shares plunge 5.2% premarket after OpenAI report (Business Upturn): https://businessupturn.com/usa/money/us-markets/oracle-shares-plunge-5-2-premarket-after-report-says-openai-misses-internal-q4-revenue-target/
+· European AI-related chip and electrical stocks fall after OpenAI report (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayctp5803982.d.html
+· Neocloud stocks fall premarket: CoreWeave -7.5%, Nebius -7.4%, IREN -6% (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayize9748142.d.html
+· Oracle premarket -5.2% (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayize9756664.d.html
+· Oracle premarket -7% (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayqim5136372.d.html
+· Microsoft premarket -3% (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayqip1914546.d.html
+· Europe sentiment: stocks drop as OpenAI shows low revenue (FinancialJuice): https://www.financialjuice.com/News/9879813/Europe-Sentiment-Stocks-Drop-As-OpenAI-Shows-Low-Revenue---FJElite.aspx?xy=rss
+· S&P 500 futures pare losses to -0.5% (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayqis5457280.d.html
+· Why is Arm stock sinking Friday (Benzinga): https://www.benzinga.com/trading-ideas/movers/26/12/63864985/why-is-arm-stock-sinking-friday
+· Far From Arm's Length (헌터브룩): https://newsletter.hntrbrk.com/p/far-from-arms-length
+· Arm premarket -8% (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayqip1913055.d.html
+· Why Nvidia, AMD, Intel stocks are falling premarket today (Invezz): https://invezz.com/news/2026/12/04/why-nvidia-amd-intel-stocks-are-falling-premarket-today/
+· Intel certifies three HBM suppliers for 9x-reticle AI packaging (GuruFocus): https://www.gurufocus.com/news/9239649/intc-intel-certifies-three-hbm-suppliers-for-9x-reticle-ai-packaging
+· AWS in talks with Samsung, SK Hynix for next-gen HBM (DIGITIMES): https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html
+· US tightens AI chip controls, pushing China's CSPs toward domestic sourcing (DIGITIMES): https://www.digitimes.com/news/a20261204PD226/ai-chip-chips-alibaba-capacity.html
+· CoreWeave secures loan backed by chips under Meta contract (DIGITIMES): https://www.digitimes.com/news/a20261204VL236/loan-meta-chips-demand-nvidia.html
+· 5 things Nvidia customers need to know after Huang's Senate hearing (DIGITIMES): https://www.digitimes.com/news/a20261204VL235/nvidia-jensen-huang-policy-chips-software.html
+· Nvidia's Rubin ramp fuels MLCC supply crunch (DIGITIMES): https://www.digitimes.com/news/a20261204VL218/nvidia-rubin-mlcc-production-expansion.html
+· Sandisk CEO says shift to SLC could slow NAND supply growth (DIGITIMES): https://www.digitimes.com/news/a20261204VL230/sandisk-nand-cloud-capacity-growth.html
+· Marvell CEO targets 2027 close for Lumentum deal (DIGITIMES): https://www.digitimes.com/news/a20261204VL208/marvell-2027-ceo-data-center-design.html
+· Tesla pivots to robots as Musk cuts car lineup (DIGITIMES): https://www.digitimes.com/news/a20261204VL224/tesla-2026-robot-optimus-texas.html
+· Goldman Sachs: global AI infrastructure capex could reach $2T in 2028 (Longbridge): https://longbridge.com/en/news/307749258
+· Goldman: Nvidia AI data center build 14GW to 22GW (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayqim5141053.d.html
+· Deutsche Bank cuts ASML target price to EUR1,750 (FinancialJuice): https://www.financialjuice.com/News/9879710/Deutsche-Bank-cuts-ASML-target-price-to-1750-from-2150-ASML.aspx?xy=rss
+· BofA upgrades European semiconductor sector (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayizp2554833.d.html
+· Kioxia to buy back shares, files draft F-1 (서울경제): https://en.sedaily.com/world/2026/12/04/kioxia-to-buy-back-up-to-22-trillion-yen-in-shares-files
+· France to support authorisation of Tesla's self-driving technology at EU level (로이터(TradingView)): https://www.tradingview.com/news/reuters.com,2026:newsml_B5N46N016:0-france-to-support-authorisation-of-tesla-s-self-driving-technology-at-eu-level/
+· French transport minister: support Tesla self-driving approval Dec 15 (FinancialJuice): https://www.financialjuice.com/News/9879958/French-transport-minister-France-to-support-approval-of-Teslas-self-driving-technology-at-EU-meeting-December-15th-TSLA.aspx?xy=rss
+· Tesla, SpaceX merger talk (CNBC): https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html
+· ChargePoint Q3 revenue beats, shares +14.5% premarket (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayizh9554818.d.html
+· After-hours technology earnings Thursday (실적 요약): https://analysisofficial.substack.com/p/after-hours-technology-earnings-thursday-591
+· DocuSign raises FY2027 revenue outlook, shares +4.3% premarket (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayizm5729295.d.html
+· Guidewire Q1 profit tops guide, trims revenue range (Trend and Ticker): https://trendandticker.com/news/markets/software/2026-12-04/guidewire-gwre-q1-profit-tops-guide-trims-revenue-range
+· Guidewire premarket -12.3% (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayizm5741988.d.html
+· Anthropic seen joining Nasdaq-100 in annual reshuffle, JP Morgan says (로이터(Investing.com)): https://www.investing.com/news/stock-market-news/anthropic-seen-joining-nasdaq-100-in-annual-reshuffle-jp-morgan-says-5058673
+· Metaplanet to sell up to 15% of bitcoin (The Block): https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130
+· Why bitcoin is down today (24/7 Wall St): https://247wallst.com/investing/2026/12/04/why-bitcoin-is-down-today-as-the-price-falls-to-50000-and-quantum-computing-fears-turn-to-satoshi-nakamotos-coins/
+· Bitcoin falls below $51,000 (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayctp5788475.d.html
+· KOSPI close 12/4 (코리아헤럴드): https://www.koreaherald.com/article/10959575
+· KOSPI snaps six-session rally, sell sidecar after 5% plunge (디지털투데이): https://www.digitaltoday.co.kr/en/view/135323/kospi-snaps-six-session-rally-triggers-sell-sidecar-after-5-pct-plunge
+· Nikkei falls below 60,000 (Pollar): https://pollar.news/en/event/nikkei-falls-below-60000
+· Taiwan shares close 12/4 (포커스타이완): https://focustaiwan.tw/business/202612040013
+· Taiwan foreign net selling NT$41.22B (시나): https://finance.sina.cn/7x24/2026-12-04/detail-inkayctk9591288.d.html
+· SMIC H-shares close (Longbridge): https://longbridge.com/en/news/307726935
+· November jobs report expectations (CNBC): https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html
+· US dollar index hits 21-month high (Finscans): https://finscans.com/news/2026/12/04/us-dollar-index-hits-21-month-high-of-10528-ahead-of
+· Gold falls (RTTNews): https://www.rttnews.com/story.aspx?Id=3720522
+· DIGITIMES 주요 기사 (DIGITIMES): https://www.digitimes.com/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크(1/2), 그림7=메가테크(2/2), 그림8=모빌리티, 그림9=AI 소프트웨어, 그림10=AI 인프라, 그림11=반도체(1/3), 그림12=반도체(2/3), 그림13=반도체(3/3), 그림14=크립토
