@@ -1,0 +1,105 @@
+2026년 12월 5일 개장 전 섹터별 이슈체크
+
+2026년 12월 5일 토요일 주요 소식입니다.
+한국 시간 15:30부터 21:22까지 나온 소식을 모았어요.
+미국 증시는 주말 휴장이며, 미국 종목 등락률은 4일(금) 종가 기준입니다.
+
+[그림1]
+
+주말인데도 비트코인은 쉬지 않고 있어요. 금요일 5만 달러가 깨진 데 이어 오늘 저녁 4만 3천 달러 아래까지 밀렸고, 바이낸스가 직접 '양자 해독 증거는 없다'며 진화에 나섰습니다. 반대로 AI 공급망에서는 TSMC 웨이저자 회장이 '더 드릴 웨이퍼가 없다'고 말하고 훙하이가 11월 매출 49% 증가를 발표하며, 금요일 급락과는 다른 신호가 나왔어요.
+
+[그림2]
+
+NSA 권고 이후 이어진 '양자 컴퓨터가 비트코인 서명을 깰 수 있다'는 공포가 주말에도 이어지고 있어요. 바이낸스는 공개 증거는 없다고 밝히면서도, 예방 차원에서 콜드월렛 자산을 공개키가 한 번도 드러나지 않은 새 주소로 옮기고 1,000만 달러 이상의 포스트퀀텀 지원 프로그램을 시작한다고 했습니다.
+
+[그림3]
+
+여기에 아캄이 '사토시 지갑'으로 표시했던 주소에서 비트코인이 움직였다는 소식이 겹쳤는데, 아캄은 해킹으로 허위 라벨이 심어졌다며 초기 채굴자 물량일 가능성이 크다고 설명했어요. 그래도 16~17년 묵은 주소 71개에서 3,550 BTC가 한꺼번에 움직인 것은 사실이어서, 월요일 크립토 관련주가 이 흐름을 그대로 반영할지 지켜봐야 합니다.
+
+[그림4]
+
+TSMC 애리조나 확장 행사에서 웨이저자 회장은 '더 드릴 웨이퍼가 없다'며 ASML·AMAT·램리서치 장비 납기가 증설의 발목을 잡고 있다고 말했어요. 같은 자리에서 애플·AMD·브로드컴·퀄컴 경영진도 웨이퍼 부족을 언급했습니다.
+
+[그림5]
+
+훙하이는 11월 매출이 1년 전보다 49% 늘었고 1~11월 누적 매출은 사상 최대라고 밝혔어요. 금요일 미국 시장은 오픈AI 매출 정체 보도에 반도체지수가 6% 넘게 빠졌지만, 공급망 현장에서는 여전히 물건이 모자란다는 신호가 나오고 있어 다음 주 브로드컴 실적에서 어느 쪽이 확인될지가 관건이에요.
+
+[그림6]
+
+엔비디아는 금요일 분기보고서를 기한 안에 내지 못한다고 통지하면서, 젠슨황 관련 이사회 조사 과정에서 재무 통제의 '중대한 취약점'이 발견됐다고 밝혔어요. 9일까지 제출하겠다는 계획이고, DIGITIMES는 엔비디아가 과거 통제 평가를 신뢰할 수 없다며 대만 내 통제 대상 제품을 다시 점검하고 있다고 전했습니다. 다음 주 제출 여부와 취약점의 범위가 주가의 가장 큰 변수예요.
+
+[그림7]
+
+포드는 커넥팅로드 결함으로 엔진 고장과 화재 위험이 있다며 미국에서 5만 6천여 대를 리콜했어요. 다음 주에는 8일 스페이스X 보호예수 해제로 약 8억 주가 풀리고, 15일에는 EU가 테슬라 자율주행 승인을 표결합니다.
+
+[그림8]
+
+오픈AI는 WSJ의 매출 목표 미달 보도에 기업 매출 런레이트가 3분기에 두 배가 됐고 주간 사용자가 12억 명이라며 반박했어요. 블룸버그는 EU가 AI 에이전트 이탈 사고를 이유로 오픈AI와 앤트로픽에 AI법 공식 절차를 개시하는 방안을 검토하고 있다고 보도했는데, 아직 공식 조사가 시작된 것은 아닙니다. 중국에서는 바이트댄스 시드가 중국산 칩만으로 사전학습을 마쳤다고 밝혔어요.
+
+[그림9]
+
+훙하이는 클라우드·네트워킹 제품이 AI 수요로 늘었다며 4분기에도 전 분기·전년 대비 강한 성장을 예상했어요. 금요일 오라클과 코어위브가 오픈AI 노출로 10% 안팎 급락하고 오라클 CDS가 사상 최고를 찍은 것과 대조적인데, 결국 '수요'보다 '누가 돈을 내느냐'가 시장의 관심사가 된 셈입니다.
+
+[그림10]
+
+웨이저자 회장은 고객들에게 TSMC 대신 장비 업체를 재촉하라고 농담할 만큼 장비 납기를 병목으로 꼽았어요. 지난달에도 첨단 공정 용량이 고객 계획에 크게 못 미친다고 말한 바 있어, 장비주에는 금요일 급락과 별개로 수요 근거가 남아 있는 셈입니다.
+
+[그림11]
+
+메모리 쪽에서는 DIGITIMES가 미국의 엔비디아 칩 규제가 삼성·SK하이닉스에 새로운 위험이 될 수 있다고 짚었고, 메모리 가격 상승 탓에 2027년 스마트폰 출하가 10억 대를 밑돌 수 있다는 전망도 나왔어요. 금요일에는 솔리다임 뉴욕 공장 철회 소식에 SK하이닉스 ADR이 6% 가까이 빠지고 샌디스크는 올랐습니다.
+
+[그림12]
+
+바이낸스는 이용자가 따로 할 일은 없다며, 자산 이전 뒤 준비금 증명을 다시 공개하겠다고 했어요. '양자 이전'을 핑계로 개인키나 송금을 요구하는 사기 메시지도 주의하라고 당부했습니다. 비트코인은 금요일 8.6%에 이어 오늘도 6% 넘게 빠지며 4만 3천 달러 아래에서 거래되고 있어요.
+
+출처 링크 (2026-12-05 KST)
+· Binance announcement on post-quantum security (바이낸스): https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a
+· Binance: no public proof quantum computers can crack signature algorithms (FinancialJuice): https://www.financialjuice.com/News/9881305/Binance-no-public-proof-quantum-computers-can-crack-signature-algorithms-used-by-Bitcoin-Ethereum-or-other-major-networks.aspx?xy=rss
+· Binance will make precautionary tweaks to cold wallets (FinancialJuice): https://www.financialjuice.com/News/9881306/Binance-will-make-precautionary-tweaks-to-cold-wallets-batch-consolidate-assets-into-new-addresses-with-unseen-public-keys-on-chain.aspx?xy=rss
+· Binance launches post-quantum support program with at least $10 million (FinancialJuice): https://www.financialjuice.com/News/9881307/Binance-launches-post-quantum-support-program-with-initial-pledge-of-at-least-10-million.aspx?xy=rss
+· Binance co-CEO Richard Teng: your assets are secure (FinancialJuice): https://www.financialjuice.com/News/9881358/Binance-co-CEO-Richard-Teng-your-assets-are-secure-no-proof-quantum-computers-can-crack-bitcoin-ethereum-or-other-key-networks-cryptography.aspx?xy=rss
+· Binance post-quantum plan (crypto.news): https://crypto.news/binance-post-quantum-plan/
+· Bitcoin falls below $43,000 (시나): https://finance.sina.cn/7x24/2026-12-05/detail-inkcathm4594773.d.html
+· Bitcoin price sinks as liquidations shake markets (Bitcoin.com): https://news.bitcoin.com/market-updates/bitcoin-price-sinks-to-41666-as-3-62b-in-liquidations-shake-markets/
+· Bitcoin crashes as quantum stocks' big week runs into an OpenAI rumor (Yahoo Finance): https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html
+· Arkham confirms hackers planted fake Satoshi labels (Crypto Briefing(TradingView)): https://www.tradingview.com/news/cryptobriefing:cd15fc773094b:0-arkham-confirms-hackers-planted-fake-satoshi-labels-on-bitcoin-wallets/
+· Arkham responds to Satoshi wallet label (시나): https://finance.sina.cn/7x24/2026-12-05/detail-inkcathm4612160.d.html
+· 71 dormant bitcoin addresses activated, 3,550 BTC (KuCoin): https://www.kucoin.com/news/flash/71-dormant-bitcoin-addresses-activated-releasing-3-550-btc-worth-159m
+· 71 dormant addresses activated (시나): https://finance.sina.cn/7x24/2026-12-05/detail-inkcatih1536898.d.html
+· TSMC Wei: no more wafers to allocate (제몐): https://www.jiemian.com/article/15412766.html
+· TSMC Wei on wafer shortage (롄허신문): https://udn.com/news/story/6811/9922325
+· TSMC Wei: equipment delivery shortages limit expansion (시나): https://finance.sina.cn/7x24/2026-12-05/detail-inkcanys8089951.d.html
+· TSMC says advanced-node capacity falls short of AI demand (Tom's Hardware): https://tomshardware.com/tech-industry/semiconductors/tsmc-csays-advanced-node-capacity-falls-short-of-ai-demand
+· Trump praises TSMC's C.C. Wei at Arizona groundbreaking (DIGITIMES): https://www.digitimes.com/news/a20261205VL201.html
+· Trump, tech giants turn out for TSMC's Arizona expansion (DIGITIMES): https://www.digitimes.com/news/a20261205VL200/tsmc-arizona-expansion-chips-ceo.html
+· Hon Hai November revenue (거형망): https://news.cnyes.com/news/id/6681535
+· Hon Hai November revenue (CNA) (CNA): https://news.cts.com.tw/cna/money/202612/202612053108830.html
+· Hon Hai November revenue NT$1.2608 trillion (시나): https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsu8165348.d.html
+· Hon Hai: AI business to keep growing in Q4 (시나): https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsr4755855.d.html
+· Hon Hai Jan-Nov revenue tops NT$10 trillion (DIGITIMES): https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&Cat=10&id=0000777174_C120Z1FR8M3FCD3HKAPDM
+· Nvidia says quarterly earnings filing will be delayed (CNBC): https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html
+· Nvidia says past control assessments can't be relied on, reviews controlled products in Taiwan (DIGITIMES): https://www.digitimes.com/news/a20261205VL202/nvidia-taiwan-investigation-2026-shipments.html
+· TSMC's Arizona release keeps Jensen Huang close, even as he stays away (DIGITIMES): https://www.digitimes.com/news/a20261205VL203/tsmc-arizona-jensen-huang-nvidia-taiwan.html
+· Samsung, SK Hynix face new risks from US curbs on Nvidia chips (DIGITIMES): https://www.digitimes.com/news/a20261204VL234/chips-sk-hynix-samsung-nvidia-data.html
+· Memory price hikes may push 2027 smartphone shipments below 1 billion (DIGITIMES): https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000777080_NP717GSR79AJ4Q1KY8J0B
+· SK Hynix drops $45 billion factory plan in upstate New York (CNBC): https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html
+· OpenAI revenue target, WSJ (CNBC): https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html
+· OpenAI fires back at WSJ report (Yahoo Finance): https://finance.yahoo.com/markets/stocks/articles/openai-fires-back-wsj-report-170855674.html
+· European Commission eyes formal EU AI Act enforcement against OpenAI and Anthropic (MLQ): https://mlq.ai/news/european-commission-eyes-formal-eu-ai-act-enforcement-against-openai-and-anthropic-bloomberg-says
+· Two US AI companies face EU investigation (시나): https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsu8154319.d.html
+· ByteDance Seed on domestic chips for training (제몐): https://www.jiemian.com/article/15412821.html
+· ByteDance Seed: domestic chips core for large-scale training (시나): https://finance.sina.cn/7x24/2026-12-05/detail-inkcatie4839117.d.html
+· Ford recalls 56,384 vehicles over connecting rod failure risk (Squawk News): https://squawknews.com/news/1018904-ford-recalls-56-384-vehicles-over-connecting-rod-failure-risk
+· Ford recalls 56,384 vehicles in US (시나): https://finance.sina.cn/7x24/2026-12-05/detail-inkcanys8052074.d.html
+· Starlink sending 1,000 satellites back to Earth (The Register): https://www.theregister.com/offbeat/2026/12/02/starlink-raises-the-safety-bar-sending-1000-satellites-back-to-earth/5314032
+· Stocks moving the most today (CNBC): https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html
+· US F-16 aircraft downed near Hormuz: what happened (알자지라): https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how
+· CENTCOM says pilot successfully rescued (Tribune India): https://www.tribuneindia.com/news/centcom/iran-claims-us-f-16-crash-due-to-friendly-fire-in-hormuz-centcom-says-pilot-successfully-rescued
+· Tanker struck by unknown projectile off UAE coast (Arab Times): https://www.arabtimesonline.com/news/tanker-struck-by-unknown-projectile-off-uae-coast/
+· UKMTO reports incident 18 nm east of Fujairah (FinancialJuice): https://www.financialjuice.com/News/9881313/Ukmto-reports-incident-18-nm-east-of-UAEs-Fujairah.aspx?xy=rss
+· Hormuz disruption cost Qatar billions, energy minister says (CNBC): https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html
+· QatarEnergy to extend force majeure depending on Hormuz navigation (FinancialJuice): https://www.financialjuice.com/News/9881344/Qatar-Energy-Minister-Kaabi-Qatarenergy-to-extend-force-majeure-periodically-depending-on-navigation-through-Strait-of-Hormuz.aspx?xy=rss
+· November jobs report (CNBC): https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html
+· DIGITIMES 주요 기사 (DIGITIMES): https://www.digitimes.com/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체(1/2), 그림11=반도체(2/2), 그림12=크립토
