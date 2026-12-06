@@ -1,0 +1,85 @@
+2026년 12월 6일 개장 전 섹터별 이슈체크
+
+2026년 12월 6일 일요일 주요 소식입니다.
+한국 시간 15:30부터 21:23까지 나온 소식을 모았어요.
+미국 증시는 주말 휴장이며, 미국 종목 등락률은 4일(금) 종가 기준입니다.
+
+[그림1]
+
+일요일이라 시장을 움직일 새 소식은 많지 않았어요. 대신 이번 주 미국 시장에는 FOMC와 브로드컴 실적, 엔비디아 분기보고서 시한, CPI가 사흘 사이에 몰려 있어 미리 정리했습니다. 비트코인은 주간 25% 가까이 빠진 뒤 오늘 저녁 4만 5천 달러 위로 반등했고, 메모리와 중국 AI 칩 쪽에서도 눈여겨볼 소식이 나왔어요.
+
+[그림2]
+
+11월 고용이 6천 명 줄었는데도 시장은 9일 FOMC에서 25bp 인상을 93% 확률로 반영하고 있어요. 고용이 식어도 물가 부담 때문에 연준이 멈추지 않을 것으로 보는 셈이라, 10일 CPI가 다음 인상 여부를 가를 가능성이 큽니다.
+
+[그림3]
+
+같은 9일 장 마감 후에는 브로드컴이 실적을 내요. 오픈AI 매출 정체 보도 뒤 처음 나오는 대형 AI 반도체 실적이라, AI 매출 217억 달러 가이던스를 지키는지와 오픈AI 관련 코멘트가 핵심입니다. 엔비디아도 이날까지 분기보고서를 내야 해서, 감사 의견이 어떻게 나오는지 함께 봐야 해요.
+
+[그림4]
+
+비트코인은 양자 암호 우려로 이번 주 25% 가까이 빠지며 토요일 한때 4만 1천 달러대까지 밀렸어요. 오픈AI와 앤트로픽이 AI가 찾아낸 공격은 이론적이며 즉각적인 위협이 아니라고 설명하면서 4만 4천 달러대로 반등했고, 오늘 저녁에는 하루 4.5% 올라 4만 5천 달러를 회복했습니다.
+
+[그림5]
+
+다만 정부와 빅테크가 양자 내성 암호로의 전환 시점을 계속 앞당기고 있어, 이번 이슈가 한 번에 끝나기는 어려워 보여요. 클라우드플레어는 전환 목표를 2029년에서 2027년으로 당겼습니다. 금요일 9% 넘게 빠진 스트래티지 등 관련주가 월요일 반등을 따라갈지 지켜볼 만해요.
+
+[그림6]
+
+엔비디아는 9일까지 분기보고서를 내겠다고 했지만, 이사회 조사에서 재무 통제의 '중대한 취약점'이 드러난 만큼 감사 의견이 관건이에요. SCMP는 회계연도 말까지 취약점이 해소되지 않으면 감사인 PwC가 내부통제에 부적정 의견을 낼 수 있다고 전했습니다. DIGITIMES는 엔비디아의 H200 중국 수출 신청서에 한 의원이 '사실상 가짜'라고 지목한 서버 업체 두 곳이 들어 있었다고 보도했어요.
+
+[그림7]
+
+화요일에는 스페이스X 상장 뒤 보호예수가 풀리는데, 풀리는 물량은 보도마다 3억 4천만~8억 주로 엇갈려요. 디디 자율주행은 스페인 보험사 무투아 마드릴레냐에서 유럽 진출용 전략 투자를 받기로 했습니다.
+
+[그림8]
+
+오픈AI는 WSJ의 매출 목표 미달 보도를 '클릭베이트'라고 반박했지만, 시장은 이번 주 브로드컴 실적에서 실제 수요를 확인하려 할 거예요. 앤트로픽은 21일 나스닥 100에 편입되고, 중국에서는 딥시크와 미니맥스가 화웨이 어센드 칩으로 성과를 내며 이제 물량 확보가 과제가 됐다는 분석이 나왔습니다.
+
+[그림9]
+
+중국 무어스레드는 자사 GPU 2만 장을 한 고객에게 납품해 클러스터 가동을 마쳤다고 밝혔어요. 회사 사상 최대 단일 납품으로, 중국이 자국산 칩으로 대규모 AI 학습 인프라를 꾸리는 흐름을 보여줍니다. 미국에서는 금요일 오라클과 코어위브가 오픈AI 노출로 10% 안팎 급락한 상태에서 한 주를 시작해요.
+
+[그림10]
+
+매일경제는 SK하이닉스가 2027년 24GB LPDDR5X 생산을 멈출 것이라고 보도했어요. D램 값이 크게 오르자 스마트폰 업체들이 비싼 24GB 모델을 줄였기 때문인데, SK하이닉스는 고객 수요에 맞추겠다며 주류는 12~16GB라고 설명했습니다. 메모리 가격 상승이 수요를 깎는 신호로 볼 수도 있어, 메모리주에는 가격과 물량 사이 균형을 다시 따져볼 대목이에요.
+
+출처 링크 (2026-12-06 KST)
+· FedWatch: FOMC December 9 (FrenzyCap): https://www.frenzycap.com/fedwatch/2026-12-09
+· Stock market week ahead, December 7, 2026 (Regards of Wall Street): https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026
+· What to watch in Broadcom earnings (모닝스타): https://www.morningstar.com/stocks/what-watch-broadcom-earnings-ai-jitters-pressure-shares
+· Broadcom earnings preview (Earnings Whispers): https://www.earningswhispers.com/article/AVGO/23368
+· Nvidia says quarterly earnings filing will be delayed (CNBC): https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html
+· Nvidia crisis deepens as material weaknesses emerge (SCMP): https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing
+· Nvidia delays 10-Q on material weaknesses (Stock Analysis): https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/
+· Nvidia's H200 China bids named two 'fake' OEMs (DIGITIMES): https://www.digitimes.com/news/a20261206VL200/nvidia-chips-quanta-oem-alibaba.html
+· Nvidia's China sales undercut push for ASML, TSMC to match US controls (DIGITIMES): https://www.digitimes.com/news/a20261205VL204/nvidia-tsmc-asml-ceo-sales.html
+· Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat (CoinDesk): https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat
+· Bitcoin recovers $45,000, no immediate threat (Trending Topics): https://www.trendingtopics.eu/bitcoin-recovers-45000-no-immediate-threat/
+· Bitcoin rises above $45,000 (시나): https://finance.sina.cn/7x24/2026-12-06/detail-inkcewfs4016946.d.html
+· Governments, tech giants urge faster transition to post-quantum cryptography (SecurityWeek): https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography
+· US AI companies to accelerate post-quantum migration (시나): https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapn7148581.d.html
+· SK Hynix to pause output of flagship phone chip (Breaking the News): https://breakingthenews.net/Article/SK-Hynix-to-pause-output-of-flagship-phone-chip/67708105
+· SK hynix to halt 24GB LPDDR5X next year (시나): https://finance.sina.cn/7x24/2026-12-06/detail-inkcewfs3976233.d.html
+· Moore Threads completes delivery of 20,000-card GPU cluster (시나): https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcfapi3867591.shtml
+· Moore Threads 20,000-card cluster (IT즈자): https://www.ithome.com/1/037/721.htm
+· Moore Threads cluster lit (시나): https://finance.sina.cn/7x24/2026-12-06/detail-inkcewfq7209008.d.html
+· OCP's new AI data center spec opens 800VDC and liquid-cooling window (DIGITIMES): https://www.digitimes.com/news/a20261203PD228/data-center-taiwan-digitimes-data-2027.html
+· DeepSeek, MiniMax prove Huawei's Ascend works (DIGITIMES): https://www.digitimes.com/news/a20261204VL212/huawei-ascend-chips-deepseek-revenue.html
+· South Korea's record chip exports mask growing risks in China (DIGITIMES): https://www.digitimes.com/news/a20261204VL238/exports-shipments-nand-chipmakers-market.html
+· Memory price hikes disrupt notebook growth; recovery may take 5 years (DIGITIMES): https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html
+· Intel EMIB-T to ramp in 2027 (DIGITIMES): https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000777160_WND0KNCM72O0PULIBPHY4
+· TSMC Wei: no more wafers to allocate (제몐): https://www.jiemian.com/article/15412766.html
+· OpenAI revenue stagnates, report says (Fortune): https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/
+· Anthropic to join the Nasdaq-100 (Finviz): https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution
+· Didi Autonomous Driving to receive strategic investment from Mutua (TopCarNews): https://topcarnews.net/en/didi-autonomous-driving-to-receive-strategic-investment-from-mutua-to-support-european-deployment-s93120.html
+· Didi autonomous driving MUTUA investment (시나): https://finance.sina.cn/7x24/2026-12-06/detail-inkcerym7646816.d.html
+· Tesla, SpaceX merger talk (CNBC): https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html
+· Overnight trading for stocks (Axios): https://axios.com/2026/12/04/overnight-trading-stocks-sec
+· Nasdaq 23/5 trading (나스닥): https://www.nasdaq.com/23-5-trading
+· Unknown projectile strikes tanker off Khor Fakkan, UAE (아랍뉴스): https://www.arabnews.com/middle-east/maritime-authority-unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451
+· UKMTO: tanker hit by unidentified projectile near UAE (시나): https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapi3884096.d.html
+· November jobs report (CNBC): https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html
+· DIGITIMES 주요 기사 (DIGITIMES): https://www.digitimes.com/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체

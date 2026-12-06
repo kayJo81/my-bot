@@ -1,0 +1,549 @@
+{
+ "date": "2026-12-06",
+ "window": "15:30~21:23 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "이번 주 9일 FOMC(25bp 인상 확률 약 93%)·브로드컴 실적·엔비디아 분기보고서 시한, 10일 CPI가 몰려",
+  "비트코인 하루 4.5% 올라 4만 5천 달러 회복… 오픈AI·앤트로픽 \"즉각적 위협 아니다\" 뒤 낙폭 일부 만회",
+  "SK하이닉스, 2027년 24GB LPDDR5X 생산 중단 보도… D램 값 급등에 스마트폰 고용량 모델 축소",
+  "중국 무어스레드, GPU 2만 장 클러스터 납품·가동… DIGITIMES \"엔비디아 H200 중국 신청에 '가짜' OEM\"",
+  "미국 주식 평일 23시간 거래 도입 임박 · UKMTO \"UAE 코르파칸 앞 유조선 피격\""
+ ],
+ "checklist": [
+  "8일(현지) 스페이스X 보호예수 해제 · 룰루레몬 실적",
+  "9일(현지) 14:00 ET FOMC 결과 · 워시 의장 기자회견",
+  "9일(현지) 장 마감 후 브로드컴·어도비 실적 · 엔비디아 분기보고서 시한",
+  "10일(현지) 08:30 ET 11월 CPI · 코스트코 실적",
+  "11일(현지) 나스닥 100 정기 변경 발표 · 정부 예산 시한"
+ ],
+ "issues": [
+  {
+   "title": "이번 주 FOMC·브로드컴·CPI, 엔비디아 보고서 시한까지",
+   "subtitle": "[배경] 고용 감소에도 인상 기대 유지 · 오픈AI 보도 뒤 첫 AI 반도체 실적",
+   "timeline": [
+    {
+     "t": "8일",
+     "text": "스페이스X 보호예수 해제, 룰루레몬 실적(현지)"
+    },
+    {
+     "t": "9일",
+     "text": "FOMC 결과(14:00 ET), 워시 의장 기자회견(현지)"
+    },
+    {
+     "t": "9일",
+     "text": "장 마감 후 브로드컴·어도비 실적, 엔비디아 분기보고서 제출 시한(현지)"
+    },
+    {
+     "t": "10일",
+     "text": "11월 CPI(08:30 ET), 장 마감 후 코스트코 실적(현지)"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "FOMC 25bp 인상 확률",
+     "value": "약 93%",
+     "note": "[배경] CME, 50bp는 약 7%",
+     "dir": "up"
+    },
+    {
+     "label": "브로드컴 매출 예상",
+     "value": "약 349억 달러",
+     "note": "EPS 예상 3.82달러",
+     "dir": ""
+    },
+    {
+     "label": "브로드컴(금)",
+     "value": "−7.82%",
+     "note": "[배경] 오픈AI 보도 여파",
+     "dir": "down"
+    },
+    {
+     "label": "엔비디아(금)",
+     "value": "−7.81%",
+     "note": "[배경] 분기보고서 지연 통지",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "11월 비농업 고용 6천 명 감소에도 시장은 9일 인상을 거의 확실시",
+    "브로드컴, 4분기 매출 가이던스 348억 달러 중 AI 반도체 217억 달러 제시",
+    "엔비디아, 이사회 조사에서 재무 통제 '중대한 취약점' 발견해 보고서 지연"
+   ],
+   "chips": [
+    {
+     "name": "브로드컴(금)",
+     "chg": "-7.82%"
+    },
+    {
+     "name": "엔비디아(금)",
+     "chg": "-7.81%"
+    },
+    {
+     "name": "어도비(금)",
+     "chg": "+0.36%"
+    }
+   ],
+   "checks": [
+    "브로드컴 AI 매출과 오픈AI 관련 코멘트",
+    "엔비디아 보고서 제출과 감사 의견",
+    "CPI 뒤 금리 반응"
+   ],
+   "source": "CME FedWatch(FrenzyCap), 모닝스타, Earnings Whispers, CNBC"
+  },
+  {
+   "title": "비트코인 4만 5천 달러 회복, 양자 공포 한숨 돌려",
+   "subtitle": "[신규] 하루 4.5% 반등 · 주간 낙폭 약 25% · AI 연구소 \"즉각적 위협 아니다\"",
+   "timeline": [
+    {
+     "t": "4일",
+     "text": "[배경] 비트코인 −8.6%, 2024년 이후 처음 5만 달러 아래"
+    },
+    {
+     "t": "5일",
+     "text": "[배경] 장중 4만 1천 달러대까지 밀려, 바이낸스 콜드월렛 이전 발표"
+    },
+    {
+     "t": "5일",
+     "text": "[배경] 오픈AI·앤트로픽 \"즉각적 위협 아니다\"에 4만 4,600달러로 반등(CoinDesk)"
+    },
+    {
+     "t": "19:17",
+     "text": "비트코인 하루 4.49% 올라 4만 5천 달러 회복(시나)"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "비트코인",
+     "value": "+4.49%",
+     "note": "19:17 KST, 4만 5천 달러 위",
+     "dir": "up"
+    },
+    {
+     "label": "주간 낙폭",
+     "value": "약 25%",
+     "note": "양자 암호 우려",
+     "dir": "down"
+    },
+    {
+     "label": "스트래티지 주간",
+     "value": "−21.10%",
+     "note": "[배경] 4일 종가 기준",
+     "dir": "down"
+    },
+    {
+     "label": "코인베이스 주간",
+     "value": "−14.69%",
+     "note": "[배경] 4일 종가 기준",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "앤트로픽 \"클로드가 찾은 공격은 이론적, 실제 배포된 암호에는 비실용적\"",
+    "NSA·CISA·백악관도 \"즉각적이고 광범위한 위협은 아니다\"",
+    "클라우드플레어, 양자 내성 암호 전환 목표를 2029년에서 2027년으로 앞당김"
+   ],
+   "chips": [
+    {
+     "name": "비트코인",
+     "chg": "+4.49%"
+    },
+    {
+     "name": "스트래티지(금)",
+     "chg": "-9.24%"
+    },
+    {
+     "name": "코인베이스(금)",
+     "chg": "-6.22%"
+    }
+   ],
+   "checks": [
+    "4만 5천 달러 안착 여부",
+    "월요일 크립토 관련주 반응",
+    "바이낸스 준비금 증명 공개"
+   ],
+   "source": "CoinDesk, 시나, SecurityWeek, Trending Topics"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "4일 분기보고서 지연 통지, 9일까지 제출 예정… 재무 통제 '중대한 취약점'"
+     },
+     {
+      "label": "배경",
+      "text": "SCMP: 회계연도 말까지 취약점이 남으면 PwC가 내부통제 부적정 의견 낼 수도"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 엔비디아 H200 중국 수출 신청서에 의원이 '사실상 가짜'라 지목한 서버 업체 2곳"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 의원 \"엔비디아 중국 판매가 ASML·TSMC 통제 동참 압박을 약화\""
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아(금)",
+      "chg": "-7.81%"
+     }
+    ],
+    "source": "SCMP, DIGITIMES, Stock Analysis"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라 · 스페이스X · 디디",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "디디 자율주행, 스페인 무투아 마드릴레냐에서 유럽 진출용 전략 투자 유치(금액 비공개)"
+     },
+     {
+      "label": "체크",
+      "text": "8일 스페이스X 보호예수 해제, 풀리는 물량은 보도마다 3.4억~8억 주로 엇갈림"
+     },
+     {
+      "label": "체크",
+      "text": "15일 EU 테슬라 자율주행 표결, 승인에 15개국 필요"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라(금)",
+      "chg": "-3.32%"
+     },
+     {
+      "name": "스페이스X(금)",
+      "chg": "-4.85%"
+     }
+    ],
+    "source": "시나, TopCarNews, CNBC"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "오픈AI · 앤트로픽 · 중국 AI",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "오픈AI, WSJ 매출 목표 미달 보도를 '클릭베이트'라며 반박"
+     },
+     {
+      "label": "배경",
+      "text": "앤트로픽, 21일 개장 전 나스닥 100 편입(나스닥 3일 발표)"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 딥시크·미니맥스가 화웨이 어센드 실효성 입증, 이제 물량 확보가 과제"
+     }
+    ],
+    "chips": [],
+    "source": "Fortune, Finviz, DIGITIMES"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "무어스레드 · 데이터센터",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "무어스레드, MTT S5000 GPU 2만 장 납품 완료… 고객사 클러스터 가동, 주로 LLM 학습용"
+     },
+     {
+      "label": "의미",
+      "text": "회사 사상 최대 단일 클러스터 납품, 중국 자국산 AI 칩 확대 흐름"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: OCP 새 AI 데이터센터 사양, 800VDC·액체냉각 확대 계기"
+     },
+     {
+      "label": "배경",
+      "text": "4일 오라클 −9.53%, 코어위브 −12.23%… 오픈AI 노출 우려"
+     }
+    ],
+    "chips": [
+     {
+      "name": "코어위브(금)",
+      "chg": "-12.23%"
+     },
+     {
+      "name": "오라클(금)",
+      "chg": "-9.53%"
+     }
+    ],
+    "source": "시나, IT즈자, DIGITIMES"
+   }
+  ],
+  "semis": [
+   {
+    "company": "SK하이닉스 · 메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "매일경제: SK하이닉스, 2027년 24GB LPDDR5X 생산 중단… 스마트폰 업체들 24GB 모델 축소"
+     },
+     {
+      "label": "의미",
+      "text": "D램 값 급등에 고가 고용량 모델이 줄어드는 흐름, SK하이닉스 \"주류는 12~16GB\""
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 메모리 가격 상승에 노트북 회복까지 5년 걸릴 수도"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 한국 반도체 수출 사상 최대 이면의 중국 리스크"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스 ADR(금)",
+      "chg": "-5.77%"
+     },
+     {
+      "name": "마이크론(금)",
+      "chg": "-4.47%"
+     }
+    ],
+    "source": "매일경제(Breaking the News), 시나, DIGITIMES"
+   },
+   {
+    "company": "인텔 · TSMC",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 인텔 EMIB-T 패키징 2027년 양산 확대"
+     },
+     {
+      "label": "배경",
+      "text": "TSMC 웨이저자 \"더 드릴 웨이퍼 없어, 장비 납기가 병목\""
+     }
+    ],
+    "chips": [
+     {
+      "name": "인텔(금)",
+      "chg": "-7.22%"
+     },
+     {
+      "name": "TSMC ADR(금)",
+      "chg": "-4.69%"
+     }
+    ],
+    "source": "DIGITIMES, 제몐"
+   }
+  ],
+  "others": []
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 6일 일요일 주요 소식입니다.\n한국 시간 15:30부터 21:23까지 나온 소식을 모았어요.\n미국 증시는 주말 휴장이며, 미국 종목 등락률은 4일(금) 종가 기준입니다.",
+ "commentary": {
+  "summary": "일요일이라 시장을 움직일 새 소식은 많지 않았어요. 대신 이번 주 미국 시장에는 FOMC와 브로드컴 실적, 엔비디아 분기보고서 시한, CPI가 사흘 사이에 몰려 있어 미리 정리했습니다. 비트코인은 주간 25% 가까이 빠진 뒤 오늘 저녁 4만 5천 달러 위로 반등했고, 메모리와 중국 AI 칩 쪽에서도 눈여겨볼 소식이 나왔어요.",
+  "issue1": [
+   "11월 고용이 6천 명 줄었는데도 시장은 9일 FOMC에서 25bp 인상을 93% 확률로 반영하고 있어요. 고용이 식어도 물가 부담 때문에 연준이 멈추지 않을 것으로 보는 셈이라, 10일 CPI가 다음 인상 여부를 가를 가능성이 큽니다.",
+   "같은 9일 장 마감 후에는 브로드컴이 실적을 내요. 오픈AI 매출 정체 보도 뒤 처음 나오는 대형 AI 반도체 실적이라, AI 매출 217억 달러 가이던스를 지키는지와 오픈AI 관련 코멘트가 핵심입니다. 엔비디아도 이날까지 분기보고서를 내야 해서, 감사 의견이 어떻게 나오는지 함께 봐야 해요."
+  ],
+  "issue2": [
+   "비트코인은 양자 암호 우려로 이번 주 25% 가까이 빠지며 토요일 한때 4만 1천 달러대까지 밀렸어요. 오픈AI와 앤트로픽이 AI가 찾아낸 공격은 이론적이며 즉각적인 위협이 아니라고 설명하면서 4만 4천 달러대로 반등했고, 오늘 저녁에는 하루 4.5% 올라 4만 5천 달러를 회복했습니다.",
+   "다만 정부와 빅테크가 양자 내성 암호로의 전환 시점을 계속 앞당기고 있어, 이번 이슈가 한 번에 끝나기는 어려워 보여요. 클라우드플레어는 전환 목표를 2029년에서 2027년으로 당겼습니다. 금요일 9% 넘게 빠진 스트래티지 등 관련주가 월요일 반등을 따라갈지 지켜볼 만해요."
+  ],
+  "megatech": "엔비디아는 9일까지 분기보고서를 내겠다고 했지만, 이사회 조사에서 재무 통제의 '중대한 취약점'이 드러난 만큼 감사 의견이 관건이에요. SCMP는 회계연도 말까지 취약점이 해소되지 않으면 감사인 PwC가 내부통제에 부적정 의견을 낼 수 있다고 전했습니다. DIGITIMES는 엔비디아의 H200 중국 수출 신청서에 한 의원이 '사실상 가짜'라고 지목한 서버 업체 두 곳이 들어 있었다고 보도했어요.",
+  "mobility": "화요일에는 스페이스X 상장 뒤 보호예수가 풀리는데, 풀리는 물량은 보도마다 3억 4천만~8억 주로 엇갈려요. 디디 자율주행은 스페인 보험사 무투아 마드릴레냐에서 유럽 진출용 전략 투자를 받기로 했습니다.",
+  "ai_software": "오픈AI는 WSJ의 매출 목표 미달 보도를 '클릭베이트'라고 반박했지만, 시장은 이번 주 브로드컴 실적에서 실제 수요를 확인하려 할 거예요. 앤트로픽은 21일 나스닥 100에 편입되고, 중국에서는 딥시크와 미니맥스가 화웨이 어센드 칩으로 성과를 내며 이제 물량 확보가 과제가 됐다는 분석이 나왔습니다.",
+  "ai_infra": "중국 무어스레드는 자사 GPU 2만 장을 한 고객에게 납품해 클러스터 가동을 마쳤다고 밝혔어요. 회사 사상 최대 단일 납품으로, 중국이 자국산 칩으로 대규모 AI 학습 인프라를 꾸리는 흐름을 보여줍니다. 미국에서는 금요일 오라클과 코어위브가 오픈AI 노출로 10% 안팎 급락한 상태에서 한 주를 시작해요.",
+  "semis": "매일경제는 SK하이닉스가 2027년 24GB LPDDR5X 생산을 멈출 것이라고 보도했어요. D램 값이 크게 오르자 스마트폰 업체들이 비싼 24GB 모델을 줄였기 때문인데, SK하이닉스는 고객 수요에 맞추겠다며 주류는 12~16GB라고 설명했습니다. 메모리 가격 상승이 수요를 깎는 신호로 볼 수도 있어, 메모리주에는 가격과 물량 사이 균형을 다시 따져볼 대목이에요."
+ },
+ "sources": [
+  {
+   "title": "FedWatch: FOMC December 9",
+   "outlet": "FrenzyCap",
+   "url": "https://www.frenzycap.com/fedwatch/2026-12-09"
+  },
+  {
+   "title": "Stock market week ahead, December 7, 2026",
+   "outlet": "Regards of Wall Street",
+   "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+  },
+  {
+   "title": "What to watch in Broadcom earnings",
+   "outlet": "모닝스타",
+   "url": "https://www.morningstar.com/stocks/what-watch-broadcom-earnings-ai-jitters-pressure-shares"
+  },
+  {
+   "title": "Broadcom earnings preview",
+   "outlet": "Earnings Whispers",
+   "url": "https://www.earningswhispers.com/article/AVGO/23368"
+  },
+  {
+   "title": "Nvidia says quarterly earnings filing will be delayed",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+  },
+  {
+   "title": "Nvidia crisis deepens as material weaknesses emerge",
+   "outlet": "SCMP",
+   "url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
+  },
+  {
+   "title": "Nvidia delays 10-Q on material weaknesses",
+   "outlet": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+  },
+  {
+   "title": "Nvidia's H200 China bids named two 'fake' OEMs",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261206VL200/nvidia-chips-quanta-oem-alibaba.html"
+  },
+  {
+   "title": "Nvidia's China sales undercut push for ASML, TSMC to match US controls",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261205VL204/nvidia-tsmc-asml-ceo-sales.html"
+  },
+  {
+   "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+   "outlet": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+  },
+  {
+   "title": "Bitcoin recovers $45,000, no immediate threat",
+   "outlet": "Trending Topics",
+   "url": "https://www.trendingtopics.eu/bitcoin-recovers-45000-no-immediate-threat/"
+  },
+  {
+   "title": "Bitcoin rises above $45,000",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcewfs4016946.d.html"
+  },
+  {
+   "title": "Governments, tech giants urge faster transition to post-quantum cryptography",
+   "outlet": "SecurityWeek",
+   "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography"
+  },
+  {
+   "title": "US AI companies to accelerate post-quantum migration",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapn7148581.d.html"
+  },
+  {
+   "title": "SK Hynix to pause output of flagship phone chip",
+   "outlet": "Breaking the News",
+   "url": "https://breakingthenews.net/Article/SK-Hynix-to-pause-output-of-flagship-phone-chip/67708105"
+  },
+  {
+   "title": "SK hynix to halt 24GB LPDDR5X next year",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcewfs3976233.d.html"
+  },
+  {
+   "title": "Moore Threads completes delivery of 20,000-card GPU cluster",
+   "outlet": "시나",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcfapi3867591.shtml"
+  },
+  {
+   "title": "Moore Threads 20,000-card cluster",
+   "outlet": "IT즈자",
+   "url": "https://www.ithome.com/1/037/721.htm"
+  },
+  {
+   "title": "Moore Threads cluster lit",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcewfq7209008.d.html"
+  },
+  {
+   "title": "OCP's new AI data center spec opens 800VDC and liquid-cooling window",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261203PD228/data-center-taiwan-digitimes-data-2027.html"
+  },
+  {
+   "title": "DeepSeek, MiniMax prove Huawei's Ascend works",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261204VL212/huawei-ascend-chips-deepseek-revenue.html"
+  },
+  {
+   "title": "South Korea's record chip exports mask growing risks in China",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261204VL238/exports-shipments-nand-chipmakers-market.html"
+  },
+  {
+   "title": "Memory price hikes disrupt notebook growth; recovery may take 5 years",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html"
+  },
+  {
+   "title": "Intel EMIB-T to ramp in 2027",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000777160_WND0KNCM72O0PULIBPHY4"
+  },
+  {
+   "title": "TSMC Wei: no more wafers to allocate",
+   "outlet": "제몐",
+   "url": "https://www.jiemian.com/article/15412766.html"
+  },
+  {
+   "title": "OpenAI revenue stagnates, report says",
+   "outlet": "Fortune",
+   "url": "https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/"
+  },
+  {
+   "title": "Anthropic to join the Nasdaq-100",
+   "outlet": "Finviz",
+   "url": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution"
+  },
+  {
+   "title": "Didi Autonomous Driving to receive strategic investment from Mutua",
+   "outlet": "TopCarNews",
+   "url": "https://topcarnews.net/en/didi-autonomous-driving-to-receive-strategic-investment-from-mutua-to-support-european-deployment-s93120.html"
+  },
+  {
+   "title": "Didi autonomous driving MUTUA investment",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcerym7646816.d.html"
+  },
+  {
+   "title": "Tesla, SpaceX merger talk",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+  },
+  {
+   "title": "Overnight trading for stocks",
+   "outlet": "Axios",
+   "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
+  },
+  {
+   "title": "Nasdaq 23/5 trading",
+   "outlet": "나스닥",
+   "url": "https://www.nasdaq.com/23-5-trading"
+  },
+  {
+   "title": "Unknown projectile strikes tanker off Khor Fakkan, UAE",
+   "outlet": "아랍뉴스",
+   "url": "https://www.arabnews.com/middle-east/maritime-authority-unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451"
+  },
+  {
+   "title": "UKMTO: tanker hit by unidentified projectile near UAE",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapi3884096.d.html"
+  },
+  {
+   "title": "November jobs report",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+  },
+  {
+   "title": "DIGITIMES 주요 기사",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/"
+  }
+ ]
+}
