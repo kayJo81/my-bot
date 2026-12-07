@@ -63,10 +63,21 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
     if not expect or expect not in title:
         sys.exit(f"{log_no}: 제목이 기대값({expect!r})과 달라 중단합니다.")
 
+    # 본문 기타 기능(…) 메뉴 안에 수정/삭제가 숨어 있는 경우가 많아 먼저 엽니다.
+    for f in page.frames:
+        try:
+            m = f.locator("a._open_overflowmenu, button._open_overflowmenu, a.btn_overflow_menu").first
+            if m.count() and m.is_visible():
+                m.click()
+                page.wait_for_timeout(800)
+                nb.shot(page, f"{log_no}_overflow")
+                break
+        except Exception:
+            pass
     cands = []
     for f in page.frames:
         try:
-            loc = f.locator("a, button").filter(has_text=re.compile(r"^\s*삭제\s*$"))
+            loc = f.locator("a, button").filter(has_text=re.compile(r"^\s*삭제(하기)?\s*$"))
             for i in range(loc.count()):
                 el = loc.nth(i)
                 if el.is_visible():
@@ -79,7 +90,7 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
             try:
                 txts = f.evaluate("""() => [...document.querySelectorAll('a,button')]
                     .map(e => [(e.innerText||e.title||e.getAttribute('aria-label')||'').trim().slice(0,20), e.className.slice(0,40), !!e.offsetParent])
-                    .filter(([t,c,v]) => /삭제|수정|더보기|설정|관리|menu|more|btn_/i.test(t + ' ' + c))
+                    .filter(([t,c,v]) => v && /삭제|수정|overflow|_delete|_modify/i.test(t + ' ' + c))
                     .slice(0, 40)""")
                 print(f"  프레임 {f.url[:70]}:", txts, flush=True)
             except Exception as e:
