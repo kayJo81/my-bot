@@ -23,6 +23,13 @@ for tk,v in d['by_company'].items():
 ```
 오탐(사과 선물→애플, 新思路→시놉시스 등)이 보이면 `scripts/watch_news.py`나 `auto_blog/watchlist.json`을 고친다.
 
+## 2-1. 블로그 중복 확인
+후보가 있으면 블로그 RSS 최근 제목과 대조한다. 이미 올라온 주제('[속보 정리]' 글 포함)는 쓰지 않는다.
+```bash
+# 샌드박스에서 막히면 fetch-text.yml(inputs urls=https://rss.blog.naver.com/yidiar.xml) → wait_run.sh 출력에서
+python3 -c "import re,sys;[print(x[:110]) for x in re.findall(r'CDATA\[(.*?)\]\]>',open(sys.argv[1]).read())[2:40]]" "$SCRATCH/x.txt"
+```
+
 ## 3. 사실 확인
 - WebSearch로 원 출처를 찾는다. 샌드박스에서 막힌 사이트는 fetch-text.yml로 읽는다:
   `actions_run_trigger`(workflow_id `fetch-text.yml`, inputs `{"urls": "URL1 URL2"}`) → `scripts/wait_run.sh fetch-text.yml ""`
