@@ -47,8 +47,7 @@ def is_gone(page) -> bool:
 
 
 def open_post(page, blog_id, log_no):
-    # 블로그 프레임 주소로 열어야 주인 메뉴(수정·삭제)가 붙는 경우가 있습니다.
-    page.goto(f"https://blog.naver.com/{blog_id}/{log_no}", wait_until="domcontentloaded")
+    page.goto(f"https://blog.naver.com/PostView.naver?blogId={blog_id}&logNo={log_no}", wait_until="domcontentloaded")
     page.wait_for_timeout(4000)
     return post_frame(page)
 
@@ -78,11 +77,10 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
     cands = []
     for f in page.frames:
         try:
-            loc = f.locator("a._deletePostConfirm, button._deletePostConfirm")
+            # 주인 메뉴의 삭제 링크는 숨김 상태로 들어 있습니다(수정 링크 a._modifyPost와 같은 방식).
+            loc = f.locator(f"a._deletePost[class*='_param({log_no}']")
             for i in range(loc.count()):
-                el = loc.nth(i)
-                if el.is_visible():
-                    cands.append((f, el))
+                cands.append((f, loc.nth(i)))
         except Exception:
             pass
     for f in page.frames if not cands else []:
@@ -132,12 +130,7 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
         return False
 
     page.on("dialog", lambda d: (print("  확인창:", d.message, flush=True), d.accept()))
-    try:
-        cands[0][1].scroll_into_view_if_needed(timeout=3000)
-        cands[0][1].click(timeout=5000)
-    except Exception:
-        # 확인 레이어가 화면 밖에 있으면 직접 클릭 이벤트를 보냅니다.
-        cands[0][1].evaluate("e => e.click()")
+    cands[0][1].evaluate("e => e.click()")  # 메뉴 안에 숨은 링크라 스크립트로 클릭
     page.wait_for_timeout(2500)
     # 레이어형 확인창이면 확인 버튼을 누릅니다.
     for f in page.frames:
