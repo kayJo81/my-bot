@@ -75,6 +75,15 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
             pass
     print(f"{log_no}: 보이는 '삭제' 버튼 {len(cands)}개", flush=True)
     if not cands:
+        for f in page.frames:
+            try:
+                txts = f.evaluate("""() => [...document.querySelectorAll('a,button')]
+                    .map(e => [(e.innerText||e.title||e.getAttribute('aria-label')||'').trim().slice(0,20), e.className.slice(0,40), !!e.offsetParent])
+                    .filter(([t,c,v]) => /삭제|수정|더보기|설정|관리|menu|more|btn_/i.test(t + ' ' + c))
+                    .slice(0, 40)""")
+                print(f"  프레임 {f.url[:70]}:", txts, flush=True)
+            except Exception as e:
+                print("  진단 실패:", e, flush=True)
         nb.shot(page, f"{log_no}_no_delete_button")
         sys.exit(f"{log_no}: 삭제 버튼을 찾지 못했습니다(로그인 쿠키 만료 가능).")
     if dry:
