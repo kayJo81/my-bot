@@ -115,10 +115,9 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
                     .map(e => [e.tagName, (e.className||'').toString().slice(0,60), (e.textContent||'').trim().slice(0,15),
                                Math.round(e.getBoundingClientRect().top)])
                     .slice(0, 30)""")
-                if info:
-                    print(f"  [{f.url[:50]}]", info, flush=True)
-            except Exception:
-                pass
+                print(f"  [{f.url[:50]}] {len(info)}개", info, flush=True)
+            except Exception as e:
+                print(f"  [{f.url[:50]}] 진단 오류: {e}", flush=True)
         print(f"{log_no}: 시험 실행이라 누르지 않습니다.", flush=True)
         return False
 
