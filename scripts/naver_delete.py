@@ -142,7 +142,8 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
         print("  글쓰기 이동 주소(로그인 확인):", page.url.split("?")[0], flush=True)
         return False
 
-    page.on("dialog", lambda d: (print("  확인창:", d.message, flush=True), d.accept()))
+    msgs = []
+    page.on("dialog", lambda d: (msgs.append(d.message), print("  확인창:", d.message, flush=True), d.accept()))
     cands[0][1].evaluate("e => e.click()")  # 메뉴 안에 숨은 링크라 스크립트로 클릭
     page.wait_for_timeout(2500)
     # 레이어형 확인창이면 확인 버튼을 누릅니다.
@@ -157,11 +158,22 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
                     break
         except Exception:
             pass
+    for f in page.frames:
+        try:
+            cf = f.locator("a._deletePostConfirm")
+            for i in range(cf.count()):
+                if cf.nth(i).is_visible():
+                    print("  삭제 확인 레이어 버튼 클릭", flush=True)
+                    cf.nth(i).evaluate("e => e.click()")
+                    page.wait_for_timeout(2500)
+                    break
+        except Exception:
+            pass
     nb.shot(page, f"{log_no}_after_click")
 
     open_post(page, blog_id, log_no)
     nb.shot(page, f"{log_no}_recheck")
-    if is_gone(page):
+    if is_gone(page) or any(k in m for m in msgs[-1:] for k in GONE):
         print(f"{log_no}: 삭제 확인", flush=True)
         return True
     print(f"{log_no}: 다시 열었는데 글이 남아 있습니다.", flush=True)
