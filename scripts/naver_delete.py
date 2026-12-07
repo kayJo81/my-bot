@@ -111,7 +111,12 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
         return False
 
     page.on("dialog", lambda d: (print("  확인창:", d.message, flush=True), d.accept()))
-    cands[0][1].click()
+    try:
+        cands[0][1].scroll_into_view_if_needed(timeout=3000)
+        cands[0][1].click(timeout=5000)
+    except Exception:
+        # 확인 레이어가 화면 밖에 있으면 직접 클릭 이벤트를 보냅니다.
+        cands[0][1].evaluate("e => e.click()")
     page.wait_for_timeout(2500)
     # 레이어형 확인창이면 확인 버튼을 누릅니다.
     for f in page.frames:
