@@ -77,6 +77,15 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
     cands = []
     for f in page.frames:
         try:
+            loc = f.locator("a._deletePostConfirm, button._deletePostConfirm")
+            for i in range(loc.count()):
+                el = loc.nth(i)
+                if el.is_visible():
+                    cands.append((f, el))
+        except Exception:
+            pass
+    for f in page.frames if not cands else []:
+        try:
             loc = f.locator("a, button").filter(has_text=re.compile(r"^\s*삭제(하기)?\s*$"))
             for i in range(loc.count()):
                 el = loc.nth(i)
