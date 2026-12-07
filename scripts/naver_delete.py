@@ -59,6 +59,11 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
         return True
     title = title_of(fr)
     print(f"{log_no}: 제목 = {title!r}", flush=True)
+    # 지워진 글 번호는 최신 글로 넘어가므로, 화면의 글이 요청한 번호인지 먼저 확인합니다.
+    here = sum(f.locator(f"[class*='_param({log_no})'], [class*='_param({log_no}|']").count() for f in page.frames)
+    if not here:
+        print(f"{log_no}: 이 번호의 글이 화면에 없습니다(이미 삭제돼 다른 글로 넘어간 것으로 보임). 건너뜁니다.", flush=True)
+        return True
     nb.shot(page, f"{log_no}_view")
     if not expect or expect not in title:
         sys.exit(f"{log_no}: 제목이 기대값({expect!r})과 달라 중단합니다.")
@@ -78,18 +83,9 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
     for f in page.frames:
         try:
             # 주인 메뉴의 삭제 링크는 숨김 상태로 들어 있습니다(수정 링크 a._modifyPost와 같은 방식).
-            loc = f.locator(f"a._deletePost[class*='_param({log_no}']")
+            loc = f.locator(f"a._deletePost[class*='_param({log_no}|']")
             for i in range(loc.count()):
                 cands.append((f, loc.nth(i)))
-        except Exception:
-            pass
-    for f in page.frames if not cands else []:
-        try:
-            loc = f.locator("a, button").filter(has_text=re.compile(r"^\s*삭제(하기)?\s*$"))
-            for i in range(loc.count()):
-                el = loc.nth(i)
-                if el.is_visible():
-                    cands.append((f, el))
         except Exception:
             pass
     print(f"{log_no}: 보이는 '삭제' 버튼 {len(cands)}개", flush=True)
