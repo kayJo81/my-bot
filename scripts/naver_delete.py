@@ -47,8 +47,9 @@ def is_gone(page) -> bool:
 
 
 def open_post(page, blog_id, log_no):
-    page.goto(f"https://blog.naver.com/PostView.naver?blogId={blog_id}&logNo={log_no}", wait_until="domcontentloaded")
-    page.wait_for_timeout(3000)
+    # 블로그 프레임 주소로 열어야 주인 메뉴(수정·삭제)가 붙는 경우가 있습니다.
+    page.goto(f"https://blog.naver.com/{blog_id}/{log_no}", wait_until="domcontentloaded")
+    page.wait_for_timeout(4000)
     return post_frame(page)
 
 
@@ -118,6 +119,15 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
                 print(f"  [{f.url[:50]}] {len(info)}개", info, flush=True)
             except Exception as e:
                 print(f"  [{f.url[:50]}] 진단 오류: {e}", flush=True)
+        for f in page.frames:
+            try:
+                lay = f.locator("._overflowmenu_layer").first
+                if lay.count():
+                    print("  기타 기능 메뉴:", lay.inner_text(timeout=2000).split(), flush=True)
+                lg = f.locator(".btn_blog_login, .gnb_btn_login")
+                print("  로그인 버튼:", [(lg.nth(i).inner_text(timeout=1000).strip(), lg.nth(i).is_visible()) for i in range(lg.count())], flush=True)
+            except Exception:
+                pass
         print(f"{log_no}: 시험 실행이라 누르지 않습니다.", flush=True)
         return False
 
