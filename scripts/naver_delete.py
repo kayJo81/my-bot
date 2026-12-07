@@ -93,6 +93,13 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
         except Exception:
             pass
     print(f"{log_no}: 보이는 '삭제' 버튼 {len(cands)}개", flush=True)
+    for f in page.frames:
+        try:
+            cls = f.evaluate("(n) => [...document.querySelectorAll('a,button')].map(e => (e.className||'').toString()).filter(c => c.includes('_param(' + n) || /Post\\b|_delete|_modify/.test(c)).map(c => c.slice(0,70))", log_no)
+            if cls:
+                print("  글 번호 링크:", cls[:25], flush=True)
+        except Exception as e:
+            print("  진단 오류:", e, flush=True)
     if not cands:
         for f in page.frames:
             try:
