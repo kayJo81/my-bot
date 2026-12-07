@@ -107,6 +107,18 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
         nb.shot(page, f"{log_no}_no_delete_button")
         sys.exit(f"{log_no}: 삭제 버튼을 찾지 못했습니다(로그인 쿠키 만료 가능).")
     if dry:
+        for f in page.frames:
+            try:
+                info = f.evaluate("""() => [...document.querySelectorAll('*')]
+                    .filter(e => e.offsetParent !== null && (/delete|overflow|layer_post|_modify/i.test(e.className||'')
+                        || (e.children.length === 0 && /삭제|수정/.test(e.textContent||''))))
+                    .map(e => [e.tagName, (e.className||'').toString().slice(0,60), (e.textContent||'').trim().slice(0,15),
+                               Math.round(e.getBoundingClientRect().top)])
+                    .slice(0, 30)""")
+                if info:
+                    print(f"  [{f.url[:50]}]", info, flush=True)
+            except Exception:
+                pass
         print(f"{log_no}: 시험 실행이라 누르지 않습니다.", flush=True)
         return False
 
