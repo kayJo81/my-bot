@@ -111,6 +111,9 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
             except Exception as e:
                 print("  진단 실패:", e, flush=True)
         nb.shot(page, f"{log_no}_no_delete_button")
+        page.goto(f"https://blog.naver.com/{blog_id}?Redirect=Write", wait_until="domcontentloaded")
+        page.wait_for_timeout(4000)
+        print("  글쓰기 이동 주소(로그인 확인):", page.url.split("?")[0], flush=True)
         sys.exit(f"{log_no}: 삭제 버튼을 찾지 못했습니다(로그인 쿠키 만료 가능).")
     if dry:
         for f in page.frames:
@@ -134,6 +137,9 @@ def delete(page, blog_id: str, log_no: str, expect: str, dry: bool) -> bool:
             except Exception:
                 pass
         print(f"{log_no}: 시험 실행이라 누르지 않습니다.", flush=True)
+        page.goto(f"https://blog.naver.com/{blog_id}?Redirect=Write", wait_until="domcontentloaded")
+        page.wait_for_timeout(4000)
+        print("  글쓰기 이동 주소(로그인 확인):", page.url.split("?")[0], flush=True)
         return False
 
     page.on("dialog", lambda d: (print("  확인창:", d.message, flush=True), d.accept()))
