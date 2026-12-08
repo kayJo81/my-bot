@@ -1,5 +1,5 @@
 {
- "last_ts": 1796767688,
+ "last_ts": 1796771376,
  "posted": [
   {
    "date": "2026-11-22",
@@ -876,6 +876,12 @@
    "ticker": "MKT",
    "topic": "(사용자 요청) 12월 9일 시장 동향 PDF(12/8 마감: 보안·SW 반등, 반도체 사흘째 약세)",
    "url": "https://blog.naver.com/yidiar/224509396755"
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "OPENAI",
+   "topic": "서치라이트 사이버, 오픈AI 데이브레이크 모델로 IIS 치명 결함 NemesIIS(CVE-2026-142748) 발견, HTTP 요청 1개 원격 코드 실행, 익스체인지 확인, MS 12월 패치 역대 최대 1,541건",
+   "url": "https://blog.naver.com/yidiar/224509430118"
   }
  ]
 }
