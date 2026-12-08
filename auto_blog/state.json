@@ -1,5 +1,5 @@
 {
- "last_ts": 1796728142,
+ "last_ts": 1796731769,
  "posted": [
   {
    "date": "2026-11-22",
@@ -852,6 +852,12 @@
    "ticker": "AMZN",
    "topic": "EU, AWS·애저 DMA 게이트키퍼 지정(6개월 준수, 자사 우대 금지·데이터 이전, 아마존 EU 법원 소송·MS 구글 클라우드 무시 비판)",
    "url": "https://blog.naver.com/yidiar/224508802128"
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "MSFT",
+   "topic": "MS 브래드 스미스, AI 안전법 2027 상반기 촉구(5대 제안: 위험능력 금지·정부 평가·클라우드 KYC·사고 대비·국제공조, 암호 해독 AI 사례)",
+   "url": "https://blog.naver.com/yidiar/224509058239"
   }
  ]
 }
