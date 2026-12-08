@@ -1,5 +1,5 @@
 {
- "last_ts": 1796713749,
+ "last_ts": 1796717363,
  "posted": [
   {
    "date": "2026-11-22",
@@ -846,6 +846,12 @@
    "ticker": "SPCX",
    "topic": "뉴욕타임스, 스페이스XSI 그록 학습 저작권 소송(수십억 달러, 샌프란시스코 연방법원, 미 언론사 첫 소송)",
    "url": "https://blog.naver.com/yidiar/224508642419"
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "AMZN",
+   "topic": "EU, AWS·애저 DMA 게이트키퍼 지정(6개월 준수, 자사 우대 금지·데이터 이전, 아마존 EU 법원 소송·MS 구글 클라우드 무시 비판)",
+   "url": "https://blog.naver.com/yidiar/224508802128"
   }
  ]
 }
