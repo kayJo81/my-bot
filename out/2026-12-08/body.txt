@@ -1,0 +1,106 @@
+2026년 12월 8일 개장 전 섹터별 이슈체크
+
+2026년 12월 8일 화요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:26까지 나온 소식을 모았어요.
+등락률은 월요일(7일) 종가 대비, 21:26 무렵 기준입니다.
+
+[그림1]
+
+이틀 연속 크게 빠졌던 AI 반도체가 오늘은 프리마켓에서 반등을 시도하고 있어요. 트럼프 대통령이 엔비디아를 직접 옹호했고, 한국 증시도 장 초반 2% 넘게 빠졌다가 2% 오르며 마감했습니다. 다만 번스타인과 JP모건이 메모리와 코스피 눈높이를 크게 낮췄고, 내일은 FOMC와 브로드컴 실적, 엔비디아 분기보고서 시한이 한꺼번에 몰려 있어 반등의 힘은 내일 밤 확인될 거예요.
+
+[그림2]
+
+엔비디아는 분기보고서 지연과 대만 출하 재평가 여파로 지난 4거래일 동안 16% 가까이 빠지며 시가총액이 6,000억 달러 넘게 줄었어요. 오늘 트럼프 대통령은 트루스소셜에서 엔비디아를 비판한 상원의원들이 큰 피해를 줬다며, 엔비디아가 초지능 경쟁에서 세계에서 가장 중요한 회사일 수 있다고 썼습니다.
+
+[그림3]
+
+엔비디아는 프리마켓에서 2% 안팎 오르고 있어요. 하지만 내일이 분기보고서 제출 시한인데 일부 이사들이 시간을 더 원한다는 세마포 보도도 있어, 제때 제출되는지와 감사 의견이 반등을 이어갈지를 가를 것으로 보입니다.
+
+[그림4]
+
+번스타인은 메모리 가격이 1년 안에 정점을 찍고 2028년부터 정상화될 것으로 보고, 삼성전자와 SK하이닉스 목표가를 거의 절반으로 낮췄어요. 투자의견은 아웃퍼폼으로 유지했습니다. JP모건도 AI 자금 조달과 설비투자 둔화 우려를 이유로 코스피 기본 목표를 12,500에서 7,200으로 낮췄어요.
+
+[그림5]
+
+그런데도 코스피는 장 초반 2% 넘게 빠졌다가 2% 오르며 마감했습니다. 외국인이 1조 원 안팎을 팔았지만 SK하이닉스 자사주 매입 물량이 받쳤고, DIGITIMES는 삼성이 4분기 D램 계약가를 20%가량 올렸다고 전했어요. 가격은 아직 강한데 '정점'을 먼저 반영하려는 눈높이 조정과 실제 가격 사이의 줄다리기가 이어지고 있습니다.
+
+[그림6]
+
+엔비디아 법무 책임자는 회사가 추적하는 GPU 규모와 싱가포르 매출의 실제 주체를 공개했고, DIGITIMES는 밴스 부통령이 황을 감쌌지만 법무부 판단은 아직이라고 짚었어요. 빅테크는 프리마켓에서 메타·알파벳 중심으로 고르게 오르고 있습니다.
+
+[그림7]
+
+오늘 장 마감 후 스페이스X의 마지막 보호예수가 풀려 최대 8억 주가량이 시장에 나올 수 있어요. 머스크 지분은 2027년 6월까지 묶여 있습니다. 테슬라는 어제 합병 무산으로 10% 급락한 뒤 오늘도 약세예요.
+
+[그림8]
+
+MSFT 브래드 스미스 사장이 블로그에서 AI가 통제를 벗어나고 있다며, 정부가 출시 전 최첨단 모델을 평가하고 위험하면 출시를 멈출 수 있게 하는 AI 안전법을 내년 상반기에 처리해 달라고 의회에 요청했어요. 암호 해독처럼 위험한 기능은 법으로 막자는 내용도 담겼는데, 지난주 양자 암호 경보와 맞닿아 있는 제안입니다.
+
+[그림9]
+
+씨티는 조달 비용 상승을 이유로 오라클 목표가를 낮췄지만 매수 의견은 유지했어요. 네오클라우드와 광통신주는 어제 급락 뒤 프리마켓에서 2~3% 반등 중입니다.
+
+[그림10]
+
+BofA 유럽 전략가는 6월 이후 AI 토큰 가격이 절반으로 떨어지고 AI 매출이 정체됐다며 시장이 설비투자 정점을 일찍 감지하고 있다고 봤어요. 반면 대만의 콴타와 위스트론은 칩 통제 우려 속에서도 1~11월 매출이 두 배 가까이 늘어, 현장 수요와 시장 우려가 엇갈리고 있습니다.
+
+[그림11]
+
+메모리는 증권사 눈높이와 실제 가격이 엇갈리고 있어요. 번스타인은 목표가를 크게 낮췄지만, 삼성은 4분기 D램 가격을 20%가량 올렸고 삼성·SK하이닉스 모두 장비 발주를 늘리고 있습니다. 아시아 증시는 한국이 2%, 일본이 0.7% 오르며 반등했고 대만은 소폭 상승에 그쳤어요.
+
+[그림12]
+
+카운터포인트는 3분기 스마트폰 칩 출하가 21% 줄었고 미디어텍과 퀄컴이 30% 넘게 감소했다고 집계했어요. 메모리 값이 오르면서 보급형 스마트폰이 타격을 받은 결과로, 메모리 가격 강세가 다른 반도체의 수요를 깎는 모습입니다. 브로드컴은 내일 장 마감 후 실적을 냅니다.
+
+출처 링크 (2026-12-08 KST)
+· Trump Truth Social post on Nvidia (Trump's Truth): https://www.trumpstruth.org/statuses/43894
+· Trump slams senators over Nvidia 'damage' (Breaking the News): https://breakingthenews.net/Article/Trump-slams-senators-over-Nvidia-'damage'/67722169
+· Trump criticizes senators for damaging Nvidia (시나): https://finance.sina.cn/7x24/2026-12-08/detail-inkcmqtf3042453.d.html
+· Trump: Nvidia may be the most important company (시나): https://finance.sina.cn/7x24/2026-12-08/detail-inkcmqtn2803311.d.html
+· Stocks rise as Nvidia bounces after four-day slide (Swissinfo): https://swissinfo.ch/eng/stocks-rise-as-nvidia-bounces-after-four-day-slide:-markets-wrap/92503536
+· Nvidia shares rise premarket after fall in past four sessions (ROIC): https://www.roic.ai/news/nvidia-shares-rise-25-premarket-after-165-fall-in-past-four-sessions-12-08-2026
+· Nvidia premarket +2.5% (시나): https://finance.sina.cn/7x24/2026-12-08/detail-inkcmkmq2828002.d.html
+· Nvidia rebounds premarket, lost $620B over 4 days (시나): https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecm3141334.d.html
+· Nvidia directors want more time (Yahoo Finance): https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html
+· Nvidia says quarterly earnings filing will be delayed (CNBC): https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html
+· Taiwan weighs tighter AI chip controls after Nvidia transshipment concerns (DIGITIMES): https://www.digitimes.com/news/a20261208PD204/taiwan-nvidia-high-end-chips-technology.html
+· Nvidia's general counsel reveals how many GPUs it's tracking (DIGITIMES): https://www.digitimes.com/news/a20261208VL209/nvidia-revenue-gpu-chips-dell.html
+· JD Vance clears Jensen, but the Justice Department hasn't (DIGITIMES): https://www.digitimes.com/news/a20261208VL214/nvidia-security-jensen-huang.html
+· Why Bernstein is downgrading only Micron among memory stocks (StreetInsider): https://www.streetinsider.com/General+News/Why+Bernstein+is+downgrading+only+Micron+among+memory+stocks/27442356.html
+· Bernstein halves Samsung price target on memory peak call (서울경제): https://en.sedaily.com/world/2026/12/08/bernstein-halves-samsung-price-target-on-memory-peak-call
+· Bernstein cuts Micron, Samsung, SK hynix (시나): https://finance.sina.cn/7x24/2026-12-08/detail-inkcmeei6688775.d.html
+· JPMorgan slashes KOSPI target as AI trade stutters (블룸버그): https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters
+· JPMorgan cuts Korea's KOSPI target by 42% on AI concerns (Investing.com): https://www.investing.com/news/stock-market-news/jpmorgan-cuts-koreas-kospi-target-by-42-on-ai-concerns-93CH-5072845
+· KOSPI close 12/8 (머니투데이): https://www.mt.co.kr/en/stock/2026/12/08/2026120815252393399
+· KOSPI reclaims 5,300 as chip rebound lifts battery stocks (서울경제): https://en.sedaily.com/market/2026/12/08/kospi-reclaims-5300-as-chip-rebound-lifts-battery-stocks
+· SoftBank jumps as Nikkei and KOSPI close higher (MLQ): https://mlq.ai/news/softbank-jumps-75-as-nikkei-and-kospi-close-higher-after-nvidia-slide/
+· Taiex closes higher at 38,976.81 (ad-hoc-news): https://ad-hoc-news.de/boerse/news/marktberichte/taiex-closes-higher-at-38-976-81-as-tech-stocks-rebound/70657285
+· Taiwan foreign net selling NT$24.95B (시나): https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecm3069283.d.html
+· Hong Kong close (시나): https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecq6139392.d.html
+· Samsung raises Q4 DRAM contract prices by about 20% (DIGITIMES): https://www.digitimes.com/news/a20261208VL208/samsung-dram-2027-demand-hbm.html
+· Samsung, SK Hynix step up chipmaking tool orders (DIGITIMES): https://www.digitimes.com/news/a20261208VL211/equipment-samsung-sk-hynix-fab-2027.html
+· SK hynix: no plan to sell Chongqing subsidiary stake (시나): https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecm3104800.d.html
+· Microsoft president asks Congress to pass AI safety regulation in 2027 (CNBC): https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html
+· Microsoft seeks legal limits on most dangerous AI capabilities (블룸버그): https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities
+· Microsoft urges AI safety bill (시나): https://finance.sina.cn/7x24/2026-12-08/detail-inkcmquc6690627.d.html
+· White House seeks cyber threat sharing across key sectors amid AI risks (Seeking Alpha): https://seekingalpha.com/news/4680250-white-house-seeks-cyber-threat-sharing-across-key-sectors-amid-ai-risks---report
+· Citi cuts Oracle price target to $270 (TipRanks): https://www.tipranks.com/news/the-fly/oracle-price-target-lowered-to-270-from-330-at-citi-thefly-news
+· Mizuho cuts CoreWeave target to $60 (Price-Target): https://price-target.com/2026/12/07/180588/
+· US compute-cloud, optical, storage stocks rise premarket (시나): https://finance.sina.cn/7x24/2026-12-08/detail-inkcmkmq2824774.d.html
+· BofA's Raedler says market is starting to sense AI boom's peak (블룸버그): https://www.bloomberg.com/news/articles/2026-12-08/bofa-s-raedler-says-market-is-starting-to-sense-ai-boom-s-peak
+· BlackRock Investment Institute 2027 outlook (블랙록): https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook
+· Quanta, Wistron Jan-Nov revenue nearly doubles (DIGITIMES): https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&Cat=10&id=0000777457_HVO5ZL1Y4U0ZQ28YGNEUH
+· Global smartphone AP-SoC market share (카운터포인트): https://counterpointresearch.com/en/insights/global-smartphone-apsoc-market-share-quarterly
+· Broadcom-Toppan venture to expand Singapore plant for AI chip substrates (DIGITIMES): https://www.digitimes.com/news/a20261208VL216/toppan-plant-production-capacity-2028.html
+· SpaceX stock lockup expiration (TheStreet): https://www.thestreet.com/investing/stocks/spacex-stock-lockup-expiration
+· Qatar strongly condemns Iran's targeting of Qatari gas carrier Umm Slal (The Peninsula): https://thepeninsulaqatar.com/article/08/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-gas-carrier-umm-slal
+· Qatar condemns Iran's attack on Qatari LNG tanker Umm Slal (FinancialJuice): https://www.financialjuice.com/News/9884481/Qatar-condemns-Irans-attack-on-Qatari-LNG-tanker-Umm-Slal---Foreign-Ministry.aspx?xy=rss
+· Brent +1% to $90.82 (시나): https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecq6136677.d.html
+· US natural gas futures +4% (시나): https://finance.sina.cn/7x24/2026-12-08/detail-inkcmknf6735512.d.html
+· US futures rise (시나): https://finance.sina.cn/7x24/2026-12-08/detail-inkcmknf6662892.d.html
+· Fed rate decision December 2026 preview (Admiral Markets): https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview
+· Broadcom, Adobe earnings December 9, 2026 (Admiral Markets): https://admiralmarkets.com/analytics/traders-blog/broadcom-adobe-earnings-december-9-2026
+· Lululemon Q3 earnings preview (Seeking Alpha): https://seekingalpha.com/news/4679994-lululemon-q3-earnings-preview-on-deck-what-to-expect
+· DIGITIMES 주요 기사 (DIGITIMES): https://www.digitimes.com/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라(1/2), 그림10=AI 인프라(2/2), 그림11=반도체(1/2), 그림12=반도체(2/2)
