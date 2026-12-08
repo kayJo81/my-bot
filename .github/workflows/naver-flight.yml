@@ -1,0 +1,32 @@
+name: Naver flight search (encrypted output)
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "flight.naver.com 검색 결과 주소"
+        required: true
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install playwright==1.47.0
+          python -m playwright install --with-deps chromium
+      - name: Search and encrypt
+        env:
+          URL: ${{ github.event.inputs.url }}
+        run: |
+          python -u scripts/naver_flight.py "$URL"
+          gzip -9 flight_out.json
+          openssl cms -encrypt -aes256 -binary -in flight_out.json.gz -outform PEM scripts/cafe_cert.pem > enc.pem
+          echo "=====ENC-BEGIN"
+          cat enc.pem
+          echo "=====ENC-END"
+          rm -f flight_out.json.gz enc.pem
