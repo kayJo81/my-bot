@@ -12,10 +12,12 @@ with sync_playwright() as p:
                     user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36")
     def on_resp(r):
         u = r.url
+        if "naver" in u and r.request.resource_type in ("xhr", "fetch"):
+            out.setdefault("log", []).append(f"{r.status} {r.request.method} {u[:160]}")
         if "graphql" in u or "airline-api" in u or "/api/" in u:
             try:
                 t = r.text()
-                if len(t) > 200:
+                if len(t) > 20:
                     out["api"].append({"url": u[:200], "body": t[:400000]})
             except Exception:
                 pass
