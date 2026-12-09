@@ -1,0 +1,126 @@
+2026년 12월 9일 개장 전 섹터별 이슈체크
+
+2026년 12월 9일 수요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:23까지 나온 소식을 모았습니다.
+등락률은 화요일(8일) 종가 대비 프리마켓 기준이고, 오늘 밤에는 FOMC 결과와 브로드컴 실적이 함께 나옵니다.
+
+[그림1]
+
+어제 소프트웨어 반등으로 3거래일 만에 오른 미국 증시가 오늘은 프리마켓에서 다시 밀리고 있습니다. 네오클라우드 Nscale의 자금난 소식과 대중 반도체 장비 통제를 담은 국방수권법안이 AI 인프라와 장비주를 함께 누르고 있습니다. 오늘 밤에는 FOMC 결과, 브로드컴·어도비 실적, 엔비디아 분기보고서 시한이 한꺼번에 몰려 있어 변동성이 커질 수 있습니다.
+
+[그림2]
+
+Nscale은 MSFT와 대형 계약을 맺은 영국계 네오클라우드로, 지난주 상장을 2027년으로 미뤘습니다. 블룸버그에 따르면 엔비디아가 이 회사 데이터센터의 대출을 보증해 주는 협상이 늦어지고 있고, 일부 공급업체는 대금이 밀리자 작업 중단까지 경고했습니다. Nscale은 결국 상장을 조건으로 했던 애니스케일 인수를 접고 공동 서비스로 방향을 틀었습니다.
+
+[그림3]
+
+보증 대상인 웨스트버지니아 캠퍼스는 앤트로픽이 쓸 예정인 곳이라, 협상 결과는 AI 연구소의 컴퓨팅 확보와도 연결됩니다. 상장과 외부 보증에 기대 확장해 온 네오클라우드의 자금 구조가 시험대에 오른 셈입니다. 코어위브·네비우스·애플라이드디지털이 프리마켓에서 3% 안팎 밀리고 있습니다. MSFT도 3% 가까이 내리고 있지만, 오늘 하락의 직접적인 이유는 확인되지 않았습니다.
+
+[그림4]
+
+하원 군사위원회가 공개한 국방수권법 최종안에는 대중 반도체 3법이 들어갔고, 그중 MATCH법은 네덜란드·일본 같은 동맹국이 미국 수준으로 중국향 장비 판매를 막지 않으면 미국이 직접 통제하도록 하는 내용입니다. ASML은 업계 전반에 의도치 않은 결과가 생길 수 있다며 당국과 협의하고 있다고 밝혔습니다.
+
+[그림5]
+
+삼성전자와 SK하이닉스의 중국 공장에는 5년 유예가 붙었지만, 장비 업체에는 중국 매출이 직접 걸려 있습니다. JP모건은 MATCH법이 시행되면 2028년 ASML 매출이 최대 10%가량 줄 수 있다고 추정했습니다. 같은 날 SEMI는 2028년 장비 시장이 2,790억 달러로 사상 최대가 될 것이라고 전망했습니다. 수요는 강하지만 어디에 팔 수 있느냐가 다시 변수가 된 하루입니다.
+
+[그림6]
+
+빅테크는 프리마켓에서 모두 내리고 있고, 어제 4% 오른 MSFT가 가장 크게 밀리고 있습니다. 엔비디아는 오늘 17:30 ET까지 분기보고서를 내야 하는데, 한국시간 저녁까지는 아직 제출되지 않았습니다. 유럽에서는 애플이 18억 유로대 벌금을 두고 법정 다툼을 벌였고, 메타는 맞춤 광고 데이터 수집 금지 명령에 대한 소송에서 졌습니다.
+
+[그림7]
+
+테슬라는 특별한 새 소식 없이 2%가량 내리고 있습니다. 어제 BNP파리바의 목표가 하향과 11월 중국 승용차 소매 판매 급감이 아직 부담이고, 미국·캐나다 자동차 관세 절충 논의는 정해진 것이 없습니다. 스페이스X는 어제 장 마감 뒤 마지막 보호예수가 풀린 뒤 첫 거래일을 2%대 하락으로 출발하고 있습니다. 한국은 고흥을 제2우주센터 부지로 확정했고, 재사용 발사체 중심으로 2034년 완공을 목표로 합니다.
+
+[그림8]
+
+백악관 초지능 태스크포스가 오늘 대형 은행과 IBM 등 CEO들을 불러 사이버보안 원탁회의를 엽니다. 미국 정부는 AI를 쓰는 사이버보안 엔지니어 1,000명 채용에도 나섰고, 워런 의원은 AI 연구소에 정부 감독관을 두자는 연설을 예고했습니다. 다만 어제 크게 오른 보안주는 오늘 프리마켓에서 쉬어 가고 있습니다.
+
+[그림9]
+
+앤트로픽은 라이트스피드가 이끈 punctua의 첫 투자에 참여했습니다. 대기업 안에 엔지니어를 보내 클로드를 핵심 시스템에 연결하는 회사로, 오픈AI가 밀레니엄과 맺은 계약처럼 AI 연구소들이 기업 현장에 직접 들어가는 흐름이 이어지고 있습니다. 어도비는 오늘 장 마감 뒤 실적을 냅니다. 나반은 연간 매출 가이던스를 올리며 프리마켓에서 11% 오르고 있지만, 어제 급등한 소프트웨어 대형주는 대부분 1~2% 내리고 있습니다.
+
+[그림10]
+
+제프리스와 모건스탠리가 하루에 나란히 오라클 목표가를 낮췄습니다. 앞서 씨티도 목표가를 낮췄습니다. 세 곳 모두 의견은 유지했지만, 수요보다 실행과 자금 조달을 지켜봐야 한다는 시각입니다. 실적은 14일 장 마감 후입니다. 대만에서는 에이수스와 델타일렉트로닉스의 11월 매출이 40% 넘게 늘었고, 에이수스는 4분기 서버 매출이 전 분기의 두 배가 될 것으로 봤습니다. 그런데도 미국 서버·광통신주는 어제 반등 뒤 프리마켓에서 2~3%대 내리고 있습니다.
+
+[그림11]
+
+원전과 연료전지주도 프리마켓에서 약세입니다. 루마니아가 뉴스케일 기술을 쓰려던 소형 원자로 계획을 접었다는 소식에 뉴스케일이 3%대 내리고 있습니다.
+
+[그림12]
+
+ASML이 MATCH법에 공개적으로 우려를 밝힌 가운데 ASML과 KLA, AMAT, 램리서치가 프리마켓에서 2~3%대 하락하고 있습니다. SEMI의 장기 전망은 밝지만, 법안이 통과되면 중국 매출이 얼마나 줄지가 당분간 주가를 좌우할 것으로 보입니다.
+
+[그림13]
+
+메모리는 목표가 하향이 이어지고 있습니다. 마이크론 목표가는 어제 스티펠에 이어 RBC도 1,500달러에서 1,000달러로 낮췄다는 보도가 나왔고, 샌디스크는 중국 NAND 증산과 AI 투자 둔화 우려에 4% 넘게 내리고 있습니다. DIGITIMES는 중국이 NAND 기술 수출 통제를 검토한다고 전했습니다.
+
+[그림14]
+
+브로드컴은 오늘 장 마감 뒤 실적을 냅니다. 회사가 제시한 4분기 AI 반도체 매출은 217억 달러로 1년 새 세 배가 넘는 수준이라, 이 숫자와 다음 분기 가이던스가 반도체 전반의 분위기를 바꿀 수 있습니다. 시놉시스는 내년 매출 가이던스를 111억~112억 달러로 내놓으며 프리마켓에서도 오르고 있습니다.
+
+[그림15]
+
+코스피는 1.27% 내렸고 SK하이닉스와 삼성전자가 각각 3.23%, 2.46% 빠지며 하락을 이끌었습니다. 대만에서도 외국인이 357억 대만달러어치를 팔았지만, ASE의 11월 매출은 62% 늘며 다섯 달 연속 최대를 기록해 후공정 수요는 여전히 강합니다.
+
+[그림16]
+
+비트코인은 지난 주말 2024년 1월 이후 최저까지 밀린 뒤 반등을 이어 가며 4만 9천 달러를 회복했습니다. Cboe와 온도파이낸스는 해외 투자자용 토큰화 증권을 함께 검토하는 양해각서를 맺었고, 코인베이스·스트래티지·서클 등 관련주도 프리마켓에서 오르고 있습니다.
+
+출처 링크 (2026-12-09 KST)
+· Nscale drops $1.65 billion Anyscale deal, plans joint service launch (로이터(Investing.com)): https://www.investing.com/news/stock-market-news/nscale-drops-165-billion-anyscale-deal-plans-joint-service-launch-5076001
+· Nscale drops Anyscale deal amid cash crunch (StockAnalysis): https://stockanalysis.com/news/nscale-drops-anyscale-deal-cash-crunch
+· NVIDIA talks to backstop NScale data center are delayed (FinancialJuice): https://www.financialjuice.com/News/9886148/NVIDIA-talks-to-backstop-NScale-data-center-are-delayed.aspx?xy=rss
+· NScale axes $1.65b Anyscale deal in deepening cash crunch (FinancialJuice): https://www.financialjuice.com/News/9886459/NScale-axes-165b-anyscale-deal-in-deepening-cash-crunch.aspx?xy=rss
+· Some Nscale suppliers threaten to halt work (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2792726.d.html
+· US compute-cloud stocks fall premarket (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2771465.d.html
+· US optical stocks fall premarket (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5622642.d.html
+· US storage stocks fall premarket (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5622622.d.html
+· US space stocks fall premarket (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2771436.d.html
+· Magnificent Seven fall premarket (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2399777.d.html
+· US stock index futures lower (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2771650.d.html
+· Microsoft falls more than 2% premarket (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6376229.d.html
+· Stock futures slide with Nvidia filing, Fed in focus (MarketScreener): https://www.marketscreener.com/news/stock-futures-slide-with-nvidia-filing-fed-in-focus-ce7850dad180fe21
+· Nvidia 10-Q deadline day (FourWeekMBA): https://fourweekmba.com/ai-nvidia-10-q-deadline-day-live-filing-watch
+· Fed set to push interest rates to 4.25% today (TipRanks): https://www.tipranks.com/news/fed-set-to-push-interest-rates-to-4-25-today-as-wall-street-questions-how-high-borrowing-costs-go-in-2027
+· ASML warns chip industry could face knock-on effect from US curbs (The Edge Singapore): https://www.theedgesingapore.com/news/semiconductor/asml-warns-chip-industry-face-knock-effect-us-curbs
+· US Congress advances chip bills with 5-year exemption (서울경제): https://en.sedaily.com/world/2026/12/09/us-congress-advances-chip-3-bills-with-5-year-exemption-for
+· ASML concerned about MATCH Act (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5589709.d.html
+· Global semiconductor equipment sales projected to reach a record $279 billion in 2028 (SEMI): https://www.newswire.ca/news-releases/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028-semi-reports-837051459.html
+· Global semiconductor equipment sales to hit record in 2028 (The Star): https://www.thestar.com.my/business/business-news/2026/12/09/global-semiconductor-equipment-sales-to-hit-record-us279bil-in-2028
+· Apple fights EU antitrust fine over Spotify (MacRumors): https://www.macrumors.com/2026/12/09/apple-fights-eu-antitrust-fine-spotify/
+· Meta loses EU court fight over using user data for ads (Business Standard): https://www.business-standard.com/world-news/meta-loses-eu-court-fight-over-using-facebook-instagram-user-data-for-ads-126120900693_1.html
+· Google strikes hydro deal with TEPCO, Sumitomo for Japan data centers (닛케이 아시아): https://asia.nikkei.com/business/energy/google-strikes-hydro-deal-with-tepco-sumitomo-for-japan-data-centers
+· Tesla stock risks 26% drop as analyst resumes Sell (Benzinga): https://www.benzinga.com/markets/tech/26/12/63982881/tesla-stock-risks-26-drop-as-analyst-says-spacex-merger-collapse-removes-blanketed-valuation-support-resumes-sell-rating
+· China November passenger car retail sales (Longbridge): https://longbridge.com/en/news/308037842
+· U.S., Canada near compromise on auto tariffs (폴리티코(야후)): https://www.yahoo.com/news/politics/articles/u-canada-near-compromise-auto-233740577.html
+· SpaceX premarket price slips as share lockup ends (Coinpedia): https://coinpedia.org/crypto-live-news/spacex-premarket-price-slips-below-133-as-share-lockup-ends/
+· Korea confirms Goheung as second space center site (아주경제): https://www.ajunews.com/view/20261209114028437
+· Trump superintelligence task force convenes cybersecurity roundtable (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6299432.d.html
+· US Tech Force to hire AI cybersecurity engineers (악시오스): https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers
+· Warren to call for inspectors in AI labs (StockNow(WSJ)): https://stocknow.ai/en/breaking-news/g59vf2y2jsfded5fvgdra5gh/incoming-senate-banking-chair-warren-will-say-the-nvidia-chip-export-drama-shows
+· Anthropic, Lightspeed back new AI startup punctua (악시오스): https://www.axios.com/2026/12/09/anthropic-lightspeed-punctua-ai-startup
+· OpenAI expands multiyear collaboration with Millennium (ROIC): https://www.roic.ai/news/openai-expands-multiyear-collaboration-with-millennium-for-chatgpt-and-codex-access-12-08-2026
+· Adobe earnings report December 9, 2026 (MarketBeat): https://www.marketbeat.com/earnings/reports/2026-12-9-adobe-inc-stock/
+· Navan CFO on 2028 growth (Benzinga): https://www.benzinga.com/markets/earnings/26/12/63985567/navan-cfo-says-much-of-the-work-to-deliver-2028-growth-is-already-done
+· Oracle price target lowered to $225 at Jefferies (TipRanks): https://www.tipranks.com/news/the-fly/oracle-price-target-lowered-to-225-from-290-at-jefferies-thefly-news
+· Oracle price target lowered to $180 at Morgan Stanley (TipRanks): https://www.tipranks.com/news/the-fly/oracle-price-target-lowered-to-180-from-210-at-morgan-stanley-thefly-news
+· Oracle sets date for Q2 FY2027 earnings (오라클 IR): https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx
+· Asus November revenue (udn): https://udn.com/news/story/7252/9930054
+· Delta Electronics November 2026 sales (TipRanks): https://www.tipranks.com/news/company-announcements/delta-electronics-announces-november-2026-sales-revenues
+· Romania drops NuScale small reactor plan (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2769675.d.html
+· RBC cuts Micron target to $1000 (FinancialJuice(X)): https://x.com/financialjuice/status/2130554403174465571
+· Why is Sandisk stock falling Wednesday (Benzinga): https://www.benzinga.com/markets/tech/26/12/63986051/why-is-sandisk-stock-falling-wednesday-2
+· DIGITIMES 주요 기사(NAND 수출 통제·SK하이닉스 지분 매각 보류) (DIGITIMES): https://www.digitimes.com/
+· Broadcom earnings preview: AI revenue guidance (heygotrade): https://www.heygotrade.com/en/news/broadcom-earnings-preview-ai-revenue-guidance/
+· Synopsys issues Q1 2027 guidance (MarketBeat): https://www.marketbeat.com/instant-alerts/guidance-synopsys-nasdaq-snps-issues-q1-2027-earnings-guidance-2026-12-08/
+· Synopsys surges on strong outlook (야후 파이낸스): https://finance.yahoo.com/markets/stocks/articles/synopsys-surges-6-7-strong-214223267.html
+· Synopsys premarket +4.6% (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc3966509.d.html
+· Japan, Korea stocks close lower (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6377898.d.html
+· Taiwan foreign net selling (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2430833.d.html
+· ASE November sales (중앙통신사): https://www.cna.com.tw/news/afe/202612090234.aspx
+· Bitcoin rises above $49,000 (시나): https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4035082.d.html
+· Cboe and Ondo Finance to explore expanding global access to tokenized securities (PR Newswire): https://www.prnewswire.com/news-releases/cboe-and-ondo-finance-to-explore-expanding-global-access-to-tokenized-securities-302961674.html
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어(1/2), 그림9=AI 소프트웨어(2/2), 그림10=AI 인프라(1/2), 그림11=AI 인프라(2/2), 그림12=반도체(1/4), 그림13=반도체(2/4), 그림14=반도체(3/4), 그림15=반도체(4/4), 그림16=크립토

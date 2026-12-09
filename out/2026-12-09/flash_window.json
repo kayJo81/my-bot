@@ -1,0 +1,3823 @@
+{
+ "window_start": "2026-12-09 15:30 KST",
+ "fetched_at": "2026-12-09 21:22 KST",
+ "count": 477,
+ "items": [
+  {
+   "kst": "15:30",
+   "ts": 1796797817,
+   "h": "隆基绿能李振国：光储结合是必选项，绿电制淀粉能效超自然光合作用一个数量级",
+   "ko": "LONGi 그린 에너지 Li Zhenguo: 빛과 저장의 결합은 필수이며, 녹색 전분 생산의 에너지 효율성은 초자연적 광합성보다 훨씬 더 높습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2758112.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:31",
+   "ts": 1796797868,
+   "h": "日韩股市集体收跌",
+   "ko": "일본과 한국 증시는 일괄 폐쇄됐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6377898.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:31",
+   "ts": 1796797882,
+   "h": "12月9日：“农产品批发价格200指数”比昨天上升0.26个点",
+   "ko": "12월 9일 '농산물도매가격200지수' 어제보다 0.26포인트 상승",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2413231.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:31",
+   "ts": 1796797890,
+   "h": "PTA连续主力合约日内涨2%，现报6134.00元。",
+   "ko": "PTA의 주요 계약은 하루 동안 2% 상승했으며 현재 6134.00위안입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiaq5636197.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:32",
+   "ts": 1796797966,
+   "h": "广安爱众等成立能源化工产投引导基金",
+   "ko": "광안애종 외 에너지화학산업 투자지도기금 설립",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2414122.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:32",
+   "ts": 1796797975,
+   "h": "亚瑟士将年末股息从24日元上调至30日元。",
+   "ko": "아식스는 연말 배당금을 24엔에서 30엔으로 인상했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6379268.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:35",
+   "ts": 1796798112,
+   "h": "杰富瑞将甲骨文的目标价从290美元下调至225美元。",
+   "ko": "Jefferies는 Oracle의 목표 가격을 290달러에서 225달러로 낮췄습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2762281.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:35",
+   "ts": 1796798129,
+   "h": "台达电11月销售额719.6亿元新台币，同比增长42.4%。",
+   "ko": "Delta Electronics의 11월 매출은 NT$719억 6천만으로 전년 대비 42.4% 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6381609.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:36",
+   "ts": 1796798182,
+   "h": "九阳股份触及跌停",
+   "ko": "조영주 주가 한도 돌파",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2763329.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:37",
+   "ts": 1796798233,
+   "h": "杰富瑞将Lululemon Athletica的目标价从105美元下调至90美元。",
+   "ko": "Jefferies는 Lululemon Athletica의 목표 가격을 105달러에서 90달러로 낮췄습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6383139.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:38",
+   "ts": 1796798280,
+   "h": "空客预计印度到2045年将需要3480架新客机",
+   "ko": "에어버스는 인도가 2045년까지 3,480대의 새로운 여객기가 필요할 것으로 예상하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2417831.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:39",
+   "ts": 1796798341,
+   "h": "摩根士丹利到无锡深化对接合作",
+   "ko": "모건스탠리는 도킹 협력을 심화하기 위해 우시로 간다",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2765429.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:40",
+   "ts": 1796798404,
+   "h": "日本及香港机场报到与登机系统故障 部分航班可能延误",
+   "ko": "일본·홍콩 공항 체크인 및 탑승 시스템 오작동, 일부 항공편 지연될 수도",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2766256.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:40",
+   "ts": 1796798441,
+   "h": "港股药明康德下跌6%，药明生物跌超4%，药明合联跌近3%。",
+   "ko": "홍콩 주식 WuXi AppTec은 6% 하락했고, WuXi Biologics는 4% 이상 하락했으며, WuXi United는 거의 3% 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2419488.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:43",
+   "ts": 1796798581,
+   "h": "特斯拉中国区原高管孔艳双出任小米汽车零售运营负责人",
+   "ko": "Tesla China의 전 고위 임원인 Kong Yanshuang이 Xiaomi Auto의 소매 운영 책임자가 되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2768727.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:43",
+   "ts": 1796798631,
+   "h": "蔚来：2026年1—11月，蔚来全新ES8在大型SUV与40万级车型两大细分市场中，累计零售销量均位列第一。 自上市以来，全新ES8累计交付已突破170,000台，月均交付超过10,000台，持续刷新中国乘用车市场40万级高端纯电车型的交付纪录。",
+   "ko": "NIO : 2026년 1월부터 11월까지 니오의 신형 ES8은 대형 SUV와 40만급 차량 부문 모두에서 누적 소매판매 1위를 차지했다. 신형 ES8은 출시 이후 누적 납품대수가 17만대를 넘어섰고, 월 평균 납품대수는 1만대 이상을 기록하며 중국 승용차 시장에서 40만대급 고급 순수 전기차 모델의 납품 기록을 계속 경신하고 있다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2421663.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:44",
+   "ts": 1796798648,
+   "h": "阿联酋推人形机器人ETF 亚美欧41家公司入列成份股",
+   "ko": "아랍에미리트(United Arab Emirates)는 아시아, 미국, 유럽의 41개 기업이 구성주로 포함된 휴머노이드 로봇 ETF를 출시했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2769547.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:44",
+   "ts": 1796798654,
+   "h": "体育产业板块震荡走弱，冰山冷热触及跌停",
+   "ko": "스포츠 산업 분야가 변동하고 약화되었으며 빙산이 한계에 도달했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiaq5644725.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:44",
+   "ts": 1796798689,
+   "h": "加拿大皇家银行：将美光科技的目标价从1500美元下调至1000美元。",
+   "ko": "캐나다 왕립은행(Royal Bank of Canada): 마이크론 테크놀로지(Micron Technology)의 목표주가를 1,500달러에서 1,000달러로 낮췄습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2422313.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:45",
+   "ts": 1796798712,
+   "h": "RBC cuts Micron's target price to $1000 from $1500",
+   "ko": "RBC, 마이크론 목표주가 1500달러에서 1000달러로 하향",
+   "u": "https://www.financialjuice.com/News/9886254/RBC-cuts-Microns-target-price-to-1000-from-1500.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "15:46",
+   "ts": 1796798809,
+   "h": "越南VN指数上涨1%至1659.45。",
+   "ko": "베트남 VN지수는 1% 상승한 1,659.45를 기록했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2423661.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:48",
+   "ts": 1796798918,
+   "h": "马来西亚综指跌1%至1,531.71。",
+   "ko": "말레이시아 KLCI는 1% 하락한 1,531.71을 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiaq5647814.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:49",
+   "ts": 1796798959,
+   "h": "青海春天跌停",
+   "ko": "칭하이 봄 한계",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2773685.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:50",
+   "ts": 1796799006,
+   "h": "声明：匈牙利帕克斯核电站4号反应堆再次满功率运行。",
+   "ko": "성명서: 헝가리 파크스 원자력 발전소의 4호기가 다시 최대 출력으로 가동되고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6393253.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:50",
+   "ts": 1796799011,
+   "h": "南向资金净买入额达40亿港元。",
+   "ko": "사우스바운드 펀드의 순매수액은 HK$40억에 달했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2774248.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:50",
+   "ts": 1796799034,
+   "h": "多家头部量化机构确认 获得阿布扎比主权财富基金投资",
+   "ko": "몇몇 주요 정량 기관들이 아부다비 국부펀드로부터 투자를 받았다고 확인했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2426013.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:50",
+   "ts": 1796799038,
+   "h": "俄罗斯联邦储蓄银行：11月按俄罗斯会计准则计算的净利润为1669亿卢布，同比增长12.2%。",
+   "ko": "러시아 Sberbank: 11월 러시아 회계 기준에 따라 계산된 순이익은 1,669억 루블로 전년 대비 12.2% 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6393646.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:51",
+   "ts": 1796799076,
+   "h": "方正证券：维持赛轮轮胎“推荐”评级，全球化+高端化实现品牌向上突围",
+   "ko": "Founder Securities: Sailun Tire의 \"권장\" 등급, 세계화 + 하이엔드를 유지하여 브랜드 혁신 달성",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2775149.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:51",
+   "ts": 1796799113,
+   "h": "以色列议会将于周四就新政府举行信任投票。",
+   "ko": "이스라엘 크네세트는 목요일 새 정부에 대한 신임투표를 실시할 예정이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2775635.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:53",
+   "ts": 1796799199,
+   "h": "以色列议会：信任投票将于（当地时间）周四下午2点举行。",
+   "ko": "크네세트: 목요일 오후 2시(현지 시간)에 신임투표가 실시됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2776812.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:54",
+   "ts": 1796799242,
+   "h": "孟加拉国指控印度无人机侵入领空 印方辩称系候鸟",
+   "ko": "방글라데시, 인도 드론이 영공 침입했다고 비난, 인도는 철새라고 주장",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiaq5651159.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:55",
+   "ts": 1796799345,
+   "h": "招商证券：2027年AI基础设施的政策支持力度有望加大",
+   "ko": "중국초상증권: 2027년 AI 인프라 정책 지원 확대 전망",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6397659.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:55",
+   "ts": 1796799354,
+   "h": "机构：明晚成品油调价搁浅概率大",
+   "ko": "대행사 : 정제유 가격 조정이 내일 밤에 좌초될 가능성이 높다",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiaq5652203.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:56",
+   "ts": 1796799365,
+   "h": "国海证券赵阳：明年“春季躁动”值得期待，后AI时代关注三条主线",
+   "ko": "Guohai Securities의 Zhao Yang: 내년의 '봄의 불안'은 기대할 가치가 있으며 포스트 AI 시대의 세 가지 주요 라인에 주목해야 합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2778703.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:57",
+   "ts": 1796799424,
+   "h": "法国经济、财政和工业部长莱斯屈尔：2026年法国GDP增速将接近0.2%。",
+   "ko": "르슈르 프랑스 경제재정산업부 장관: 프랑스의 GDP 성장률은 2026년에 0.2%에 가까울 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2779302.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:57",
+   "ts": 1796799431,
+   "h": "French finance minister Lescure: 2026 GDP growth will be close to 0.2%",
+   "ko": "프랑스 재무장관 르슈르 \"2026년 GDP 성장률은 0.2%에 가까울 것\"",
+   "u": "https://www.financialjuice.com/News/9886262/French-finance-minister-Lescure-2026-GDP-growth-will-be-close-to-02.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "15:57",
+   "ts": 1796799463,
+   "h": "France Fin. Min. Lescure: GDP growth in 2027 will likely be 0.5%",
+   "ko": "프랑스 핀. 최소 레스큐어: 2027년 GDP 성장률은 0.5%로 예상",
+   "u": "https://www.financialjuice.com/News/9886263/France-Fin-Min-Lescure-GDP-growth-in-2027-will-likely-be-05.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "15:58",
+   "ts": 1796799491,
+   "h": "法国经济、财政和工业部长莱斯屈尔：鉴于经济增长放缓，政府需要额外增加30亿至40亿欧元。",
+   "ko": "프랑스 경제재정산업부 장관 Lescure: 경제 성장 둔화를 고려하여 정부는 추가로 30억~40억 유로가 필요합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6399166.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:58",
+   "ts": 1796799499,
+   "h": "台湾今日股市交易呈现外资净卖超357.3亿元新台币。",
+   "ko": "오늘 대만 주식시장에서 외국인 순매도액은 NT$357억3천만을 넘어섰습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2430833.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:58",
+   "ts": 1796799501,
+   "h": "French Finance Minister Lescure: Given slower growth, the government needs €3 billion-€4 billion more",
+   "ko": "프랑스 재무장관 Lescure: 성장 둔화를 감안할 때 정부에는 30억~40억 유로가 더 필요합니다.",
+   "u": "https://www.financialjuice.com/News/9886264/French-Finance-Minister-Lescure-Given-slower-growth-the-government-needs-3-billion-4-billion-more.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "15:58",
+   "ts": 1796799508,
+   "h": "华为穿戴全球出货量突破2.5亿台",
+   "ko": "화웨이 웨어러블 글로벌 출하량 2억 5천만 대 돌파",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6399391.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:59",
+   "ts": 1796799547,
+   "h": "France Fin. Min. Lescure: Budget deficit in 2026 likely at 5.4% of GDP",
+   "ko": "프랑스 핀. 최소 Lescure: 2026년 예산 적자는 GDP의 5.4%에 이를 것으로 예상",
+   "u": "https://www.financialjuice.com/News/9886265/France-Fin-Min-Lescure-Budget-deficit-in-2026-likely-at-54-of-GDP.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "15:59",
+   "ts": 1796799549,
+   "h": "上海谊众：紫杉醇胶束针对胰腺癌的临床试验入组工作已接近尾声",
+   "ko": "Shanghai Yizhong: 췌장암에 대한 파클리탁셀 미셀 임상 시험 등록이 거의 완료되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6399823.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:59",
+   "ts": 1796799575,
+   "h": "France Fin. Min. Lescure: More savings needed to meet 2027 5% deficit target",
+   "ko": "프랑스 핀. 최소 Lescure: 2027년 5% 적자 목표를 달성하려면 더 많은 저축이 필요함",
+   "u": "https://www.financialjuice.com/News/9886266/France-Fin-Min-Lescure-More-savings-needed-to-meet-2027-5-deficit-target.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "15:59",
+   "ts": 1796799577,
+   "h": "法国经济、财政和工业部长莱斯屈尔：为实现2027年赤字率降至5%的目标，需要进一步削减开支。",
+   "ko": "프랑스 경제재정산업부 장관 Lescure: 2027년 적자율을 5%로 낮추는 목표를 달성하려면 추가 지출 삭감이 필요합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2781080.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:59",
+   "ts": 1796799590,
+   "h": "日本航空公司表示，因系统故障，周三将取消84个国内航班。",
+   "ko": "일본항공(JAL)은 시스템 장애로 인해 수요일 국내선 84편을 취소한다고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6400255.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:00",
+   "ts": 1796799604,
+   "h": "商品期货收盘",
+   "ko": "상품 선물 마감",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiaq5654706.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:00",
+   "ts": 1796799617,
+   "h": "日月光投控11月销售额950.3亿元台币，同比增长61.6%。",
+   "ko": "ASE Investment Holdings의 11월 매출은 NT$950억 3천만으로 전년 대비 61.6% 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2432061.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:00",
+   "ts": 1796799630,
+   "h": "力拓将投资29亿美元，将肯尼科特铜矿的开采寿命延长至2041年。",
+   "ko": "Rio Tinto는 Kennecott 구리 광산의 채굴 수명을 2041년까지 연장하기 위해 29억 달러를 투자할 예정입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2781879.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:00",
+   "ts": 1796799632,
+   "h": "股指期货午盘收盘",
+   "ko": "주가지수 선물은 정오에 마감됩니다",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiaq5655205.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:00",
+   "ts": 1796799644,
+   "h": "25个基点大致计价 市场紧盯沃什六大政策信号",
+   "ko": "대략 25 베이시스 포인트로 책정된 시장은 Warsh의 6가지 주요 정책 신호에 세심한 주의를 기울이고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiaq5655695.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:00",
+   "ts": 1796799649,
+   "h": "German Exports MoM SA Actual -2.1% (Forecast 0.3%, Previous 2.0%)",
+   "ko": "독일 수출 MoM SA 실제 -2.1% (예측 0.3%, 이전 2.0%)",
+   "u": "https://www.financialjuice.com/News/9886269/German-Exports-MoM-SA-Actual--21-Forecast-03-Previous-20.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:00",
+   "ts": 1796799649,
+   "h": "German Imports MoM SA Actual 0.4% (Forecast 0.3%, Previous 4.2%)",
+   "ko": "독일 수입 MoM SA 실제 0.4%(예측 0.3%, 이전 4.2%)",
+   "u": "https://www.financialjuice.com/News/9886267/German-Imports-MoM-SA-Actual-04-Forecast-03-Previous-42.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:00",
+   "ts": 1796799650,
+   "h": "German Trade Balance SA Actual 11.9B (Forecast 17B, Previous 15.6B)",
+   "ko": "독일 무역수지 SA 실제 119억(예측 17B, 이전 156억)",
+   "u": "https://www.financialjuice.com/News/9886268/German-Trade-Balance-SA-Actual-119B-Forecast-17B-Previous-156B.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:00",
+   "ts": 1796799657,
+   "h": "A股收评：创业板指震荡收跌1.35%，电机、量子科技、旅游及酒店板块涨幅居前",
+   "ko": "A주 마감 코멘트: GEM 지수는 전기 기계, 양자 기술, 관광 및 호텔 부문이 가장 큰 상승세를 보인 가운데 등락을 거듭하며 1.35% 하락했습니다.",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "16:01",
+   "ts": 1796799700,
+   "h": "ETF收评：信息安全ETF领涨2.29%，标普生物科技ETF领跌4.28%",
+   "ko": "ETF 마감 코멘트: 정보 보안 ETF가 2.29% 상승을 주도했고, S&P Biotechnology ETF가 4.28% 하락을 주도했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2433887.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:02",
+   "ts": 1796799736,
+   "h": "ETF两市成交额报4591.49亿元，较昨日收盘缩量1572.69亿元",
+   "ko": "두 도시의 ETF 거래액은 4,591억 4,900만 위안으로 어제 종가보다 1,572억 6,900만 위안 감소했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2434576.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:02",
+   "ts": 1796799750,
+   "h": "华硕电脑11月营收为960.6亿新台币，上年同期为668.8亿新台币。",
+   "ko": "Asus Computer의 11월 매출은 NT$960억 6천만으로 작년 같은 기간의 NT$668억 8천만에 비해 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6403273.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:03",
+   "ts": 1796799828,
+   "h": "中证500ETF嘉实（159922）成交额环比上一日增近20倍 创历史天量",
+   "ko": "CSI 500 ETF Harvest(159922) 거래량이 전일 대비 20배 가까이 늘어나 역대 최고치를 경신했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2436162.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:04",
+   "ts": 1796799845,
+   "h": "科威特外交部12月9日发表声明称，对胡塞武装持续对沙特发动恐怖袭击表示强烈谴责和坚决反对。",
+   "ko": "쿠웨이트 외무부는 12월 9일 성명을 내고 사우디아라비아에 대한 후티군의 계속되는 테러 공격을 강력히 규탄하고 단호히 반대한다고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiaq5659302.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:04",
+   "ts": 1796799870,
+   "h": "标普：印度大型企业现金充裕，但缺少投资标的",
+   "ko": "S&P: 인도 대기업은 현금이 풍부하지만 투자 목표가 부족함",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2436865.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:05",
+   "ts": 1796799949,
+   "h": "“24格金01”盘中跌超19% 报81.26元",
+   "ko": "'24게진01'은 장중 19% 이상 하락한 81.26위안을 기록했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2438254.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:07",
+   "ts": 1796800033,
+   "h": "韩国一支付服务平台遭网络攻击，约570万名用户信息泄露，涉事公司发文致歉",
+   "ko": "국내 결제 서비스 플랫폼이 네트워크 공격을 받아 약 570만 명의 사용자 정보가 유출됐다. 해당 회사는 사과문을 발표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2789831.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:07",
+   "ts": 1796800055,
+   "h": "美国白宫通讯主任张振熙宣布将离职",
+   "ko": "제리 창 백악관 공보국장이 사임하겠다고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6409320.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:08",
+   "ts": 1796800083,
+   "h": "Spotify表示，将裁减约5%的员工，涉及约400名同事。",
+   "ko": "스포티파이는 약 400명의 동료를 포함한 인력의 약 5%를 해고할 것이라고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6409782.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:08",
+   "ts": 1796800138,
+   "h": "特朗普1.5万亿美元军费要求遇阻 五角大楼警告经济恐遭重创",
+   "ko": "1조5000억 달러의 군사비 지출을 요구한 트럼프의 요구가 저항에 부딪혔다. 미 국방부는 심각한 경제적 피해를 경고했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2441385.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:09",
+   "ts": 1796800148,
+   "h": "China: Hopeful the EU will refrain from more restrictions on trade",
+   "ko": "중국: EU가 무역에 대한 추가 제한을 자제하길 바랍니다",
+   "u": "https://www.financialjuice.com/News/9886288/China-Hopeful-the-EU-will-refrain-from-more-restrictions-on-trade.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:09",
+   "ts": 1796800153,
+   "h": "Spotify：正在缩减在德国的工程团队规模，以便将研发任务集中于更少的地点。",
+   "ko": "Spotify: R&D 업무를 더 적은 지역에 집중하기 위해 독일 엔지니어링 팀의 규모를 줄이고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2791981.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:10",
+   "ts": 1796800249,
+   "h": "许正宇：新优惠税制将为严格筛选的企业提供5%或半税优惠税率",
+   "ko": "Xu Zhengyu: 새로운 우대 세금 시스템은 엄선된 기업에 대해 5% 또는 절반의 세금 우대 세율을 제공할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2443211.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:10",
+   "ts": 1796800257,
+   "h": "傲意科技联合奥来德发布力反馈两指夹爪，搭载三维力感知系统",
+   "ko": "Aoyi Technology와 Allaid가 3차원 힘 감지 시스템을 갖춘 힘 피드백 2핑거 그리퍼 출시",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6413010.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:11",
+   "ts": 1796800273,
+   "h": "北约官员称，本周将在布鲁塞尔举行技术性会议，讨论作为乌克兰和平谈判一部分的安全安排。",
+   "ko": "NATO 관계자는 우크라이나 평화 회담의 일환으로 안보 조치를 논의하기 위해 이번 주 브뤼셀에서 기술 회의가 열릴 것이라고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2443585.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:13",
+   "ts": 1796800413,
+   "h": "以色列议会预计10日对新政府举行信任投票",
+   "ko": "이스라엘 크네세트는 오는 10일 새 정부에 대한 신임투표를 실시할 예정이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiaq5668801.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:14",
+   "ts": 1796800473,
+   "h": "日本自民党总部及首相官邸遇袭案被告获刑15年",
+   "ko": "일본 자민당 본당과 총리 관저를 공격한 피고인에게 징역 15년이 선고됐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2798094.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:15",
+   "ts": 1796800502,
+   "h": "国债期货收盘",
+   "ko": "국채선물 마감",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2447322.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:16",
+   "ts": 1796800578,
+   "h": "南京大牌档撤出广州 全国在营门店数不足百家",
+   "ko": "난징 다이파이동(Nanjing Dai Pai Dong), 광저우에서 철수, 전국 100개 미만 매장 남겨",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6288342.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:17",
+   "ts": 1796800630,
+   "h": "日本航空：因该问题取消84个航班，9278名乘客受影响。",
+   "ko": "일본항공: 이 문제로 인해 84편의 항공편이 취소되어 9,278명의 승객이 영향을 받았습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5541325.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:18",
+   "ts": 1796800708,
+   "h": "俄罗斯联邦安全局9日在官网上通报说，其挫败一起乌克兰情报部门劫持一架俄军用直升机的图谋。（新华社）",
+   "ko": "러시아 연방보안국은 9일 공식 홈페이지를 통해 우크라이나 정보국이 러시아 군용 헬리콥터를 납치하려던 시도를 저지했다고 밝혔다. (신화통신)",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2671542.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:20",
+   "ts": 1796800819,
+   "h": "西双版纳勐腊“6·30”较大装载机翻坠事故调查报告公布 涉事4人被追责",
+   "ko": "시솽반나 멍라시 '6·30' 대형 로더 전복사고 조사보고서가 공개돼 관련자 4명이 책임을 묻는다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5543878.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:21",
+   "ts": 1796800913,
+   "h": "外交部：美方情报机构窃取别国商业机密 扰乱全球经贸秩序",
+   "ko": "외교부: 미국 정보기관이 다른 나라의 상업비밀을 훔치고 세계 경제와 무역 질서를 교란시킨다",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6294128.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:22",
+   "ts": 1796800943,
+   "h": "外交部：迈入极高人类发展水平行列是新的起点而不是终点",
+   "ko": "외교부 “인간발달의 최고수준 진입은 종점이 아닌 새로운 출발점”",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6294694.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:22",
+   "ts": 1796800961,
+   "h": "外交部：中方将密切关注欧盟相关贸易工具的推进动向",
+   "ko": "외교부: 중국은 관련 EU 무역 도구의 발전에 세심한 주의를 기울일 것입니다",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5545789.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:22",
+   "ts": 1796800969,
+   "h": "外交部：中国军队例行性军事训练活动符合国际法和国际惯例",
+   "ko": "외교부: 중국군의 일상적인 군사 훈련 활동은 국제법과 국제 관행을 준수합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2676143.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:23",
+   "ts": 1796800994,
+   "h": "捷克央行官员赛德勒：认为12月没有必要进一步加息。",
+   "ko": "체코 중앙은행 관계자 Seidler: 그는 12월에 금리를 더 인상할 필요가 없다고 생각합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5546176.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:23",
+   "ts": 1796800998,
+   "h": "外交部：南非将台湾地区标注为中国台湾完全正确",
+   "ko": "외교부: 남아공이 대만을 대만, 중국으로 표기한 것은 절대적으로 옳습니다",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6295736.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:23",
+   "ts": 1796801025,
+   "h": "海马汽车：出口业务主要面向中东市场 东盟市场业务规模目前相对有限",
+   "ko": "하이마 자동차: 수출 사업은 주로 중동 시장을 대상으로 합니다. 현재 아세안 시장의 사업 규모는 상대적으로 제한적이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2677225.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:24",
+   "ts": 1796801077,
+   "h": "外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容",
+   "ko": "외교부: 미 의회가 국방수권법을 활용해 중국 관련 부정적 내용을 넣는 것에 강력히 반대",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2324535.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:25",
+   "ts": 1796801103,
+   "h": "昊创瑞通：受铜、银等大宗商品价格上涨的影响，公司部分原材料采购价格上浮",
+   "ko": "Haochuang Ruitong: 구리, 은 등 대량 원자재 가격 상승의 영향으로 일부 회사 원자재의 구매 가격이 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2678718.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:25",
+   "ts": 1796801140,
+   "h": "中企承建老挝南俄3水电站首台机组并网发电",
+   "ko": "중국 기업과 계약한 라오스 남오3 수력발전소 1호기가 전력망에 연결돼 전력을 생산한다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2325412.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:27",
+   "ts": 1796801258,
+   "h": "外交部：愿同非方一道延续和扩大交流年的积极效应",
+   "ko": "외교부: 교류의 해 긍정적 효과 지속 및 확대 위해 아프리카와 협력할 의향 있음",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2326912.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:28",
+   "ts": 1796801313,
+   "h": "AI投资热潮料推升亚洲国际债券发行 明年规模或增两位数",
+   "ko": "AI 투자 붐으로 아시아 국제채권 발행도 늘어날 전망, 내년에는 규모 두 자릿수 증가 가능성",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6301429.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:28",
+   "ts": 1796801335,
+   "h": "山东印发具身智能产业科技创新三年行动计划",
+   "ko": "산둥성, 구현 지능 산업의 기술 혁신을 위한 3개년 행동 계획 발표",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2682681.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:30",
+   "ts": 1796801400,
+   "h": "钯金期货日内涨1%，现报944.50美元/盎司。",
+   "ko": "팔라듐 선물은 이날 1% 상승했으며 현재 온스당 $944.50에 거래되고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5551652.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:30",
+   "ts": 1796801403,
+   "h": "深圳市商务局发布关于公示2026年深圳市直播电商基地（园区）拟认定项目清单的通知。",
+   "ko": "선전시 상무국은 2026년 선전 라이브 스트리밍 전자상거래 기지(공원)로 인정받을 프로젝트 목록에 대한 공고를 발표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6302948.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:30",
+   "ts": 1796801420,
+   "h": "欧洲航空航天与国防工业协会（ASD）：2025年欧洲国防行业总营业额增长9.6%，达到3636亿欧元。",
+   "ko": "유럽 항공우주 및 방위 산업 협회(ASD): 유럽 방위 산업의 총 매출액은 2025년에 9.6% 증가하여 3,636억 유로에 이를 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6303302.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:30",
+   "ts": 1796801425,
+   "h": "美司法部指责Megaspeed高管试图协助中国转移计算机服务器，外交部回应",
+   "ko": "미국 법무부는 메가스피드 경영진이 중국의 컴퓨터 서버 이전을 도우려 했다고 비난했고, 외교부는 이에 대응했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2684320.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:30",
+   "ts": 1796801459,
+   "h": "12月9日沪深两市涨停分析",
+   "ko": "12월 9일 상하이, 선전 증시 일일 한도 분석",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2685043.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:31",
+   "ts": 1796801487,
+   "h": "今日特朗普要闻",
+   "ko": "오늘의 트럼프 뉴스",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "16:32",
+   "ts": 1796801535,
+   "h": "深圳市商务局：启动《深圳市关于推动电子商务加快发展的若干措施》及其实施细则修订工作。",
+   "ko": "심천시 상무국: '전자상거래의 가속화된 발전을 촉진하기 위한 심천시 조치' 개정 및 시행 세부 사항을 개시했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6305798.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:33",
+   "ts": 1796801582,
+   "h": "波兰总理访华期间转达了泽连斯基致中方信息？外交部回应",
+   "ko": "폴란드 총리가 중국 방문 중에 젤렌스키의 메시지를 중국에 전달했나요? 외교부 대응",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2687790.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:34",
+   "ts": 1796801682,
+   "h": "高市早苗逾7500美元化妆费列入政治开支 引发资金使用争议",
+   "ko": "사나에 다카이치의 메이크업 비용 7500달러가 정치비에 포함돼 자금 사용 논란이 촉발됐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5556284.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:36",
+   "ts": 1796801790,
+   "h": "以色列议会周四将就艾森科特筹组的新政府举行信任投票",
+   "ko": "이스라엘 크네세트는 목요일 아이젠코트가 조직한 새 정부에 대한 신임투표를 실시할 예정이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2692396.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:36",
+   "ts": 1796801807,
+   "h": "五洲特纸：副总经理曹亮因涉嫌短线交易被证监会立案",
+   "ko": "Wuzhou 특별 보고서: Cao Liang 부사장은 단기 거래 혐의로 중국 증권감독관리위원회에 신고되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2692767.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:37",
+   "ts": 1796801829,
+   "h": "东亚药业：马来酸曲美布汀原料药获印度注册证书",
+   "ko": "동아시아약품: Trimebutine Maleate API 인도 등록인증 획득",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2335687.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:37",
+   "ts": 1796801837,
+   "h": "印度央行量子技术委员会建议贷款机构采用董事会批准的量子政策。",
+   "ko": "RBI의 양자 기술 위원회는 대출 기관이 이사회에서 승인한 양자 정책을 채택할 것을 권고했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6312492.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:38",
+   "ts": 1796801911,
+   "h": "机构：预期全球晶圆代工产值将年增逾30%",
+   "ko": "대행사: 글로벌 웨이퍼 파운드리 생산량은 매년 30% 이상 증가할 것으로 예상",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2694990.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:39",
+   "ts": 1796801968,
+   "h": "全国铁路12月28日起实行新的列车运行图 同步实施动车组列车车次变更",
+   "ko": "국철은 12월 28일부터 새로운 열차시간표를 시행함과 동시에 EMU 열차번호 변경도 시행한다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2696300.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:40",
+   "ts": 1796802014,
+   "h": "英国检方：一名男子因替伊朗从事监视活动被依《国家安全法》起诉。",
+   "ko": "영국 검찰: 이란을 대신하여 감시 활동을 수행한 혐의로 한 남자가 국가보안법에 따라 기소되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6316422.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:40",
+   "ts": 1796802026,
+   "h": "机构：2027年晶圆代工价格有望再次调涨",
+   "ko": "대행사: 웨이퍼 파운드리 가격은 2027년에도 다시 오를 것으로 예상",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6316696.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:41",
+   "ts": 1796802117,
+   "h": "澳洲联邦银行（CBA）：此前部分客户可能无法访问网上银行的问题现已解决。",
+   "ko": "Commonwealth Bank of Australia(CBA): 일부 고객이 온라인 뱅킹에 액세스할 수 없었던 이전 문제가 이제 해결되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2340087.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:42",
+   "ts": 1796802144,
+   "h": "机构：DRAM市场将在2027年持续紧缺",
+   "ko": "대행사: DRAM 시장은 2027년에도 공급 부족 상태를 이어갈 것",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2340537.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:44",
+   "ts": 1796802288,
+   "h": "嘉士伯印度有限公司最早可能于下周启动发行，拟募资约370亿卢比。",
+   "ko": "Carlsberg India Ltd.는 이르면 다음 주에 약 370억 루피를 모으는 것을 목표로 공모를 시작할 수도 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2703387.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:44",
+   "ts": 1796802295,
+   "h": "全球电缆及电气化解决方案提供商Nexans（耐克森）将以44亿美元的企业价值从Xignux收购ViaKable。",
+   "ko": "글로벌 케이블 및 전기화 솔루션 제공업체인 넥상스는 기업 가치 44억 달러에 Xignux로부터 ViaKable을 인수할 예정입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2703534.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:46",
+   "ts": 1796802410,
+   "h": "文远知行正式发布新一代世界模型WeRide GENESIS 2.0",
+   "ko": "WeRide, 차세대 월드모델 WeRide GENESIS 2.0 공식 출시",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6325118.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:47",
+   "ts": 1796802456,
+   "h": "体总副局长张家胜：今年中国足球总体向好，社会足球功不可没",
+   "ko": "Zhang Jiasheng, 총체육국 부국장: 올해 중국 축구는 전반적으로 발전하고 있으며 사회 축구도 많은 공헌을 했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2345450.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:48",
+   "ts": 1796802510,
+   "h": "英镑兑美元抹去跌幅，当日最后持平于1.3019美元。",
+   "ko": "GBP/USD는 손실을 없애고 당일 $1.3019에 보합세를 유지했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2707862.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:49",
+   "ts": 1796802585,
+   "h": "机构：全球闪存产业正迎来结构性转折",
+   "ko": "대행사: 글로벌 플래시 메모리 산업은 구조적 전환을 맞이하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2347075.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:49",
+   "ts": 1796802595,
+   "h": "东吴证券：购买东海证券83.68%股份事项获证监会批复",
+   "ko": "Soochow Securities: Donghai Securities의 83.68% 인수가 중국 증권감독관리위원회의 승인을 받았습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2347178.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:52",
+   "ts": 1796802740,
+   "h": "英国外交大臣：对有关个人在英国监视外交部工作人员以协助伊朗情报部门的指控感到震惊。",
+   "ko": "영국 외무장관: 영국 내 개인들이 이란 정보기관을 지원하기 위해 외무부 직원을 염탐했다는 주장에 충격을 받았습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2349072.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:52",
+   "ts": 1796802767,
+   "h": "国产超大直径盾构机“奋楫号”掘进抵达长江水域",
+   "ko": "국산 초대형 실드머신 '펀지(Fenji)'가 양쯔강 수역에 터널을 만든다",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6331318.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:52",
+   "ts": 1796802770,
+   "h": "英国外交大臣：今天我指示我的部门召见伊朗大使，以明确表明不会容忍这种性质的活动。",
+   "ko": "영국 외무장관: 오늘 저는 이런 성격의 활동이 용납되지 않을 것임을 분명히 하기 위해 이란 대사를 소환하라고 우리 부서에 지시했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2712269.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:53",
+   "ts": 1796802813,
+   "h": "华懋科技：取得不超6.3亿元股票回购专项贷款承诺函",
+   "ko": "차이나켐테크놀로지(Chinachem Technology): 6억 3천만 위안 이하의 주식 환매를 위한 특별 대출 확약서 획득",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2713098.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:53",
+   "ts": 1796802828,
+   "h": "花旗：九兴控股受Lululemon退出鞋履业务影响轻微，评级“中性”",
+   "ko": "씨티그룹: 룰루레몬의 신발 사업 철수로 Jiuxing Holdings가 약간 영향을 받아 등급은 '중립'",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6332400.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:54",
+   "ts": 1796802892,
+   "h": "scxx :OpenAI与对冲基金巨头Millennium签署多年期协议。",
+   "ko": "scxx: OpenAI는 거대 헤지펀드 Millennium과 다년 계약을 체결했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2714199.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:54",
+   "ts": 1796802894,
+   "h": "印度10年期基准政府债券收益率 下跌4个基点，触及7.2473%的日内低点.",
+   "ko": "인도의 10년 만기 국채 수익률은 4bp 하락해 장중 최저치인 7.2473%를 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2351015.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:54",
+   "ts": 1796802898,
+   "h": "余承东不再直接负责华为AI大模型业务？官方回应：相关说法不实，并无所谓“调整”一说",
+   "ko": "Yu Chengdong은 더 이상 Huawei의 AI 대형 모델 사업을 직접 책임지지 않습니다. 공식 답변 : 해당 진술은 사실이 아니며 '조정' 내용은 없습니다",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6333378.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:55",
+   "ts": 1796802945,
+   "h": "我国将建立全国统一的数字人身份标识体系",
+   "ko": "중국, 국가 통합 디지털 인간 신원 시스템 구축",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2714872.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:56",
+   "ts": 1796802977,
+   "h": "香港通过面向对冲基金的税惠法案",
+   "ko": "홍콩, 헤지펀드에 대한 세금 인센티브 법안 통과",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6334341.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:56",
+   "ts": 1796802986,
+   "h": "爱立信与阿联酋电信合作开展5G数字空域和弹性通信。",
+   "ko": "Ericsson과 Etisalat은 5G 디지털 영공과 탄력적인 통신을 위해 협력합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6334488.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:56",
+   "ts": 1796803013,
+   "h": "人工智能赋能公共卫生创新应用研讨会在京召开",
+   "ko": "공중 보건에 힘을 실어주는 인공지능의 혁신적인 적용에 관한 세미나가 베이징에서 개최되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2715769.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:57",
+   "ts": 1796803076,
+   "h": "日本航空：登机系统故障已解决。",
+   "ko": "일본항공: 탑승 시스템 오류가 해결되었습니다.",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "16:58",
+   "ts": 1796803116,
+   "h": "Jane Street涉嫌操纵案现新进展 印度法院允许其查看监管文件以便辩护",
+   "ko": "Jane Street의 조작 혐의 사건에 대한 새로운 전개. 인도 법원은 Jane Street가 변호를 위해 규제 문서를 볼 수 있도록 허용했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5576292.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:00",
+   "ts": 1796803203,
+   "h": "欧股开盘普跌，德国DAX指数跌0.19%，英国富时100指数跌0.23%，法国CAC40指数跌0.38%，欧洲斯托克50指数跌0.23%，意大利富时MIB指数跌0.14%。",
+   "ko": "독일 DAX 지수는 0.19%, 영국 FTSE 100 지수는 0.23%, 프랑스 CAC 40 지수는 0.38%, 유럽 Stoxx 50 지수는 0.23%, 이탈리아 FTSE MIB 지수는 0.14% 하락하는 등 유럽 증시는 대체로 하락세로 출발했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6337262.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:00",
+   "ts": 1796803217,
+   "h": "实验室生物安全领域两项强制性国家标准公开征求意见",
+   "ko": "실험실 생물안전 분야의 두 가지 필수 국가 표준에 대한 의견이 공개적으로 모집됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2718377.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:00",
+   "ts": 1796803226,
+   "h": "土耳其央行通过传统方式开启1周期黄金兑里拉卖出侧掉期拍卖，规模6吨。",
+   "ko": "터키 중앙은행은 전통적인 방법을 통해 6톤 규모의 1주기 금리라 매도측 스왑 경매를 개시했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2718496.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:00",
+   "ts": 1796803248,
+   "h": "阿富汗警方称在首都击毙3名武装分子",
+   "ko": "아프간 경찰은 수도에서 무장세력 3명을 사살했다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5577814.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:01",
+   "ts": 1796803270,
+   "h": "耐克森股价下跌11%，此前该公司达成收购Viakable的协议。",
+   "ko": "넥상스 주가는 Viakable 인수 합의 이후 11% 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2719337.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:01",
+   "ts": 1796803273,
+   "h": "诺基亚与SK电讯达成协议，将在5G网络上测试无线接入网数字孪生技术。",
+   "ko": "노키아와 SK텔레콤이 5G 네트워크에서 무선접속망 디지털트윈 기술을 테스트하기로 합의했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6338451.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:01",
+   "ts": 1796803285,
+   "h": "Currency Strength Chart: Strongest: NZD, AUD, GBP, CHF, CAD, USD, EUR, GBP - Weakest",
+   "ko": "통화 강도 차트: 가장 강함: NZD, AUD, GBP, CHF, CAD, USD, EUR, GBP - 가장 약함",
+   "u": "https://www.financialjuice.com/News/9886334/Currency-Strength-Chart-Strongest-NZD-AUD-GBP-CHF-CAD-USD-EUR-GBP---Weakest.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:01",
+   "ts": 1796803294,
+   "h": "新加坡A类汽车保险费在12月第9周为128,790新元，B类汽车保险保费在12月第9周为128,989新元。",
+   "ko": "싱가포르 클래스 A 자동차 보험료는 12월 9주차 S$128,790, 클래스 B 자동차 보험료는 12월 9주차 S$128,989였습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2719861.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:02",
+   "ts": 1796803328,
+   "h": "拉脱维亚国家安全局：寻求对两名代表俄罗斯总参谋部情报总局从事间谍活动的人提起刑事诉讼。",
+   "ko": "라트비아 국가 보안국: 러시아 정보국 참모부를 대신하여 간첩 혐의로 두 사람에 대한 형사 소송을 제기합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6339455.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:02",
+   "ts": 1796803373,
+   "h": "BESI股价在阿姆斯特丹下跌3.5%。",
+   "ko": "BESI 주가는 암스테르담에서 3.5% 하락했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2721222.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:03",
+   "ts": 1796803387,
+   "h": "大众汽车自愿离职计划将于2027年6月30日结束。",
+   "ko": "폭스바겐의 자발적 퇴직 프로그램은 2027년 6월 30일 종료된다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6340548.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:03",
+   "ts": 1796803398,
+   "h": "大众汽车：最高提供 5 万欧元离职激励金，鼓励员工自愿离职。",
+   "ko": "폭스바겐: 직원의 자발적 퇴사를 장려하기 위해 최대 50,000유로의 퇴직 인센티브를 제공합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2721704.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:03",
+   "ts": 1796803417,
+   "h": "消息人士称，印度恢复与俄罗斯国家原子能公司就马里锂矿勘探项目的谈判。",
+   "ko": "인도는 말리의 리튬 탐사 프로젝트에 관해 Rosatom과 대화를 재개했다고 소식통은 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6341191.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:03",
+   "ts": 1796803435,
+   "h": "黑龙江广播电视台原党组书记、台长杨晶被开除党籍",
+   "ko": "전 당서기 겸 흑룡강성 라디오TV 국장 양징(楊景)이 당에서 제명됐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6341529.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:04",
+   "ts": 1796803459,
+   "h": "欧洲议会最大党团将寻求推迟碳市场改革投票。",
+   "ko": "유럽 ​​의회의 가장 큰 그룹은 탄소 시장 개혁에 대한 투표를 연기하려고 할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6341999.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:04",
+   "ts": 1796803489,
+   "h": "米兰上市的意法半导体股价早盘下跌1%至2%，Technoprobe股价同样走低。",
+   "ko": "밀라노 상장사인 ST마이크로일렉트로닉스의 주가는 장 초반 1~2% 하락했고, 테크노프로브의 주가도 하락했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6342612.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:05",
+   "ts": 1796803527,
+   "h": "欧洲议会最大党团拟推迟碳市场改革投票",
+   "ko": "유럽 의회 최대 정당, 탄소 시장 개혁에 대한 표결 연기 계획",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6343239.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:05",
+   "ts": 1796803542,
+   "h": "民德电子：广芯微电子与IC合封的VDMOS产品已验证通过，开始量产",
+   "ko": "Minde Electronics: Guangxin Microelectronics의 IC 패키지 VDMOS 제품이 검증되고 양산이 시작되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2360188.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:06",
+   "ts": 1796803595,
+   "h": "港车北上免预约安排明年一季度前扩展",
+   "ko": "북쪽으로 여행하는 홍콩 열차의 예약 없는 예약이 내년 1분기 이전으로 연장됩니다",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2361080.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:07",
+   "ts": 1796803650,
+   "h": "阿斯麦股价在阿姆斯特丹交易中下跌3.5%。",
+   "ko": "ASML 주가는 암스테르담 거래에서 3.5% 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2726232.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:07",
+   "ts": 1796803660,
+   "h": "Cohort股价在报告上半年调整后营业利润下降后下跌20%。",
+   "ko": "코호트 주가는 상반기 조정 영업이익 감소를 보고한 후 20% 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2726411.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:08",
+   "ts": 1796803688,
+   "h": "民德电子：公司AiDC业务海外客户验证工作已完成，自今年9月起恢复批量出货",
+   "ko": "민데전자 : 자사 AiDC 사업 해외 고객 검증 작업 완료, 올해 9월부터 일괄 출하 재개",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6345771.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:08",
+   "ts": 1796803694,
+   "h": "土耳其主要银行指数 上涨2.5%。",
+   "ko": "터키 주요 은행 지수는 2.5% 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5585468.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:09",
+   "ts": 1796803743,
+   "h": "港股收盘：恒生指数跌0.48%，恒生科技指数跌0.72%",
+   "ko": "홍콩 주식 마감: 항셍 지수 0.48% 하락, 항셍 기술 지수 0.72% 하락",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5586248.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:10",
+   "ts": 1796803835,
+   "h": "北京市发布道路结冰黄色预警",
+   "ko": "베이징, 빙판길에 황색 경고 발령",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2729074.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:11",
+   "ts": 1796803897,
+   "h": "乘联分会：2026年11月份国内狭义乘用车市场零售销量达171.7万辆，同比下降22.9%",
+   "ko": "승용차협회지부 : 2026년 11월 국내 승용차 시장 소매판매는 171만7000대로 전년 동기 대비 22.9% 감소",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2365851.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:12",
+   "ts": 1796803954,
+   "h": "ASML对《MATCH法案》对其业务的影响表示“担忧”。",
+   "ko": "ASML은 MATCH법이 사업에 미치는 영향에 대해 \"우려\"를 표명했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5589709.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:12",
+   "ts": 1796803958,
+   "h": "巴基斯坦警方9日说，该国西北部开伯尔-普什图省一警方检查站遭武装分子袭击，10名警察被绑架。（新华社）",
+   "ko": "파키스탄 경찰은 9일 파키스탄 북서부 키베르파크툰크와주 경찰 검문소가 무장세력의 공격을 받아 경찰관 10명이 납치됐다고 밝혔다. (신화통신)",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5589786.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:13",
+   "ts": 1796803980,
+   "h": "欧洲芯片股下跌，跌幅在0.3%至3.5%之间，贝思半导体（BESI）、阿斯麦（ASML）和ASM国际领跌。",
+   "ko": "유럽 ​​칩 재고는 Beth Semiconductor(BESI), ASML(ASML) 및 ASM International의 손실로 인해 0.3%~3.5% 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6350604.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:14",
+   "ts": 1796804040,
+   "h": "阿斯麦：正与当局合作，分享有关MATCH法案的关切。",
+   "ko": "ASML: 우리는 MATCH 법에 대한 우려를 공유하기 위해 당국과 협력하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6351700.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:14",
+   "ts": 1796804060,
+   "h": "2026金砖国家治国理政研讨会暨人文交流论坛在厦门举办",
+   "ko": "2026년 브릭스 거버넌스 세미나 및 인문교류포럼이 샤먼에서 개최",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5591215.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:14",
+   "ts": 1796804075,
+   "h": "大韩航空表示，部分航班因Amadeus系统故障而延误。",
+   "ko": "대한항공은 아마데우스 시스템 장애로 일부 항공편이 지연됐다고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2368644.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:16",
+   "ts": 1796804169,
+   "h": "Inventiva股价开盘即停牌，此前该公司更新MASH药物试验进展，其股价预计下跌75.7%。",
+   "ko": "Inventiva의 주가는 회사가 MASH 약물 시험 진행 상황을 업데이트한 후 개장과 동시에 주가가 75.7% 하락할 것으로 예상되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2734631.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:18",
+   "ts": 1796804331,
+   "h": "美银：下调欧洲公用事业板块评级，理由为估值偏高",
+   "ko": "Bank of America: 높은 가치를 이유로 유럽 유틸리티 부문의 등급을 하향 조정",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6355779.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:19",
+   "ts": 1796804342,
+   "h": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+   "ko": "중국정보통신기술원 글로벌 대형 모델 테스트 결과 발표: 톱 10 중 미니맥스 M4가 '유일한 국가 모델'",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2371673.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:19",
+   "ts": 1796804384,
+   "h": "日本航空：因该问题取消116个航班，影响14,154名乘客。",
+   "ko": "일본항공(JAL): 이 문제로 인해 116편의 항공편이 취소되어 14,154명의 승객이 영향을 받았습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2737350.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:27",
+   "ts": 1796804846,
+   "h": "中金辐照：拟向特定对象发行A股股票",
+   "ko": "CICC Radiation: 특정 대상에게 A주를 발행할 계획",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5600404.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:28",
+   "ts": 1796804903,
+   "h": "天顺风能：全资子公司签订6艘油轮建造合同",
+   "ko": "Tianshun Wind Energy: 전액 출자 자회사가 유조선 6척 건설 계약을 체결",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2378130.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:28",
+   "ts": 1796804923,
+   "h": "中国保险行业协会完成64项团体标准复审工作",
+   "ko": "중국보험협회 64개 그룹 표준 검토 완료",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2744789.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:29",
+   "ts": 1796804957,
+   "h": "海格通信推出具身智能整体解决方案",
+   "ko": "Higer Communications, 구체화된 지능 종합 솔루션 출시",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6364146.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:29",
+   "ts": 1796804972,
+   "h": "骑手配送超时扣总收入0.25%？美团辟谣：不存在这种情况",
+   "ko": "초과 근무 배송에 대해 승객의 총 수입에서 0.25%가 공제됩니까? 메이투안은 소문을 반박했다: 이런 상황은 존재하지 않는다",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6364331.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:29",
+   "ts": 1796804984,
+   "h": "觅蜂为破壳机器人模型Poke-Aurora提供具身数据",
+   "ko": "Miifeng은 껍질 깨기 로봇 모델 Poke-Aurora에 대한 구체화된 데이터를 제공합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2378824.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:29",
+   "ts": 1796804999,
+   "h": "英国财政大臣希利：印度扣押的威士忌将被释放。",
+   "ko": "힐리 영국 재무장관: 인도에서 압수된 위스키가 석방될 예정입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2745478.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:30",
+   "ts": 1796805039,
+   "h": "英国财政大臣希利：预计印度贸易协议将得到全面执行。",
+   "ko": "힐리 영국 재무장관: 인도 무역협정이 완전히 이행될 것으로 예상됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5602110.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:30",
+   "ts": 1796805051,
+   "h": "在岸人民币兑美元收盘报6.6758，较上一交易日下降35点。",
+   "ko": "역내 위안화는 미국 달러 대비 6.6758로 마감했는데, 이는 전 거래일보다 35포인트 하락한 수치입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2379379.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:31",
+   "ts": 1796805075,
+   "h": "芝加哥期权交易所与Ondo Finance将探索扩大代币化证券的全球准入。",
+   "ko": "CBOE와 Ondo Finance는 토큰화된 증권에 대한 글로벌 접근 확대를 모색할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6365428.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:34",
+   "ts": 1796805244,
+   "h": "朗伯生物：已在美国、加拿大等地激活13个临床站点。",
+   "ko": "Lambert Bio: 미국, 캐나다 등 13개 임상 사이트가 활성화되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2748642.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:34",
+   "ts": 1796805262,
+   "h": "瑞梅铁路（江西段）启动静态验收 预计明年开通",
+   "ko": "루이메이 철도(장시 구간) 정적 수용 시작, 내년 개통 예정",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6368021.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:35",
+   "ts": 1796805350,
+   "h": "第二十二届长沙国际汽车博览会开幕",
+   "ko": "제22회 창사국제자동차박람회 개막",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2750272.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:35",
+   "ts": 1796805354,
+   "h": "日本多个机场发生系统故障 导致大量航班延误或取消",
+   "ko": "일본의 여러 공항에서 시스템 장애가 발생하여 다수의 항공편이 지연되거나 취소되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2750299.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:36",
+   "ts": 1796805373,
+   "h": "港交所文件显示，汇丰控股12月8日在联交所以1000万英镑回购总计80万股。",
+   "ko": "홍콩 증권 거래소 문서에 따르면 HSBC 홀딩스는 12월 8일 증권 거래소에서 총 80만 주를 천만 파운드에 환매했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6369625.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:36",
+   "ts": 1796805398,
+   "h": "新坐标：股价短期波动较大 提示交易风险",
+   "ko": "새로운 좌표: 주가의 단기적인 큰 변동은 거래 위험을 나타냅니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2750989.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:37",
+   "ts": 1796805456,
+   "h": "天顺风能：控股股东办理1.06%股份补充质押",
+   "ko": "천순풍력에너지(Tianshun Wind Energy): 지배주주가 주식 1.06%에 대한 보충질권을 신청함",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5606828.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:38",
+   "ts": 1796805527,
+   "h": "美团开店孵化品牌：零食便利、生鲜超市、加盟酒店",
+   "ko": "메이투안 매장은 편의점 스낵, 신선 식품 슈퍼마켓, 프랜차이즈 호텔 등 브랜드를 인큐베이션합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6371865.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:41",
+   "ts": 1796805671,
+   "h": "宁德时代：摩根大通发行挂钩公司H股认购权证",
+   "ko": "CATL: JPMorgan Chase, 연계 회사의 H주 인수영장 발행",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6374009.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:41",
+   "ts": 1796805694,
+   "h": "菲律宾法院驳回副总统杜特尔特关于降低投票门槛的申诉。",
+   "ko": "필리핀 법원이 투표 기준을 낮추라는 두테르테 부통령의 항소를 기각했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2755372.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:41",
+   "ts": 1796805716,
+   "h": "经合组织预计希腊经济在2027年增长2%，2028年增长1.9%。",
+   "ko": "OECD는 그리스 경제가 2027년 2%, 2028년 1.9% 성장할 것으로 예상했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6374844.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:42",
+   "ts": 1796805721,
+   "h": "永辉超市：签约161家定向种养基地",
+   "ko": "용희슈퍼마켓: 161개 표적육종기지와 계약 체결",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5609874.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:43",
+   "ts": 1796805780,
+   "h": "经合组织：（希腊）未来增长将取决于欧盟资金逐步退出后的持续改革。",
+   "ko": "OECD: (그리스) 미래 성장은 EU 기금의 점진적인 철회 이후 지속적인 개혁에 달려 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6375795.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:43",
+   "ts": 1796805833,
+   "h": "“我们不会离开！”美国在菲律宾规划大型AI产业园，5000户家庭或将被迫搬迁，原住民为祖传土地发起抗议",
+   "ko": "\"우리는 떠나지 않을 것이다!\" 미국은 필리핀에 대규모 AI 산업단지를 계획하고 있다. 5,000 가구가 강제 이주될 수도 있습니다. 원주민들은 조상의 땅을 위해 항의합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2388260.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:44",
+   "ts": 1796805861,
+   "h": "欧盟批准 Constellation Aviation 合资项目。",
+   "ko": "EU는 Constellation Aviation 합작 투자를 승인했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6376930.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:48",
+   "ts": 1796806101,
+   "h": "阿布扎比Eagle Hills计划在曼谷投资50亿美元项目。",
+   "ko": "아부다비의 Eagle Hills는 방콕 프로젝트에 50억 달러를 투자할 계획입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2761368.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:48",
+   "ts": 1796806116,
+   "h": "隆基绿能李振国：光储协同发展是我国建设新型能源体系的必然选择",
+   "ko": "LONGi Green Energy Li Zhenguo: 광전지와 저장 장치의 조화로운 개발은 중국이 새로운 에너지 시스템을 구축하기 위한 불가피한 선택입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6380670.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:48",
+   "ts": 1796806133,
+   "h": "Meta Platforms在与欧盟的诉讼中败诉，未能推翻欧盟禁止其基于合同必要性或合法利益收集用户数据用于定向广告的禁令。",
+   "ko": "Meta Platforms는 계약상의 필요성이나 적법한 이익에 따라 타겟 광고를 위해 사용자 데이터를 수집하는 것을 금지하는 EU 금지 조치를 뒤집지 못해 유럽 연합을 상대로 한 소송에서 패했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6380894.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:49",
+   "ts": 1796806145,
+   "h": "俄罗斯国家原子能公司（Rosatom）在哈萨克斯坦核电站项目上进度超前。",
+   "ko": "Rosatom은 카자흐스탄 원자력 발전소 프로젝트를 예정보다 앞당겼습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2761970.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:49",
+   "ts": 1796806164,
+   "h": "投行Citizens首次覆盖云存储服务提供商Dropbox，给予“与大盘持平（market perform）”评级。",
+   "ko": "투자 은행 Citizens는 처음으로 클라우드 스토리지 서비스 제공업체인 Dropbox를 대상으로 \"시장 성과\" 등급을 부여했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6381291.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:53",
+   "ts": 1796806426,
+   "h": "欧洲银行（Eurobank SA）临时股东大会批准增发最多360,996,934股新股。",
+   "ko": "Eurobank SA의 임시 주주총회에서는 최대 360,996,934주의 신주 발행을 승인했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6385227.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:54",
+   "ts": 1796806447,
+   "h": "Adyen与三星扩大欧洲电商支付合作协议。",
+   "ko": "Adyen과 삼성은 유럽 전자상거래 결제 협력 계약을 확대합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5618143.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:54",
+   "ts": 1796806472,
+   "h": "中国信通院通过GB 46750等三项无人机标准CNAS和CMA现场评审",
+   "ko": "중국정보통신기술학원(China Academy of Information and Communications Technology)은 GB 46750을 포함한 3가지 드론 표준에 대한 CNAS 및 CMA 현장 검토를 통과했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2766773.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:55",
+   "ts": 1796806516,
+   "h": "国轩高科：全资子公司拟增资扩股引入战投，增资合计不超62.81亿元",
+   "ko": "Guoxuan High-tech: 전체 지분을 소유한 자회사는 전략적 투자를 도입하기 위해 자본금을 늘리고 주식을 확대할 계획이며 총 자본금 증가액은 62억 8100만 위안을 초과하지 않습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2767279.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:55",
+   "ts": 1796806544,
+   "h": "百傲化学：股票交易异常波动 无应披露未披露重大事项",
+   "ko": "바이오화학 : 비정상적인 주식거래 변동, 주요 공시사항 및 미공시사항 없음",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6386786.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:55",
+   "ts": 1796806548,
+   "h": "*ST东珠：连续17个交易日市值低于5亿元 或终止上市",
+   "ko": "*ST Dongzhu : 17거래일 연속 시가총액 5억위안 미만이거나 상장폐지",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2767746.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:55",
+   "ts": 1796806556,
+   "h": "夏厦精密：股票交易异常波动 无应披露未披露重大事项",
+   "ko": "Xiaxia Precision : 비정상적인 주식 거래 변동 및 공개해야 할 주요 미공개 사항 없음",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6386918.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:57",
+   "ts": 1796806664,
+   "h": "杨扬：WADA将启动新一轮总部选址程序",
+   "ko": "양양: WADA는 새로운 본부 부지 선정 프로세스를 시작할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2769302.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:58",
+   "ts": 1796806693,
+   "h": "合肥市委书记覃卫国专题调研汽车产业发展",
+   "ko": "허페이시 당위원회 서기 진웨이궈(秦吉國)가 자동차 산업 발전에 대해 특별조사를 실시했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5620842.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:58",
+   "ts": 1796806700,
+   "h": "罗马尼亚放弃采用NuScale技术建设小型反应堆的计划。",
+   "ko": "루마니아는 NuScale 기술을 사용하여 소형 원자로를 건설하려는 계획을 포기했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2769675.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:59",
+   "ts": 1796806792,
+   "h": "印度政府：国防部与印度斯坦航空有限公司（HAL）签署65亿卢比合同，用于采购、安装及集成光电红外系统。",
+   "ko": "인도 정부: 국방부는 전자광학 적외선 시스템의 조달, 설치 및 통합을 위해 Hindustan Aeronautics Limited(HAL)와 65억 루피 규모의 계약을 체결했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6389730.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1796806832,
+   "h": "伦敦金属交易所（LME）铝合金库存持平于1500吨；LME铝库存减少1000吨至209700吨。伦敦金属交易所（LME）铝注销仓单减少125吨，至12,275吨。伦敦金属交易所（LME）铜库存减少2400吨至336525吨。",
+   "ko": "런던금속거래소(LME) 알루미늄 합금 재고는 1,500톤으로 변함이 없었다. LME 알루미늄 재고는 1,000톤 감소한 209,700톤을 기록했습니다. 런던금속거래소(LME)의 알루미늄 취소 창고 영수증은 125톤 감소한 12,275톤을 기록했습니다. 런던금속거래소(LME) 구리재고는 2400톤 감소한 33만6525톤을 기록했다.",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1796806835,
+   "h": "German economic institute DIW sees German GDP growth at +1.3% in 2026, +0.9% in 2027, +0.4% in 2028.",
+   "ko": "독일 경제연구소 DIW는 독일의 GDP 성장률이 2026년 +1.3%, 2027년 +0.9%, 2028년 +0.4%로 예상합니다.",
+   "u": "https://www.financialjuice.com/News/9886401/German-economic-institute-DIW-sees-German-GDP-growth-at-13-in-2026-09-in-2027-04-in-2028.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1796806837,
+   "h": "德国经济研究所DIW：预计德国2026年GDP增长1.3%，2027年增长0.9%，2028年增长0.4%。",
+   "ko": "독일 경제연구소 DIW: 독일의 GDP는 2026년 1.3%, 2027년 0.9%, 2028년 0.4% 성장할 것으로 예상됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5622449.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1796806850,
+   "h": "美股生物科技板块盘前涨跌不一",
+   "ko": "미국 생명공학 주식은 벨이 울리기 전에 혼조세를 보였습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2771466.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1796806850,
+   "h": "美股光通信股盘前普跌",
+   "ko": "미국 광통신 주식은 시장 개장 전에 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5622642.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1796806850,
+   "h": "美股盘前：“七姐妹”普跌",
+   "ko": "미국 주식 시장 전 : '세븐 시스터즈'는 전반적으로 하락",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2399777.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1796806850,
+   "h": "美股算力云相关股票盘前普跌",
+   "ko": "미국 컴퓨팅 파워 클라우드 관련 주식은 시장 개장 전에 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2771465.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1796806850,
+   "h": "美股存储板块盘前普跌",
+   "ko": "미국 주식 저장 부문은 개장 전에 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5622622.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1796806850,
+   "h": "美股太空概念股盘前普跌",
+   "ko": "미국 우주 개념 주식은 시장 개장 전에 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2771436.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:01",
+   "ts": 1796806861,
+   "h": "Melrose收到来自Advent和Bain的潜在现金收购要约。",
+   "ko": "Melrose는 Advent와 Bain으로부터 잠재적인 현금 인수 제안을 받았습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2771599.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:01",
+   "ts": 1796806864,
+   "h": "美国标普500 E-MINI期货下跌0.4%，纳斯达克100期货下跌0.8%，道琼斯期货下跌0.3%。",
+   "ko": "미국 S&P 500 E-MINI 선물은 0.4%, 나스닥 100 선물은 0.8%, 다우존스 선물은 0.3% 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2771650.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:01",
+   "ts": 1796806887,
+   "h": "科伦坡全股指数收盘下跌0.2%，报20,900.44点。",
+   "ko": "콜롬보 전체주지수는 0.2% 하락한 20,900.44포인트로 마감했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6391144.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:01",
+   "ts": 1796806899,
+   "h": "中国巨石：首次回购股份 累计回购金额1739.94万元",
+   "ko": "중국주시 : 첫 자사주 매입, 누적 자사주 매입금액 1739만9400만원",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2400530.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:02",
+   "ts": 1796806940,
+   "h": "涉案金额超22亿 南京经济技术开发区管委会原常务副主任杨有林被执行死刑",
+   "ko": "관련 금액은 22억 달러를 넘어섰다. 전 난징경제기술개발구 관리위원회 부주임 양유린이 처형됐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5623897.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:02",
+   "ts": 1796806955,
+   "h": "贝恩资本牵头的财团拟以最高每股705.4便士的价格收购Melrose。",
+   "ko": "베인 캐피털(Bain Capital)이 이끄는 컨소시엄은 주당 최대 705.4펜스에 멜로즈를 인수할 계획이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6392163.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:02",
+   "ts": 1796806958,
+   "h": "苹果(AAPL.O)对20亿美元欧盟反垄断罚款提起抗诉。",
+   "ko": "Apple(AAPL.O)이 EU 독점 금지 벌금 20억 달러에 대해 소송을 제기했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2401335.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:02",
+   "ts": 1796806979,
+   "h": "Melrose股价上涨9.9%，并因贝恩资本提出的收购要约而停牌。",
+   "ko": "Melrose 주가는 9.9% 상승했으며 Bain Capital의 인수 입찰로 인해 중단되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5624486.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:03",
+   "ts": 1796807037,
+   "h": "GameStop股价盘前下跌5%，因第三季度营收不及预期。",
+   "ko": "GameStop 주가는 3분기 매출이 기대에 미치지 못하면서 출시 전 5% 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2402460.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:04",
+   "ts": 1796807062,
+   "h": "安徽省淮南市人大常委会原副主任程俊华被“双开”",
+   "ko": "안후이성 화이난시 인민대표대회 상임위원회 부주임 청준화(Cheng Junhua)가 '이중 해고'됐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5625731.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:04",
+   "ts": 1796807076,
+   "h": "运动服饰品牌Lululemon盘前股价下跌7.5%，此前公司下调年度营收预期。",
+   "ko": "스포츠웨어 브랜드 룰루레몬의 주가는 연간 매출 전망치를 하향 조정한 뒤 장전 거래에서 7.5% 하락했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6394152.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:04",
+   "ts": 1796807091,
+   "h": "蚂蚁开源：基于Ling-3.0-tiny，LingDT-Decision-Fast-1.0正式发布",
+   "ko": "Ant 오픈 소스: Ling-3.0-tiny를 기반으로 LingDT-Decision-Fast-1.0이 공식 출시되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2403297.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:04",
+   "ts": 1796807095,
+   "h": "谷歌与东京电力和住友达成水电协议，用于日本数据中心",
+   "ko": "Google은 일본 데이터 센터를 위해 TEPCO 및 Sumitomo와 수력 발전 계약을 체결했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6394386.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:05",
+   "ts": 1796807132,
+   "h": "机构：2026年第三季度全球智能个人音频设备出货量下滑，无线耳机大涨17.1%",
+   "ko": "대행사: 2026년 3분기 스마트 개인 오디오 장치의 전 세계 출하량이 감소한 반면, 무선 헤드셋은 17.1% 급증했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2775920.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:05",
+   "ts": 1796807149,
+   "h": "日本监管部门将滨冈核电站数据造假定为最严重级别",
+   "ko": "일본 규제 당국, 하마오카 원전 데이터 위조를 가장 심각한 수준으로 분류",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5626976.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:06",
+   "ts": 1796807192,
+   "h": "美股中概股盘前涨跌互现，腾讯音乐涨1%",
+   "ko": "미국 중국 컨셉주 개장 전 혼조세, 텐센트뮤직 1% 상승",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6396020.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:07",
+   "ts": 1796807224,
+   "h": "纳米比亚央行预计2026年消费者价格指数（CPI）为4.3%，2027年为4%。",
+   "ko": "나미비아 중앙은행은 소비자물가지수(CPI)가 2026년 4.3%, 2027년 4%로 예상된다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6396519.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:07",
+   "ts": 1796807269,
+   "h": "Navan公司上调全年营收和营业利润预期，其盘前股价上涨13%。",
+   "ko": "나반은 연간 매출과 영업이익 전망치를 상향 조정했고, 시장 개장 전 주가는 13% 상승했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5628922.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:09",
+   "ts": 1796807368,
+   "h": "鑫科材料：公司生产经营正常",
+   "ko": "Xinke Materials: 회사의 생산 및 운영은 정상입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2779721.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:09",
+   "ts": 1796807377,
+   "h": "刚果（金）政府支持在东部实施人道主义停火",
+   "ko": "콩고 정부, 동부지역 인도주의적 휴전 지지",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5630288.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:10",
+   "ts": 1796807407,
+   "h": "日程安排显示，阿塞拜疆BTC原油1月份从杰伊汉港的出口量定为1765万桶，高于12月份的1586万桶。",
+   "ko": "일정에 따르면 1월 세이한(Ceyhan) 항구의 아제르바이잔 BTC 원유 수출은 12월의 1,586만 배럴에서 증가한 1,765만 배럴로 설정되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2780251.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:12",
+   "ts": 1796807537,
+   "h": "银河通用王鹤：2028年具身智能将迎来“ChatGPT时刻”，当年部署量或将破万台",
+   "ko": "왕허(Wang He) 갤럭시 장군: 구체화된 지능은 2028년에 \"ChatGPT 순간\"을 가져올 것이며, 그 해 배포 횟수는 10,000개를 초과할 수 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5631980.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:12",
+   "ts": 1796807556,
+   "h": "欧洲央行行长拉加德：欧洲央行在利率政策上处于有利地位。",
+   "ko": "라가르드 유럽중앙은행 총재: 유럽중앙은행은 금리 정책에 대해 좋은 입장을 취하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2782421.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:13",
+   "ts": 1796807620,
+   "h": "RBI: partial allocation of 48.5357% on 4 bids at 91-day treasury bill auction",
+   "ko": "RBI: 91일 국채 경매에서 4개 입찰에 48.5357% 부분 할당",
+   "u": "https://www.financialjuice.com/News/9886419/RBI-partial-allocation-of-485357-on-4-bids-at-91-day-treasury-bill-auction.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:13",
+   "ts": 1796807626,
+   "h": "欧洲央行行长拉加德：市场理解欧洲央行的运作方式。",
+   "ko": "라가르드 유럽중앙은행 총재: 시장은 유럽중앙은행이 어떻게 운영되는지 이해하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6402468.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:13",
+   "ts": 1796807627,
+   "h": "RBI announces partial allocation of 40.4333% on single bid in 182-day T-bill auction",
+   "ko": "RBI는 182일 국채 경매에서 단일 입찰에 대해 40.4333%의 부분 할당을 발표했습니다.",
+   "u": "https://www.financialjuice.com/News/9886420/RBI-announces-partial-allocation-of-404333-on-single-bid-in-182-day-T-bill-auction.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:13",
+   "ts": 1796807638,
+   "h": "RBI: partial allocation of 99.6000% on single bid at 364-day T-bill auction",
+   "ko": "RBI: 364일 국채 경매 단일 입찰에서 99.6000% 부분 할당",
+   "u": "https://www.financialjuice.com/News/9886421/RBI-partial-allocation-of-996000-on-single-bid-at-364-day-T-bill-auction.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:14",
+   "ts": 1796807652,
+   "h": "印度国防部长：与HAL签署多尼尔飞机光电/红外系统协议。",
+   "ko": "인도 국방장관: Dornier 항공기 전기광학/적외선 시스템에 관해 HAL과 계약을 체결했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6402800.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:14",
+   "ts": 1796807663,
+   "h": "豆包：豆包工作为医护工作者赠送会员，上线一周超5万人领取。",
+   "ko": "Doubao: Doubao는 의료진에게 무료 멤버십을 제공하며 출시 일주일 만에 50,000명 이상의 사람들이 멤버십을 받았습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2783871.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:14",
+   "ts": 1796807667,
+   "h": "世界银行将越南2026年GDP增长预期上调至9.2%。",
+   "ko": "세계은행은 베트남의 2026년 GDP 성장률 전망치를 9.2%로 상향 조정했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6403053.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:15",
+   "ts": 1796807717,
+   "h": "嫦娥六号月壤样本研究发现月球液态水活动痕迹",
+   "ko": "창어 6호 달 토양 샘플 연구로 달에서 액체 수분 활동 흔적 발견",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2784655.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:15",
+   "ts": 1796807725,
+   "h": "绿康生化：近日畜禽养殖及兽药产业链等相关板块市场关注度有所提升",
+   "ko": "Lvkang Biochemical: 최근 가축 및 가금류 사육, 동물용 의약품 산업 체인 등 관련 분야의 시장 관심이 높아지고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6403850.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:15",
+   "ts": 1796807757,
+   "h": "以色列议会投票决定撤销司法遴选制度改革。",
+   "ko": "이스라엘 크네세트(Knesset)가 사법선거제도 개혁을 취소하기로 의결했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5634270.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:16",
+   "ts": 1796807766,
+   "h": "英国安全大臣贾维斯：目前极有可能出现国家在冲突之外实施网络攻击的情况。",
+   "ko": "자비스 영국 안보장관: 국가들이 분쟁 지역이 아닌 곳에서 사이버 공격을 수행할 가능성이 매우 높습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2785315.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:16",
+   "ts": 1796807815,
+   "h": "拉加德：欧洲央行在利率问题上立场稳固。",
+   "ko": "라가르드: 금리에 대한 ECB의 입장은 확고합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2786059.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:17",
+   "ts": 1796807850,
+   "h": "巴航工业：中国市场中低密度航线待适配，百座级机型仍存在缺口",
+   "ko": "엠브라에르: 중국 시장의 중저밀도 노선에 대한 적응이 필요하며, 100석 모델에는 여전히 격차가 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6405570.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:18",
+   "ts": 1796807896,
+   "h": "港交所取消恒大汽车(00708.HK)上市地位",
+   "ko": "홍콩증권거래소, Evergrande Automobile (00708.HK) 상장 취소",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6406053.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:18",
+   "ts": 1796807899,
+   "h": "欧洲央行行长拉加德：财政主导不应成为现实。",
+   "ko": "라가르드 유럽중앙은행 총재: 재정 지배력이 현실이 되어서는 안 됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6406080.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:19",
+   "ts": 1796807958,
+   "h": "纳斯达克100ETF大成：因二级市场溢价将临停并提示风险",
+   "ko": "Nasdaq 100 ETF Dacheng: 2차 시장 프리미엄으로 인해 중단되고 위험 경고",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2413272.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:19",
+   "ts": 1796807961,
+   "h": "纳指ETF易方达：因二级市场溢价将停牌后复牌",
+   "ko": "나스닥 ETF E 펀드: 유통시장 프리미엄으로 인해 거래 정지 후 거래 재개 예정",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5636169.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:19",
+   "ts": 1796807984,
+   "h": "拉加德：不应让财政政策凌驾于货币政策之上。",
+   "ko": "라가르드: 재정 정책이 통화 정책보다 우선해서는 안 됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2787926.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:20",
+   "ts": 1796808049,
+   "h": "米兰上市的Stellantis股价转跌，下跌1.5%至每股2.92欧元，创该集团成立以来新低。",
+   "ko": "밀라노 상장 Stellantis의 주가는 1.5% 하락한 주당 2.92유로로 그룹 창립 이래 최저치를 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6407828.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:21",
+   "ts": 1796808087,
+   "h": "英国安全大臣贾维斯：伊朗极有可能是7月对英国公司发动网络攻击的幕后黑手。",
+   "ko": "자비스 영국 안보장관: 지난 7월 영국 기업에 대한 사이버 공격의 배후는 이란일 가능성이 가장 높습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2789348.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:22",
+   "ts": 1796808125,
+   "h": "华为混合云联合产业发布企业数智能化转型报告",
+   "ko": "화웨이 하이브리드 클라우드 및 업계, 기업 디지털 인텔리전스 혁신 보고서 발표",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2789857.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:23",
+   "ts": 1796808213,
+   "h": "NVIDIA talks to backstop NScale data center are delayed.",
+   "ko": "NVIDIA의 백스톱 NScale 데이터 센터와의 대화가 지연되었습니다.",
+   "u": "https://www.financialjuice.com/News/9886148/NVIDIA-talks-to-backstop-NScale-data-center-are-delayed.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:24",
+   "ts": 1796808270,
+   "h": "NScale取消16.5亿美元的Anyscale收购交易，其现金危机进一步加深。",
+   "ko": "NScale은 16억 5천만 달러 규모의 Anyscale 인수를 취소하여 현금 위기를 더욱 심화시켰습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2791953.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:24",
+   "ts": 1796808292,
+   "h": "SEMI报告：2028年全球半导体设备销售额预计将达2790亿美元",
+   "ko": "SEMI 보고서: 2028년 전 세계 반도체 장비 매출이 2,790억 달러에 이를 것으로 예상",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6411294.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:25",
+   "ts": 1796808304,
+   "h": "欧洲央行行长拉加德表示，数字欧元的持有量上限将设定在3000欧元左右。",
+   "ko": "라가르드 유럽중앙은행 총재는 디지털 유로 보유 상한선을 약 3000유로로 정할 것이라고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2792347.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:25",
+   "ts": 1796808328,
+   "h": "部分Nscale供应商因付款延迟威胁停止工作。",
+   "ko": "일부 Nscale 공급업체는 지불 지연으로 인해 작업을 중단하겠다고 위협했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2792726.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:26",
+   "ts": 1796808384,
+   "h": "日元在美联储决议前走弱 日本干预汇市风险升温",
+   "ko": "연준 결정 앞두고 엔화 약세, 일본 외환시장 개입 위험 커져",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5640794.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:28",
+   "ts": 1796808512,
+   "h": "凯德投资在大阪启动数据中心开发项目。",
+   "ko": "CapitaLand Capital은 오사카에서 데이터 센터 개발 프로젝트를 시작합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6413898.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:28",
+   "ts": 1796808539,
+   "h": "美国地质调查局：巴布亚新几内亚莱城西南偏南25公里处发生5.1级地震。",
+   "ko": "미국 지질조사국(U.S. Geological Survey) 파푸아뉴기니 라에(Lae) 남남서쪽 25km 지점에서 규모 5.1의 지진이 발생했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6414147.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:29",
+   "ts": 1796808547,
+   "h": "欧洲航天局局长约瑟夫·阿施巴赫：欧盟部长们将于下周决定是否将现有资金中的 2.6 亿欧元重新分配给人类和机器人探索项目。",
+   "ko": "유럽우주국장 Josef Aschbach: EU 장관들은 다음 주에 기존 자금 중 2억 6천만 유로를 인간 및 로봇 탐사 프로젝트에 재할당할지 여부를 결정할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2419500.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:29",
+   "ts": 1796808554,
+   "h": "欧洲空间局局长约瑟夫·阿施巴赫表示，欧洲空间局估计需要10年内获得100亿欧元资金，以建设载人航天能力。",
+   "ko": "유럽우주국(European Space Agency) 국장인 Joseph Aschbach는 유럽우주국이 유인 우주 역량을 구축하려면 10년 내에 100억 유로의 자금을 확보해야 할 것으로 추산한다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6414278.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:29",
+   "ts": 1796808563,
+   "h": "凯德投资的大阪数据中心预计将于2029年下半年竣工。",
+   "ko": "캐피탈랜드 오사카 데이터센터는 2029년 하반기 완공될 예정이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6414369.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:31",
+   "ts": 1796808683,
+   "h": "美国国债价格延续涨势；10年期国债收益率下跌5个基点至4.97%。",
+   "ko": "미국 재무부 채권 가격은 상승세를 이어갔습니다. 10년 만기 국채 수익률은 5bp 하락한 4.97%를 기록했습니다.",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "18:32",
+   "ts": 1796808763,
+   "h": "Europe Sentiment: FOMC Looms, Renewed Iran Sanctions - FJElite",
+   "ko": "유럽 심리: FOMC의 우려, 이란 제재 재개 - FJElite",
+   "u": "https://www.financialjuice.com/News/9886457/Europe-Sentiment-FOMC-Looms-Renewed-Iran-Sanctions---FJElite.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:35",
+   "ts": 1796808928,
+   "h": "习近平致电祝贺内韦斯当选连任佛得角总统",
+   "ko": "시진핑 주석은 네베스의 카보베르데 대통령 재선 축하 메시지를 보냈다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2669432.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:35",
+   "ts": 1796808935,
+   "h": "博菲电气：股票交易异常波动 无应披露未披露重大事项",
+   "ko": "Bofei Electric: 주식 거래는 비정상적으로 변동하므로 주요 사항을 공개하거나 공개해서는 안 됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsn2292857.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:36",
+   "ts": 1796808976,
+   "h": "迈威生物：9MW2821乳腺癌临床数据在SABCS以口头报告公布",
+   "ko": "Maiwei Biotech: 9MW2821 유방암 임상 데이터가 SABCS에서 구두 보고서로 발표됨",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2670084.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:36",
+   "ts": 1796809008,
+   "h": "量子位智库发布2026年度AI十大趋势",
+   "ko": "Qubits Think Tank, 2026년 상위 10대 AI 트렌드 발표",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsn2293691.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:38",
+   "ts": 1796809106,
+   "h": "匈牙利OTP银行与俄罗斯方面讨论了利润汇回协议。",
+   "ko": "헝가리 OTP 은행은 러시아와 이익 송환 계약을 논의했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2671966.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:39",
+   "ts": 1796809153,
+   "h": "财政部发行2026年记账式贴现（七十九期）国债。",
+   "ko": "재무부는 2026년 장부할인(79) 국채를 발행했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsk5518151.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:39",
+   "ts": 1796809161,
+   "h": "卧龙新能：股票交易异常波动 无应披露未披露重大事项",
+   "ko": "Wolong Xinneng : 비정상적인 주식 거래 변동, 공개 또는 비공개해야 할 주요 사항 없음",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsn2295411.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:39",
+   "ts": 1796809168,
+   "h": "四方新材：股票交易异常波动 无应披露未披露重大事项",
+   "ko": "사방신소재 : 비정상적인 주식거래 변동, 주요 공개 또는 비공개 사항 없음",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6291935.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:40",
+   "ts": 1796809204,
+   "h": "南向资金今日净买入36.91亿港元",
+   "ko": "사우스바운드 펀드는 오늘 36억 9100만 홍콩달러를 순매수했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsk5518690.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:40",
+   "ts": 1796809224,
+   "h": "Goldman Sachs: The RBA - FJElite",
+   "ko": "Goldman Sachs: RBA - FJElite",
+   "u": "https://www.financialjuice.com/News/9886458/Goldman-Sachs-The-RBA---FJElite.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:41",
+   "ts": 1796809277,
+   "h": "黄金重回800元上方，水贝商家：涨二三十块，顾客就观望",
+   "ko": "금값이 800위안 이상으로 돌아왔습니다. Shuibei 상인: 금값이 20~30위안 오르면 고객은 지켜볼 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsn2296704.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:42",
+   "ts": 1796809336,
+   "h": "中国钢铁业协会发布2026年11月主要冶金产品进出口快报",
+   "ko": "중국철강협회, 2026년 11월 주요 금속제품 수출입 보고서 발표",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2675314.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:44",
+   "ts": 1796809463,
+   "h": "美国众议院议长约翰逊：网络安全风险是2027年面临的最大威胁。",
+   "ko": "존슨 미국 하원 의장: 사이버 보안 위험은 2027년 가장 큰 위협입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6296150.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:44",
+   "ts": 1796809480,
+   "h": "NScale axes $1.65b anyscale deal in deepening cash crunch.",
+   "ko": "NScale은 현금 경색을 심화시키기 위해 16억 5천만 달러 규모의 거래를 축으로 합니다.",
+   "u": "https://www.financialjuice.com/News/9886459/NScale-axes-165b-anyscale-deal-in-deepening-cash-crunch.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:44",
+   "ts": 1796809489,
+   "h": "中泰证券：向香港子公司增资10亿元获中国证监会无异议复函",
+   "ko": "중타이증권(Zhongtai Securities): 홍콩 자회사에 10억 위안의 자본금 증액에 대해 중국 증권감독관리위원회로부터 이의 없는 답변을 받았습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6296620.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:47",
+   "ts": 1796809627,
+   "h": "神州信息：回复定增审核问询函 拟募资不超10亿元",
+   "ko": "중국 정보: 사모 검토 문의 서신에 대한 회신 및 10억 위안 이하의 자금 조달 계획",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6298641.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:47",
+   "ts": 1796809665,
+   "h": "日本防卫大臣小泉进次郎会晤美国驻日大使伊曼纽尔。",
+   "ko": "고이즈미 신지로 일본 방위상이 에마누엘 주일 미국대사와 회담을 갖고 있다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2680094.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:48",
+   "ts": 1796809684,
+   "h": "特朗普人工智能工作组召集首席执行官们参加网络安全圆桌会议。",
+   "ko": "트럼프의 인공 지능 태스크 포스는 사이버 보안 원탁 회의를 위해 CEO를 소집합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6299432.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:48",
+   "ts": 1796809709,
+   "h": "同飞股份：拟投资约6.5亿元建设智算液冷温控项目",
+   "ko": "Tongfei Co., Ltd.: 지능형 컴퓨팅 액체 냉각 온도 제어 프로젝트 구축을 위해 약 6억 5천만 위안을 투자할 계획",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6299828.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:50",
+   "ts": 1796809818,
+   "h": "特朗普超级智能工作组召集企业高管，召开网络安全圆桌会",
+   "ko": "트럼프의 초지능 태스크 포스(Superintelligence Task Force), 사이버 보안 원탁회의를 위해 기업 경영진 소집",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2682410.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:50",
+   "ts": 1796809851,
+   "h": "欧洲央行在美元贷款操作中分配了1.13亿美元。",
+   "ko": "ECB는 미국 달러 대출 업무에 1억 1300만 달러를 할당했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6301954.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:51",
+   "ts": 1796809899,
+   "h": "东吴证券芦哲：房价或已临近底部 乐观情形2027年年中见底",
+   "ko": "Soochow Securities의 Lu Zhe: 주택 가격이 바닥에 가까워지고 있을 수 있습니다. 낙관적으로는 2027년 중반에 바닥에 도달할 것으로 예상된다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6302783.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:51",
+   "ts": 1796809912,
+   "h": "美国与加拿大正就汽车关税问题接近达成妥协。",
+   "ko": "미국과 캐나다는 자동차 관세에 대한 타협에 가까워졌습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2683848.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:52",
+   "ts": 1796809925,
+   "h": "美国可能允许部分加拿大汽车及零部件以较低关税进口。",
+   "ko": "미국은 일부 캐나다 자동차 및 부품의 수입을 더 낮은 관세로 허용할 수도 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsn2304621.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:52",
+   "ts": 1796809945,
+   "h": "华大集团与印尼卫生部签署战略合作协议",
+   "ko": "BGI 그룹, 인도네시아 보건부와 전략적 협력 계약 체결",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6303525.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:55",
+   "ts": 1796810111,
+   "h": "美加有望在核心贸易分歧上取得突破",
+   "ko": "미국과 캐나다는 핵심 무역 차이에 대한 돌파구를 찾을 것으로 예상됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2686699.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:57",
+   "ts": 1796810248,
+   "h": "恒盛能源：2026年前三季度营收9.10亿元 同比增32.21%",
+   "ko": "Hengsheng Energy: 2026년 첫 3분기 매출은 9억 1천만 위안으로 전년 대비 32.21% 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6307538.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:57",
+   "ts": 1796810252,
+   "h": "好当家：股票交易异常波动 估值显著高于行业均值",
+   "ko": "Good Master: 주식 거래는 비정상적으로 변동성이 크며 가치 평가는 업계 평균보다 훨씬 높습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsn2308412.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:58",
+   "ts": 1796810304,
+   "h": "黑龙江广播电视台原党组书记、台长杨晶严重违纪违法被开除党籍",
+   "ko": "전 당서기이자 헤이룽장성 라디오TV 국장인 양징(楊靑)은 심각한 기율과 법률 위반 혐의로 당에서 제명됐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6308157.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:58",
+   "ts": 1796810309,
+   "h": "商务部等8部门印发《数字贸易重点领域指导目录》",
+   "ko": "상무부 등 8개 부처에서 '디지털 무역 핵심 분야 지도 카탈로그' 발행",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6308228.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:59",
+   "ts": 1796810366,
+   "h": "希腊11月消费者价格指数同比上涨5.4%。",
+   "ko": "그리스 11월 소비자물가지수는 전년 동기 대비 5.4% 상승했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6308661.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:59",
+   "ts": 1796810372,
+   "h": "希腊11月协调CPI同比上涨4.4%。",
+   "ko": "그리스의 11월 조정 CPI는 전년 동기 대비 4.4% 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsk5532381.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:00",
+   "ts": 1796810417,
+   "h": "泰国SET指数收盘下跌0.8%，报1,455.44点。",
+   "ko": "태국 SET 지수는 0.8% 하락한 1,455.44포인트로 마감했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsk5532698.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:00",
+   "ts": 1796810443,
+   "h": "国家国防科工局原党组成员、副局长卞志刚被“双开”",
+   "ko": "전 당 지도조 회원이자 국가 국방과학기술산업부 부국장인 편지강(Bian Zhigang)이 '이중 해고'됐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2690374.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:01",
+   "ts": 1796810481,
+   "h": "全国生育保险参保达2.6亿人 216个统筹区灵活就业人员纳入生育保险",
+   "ko": "전국 모성보험 가입인원은 2억 6천만 명에 달하고, 216개 연계지역의 유연고용인력이 모성보험에 포함됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsk5533502.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:01",
+   "ts": 1796810502,
+   "h": "Anthropic和Lightspeed重新投资Punctua。",
+   "ko": "Anthropic과 Lightspeed는 Punctua에 재투자합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsn2311021.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:02",
+   "ts": 1796810542,
+   "h": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
+   "ko": "시진핑(習近平) 중앙군사위원장이 '군사전략계획 업무에 관한 규정'을 공포하라는 명령에 서명했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsk5534293.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:02",
+   "ts": 1796810554,
+   "h": "中无人机：拟与关联方签订约37亿元无人机销售合同",
+   "ko": "중국 UAV : 관련자와 약 37억 위안 규모의 UAV 판매계약 체결 예정",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6310985.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:03",
+   "ts": 1796810595,
+   "h": "重庆市委原常委、两江新区区委原书记罗蔺被“双开”",
+   "ko": "전 충칭시당 상무위원이자 전 량장신구당 서기였던 뤄린(Luo Lin)이 '이중 해고'됐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2692523.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:03",
+   "ts": 1796810613,
+   "h": "纽约期金突破3810美元/盎司，日内涨0.37%。",
+   "ko": "뉴욕 금 선물은 이날 0.37% 상승해 온스당 3,810달러를 넘어섰다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2692865.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:03",
+   "ts": 1796810626,
+   "h": "俄罗斯法院在一起涉及走私精神药物的案件中，判处一名美国公民 10 年零 6 个月监禁。",
+   "ko": "러시아 법원이 향정신성 약물 밀수 혐의로 미국 시민에게 징역 10년 6개월을 선고했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2693090.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:04",
+   "ts": 1796810673,
+   "h": "知情人士透露，MicroAGI正洽谈融资约1亿美元，估值达11亿美元。",
+   "ko": "이 문제에 정통한 사람들에 따르면 MicroAGI는 미화 11억 달러의 가치로 약 1억 달러를 모금하기 위해 협상 중입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6312976.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:05",
+   "ts": 1796810711,
+   "h": "安徽省政协原党组成员、副主席姚玉舟被开除党籍",
+   "ko": "중국 인민정치협상회의 안후이성위원회 위원 겸 부주석 야오위저우가 당에서 제명됐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsn2314072.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:05",
+   "ts": 1796810755,
+   "h": "乌克兰国家安全局称，乌克兰军队袭击了俄罗斯克拉斯诺达尔地区的俄罗斯石油公司所属的油库。",
+   "ko": "우크라이나 국가안보국은 우크라이나군이 러시아 크라스노다르 지역에 있는 로스네프트 소유의 석유 저장소를 공격했다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6314330.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:06",
+   "ts": 1796810802,
+   "h": "市场监管总局发布《电能表计量智慧管理工作指南》",
+   "ko": "국가 시장 규제 관리국은 \"전기 에너지 계량기의 스마트 관리 지침\"을 발표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2695944.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:07",
+   "ts": 1796810830,
+   "h": "Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical federal systems - Axios",
+   "ko": "트럼프 행정부는 중요한 연방 시스템을 보호하기 위해 AI를 사용할 수 있는 사이버 보안 소프트웨어 엔지니어를 고용하려고 합니다 - Axios",
+   "u": "https://www.financialjuice.com/News/9886495/Trump-administration-is-looking-to-hire-cybersecurity-software-engineers-who-can-use-AI-to-protect-critical-federal-systems---Axios.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:08",
+   "ts": 1796810935,
+   "h": "11月备案数量环比增长超三成 私募提示AI产业趋势不等于投资机会",
+   "ko": "11월 신고 건수는 전월 대비 30% 이상 증가했다. 사모펀드는 AI 산업 동향이 투자 기회와 동일하지 않다는 점을 상기시킵니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsn2317033.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:09",
+   "ts": 1796810973,
+   "h": "拉加德：欧洲央行适度加息应对能源冲击 当前政策立场适宜",
+   "ko": "라가르드: 유럽중앙은행은 에너지 충격에 대응하기 위해 금리를 완만하게 인상할 것이며 현재 정책 기조는 적절하다",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2698182.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:10",
+   "ts": 1796811027,
+   "h": "印度证券交易委员会：延长落实独立业务单元及修订半年度报告提交的合规期限。",
+   "ko": "인도 증권거래위원회: 별도 사업부 구현 및 수정된 반기 보고서 제출에 대한 규정 준수 기한을 연장했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2698950.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:10",
+   "ts": 1796811028,
+   "h": "Moody's downgrades Dallas County MHMR Center's revenue bonds to caa2 from aa3; outlook negative",
+   "ko": "Moody's는 댈러스 카운티 MHMR 센터의 수익 채권을 aa3에서 caa2로 하향 조정했습니다. 전망은 부정적",
+   "u": "https://www.financialjuice.com/News/9886496/Moodys-downgrades-Dallas-County-MHMR-Centers-revenue-bonds-to-caa2-from-aa3-outlook-negative.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:10",
+   "ts": 1796811039,
+   "h": "Austria sells EU517.5 million 3.2% 2036 bond at 3.388% average",
+   "ko": "오스트리아, EU5억 1,750만 3.2% 2036년 채권을 평균 3.388%에 판매",
+   "u": "https://www.financialjuice.com/News/9886497/Austria-sells-EU5175-million-32-2036-bond-at-3388-average.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:10",
+   "ts": 1796811040,
+   "h": "Austria launches €920 million of 2.9% 2033 bonds at 3.23% average",
+   "ko": "오스트리아는 2.9%의 2033년 채권 중 9억 2천만 유로를 평균 3.23%로 발행합니다.",
+   "u": "https://www.financialjuice.com/News/9886498/Austria-launches-920-million-of-29-2033-bonds-at-323-average.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:10",
+   "ts": 1796811041,
+   "h": "龙蟠科技：前三季度净利5.06亿元 磷酸铁锂产能利用率110.8%",
+   "ko": "Longpan Technology: 1~3분기 순이익은 5억 600만 위안, 인산철리튬 생산능력 가동률은 110.8%",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6318256.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:10",
+   "ts": 1796811044,
+   "h": "南都电源：西澳100MW/200MWh储能电站并网",
+   "ko": "Narada Power: 서호주 100MW/200MWh 에너지 저장 발전소가 그리드에 연결됨",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsk5541175.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:11",
+   "ts": 1796811114,
+   "h": "*ST九鼎：股票交易异常波动 提示退市等风险",
+   "ko": "*ST Jiuding: 주식 거래의 비정상적인 변동으로 인해 상장 폐지 및 기타 위험이 발생함",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6319342.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:12",
+   "ts": 1796811147,
+   "h": "俄国防部称对乌军工设施实施大规模打击",
+   "ko": "러시아 국방부는 우크라이나 군사 산업 시설에 대규모 공격을 가했다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2700740.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:12",
+   "ts": 1796811172,
+   "h": "广东部分银行近期暂停个人经营贷渠道受理",
+   "ko": "광둥성 일부 은행은 최근 개인사업자 대출 접수를 중단했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsn2320126.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:12",
+   "ts": 1796811179,
+   "h": "*ST瑞茂：股票交易异常波动 提示多项退市风险",
+   "ko": "*ST Ruimao: 주식 거래의 비정상적인 변동은 여러 가지 상장 폐지 위험을 나타냅니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2701136.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:13",
+   "ts": 1796811190,
+   "h": "总投资78.96亿元，文昌16个重大项目建设启动",
+   "ko": "총 투자액 78억 9600만 위안으로 원창에서 16개 주요 프로젝트 건설 착공",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6320400.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:13",
+   "ts": 1796811218,
+   "h": "Mexico extends tariffs on cold-rolled steel sheets from China",
+   "ko": "멕시코, 중국산 냉연강판 관세 연장",
+   "u": "https://www.financialjuice.com/News/9886499/Mexico-extends-tariffs-on-cold-rolled-steel-sheets-from-China.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:13",
+   "ts": 1796811229,
+   "h": "英国通信管理局（Ofcom）发布在线安全运营审查报告。",
+   "ko": "Ofcom은 온라인 보안 운영에 대한 리뷰를 발표합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2701890.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:15",
+   "ts": 1796811301,
+   "h": "日本北海道民众集会，要求停止部署长射程导弹",
+   "ko": "일본 홋카이도에서 장거리 미사일 배치 중단을 요구하는 집회가 열렸다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6871181.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:15",
+   "ts": 1796811331,
+   "h": "花旗银行将史赛克列入为期90天的积极催化剂观察名单。",
+   "ko": "Citibank는 Stryker를 90일 긍정적 촉매 감시 목록에 올렸습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6322475.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:16",
+   "ts": 1796811369,
+   "h": "摩根大通分析师艾扬格表示，并购活动已创下历史新高。",
+   "ko": "JPMorgan 분석가 Iyengar는 M&A 활동이 사상 최고치를 기록했다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0094748.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:16",
+   "ts": 1796811381,
+   "h": "摩根大通将康菲石油的目标价从142美元下调至135美元。",
+   "ko": "JPMorgan은 ConocoPhillips의 목표 가격을 142달러에서 135달러로 낮췄습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6323178.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:16",
+   "ts": 1796811415,
+   "h": "伊拉克媒体监管机构以含有有害数字内容为由，禁止《侠盗猎车手VI》（GTA VI）电子游戏。",
+   "ko": "이라크 미디어 규제 당국은 유해한 디지털 콘텐츠를 이유로 Grand Theft Auto VI(GTA VI) 비디오 게임을 금지했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6872643.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:17",
+   "ts": 1796811435,
+   "h": "英国通信管理局：根据在线安全审查，建议政府赋予英国通信管理局新的权力，要求企业在紧急情况下采取临时措施。",
+   "ko": "Ofcom: 온라인 보안 검토 후, 정부는 기업이 긴급 상황에서 임시 조치를 취하도록 요구할 수 있는 새로운 권한을 Ofcom에 부여할 것을 권장합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4031458.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:17",
+   "ts": 1796811456,
+   "h": "俄副外长称欧洲正试图“破门”挤进乌克兰问题谈判",
+   "ko": "러시아 외무차관은 유럽이 우크라이나 협상에 끼어들기 위해 문을 “돌파하려고” 노력하고 있다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6873026.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:17",
+   "ts": 1796811464,
+   "h": "摩根大通将西方石油公司的目标价从72美元下调至64美元。",
+   "ko": "JPMorgan은 Occidental Petroleum의 목표 주가를 72달러에서 64달러로 낮췄습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6324264.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:18",
+   "ts": 1796811491,
+   "h": "诚邦股份：股票交易异常波动 无应披露未披露重大事项",
+   "ko": "청방주식 : 비정상적인 주식거래변동, 주요 공시사항 및 미공시사항 없음",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0096135.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:18",
+   "ts": 1796811524,
+   "h": "丘钛科技11月手机摄像头模组销量同比下降42.7%。",
+   "ko": "Qiutai Technology의 11월 휴대폰 카메라 모듈 판매량은 전년 동기 대비 42.7% 감소했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4032514.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:20",
+   "ts": 1796811633,
+   "h": "全国第九，无锡外贸首破万亿元",
+   "ko": "전국 9위 우시 대외무역액, 처음으로 1조위안 돌파",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6326133.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:20",
+   "ts": 1796811641,
+   "h": "创新高！中巴边境口岸人员、车辆查验总量双破历史纪录",
+   "ko": "새로운 최고! 중국-파키스탄 국경 항구에서 검사를 받은 인원과 차량의 총 수가 역사적 기록을 경신했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0097627.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:20",
+   "ts": 1796811647,
+   "h": "破壳机器人RoboAPI调用超330万次，觅蜂提供真机训练数据",
+   "ko": "껍질 깨기 로봇 RoboAPI는 330만 번 이상 호출되었으며 Meifeng은 실제 기계 훈련 데이터를 제공합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0097707.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:22",
+   "ts": 1796811728,
+   "h": "加纳统计局：2026年第三季度GDP增速为6.9%。",
+   "ko": "가나 통계국: 2026년 3분기 GDP 성장률은 6.9%가 될 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6327494.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:22",
+   "ts": 1796811734,
+   "h": "比特币升破49000美元，日内涨3.61%。",
+   "ko": "비트코인은 이날 3.61% 상승해 49,000달러를 넘어섰다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4035082.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:23",
+   "ts": 1796811784,
+   "h": "韩国拟斥资约1万亿韩元在高兴郡建第二航天中心",
+   "ko": "한국이 가오싱현에 제2우주센터를 짓는 데 약 1조원을 투자할 계획이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0099464.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:23",
+   "ts": 1796811838,
+   "h": "KKR合伙人伍德表示，当前面临的是部署问题，而非退出问题。",
+   "ko": "KKR 파트너 Wood는 현재 문제는 종료가 아니라 배포라고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6329134.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:24",
+   "ts": 1796811879,
+   "h": "伊拉克外长会见伊朗外长",
+   "ko": "이라크 외무장관, 이란 외무장관 회담",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6877906.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:24",
+   "ts": 1796811896,
+   "h": "高盛正寻求出售其持有的巴西Iugu公司22%的股权。",
+   "ko": "골드만삭스가 브라질 기업 Iugu의 지분 22%를 매각하려고 합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6329951.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:25",
+   "ts": 1796811939,
+   "h": "曼卡龙：上月新增1家直营门店 投资456.74万元",
+   "ko": "만카론: 지난달 456억7400만 위안을 투자해 직영점 1곳을 새로 추가했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4037987.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:26",
+   "ts": 1796811971,
+   "h": "银行中期分红集中落地！红利低波ETF华泰柏瑞(512890)日成交6亿元居同类首位",
+   "ko": "은행 중기배당 실시! 배당 저변동성 ETF Huatai-PineBridge(512890)가 일일 거래액 6억 위안으로 해당 카테고리 1위를 차지했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0101599.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:27",
+   "ts": 1796812036,
+   "h": "博雷顿：股价和交易量出现异常波动。",
+   "ko": "Borreton: 주가와 거래량이 비정상적인 변동을 보였습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6331666.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:27",
+   "ts": 1796812078,
+   "h": "俄罗斯武装部队总参谋长格拉西莫夫：目前，乌克兰控制着顿巴斯约8%的地区。",
+   "ko": "게라시모프, 러시아군 참모총장: 현재 우크라이나는 돈바스의 약 8%를 통제하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6879911.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:28",
+   "ts": 1796812084,
+   "h": "俄罗斯最高指挥官表示，莫斯科每月在乌克兰控制约1000平方公里的土地。",
+   "ko": "러시아 최고 사령관은 모스크바가 매달 우크라이나 내 약 1000제곱킬로미터의 땅을 통제하고 있다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4039588.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:29",
+   "ts": 1796812167,
+   "h": "法国总统马克龙要求就选举日期举行新一轮磋商。",
+   "ko": "에마뉘엘 마크롱 프랑스 대통령은 선거일에 새로운 협의를 요청했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6332927.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:29",
+   "ts": 1796812176,
+   "h": "L&G声明称，已接受“大量”自愿裁员，目前正在就强制裁员进行磋商。",
+   "ko": "L&G는 성명을 통해 “상당한” 자발적 정리해고를 받아들였으며 현재 강제 정리해고에 관해 협의 중이라고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4040543.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:30",
+   "ts": 1796812210,
+   "h": "巴基斯坦KSE-100指数初步数据显示上涨0.2%，报171,990.50点。",
+   "ko": "파키스탄 KSE-100 지수 예비 데이터는 0.2% 상승한 171,990.50을 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0104125.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:31",
+   "ts": 1796812274,
+   "h": "俄罗斯最高指挥官称，俄军已占领奥列希夫。",
+   "ko": "러시아 최고 사령관은 러시아군이 오레시프를 점령했다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6882221.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:31",
+   "ts": 1796812284,
+   "h": "Clearlake Capital将以约20亿美元的价格收购Troon Golf。",
+   "ko": "Clearlake Capital은 약 20억 달러에 Troon Golf를 인수할 예정입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6882374.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:33",
+   "ts": 1796812383,
+   "h": "摩根大通分析师艾扬格表示，中期选举后并购活动通常会增加。",
+   "ko": "JPMorgan 분석가 Iyengar는 M&A 활동이 일반적으로 중간 선거 이후 증가한다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0106258.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:33",
+   "ts": 1796812430,
+   "h": "俄罗斯总参谋长格拉西莫夫表示，俄罗斯军队已逼近扎波罗热市郊区，并已制定攻城计划。",
+   "ko": "러시아 참모총장 게라시모프는 러시아군이 자포리지아 외곽에 접근해 포위 계획을 세웠다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4044149.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:33",
+   "ts": 1796812437,
+   "h": "摩根大通将耐克的目标价从38美元下调至35美元。",
+   "ko": "JP모건은 나이키 목표주가를 38달러에서 35달러로 낮췄다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4044202.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:34",
+   "ts": 1796812453,
+   "h": "俄罗斯最高军事指挥官表示，今年以来俄方已控制超过8000平方公里的土地，面积超过前两年之和。",
+   "ko": "러시아 군 최고사령관은 올해 초부터 러시아가 8000제곱킬로미터가 넘는 땅을 통제했다고 밝혔는데, 이는 지난 2년 동안의 면적을 합친 것보다 더 넓은 면적이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0106876.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:34",
+   "ts": 1796812483,
+   "h": "全球基金在交易日前净卖出价值1140亿卢比的印度股票，今年迄今的净卖出额已超过过去两年总和。",
+   "ko": "글로벌 펀드는 거래일 이전에 1140억 루피 상당의 인도 주식을 순매도했는데, 올해 현재까지 순매도액은 지난 2년간의 총액을 넘어섰다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4044765.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:36",
+   "ts": 1796812582,
+   "h": "摩根士丹利将甲骨文公司的目标价从210美元下调至180美元。",
+   "ko": "모건스탠리는 오라클의 목표주가를 210달러에서 180달러로 낮췄다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0108133.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:36",
+   "ts": 1796812603,
+   "h": "普京：有必要继续打击乌克兰的军工综合体和后勤设施。",
+   "ko": "푸틴: 우크라이나의 군산복합체와 물류시설에 대한 공격을 계속해야 한다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6338649.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:36",
+   "ts": 1796812606,
+   "h": "普京表示，完全控制顿涅茨克地区仍然是优先任务之一。",
+   "ko": "푸틴 대통령은 도네츠크 지역에 대한 완전한 통제가 여전히 우선순위 중 하나라고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6338703.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:37",
+   "ts": 1796812641,
+   "h": "Putin: Complete russian control over the Donetsk region remains one of the priority tasks",
+   "ko": "푸틴 \"도네츠크 지역에 대한 러시아의 완전한 통제는 여전히 최우선 과제 중 하나\"",
+   "u": "https://www.financialjuice.com/News/9886528/Putin-Complete-russian-control-over-the-Donetsk-region-remains-one-of-the-priority-tasks.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:37",
+   "ts": 1796812649,
+   "h": "*ST发展：股票交易异常波动 提示多项风险",
+   "ko": "*ST 개발: 주식 거래의 비정상적인 변동은 여러 위험을 나타냅니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6886267.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:37",
+   "ts": 1796812654,
+   "h": "Putin: It is necessary to continue attacks on Ukraine's military-industrial complex and logistics facilities",
+   "ko": "푸틴 \"우크라이나 군산복합체와 물류시설에 대한 공격 계속 필요\"",
+   "u": "https://www.financialjuice.com/News/9886529/Putin-It-is-necessary-to-continue-attacks-on-Ukraines-military-industrial-complex-and-logistics-facilities.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:37",
+   "ts": 1796812659,
+   "h": "西安饮食：股票交易异常波动 无应披露未披露重大事项",
+   "ko": "시안케이터링 : 비정상적인 주식거래 변동, 주요 공개 또는 공개할 사항 없음",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4046991.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:39",
+   "ts": 1796812792,
+   "h": "网信办：《互联网新闻信息稿源单位名单》有关情况说明",
+   "ko": "중국 사이버공간관리국: \"인터넷 뉴스 정보 출처 단위 목록\"에 대한 설명",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6340936.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:40",
+   "ts": 1796812803,
+   "h": "*ST美丽：股价连续12日低于1元 存终止上市风险",
+   "ko": "*ST 뷰티 : 주가가 12일 연속 1위안 미만을 기록해 상장폐지 위험이 존재",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6341053.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:40",
+   "ts": 1796812835,
+   "h": "乌称打击俄克拉斯诺达尔边疆区油库",
+   "ko": "우크라이나, 오클라호마주 크라스노다르 석유저장소 공격",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0110819.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:40",
+   "ts": 1796812841,
+   "h": "葡萄牙表示，关于将TAP出售给汉莎航空的谈判必须立即启动。",
+   "ko": "포르투갈은 TAP를 루프트한자에 매각하는 협상이 즉시 시작되어야 한다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6341700.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:43",
+   "ts": 1796813001,
+   "h": "领益智造自主部署智元精灵G2，一周完成产线并线",
+   "ko": "Lingyi Intelligent Manufacturing은 Zhiyuan Elf G2를 독립적으로 배포하고 일주일 만에 생산 라인 통합을 완료합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6343769.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:43",
+   "ts": 1796813039,
+   "h": "洲际交易所数据显示，近月英国批发天然气价格下跌5.0%，至186.55便士/撒姆。",
+   "ko": "대륙간 거래소 데이터에 따르면 영국 천연가스 도매 가격은 최근 몇 달 동안 5.0% 하락한 186.55 펜스/삼을 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4051707.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:45",
+   "ts": 1796813101,
+   "h": "欧菲光：股票交易异常波动 无应披露未披露重大事项",
+   "ko": "OFILM : 비정상적인 주식 거래 변동 및 공개해야 할 주요 미공개 사항 없음",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6890743.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:45",
+   "ts": 1796813157,
+   "h": "Nexans股价延续跌势，目前下跌23%，势将创下最差单日跌幅。",
+   "ko": "넥상스 주가는 하락세를 이어갔고 현재 23% 하락해 하루 중 최악의 하락세를 기록하고 있다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6891348.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:46",
+   "ts": 1796813191,
+   "h": "以官员称以黎将于10日举行新一轮军事层级会谈",
+   "ko": "이스라엘 관리들은 이스라엘과 레바논이 오는 10일 새로운 군사급 회담을 가질 것이라고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4053686.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:46",
+   "ts": 1796813218,
+   "h": "广西贵港市人大常委会党组副书记、副主任叶伟腾接受纪律审查和监察调查",
+   "ko": "광시성 구이강시 인민대표대회 상무위원회 당 지도조 부서기 겸 부주임 예웨이텡이 징계 심사 및 감독 조사를 받고 있다",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6346516.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:49",
+   "ts": 1796813355,
+   "h": "亚行推出新一期中国国别伙伴战略",
+   "ko": "ADB, 새로운 중국 국가 파트너십 전략 발표",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6348254.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:52",
+   "ts": 1796813556,
+   "h": "拼多多升级惠商举措提速商家回款 千亿资金投入助力中国供应链",
+   "ko": "Pinduoduo는 기업 친화적인 조치를 업그레이드하여 가맹점 상환 속도를 높이고 중국 공급망을 돕기 위해 수천억 달러를 투자합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4058628.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:52",
+   "ts": 1796813579,
+   "h": "阿根廷工会号召在24座机场举行为期15天的罢工。",
+   "ko": "아르헨티나 노조는 24개 공항에서 15일간의 파업을 촉구했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6351390.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:53",
+   "ts": 1796813628,
+   "h": "8天6板电科网安：抗量子密码相关技术投入、业务市场拓展进度、后续订单规模及盈利贡献均存在不确定性",
+   "ko": "8일 6보드 전기기술 네트워크 보안 : 반양자암호 관련 기술 투자, 사업시장 확대 진행, 후속 수주 규모 및 이익 기여도 등 불확실성 존재",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6897136.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:53",
+   "ts": 1796813637,
+   "h": "加纳经济9月同比增长6.3%，8月为增长9.3%。",
+   "ko": "가나의 경제는 8월의 9.3%에 비해 9월에 전년 동기 대비 6.3% 성장했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6897200.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:55",
+   "ts": 1796813732,
+   "h": "市场消息：欧盟就重新允许巴西禽肉进口进行投票，据称未能通过。",
+   "ko": "시장 뉴스: 유럽연합(EU)은 브라질의 가금류 수입을 다시 허용하기로 투표했지만 통과되지 못한 것으로 알려졌습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0121174.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:55",
+   "ts": 1796813741,
+   "h": "长鑫科技：调整股份回购方案议案获临时股东会审议通过",
+   "ko": "창신기술 : 자사주 매입 계획 조정안이 임시주주총회에서 검토 및 승인되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6898526.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:56",
+   "ts": 1796813809,
+   "h": "宝马批准第四轮股票回购计划 规模最高5亿欧元",
+   "ko": "BMW, 최대 5억 유로 규모의 4차 자사주 매입 계획 승인",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4061942.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:59",
+   "ts": 1796813992,
+   "h": "澳大利亚国民银行（NAB）表示，今天澳大利亚东部夏令时约下午4点45分起，该行客户的网上银行和手机银行服务出现中断。",
+   "ko": "국립호주은행(NAB)은 오늘 오후 4시 45분(AEDT)부터 고객을 위한 온라인 및 모바일 뱅킹 서비스에 중단이 발생했다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6901606.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:00",
+   "ts": 1796814012,
+   "h": "爱尔兰11月车辆登记量为4,617辆。",
+   "ko": "11월 아일랜드에는 4,617대의 차량 등록이 있었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6901809.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:00",
+   "ts": 1796814025,
+   "h": "南非统计局：截至10月底的三个月，南非零售额同比增长2.6%。",
+   "ko": "남아프리카공화국 통계: 10월 말까지 3개월 동안 남아프리카 공화국 소매판매는 전년 동기 대비 2.6% 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6356812.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:00",
+   "ts": 1796814040,
+   "h": "南非统计局：南非9月零售销售同比修正为2.5%（调查预估为2.4%）。",
+   "ko": "남아프리카공화국 통계: 남아프리카공화국의 9월 소매판매는 전년 동기 대비 2.5%로 수정되었습니다(조사 추정치는 2.4%).",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6357097.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:00",
+   "ts": 1796814052,
+   "h": "民主党议员沃伦表示，能够自我改进的人工智能工具应被禁止。",
+   "ko": "워렌 민주당 의원은 스스로를 향상시킬 수 있는 인공지능 도구는 금지되어야 한다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6357311.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:01",
+   "ts": 1796814065,
+   "h": "民主党议员沃伦表示，政府检查人员应进驻人工智能模型实验室。",
+   "ko": "워렌 민주당 의원은 정부 조사관이 인공지능 모델링 연구소에 배치되어야 한다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6357554.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:01",
+   "ts": 1796814069,
+   "h": "深圳证监局联合多部门推动辖区上市公司稳市值稳预期",
+   "ko": "심천증권감독국은 여러 부서와 협력하여 시장 가치의 안정화와 관할권 내 상장 기업의 기대치를 촉진했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0125459.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:02",
+   "ts": 1796814171,
+   "h": "特朗普媒体科技集团(DJT.O)CEO麦格恩：自特朗普就任美国总统以来，公司重大决策未征询总统意见。有信心获得足够的股东支持，以推进与TAE Technologies的拟议合并。",
+   "ko": "McGahn, 트럼프 미디어 기술 그룹(DJT.O) CEO: 트럼프가 미국 대통령으로 취임한 이후 회사는 주요 결정에 대해 대통령과 협의한 적이 없습니다. TAE Technologies와의 합병 제안을 추진하는 데 충분한 주주 지원을 받을 것이라고 확신합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6904186.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:03",
+   "ts": 1796814225,
+   "h": "马克龙要求就调整法国大选日期展开磋商",
+   "ko": "마크롱, 프랑스 선거 날짜 조정 논의 촉구",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0127801.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:04",
+   "ts": 1796814241,
+   "h": "Spotify Technology宣布进行组织架构调整。",
+   "ko": "Spotify Technology는 조직 구조 조정을 발표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4067753.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:04",
+   "ts": 1796814275,
+   "h": "欧洲基准天然气价格下跌5.1%，至75.42欧元/兆瓦时。",
+   "ko": "유럽 벤치마크 천연가스 가격은 5.1% 하락한 75.42유로/MWh를 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6360817.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:05",
+   "ts": 1796814355,
+   "h": "Spotify预计，相关费用将使2026年第四季度营业利润减少4000万至4500万欧元。",
+   "ko": "스포티파이는 관련 비용으로 2026년 4분기 영업이익이 4000만~4500만유로 감소할 것으로 예상했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6361893.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:06",
+   "ts": 1796814378,
+   "h": "美国中央司令部召开航行自由论坛 100余名行业代表参与",
+   "ko": "미 중부사령부, 업계 관계자 100여명 참석한 가운데 항행의 자유 포럼 개최",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6907138.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:07",
+   "ts": 1796814426,
+   "h": "中国动力：2027年度拟开展不超55亿元外汇衍生品交易",
+   "ko": "차이나 다이나믹스(China Dynamics): 2027년에 55억 위안 이하의 외환 파생상품 거래를 수행할 계획",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4070303.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:11",
+   "ts": 1796814673,
+   "h": "首个具身跨本体真机强化算法发布",
+   "ko": "최초로 구현된 크로스 온톨로지 실제 기계 향상 알고리즘 출시",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0133152.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:11",
+   "ts": 1796814708,
+   "h": "洲际交易所数据显示，近月荷兰天然气批发价格下跌5%，至75.45欧元/兆瓦时。",
+   "ko": "Intercontinental Exchange 데이터에 따르면 네덜란드 도매 천연가스 가격은 최근 몇 달 동안 5% 하락한 75.45유로/MWh를 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6365904.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:12",
+   "ts": 1796814736,
+   "h": "*ST亿晶：股票收盘价首次低于1元，存在因股价低于1元而终止上市风险",
+   "ko": "*ST 이징 : 주식 종가가 처음으로 1위안 미만으로 하락했고, 주가가 1위안 미만으로 하락해 상장이 종료될 위험이 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4073717.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:13",
+   "ts": 1796814795,
+   "h": "巴拉圭遭遇强风暴 已致至少8人死亡",
+   "ko": "파라과이에 극심한 폭풍우가 몰아쳐 최소 8명이 사망했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4074297.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:14",
+   "ts": 1796814862,
+   "h": "中国信通院全球大模型测试结果公布 领先模型已具备博士级问题求解能力 ",
+   "ko": "중국정보통신기술학원(China Academy of Information and Communications Technology)의 글로벌 대규모 모델 테스트 결과가 발표됐다. 선두 모델은 이미 박사 수준의 문제 해결 능력을 보유하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0134725.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:16",
+   "ts": 1796814974,
+   "h": "德国央行行长纳格尔表示，欧洲央行可能还需再加息一次。",
+   "ko": "나겔 분데스방크 총재는 유럽중앙은행이 금리를 한 번 더 인상해야 할 수도 있다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4075744.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:16",
+   "ts": 1796814994,
+   "h": "亚太科技：不向下修正亚科转债转股价格",
+   "ko": "아시아 태평양 기술: Yaco의 전환사채-주식 가격 하향 조정 없음",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6913010.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:17",
+   "ts": 1796815029,
+   "h": "俄罗斯财政部2037年OFZ债券需求达8397.9亿卢布。",
+   "ko": "2037년 러시아 재무부의 OFZ 채권 수요는 8,397억 9천만 루블에 달했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0136022.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:17",
+   "ts": 1796815038,
+   "h": "ECB's Nagel: ECB may need another rate hike -Wirtschaftswoche reports",
+   "ko": "ECB의 Nagel: ECB는 또 다른 금리 인상이 필요할 수도 있습니다 -Wirtschaftswoche 보고서",
+   "u": "https://www.financialjuice.com/News/9886560/ECBs-Nagel-ECB-may-need-another-rate-hike--Wirtschaftswoche-reports.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:18",
+   "ts": 1796815138,
+   "h": "美国地质调查局：菲律宾塔比拉兰东南偏南268公里处发生5.3级地震。",
+   "ko": "미국 지질조사국(USGS)에 따르면 필리핀 타그빌라란 남남동쪽 268㎞ 지점에서 규모 5.3의 지진이 발생했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6914009.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:20",
+   "ts": 1796815202,
+   "h": "中证协召开投资银行专业委员会全体会议",
+   "ko": "중국증권협회는 투자은행전문위원회 전체회의를 개최했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4077459.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:20",
+   "ts": 1796815227,
+   "h": "润泽科技：拟使用不超100亿元闲置自有资金进行委托理财",
+   "ko": "Runze Technology : 위탁 재무 관리를 위해 유휴 자체 소유 자금을 100 억 위안 이하로 사용할 계획",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4077684.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:20",
+   "ts": 1796815248,
+   "h": "乌克兰国防部认为，2027年国防资金缺口达400亿欧元。",
+   "ko": "우크라이나 국방부는 2027년 국방예산 격차가 400억 유로에 이를 것으로 예상하고 있다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4077858.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:21",
+   "ts": 1796815277,
+   "h": "定名“Zhacai” 中国榨菜有了国际标准",
+   "ko": "\"자차이(Zhacai)\"라는 중국식 겨자 절임은 국제 표준을 가지고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4078089.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:24",
+   "ts": 1796815441,
+   "h": "上交所召开市场专家座谈会：会同有关方面抓紧研究出台更多增量政策",
+   "ko": "상하이 증권 거래소는 시장 전문가 심포지엄을 개최했습니다. 관련 당사자와 협력하여 보다 점진적인 정책을 연구하고 도입했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4079712.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:24",
+   "ts": 1796815446,
+   "h": "中国地震台网正式测定：12月09日19时10分在新疆克孜勒苏州阿克陶县（北纬38.42度，东经75.38度）发生3.8级地震，震源深度140千米。",
+   "ko": "중국지진네트워크는 12월 9일 19시 10분, 신장 키질성 쑤저우시 악토현(북위 38.42도, 동경 75.38도)에서 진원 깊이 140㎞ 규모 3.8의 지진이 발생했다고 공식 발표했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6372247.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:24",
+   "ts": 1796815457,
+   "h": "ICE数据显示，荷兰TTF下月天然气价格下跌5%，至每兆瓦时75.45欧元。",
+   "ko": "ICE 데이터에 따르면 네덜란드 TTF 천연가스 가격은 다음 달 5% 하락한 메가와트시당 75.45유로로 나타났습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0139263.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:25",
+   "ts": 1796815530,
+   "h": "上交所召开市场专家座谈会：对A股市场前景充满信心",
+   "ko": "상하이증권거래소는 A주 시장 전망에 대한 자신감으로 가득한 시장 전문가 심포지엄을 개최했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4080493.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:25",
+   "ts": 1796815544,
+   "h": "花旗给予百度30天短期正面展望，因预计该公司将派发股息。",
+   "ko": "Citigroup은 회사가 배당금을 지불할 것으로 기대했기 때문에 Baidu에 긍정적인 30일 단기 전망을 제공했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6917208.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:26",
+   "ts": 1796815614,
+   "h": "印度证券交易委员会（SEBI）被要求提供对手方交易数据，但须隐去名称。",
+   "ko": "인도증권거래위원회(SEBI)는 거래상대방 거래 데이터를 제공하라는 요청을 받았지만 이름을 익명으로 처리해야 합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6917822.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:28",
+   "ts": 1796815699,
+   "h": "印度证券上诉法庭表示，已就网站相关事项作出命令。",
+   "ko": "인도 증권항소법원은 해당 웹사이트와 관련된 문제에 대해 명령을 내렸다고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4081733.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:29",
+   "ts": 1796815744,
+   "h": "11月30日-12月6日中国液化天然气综合进口到岸价格指数202.80点",
+   "ko": "11월 30일부터 12월 6일까지 중국 LNG 종합수입 CIF 가격지수는 202.80포인트",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6918562.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:31",
+   "ts": 1796815897,
+   "h": "印度10年期基准国债收益率收于7.2443%，前一交易日收于7.2879%。",
+   "ko": "인도 10년 만기 국채 수익률은 전 거래일 7.2879%에서 7.2443%로 마감됐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4083230.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:32",
+   "ts": 1796815952,
+   "h": "俄罗斯防空部队在塔甘罗格击退无人机袭击，有人员伤亡。",
+   "ko": "러시아 방공군은 타간로그에서 드론 공격을 격퇴해 사상자가 발생했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0142856.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:32",
+   "ts": 1796815954,
+   "h": "微软美股盘前跌超2%",
+   "ko": "마이크로소프트 미국 주식은 개장 전 2% 이상 하락했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6376229.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:32",
+   "ts": 1796815962,
+   "h": "顺丰回应货到付款事件：涉事人员全部停职配合调查，已建立常态化机制",
+   "ko": "SF Express, 대금 상환 사건에 대한 대응: 조사에 협조하기 위해 관련된 모든 직원을 정직시키고 표준화된 메커니즘을 확립했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6376329.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:33",
+   "ts": 1796815985,
+   "h": "西安交大通报教师屈某某作风问题：成立专项工作组全面开展核查",
+   "ko": "시안교통대학은 취모우(Qu Moumou) 교사에게 업무 방식 문제를 통보하고 특별 실무그룹을 구성해 포괄적인 검증을 실시했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6920435.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:33",
+   "ts": 1796816007,
+   "h": "赵乐际在“中立之友小组”成员国议会领导人第三次会议上发表视频致辞",
+   "ko": "자오러지(Zhao Leji)가 '중립 우호 그룹' 회원국 의회 지도자들의 세 번째 회의에서 영상 연설을 했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6376922.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:34",
+   "ts": 1796816074,
+   "h": "英国政府将打击非法肉类和乳制品进口。",
+   "ko": "영국 정부는 불법 육류 및 유제품 수입을 단속할 예정이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttk6921271.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:35",
+   "ts": 1796816104,
+   "h": "欧盟委员会将于1月就巴西家禽问题向上诉机构提起上诉。",
+   "ko": "유럽연합 집행위원회는 1월 브라질 가금류에 대한 항소기구에 항소할 예정이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6377894.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:36",
+   "ts": 1796816173,
+   "h": "乌克兰国防部称2027年国防资金缺口达400亿欧元",
+   "ko": "우크라이나 국방부는 2027년 국방예산 격차가 400억 유로에 달할 것이라고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptti0144784.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:38",
+   "ts": 1796816324,
+   "h": "A10 Networks以每股35美元的价格发行286万股股票。",
+   "ko": "A10 Networks는 주당 35달러에 286만 주를 제공합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6379939.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:39",
+   "ts": 1796816364,
+   "h": "中远海运全球首艘阿芙拉型甲醇双燃料油轮命名交付",
+   "ko": "코스코쉬핑(COSCO Shipping)의 세계 최초 Afra형 메탄올 이중연료 유조선 명명 및 인도",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4087784.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:39",
+   "ts": 1796816396,
+   "h": "欧洲天然气价格回落，液化天然气供应激增抵消中东担忧",
+   "ko": "유럽 가스 가격 완화, LNG 공급 급증으로 중동 우려 상쇄",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6380576.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:45",
+   "ts": 1796816759,
+   "h": "Jacobs获得俄勒冈州奥斯威戈污水处理设施合同。",
+   "ko": "Jacobs는 오리건주 오스위고에서 폐수 처리 시설 계약을 체결했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6384263.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:48",
+   "ts": 1796816899,
+   "h": "明阳电路：筹划发行H股并在香港联交所主板上市",
+   "ko": "Mingyang Circuit: H주 발행 및 홍콩증권거래소 메인보드 상장 예정",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzf0019929.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:49",
+   "ts": 1796816994,
+   "h": "伊朗宣布全国放假一天，以节约燃料",
+   "ko": "이란, 연료 절약 위해 국경일 발표",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc3963376.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:50",
+   "ts": 1796817007,
+   "h": "晓鸣股份：11月鸡产品销售收入9100万元，同比增长95%",
+   "ko": "Xiaoming Shares: 11월 닭고기 제품 판매 수익은 9,100만 위안으로 전년 대비 95% 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzf0020857.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:51",
+   "ts": 1796817066,
+   "h": "12月9日《新闻联播》主要内容",
+   "ko": "12월 9일자 '신문련보' 주요 내용",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxyz6256644.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:51",
+   "ts": 1796817104,
+   "h": "德国央行行长纳格尔：欧洲央行可能在12月再次采取行动。",
+   "ko": "나겔 분데스방크 총재: 유럽중앙은행은 12월에 다시 조치를 취할 수도 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzf0022000.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:52",
+   "ts": 1796817121,
+   "h": "ECB's Nagel: Long-term inflation expectations are strongly anchored",
+   "ko": "ECB의 Nagel : 장기 인플레이션 기대가 강하게 고정되어 있습니다",
+   "u": "https://www.financialjuice.com/News/9886592/ECBs-Nagel-Long-term-inflation-expectations-are-strongly-anchored.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:52",
+   "ts": 1796817129,
+   "h": "ECB's Nagel: The ECB potentially has to act again in December.",
+   "ko": "ECB의 Nagel: ECB는 잠재적으로 12월에 다시 조치를 취해야 합니다.",
+   "u": "https://www.financialjuice.com/News/9886593/ECBs-Nagel-The-ECB-potentially-has-to-act-again-in-December.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:52",
+   "ts": 1796817130,
+   "h": "淡马锡的，淡马锡考虑在美国市场回调时增加人工智能领域的敞口。",
+   "ko": "테마섹은 미국 시장 조정 속에서 인공지능에 대한 노출을 늘리는 것을 고려하고 있다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxyz6257435.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:53",
+   "ts": 1796817204,
+   "h": "富淼科技：2026年上半年营收7.13亿元 净利同比增长",
+   "ko": "Fumiao Technology: 2026년 상반기 매출은 7억 1300만 위안, 순이익은 전년 대비 증가",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc3965824.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:54",
+   "ts": 1796817256,
+   "h": "Modexus Solutions美股盘前涨超24%",
+   "ko": "Modexus Solutions 미국 주식은 시장 개장 전 24% 이상 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc3966443.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:54",
+   "ts": 1796817265,
+   "h": "Synopsys股价盘前上涨4.6%，消息面上，该公司发布的年度营收和利润指引乐观。",
+   "ko": "Synopsys 주가는 회사가 연간 수익 및 이익에 대한 낙관적인 지침을 발표했다는 소식으로 출시 전 4.6% 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc3966509.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:54",
+   "ts": 1796817273,
+   "h": "德国央行行长纳格尔：德国的AAA评级并非理所当然。",
+   "ko": "나겔 분데스방크 총재: 독일의 AAA 등급은 당연한 문제가 아닙니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc3966624.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:00",
+   "ts": 1796817600,
+   "h": "US MBA Mortgage Applications Actual -0.8% (Forecast -, Previous -3.6%)",
+   "ko": "미국 MBA 모기지 신청 실제 -0.8% (예측 -, 이전 -3.6%)",
+   "u": "https://www.financialjuice.com/News/9886594/US-MBA-Mortgage-Applications-Actual--08-Forecast---Previous--36.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "21:00",
+   "ts": 1796817605,
+   "h": "乌克兰11月消费者价格指数环比上涨1.3%。",
+   "ko": "우크라이나의 11월 소비자물가지수는 전월 대비 1.3% 상승했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc3970073.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:00",
+   "ts": 1796817618,
+   "h": "墨西哥11月核心CPI环比上涨0.04%，低于预期的0.05%。",
+   "ko": "11월 멕시코 핵심 CPI는 전월 대비 0.04% 상승해 예상치 0.05%를 밑돌았습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxyz6262684.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:00",
+   "ts": 1796817633,
+   "h": "墨西哥11月30日公布的双周核心CPI上涨0.11%，符合预期。",
+   "ko": "11월 30일 발표된 멕시코의 격주 핵심 CPI는 예상치에 부합하는 0.11% 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc3970398.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:00",
+   "ts": 1796817642,
+   "h": "高盛为其首只信贷二级基金募资23亿美元。",
+   "ko": "Goldman Sachs는 첫 번째 신용 2차 펀드로 23억 달러를 모금했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxyz6263022.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:00",
+   "ts": 1796817647,
+   "h": "US MBA 30-Yr Mortgage Rate Actual 7.35% (Forecast -, Previous 7.28%)",
+   "ko": "미국 MBA 30년 모기지 금리 실제 7.35%(예측 -, 이전 7.28%)",
+   "u": "https://www.financialjuice.com/News/9886595/US-MBA-30-Yr-Mortgage-Rate-Actual-735-Forecast---Previous-728.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "21:01",
+   "ts": 1796817699,
+   "h": "罗氏收购Progentos Therapeutics，以推进针对多发性硬化症的潜在新型髓鞘再生疗法。",
+   "ko": "Roche는 다발성 경화증에 대한 잠재적인 새로운 재수초화 치료법을 발전시키기 위해 Progentos Therapeutics를 인수했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc3971270.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:01",
+   "ts": 1796817712,
+   "h": "中国—玻利维亚经贸混委会第16次会议在京召开 ",
+   "ko": "중국-볼리비아 경제무역공동위원회 제16차 회의가 베이징에서 개최되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzh6806293.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:02",
+   "ts": 1796817731,
+   "h": "Meta与老年医学学会合作推出指南，帮助老年人防范诈骗。",
+   "ko": "Meta는 노인병학회(Society of Geriatrics)와 제휴하여 노인들이 사기를 예방할 수 있도록 돕는 지침을 발표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc3971547.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:02",
+   "ts": 1796817754,
+   "h": "Meta在美国150多家专注于老年群体的组织中推出防诈骗培训。",
+   "ko": "Meta는 미국 내 150개 이상의 노인 중심 조직을 대상으로 사기 예방 교육을 실시했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzh6806709.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:03",
+   "ts": 1796817801,
+   "h": "美股盘前要闻速递",
+   "ko": "미국 주식 시장 전 뉴스 익스프레스",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxyz6264862.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:04",
+   "ts": 1796817862,
+   "h": "Fresenius股价下跌4.3%，消息面上，Viceroy表示其做空该股。",
+   "ko": "프레제니우스 주가는 4.3% 하락했다. 뉴스에서 Viceroy는 주식이 부족하다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxyz6265807.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:05",
+   "ts": 1796817919,
+   "h": "比亚迪：目标于2027年底前在欧洲30多个国家建设3000座闪充站",
+   "ko": "BYD: 2027년 말까지 유럽 30개국 이상에 플래시 충전소 3,000개 구축 목표",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxyz6266667.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:06",
+   "ts": 1796817968,
+   "h": "强行通过社保预算案 法国政府面临不信任动议",
+   "ko": "프랑스 정부, 사회보장예산 강제 통과로 불신임 동의에 직면",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxyz6267335.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:06",
+   "ts": 1796817991,
+   "h": "英国首相伯纳姆：需要为BBC寻找更公平的资助方案。",
+   "ko": "번햄 영국 총리: 우리는 BBC를 위한 보다 공정한 자금 조달 솔루션을 찾아야 합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzf0033043.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:07",
+   "ts": 1796818070,
+   "h": "摩根大通在天然气领域研报中指出，预计新增出口产能及现有设施持续提产将推动2027年LNG原料气供应量增加30亿立方英尺/日。",
+   "ko": "JPMorgan Chase는 천연가스 분야에 대한 연구 보고서에서 새로운 수출 용량과 기존 시설의 지속적인 생산 증가로 인해 2027년에는 LNG 원료 가스 공급이 하루 30억 입방피트 증가할 것으로 예상된다고 지적했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxyz6268954.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:08",
+   "ts": 1796818095,
+   "h": "摩根大通预计，随着新需求上线，美国天然气市场将从2027年春季起收紧。",
+   "ko": "JPMorgan Chase는 새로운 수요가 온라인에 들어오면서 미국 천연가스 시장이 2027년 봄부터 긴축될 것으로 예상하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzf0034411.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:08",
+   "ts": 1796818104,
+   "h": "Chewy股价抹去早盘跌幅，上涨4.5%。",
+   "ko": "츄이주가는 초반 손실을 만회하고 4.5% 상승했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxyz6269275.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:08",
+   "ts": 1796818111,
+   "h": "今日特朗普行程",
+   "ko": "오늘 트럼프 일정",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "21:09",
+   "ts": 1796818144,
+   "h": "海能达：法院判令2027年1月27日前支付9050万美元现金并配套资产",
+   "ko": "Hytera: 법원은 2027년 1월 27일 이전에 현금 및 지원 자산으로 9,050만 달러를 지불하라고 명령했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzf0034976.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:10",
+   "ts": 1796818251,
+   "h": "消息人士称，塔塔集团本周将告知印度储备银行，上市取决于股东批准。",
+   "ko": "타타그룹은 이번 주 인도중앙은행에 상장이 주주들의 승인을 받아야 한다고 통보할 것이라고 소식통은 전했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc3978412.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:10",
+   "ts": 1796818258,
+   "h": "消息人士称，塔塔集团本周将告知印度央行，一旦获得股东批准，将在 6 个月内上市。",
+   "ko": "소식통에 따르면 타타그룹은 이번 주 인도중앙은행에 주주 승인을 받으면 6개월 이내에 주식을 상장하겠다고 통보할 예정이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc3978457.d.html",
+   "s": "sina"
+  }
+ ]
+}

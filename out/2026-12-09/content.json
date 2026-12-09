@@ -1,0 +1,1021 @@
+{
+ "date": "2026-12-09",
+ "window": "15:30~21:23 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "Nscale 자금난… 엔비디아 보증 협상 지연, 애니스케일 인수 철회",
+  "MATCH법 담긴 국방수권법안에 ASML \"우려\"… 장비주 프리마켓 −2~3%",
+  "나스닥 100 선물 −1.0%, MSFT −2.8%… 오늘 밤 FOMC",
+  "시놉시스 내년 매출 111억~112억 달러 제시, 프리마켓 +3.6%",
+  "코스피 −1.27%·SK하이닉스 −3.23%, 비트코인 4만 9천 달러 회복"
+ ],
+ "checklist": [
+  "14:00 ET FOMC(25bp 인상 확률 약 95%)·워시 의장 회견",
+  "장 마감 후 브로드컴·어도비 실적",
+  "엔비디아 분기보고서 연장 시한 17:30 ET",
+  "국방수권법 반도체 3법 의회 표결 일정",
+  "10일 11월 CPI · 14일 오라클 실적"
+ ],
+ "issues": [
+  {
+   "title": "Nscale 자금난, 엔비디아 보증 협상 지연",
+   "subtitle": "[신규] 애니스케일 16.5억 달러 인수 철회 · 일부 공급업체 작업 중단 경고 · 네오클라우드 프리마켓 약세",
+   "timeline": [
+    {
+     "t": "3일",
+     "text": "[배경] Nscale, 상장을 2027년으로 미룸"
+    },
+    {
+     "t": "18:23",
+     "text": "블룸버그: 엔비디아의 Nscale 데이터센터 보증 협상 지연"
+    },
+    {
+     "t": "18:25",
+     "text": "일부 공급업체, 대금 지연에 작업 중단 경고"
+    },
+    {
+     "t": "18:44",
+     "text": "Nscale, 애니스케일 인수 철회… 공동 서비스로 전환"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "철회한 인수",
+     "value": "16.5억 달러",
+     "note": "애니스케일, 전액 주식 교환",
+     "dir": ""
+    },
+    {
+     "label": "코어위브",
+     "value": "-3.00%",
+     "note": "프리마켓 21:22 KST",
+     "dir": "down"
+    },
+    {
+     "label": "네비우스",
+     "value": "-2.96%",
+     "note": "프리마켓 21:23 KST",
+     "dir": "down"
+    },
+    {
+     "label": "MSFT",
+     "value": "-2.84%",
+     "note": "프리마켓 21:23 KST",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "블룸버그: 상장 연기 뒤 채용 동결, CFO가 대금 결재를 직접 맡으며 지급 지연",
+    "엔비디아, 웨스트버지니아 캠퍼스 브리지론 보증 협상 중… 앤트로픽이 쓸 캠퍼스",
+    "애니스케일 인수는 Nscale 상장이 조건이었음"
+   ],
+   "chips": [
+    {
+     "name": "애플라이드디지털",
+     "chg": "-3.25%"
+    },
+    {
+     "name": "코어위브",
+     "chg": "-3.00%"
+    },
+    {
+     "name": "네비우스",
+     "chg": "-2.96%"
+    },
+    {
+     "name": "IREN",
+     "chg": "-2.70%"
+    }
+   ],
+   "checks": [
+    "엔비디아 보증 확정 여부",
+    "다른 네오클라우드 자금 조달 여건",
+    "MSFT 정규장 흐름"
+   ],
+   "source": "블룸버그, 로이터(Investing.com), FinancialJuice, 시나"
+  },
+  {
+   "title": "MATCH법에 ASML \"우려\", 장비주 약세",
+   "subtitle": "[신규] 국방수권법안에 대중 반도체 3법 포함 · 동맹국 장비 통제 동참 압박 · SEMI는 2028년 장비 시장 최대 전망",
+   "timeline": [
+    {
+     "t": "8일",
+     "text": "[배경] 하원 군사위, 국방수권법 최종안 공개… 반도체 3법 포함"
+    },
+    {
+     "t": "15:30",
+     "text": "코스피 −1.27%, SK하이닉스 −3.23%·삼성전자 −2.46%"
+    },
+    {
+     "t": "17:12",
+     "text": "ASML \"MATCH법 영향 우려\"… 당국과 협의 중"
+    },
+    {
+     "t": "18:24",
+     "text": "SEMI, 2028년 장비 매출 2,790억 달러 최대 전망"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "ASML",
+     "value": "-3.44%",
+     "note": "미국 프리마켓 21:23 KST",
+     "dir": "down"
+    },
+    {
+     "label": "램리서치",
+     "value": "-2.46%",
+     "note": "프리마켓 21:18 KST",
+     "dir": "down"
+    },
+    {
+     "label": "SOXX",
+     "value": "-2.50%",
+     "note": "프리마켓 21:18 KST",
+     "dir": "down"
+    },
+    {
+     "label": "SEMI 2028 전망",
+     "value": "2,790억 달러",
+     "note": "2026년 1,820억 → 2027년 2,400억",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "MATCH법: 네덜란드·일본 등이 미국 수준의 대중 장비 통제에 동참하지 않으면 미국이 직접 통제",
+    "ASML 액침 DUV 장비까지 대상… 중국 내 장비 서비스 범위는 보도마다 엇갈림",
+    "삼성·SK하이닉스 중국 공장은 5년 유예, 양원 표결과 대통령 서명 남음"
+   ],
+   "chips": [
+    {
+     "name": "ASML",
+     "chg": "-3.44%"
+    },
+    {
+     "name": "KLA",
+     "chg": "-3.01%"
+    },
+    {
+     "name": "AMAT",
+     "chg": "-2.67%"
+    },
+    {
+     "name": "램리서치",
+     "chg": "-2.46%"
+    }
+   ],
+   "checks": [
+    "양원 표결 일정과 최종 문구",
+    "네덜란드·일본 정부 대응",
+    "오늘 밤 브로드컴 실적이 반도체 심리 바꿀지"
+   ],
+   "source": "AP·블룸버그(The Edge Singapore), 서울경제, SEMI, 시나"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "MSFT · 엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "빅테크 프리마켓 일제히 하락, MSFT −2.8%로 가장 큼"
+     },
+     {
+      "label": "사실",
+      "text": "엔비디아 분기보고서 연장 시한 오늘 17:30 ET… 19:37 KST까지 미제출"
+     },
+     {
+      "label": "사실",
+      "text": "블룸버그: Nscale 캠퍼스 브리지론 보증 협상 지연"
+     },
+     {
+      "label": "체크",
+      "text": "분기보고서 제출과 감사 의견"
+     }
+    ],
+    "chips": [
+     {
+      "name": "MSFT",
+      "chg": "-2.84%"
+     },
+     {
+      "name": "엔비디아",
+      "chg": "-0.69%"
+     }
+    ],
+    "source": "시나, 야후 파이낸스, MarketScreener, 블룸버그"
+   },
+   {
+    "company": "애플 · 메타 · 알파벳",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "애플, 18.4억 유로 EU 벌금 취소 소송 일반법원 심리… 10일까지 이어짐"
+     },
+     {
+      "label": "사실",
+      "text": "메타, 맞춤 광고용 데이터 수집 금지 명령 취소 소송에서 EU 일반법원 패소… 상고 검토"
+     },
+     {
+      "label": "사실",
+      "text": "닛케이: 구글, 도쿄전력·스미토모와 일본 데이터센터용 수력 전력 계약"
+     }
+    ],
+    "chips": [
+     {
+      "name": "애플",
+      "chg": "-0.35%"
+     },
+     {
+      "name": "알파벳",
+      "chg": "-0.63%"
+     },
+     {
+      "name": "메타",
+      "chg": "-0.72%"
+     },
+     {
+      "name": "아마존",
+      "chg": "-0.53%"
+     }
+    ],
+    "source": "MacRumors, Business Standard, 닛케이 아시아"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라 · 완성차",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "테슬라 프리마켓 −2.2%, 우버 −2.2%"
+     },
+     {
+      "label": "배경",
+      "text": "BNP파리바 목표가 420 → 268달러(매도), 11월 중국 승용차 소매 −22.9%"
+     },
+     {
+      "label": "배경",
+      "text": "폴리티코: 미국·캐나다, 일정 물량에 낮은 자동차 관세 적용하는 절충안 근접"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "-2.19%"
+     },
+     {
+      "name": "우버",
+      "chg": "-2.21%"
+     },
+     {
+      "name": "리비안",
+      "chg": "-0.46%"
+     }
+    ],
+    "source": "Benzinga, 폴리티코(야후), 승용차협회"
+   },
+   {
+    "company": "스페이스X · 우주",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "스페이스X, 보호예수 해제 뒤 첫 거래일 프리마켓 −2.3%"
+     },
+     {
+      "label": "배경",
+      "text": "최대 7억 9,760만 주(약 6%) 거래 가능, 머스크 지분은 2027년 6월까지 묶임"
+     },
+     {
+      "label": "사실",
+      "text": "한국 국가우주위, 고흥에 제2우주센터 확정… 정부 예산 약 1조 원, 2034년 완공 목표"
+     },
+     {
+      "label": "영향",
+      "text": "우주 관련주 개장 전 일제히 하락(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "AST스페이스모바일",
+      "chg": "-2.72%"
+     },
+     {
+      "name": "스페이스X",
+      "chg": "-2.31%"
+     },
+     {
+      "name": "레드와이어",
+      "chg": "-1.94%"
+     },
+     {
+      "name": "로켓랩",
+      "chg": "-0.95%"
+     }
+    ],
+    "source": "Coinpedia, 아주경제, 시나"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "AI 정책 · 보안",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "백악관 초지능 태스크포스, 오늘 CEO 사이버보안 원탁회의… 다이먼·솔로몬·IBM 크리슈나"
+     },
+     {
+      "label": "사실",
+      "text": "악시오스: 미 인사관리처, AI 쓰는 사이버보안 엔지니어 연말까지 1,000명 채용"
+     },
+     {
+      "label": "사실",
+      "text": "WSJ: 워런 의원, 오늘 연설서 AI 연구소 정부 감독관 상주·자기 개선 AI 금지 촉구 예정"
+     },
+     {
+      "label": "영향",
+      "text": "어제 급등한 보안주는 프리마켓 숨 고르기"
+     }
+    ],
+    "chips": [
+     {
+      "name": "크라우드스트라이크",
+      "chg": "-2.92%"
+     },
+     {
+      "name": "팔로알토",
+      "chg": "-2.33%"
+     },
+     {
+      "name": "IBM",
+      "chg": "-0.77%"
+     }
+    ],
+    "source": "폴리티코, 악시오스, WSJ, 시나"
+   },
+   {
+    "company": "앤트로픽 · 오픈AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "악시오스: 스타트업 punctua 출범, 라이트스피드 주도 투자에 앤트로픽 참여"
+     },
+     {
+      "label": "의미",
+      "text": "대기업에 엔지니어를 보내 클로드를 핵심 시스템에 연결… 전 액센추어 부회장 창업"
+     },
+     {
+      "label": "배경",
+      "text": "오픈AI, 밀레니엄과 다년 계약… 챗GPT·코덱스 확대, 엔지니어 현장 파견"
+     }
+    ],
+    "chips": [],
+    "source": "악시오스, ROIC"
+   },
+   {
+    "company": "어도비 · 소프트웨어",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "체크",
+      "text": "어도비 오늘 장 마감 후 실적… 회사 가이던스 매출 68억~68.5억 달러, EPS 6.30~6.35달러"
+     },
+     {
+      "label": "사실",
+      "text": "나반, 연간 매출 가이던스 9.63억~9.65억 달러로 상향… 프리마켓 +11%"
+     },
+     {
+      "label": "영향",
+      "text": "어제 급등한 데이터독·팔란티어·서비스나우 프리마켓 1~2% 하락"
+     }
+    ],
+    "chips": [
+     {
+      "name": "나반",
+      "chg": "+10.96%"
+     },
+     {
+      "name": "어도비",
+      "chg": "-0.68%"
+     },
+     {
+      "name": "서비스나우",
+      "chg": "-1.49%"
+     },
+     {
+      "name": "팔란티어",
+      "chg": "-1.73%"
+     },
+     {
+      "name": "데이터독",
+      "chg": "-1.76%"
+     }
+    ],
+    "source": "MarketBeat, Benzinga, 시나"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "오라클",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "제프리스 목표가 290 → 225달러(매수 유지), \"수요는 꾸준하지만 변곡점은 아님\""
+     },
+     {
+      "label": "사실",
+      "text": "모건스탠리 목표가 210 → 180달러(비중 유지)"
+     },
+     {
+      "label": "체크",
+      "text": "14일 장 마감 후 2분기 실적"
+     }
+    ],
+    "chips": [
+     {
+      "name": "오라클",
+      "chg": "-1.58%"
+     }
+    ],
+    "source": "TheFly(TipRanks), 오라클 IR"
+   },
+   {
+    "company": "서버 · 광통신",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "컴퓨팅 클라우드·광통신 관련주 개장 전 일제히 하락(18:00)"
+     },
+     {
+      "label": "사실",
+      "text": "에이수스 11월 매출 960.6억 대만달러(+43.6%), 서버 4분기 전 분기 대비 두 배 예상"
+     },
+     {
+      "label": "사실",
+      "text": "델타일렉트로닉스 11월 매출 719.6억 대만달러(+42.4%)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "코히런트",
+      "chg": "-3.69%"
+     },
+     {
+      "name": "델",
+      "chg": "-2.86%"
+     },
+     {
+      "name": "루멘텀",
+      "chg": "-2.54%"
+     },
+     {
+      "name": "HPE",
+      "chg": "-2.40%"
+     },
+     {
+      "name": "코닝",
+      "chg": "-2.39%"
+     }
+    ],
+    "source": "udn, TipRanks, 시나"
+   },
+   {
+    "company": "전력 · 원자력",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "원전·연료전지주 프리마켓 약세"
+     },
+     {
+      "label": "사실",
+      "text": "루마니아, 뉴스케일 기술로 소형 원자로 지으려던 계획 포기(17:58)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "뉴스케일",
+      "chg": "-3.68%"
+     },
+     {
+      "name": "오클로",
+      "chg": "-2.52%"
+     },
+     {
+      "name": "블룸에너지",
+      "chg": "-2.19%"
+     },
+     {
+      "name": "GE버노바",
+      "chg": "-1.75%"
+     },
+     {
+      "name": "버티브",
+      "chg": "-1.73%"
+     }
+    ],
+    "source": "시나"
+   }
+  ],
+  "semis": [
+   {
+    "company": "ASML · 장비",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "ASML \"MATCH법의 의도치 않은 결과 우려\"… 당국과 협의"
+     },
+     {
+      "label": "사실",
+      "text": "SEMI: 장비 매출 2026년 1,820억 → 2028년 2,790억 달러, 5년 연속 최대"
+     },
+     {
+      "label": "배경",
+      "text": "JP모건, MATCH법 시 2028년 ASML 매출 최대 약 10% 감소 추정"
+     }
+    ],
+    "chips": [
+     {
+      "name": "ASML",
+      "chg": "-3.44%"
+     },
+     {
+      "name": "KLA",
+      "chg": "-3.01%"
+     },
+     {
+      "name": "AMAT",
+      "chg": "-2.67%"
+     },
+     {
+      "name": "램리서치",
+      "chg": "-2.46%"
+     }
+    ],
+    "source": "The Edge Singapore, SEMI, 서울경제"
+   },
+   {
+    "company": "메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "스토리지주 개장 전 일제히 하락, 샌디스크 −4.2%"
+     },
+     {
+      "label": "사실",
+      "text": "RBC, 마이크론 목표가 1,500 → 1,000달러(FinancialJuice)"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 중국, 삼성·SK하이닉스에 영향 줄 NAND 기술 수출 통제 검토"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: SK하이닉스, 중국 패키징 공장 지분 매각 보류"
+     }
+    ],
+    "chips": [
+     {
+      "name": "샌디스크",
+      "chg": "-4.20%"
+     },
+     {
+      "name": "웨스턴디지털",
+      "chg": "-2.74%"
+     },
+     {
+      "name": "시게이트",
+      "chg": "-2.49%"
+     },
+     {
+      "name": "마이크론",
+      "chg": "-1.64%"
+     },
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "-0.74%"
+     }
+    ],
+    "source": "Benzinga, FinancialJuice, DIGITIMES, 시나"
+   },
+   {
+    "company": "브로드컴 · 설계",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "체크",
+      "text": "브로드컴 오늘 장 마감 후 실적… 회사 가이던스 매출 약 348억 달러, AI 반도체 217억 달러"
+     },
+     {
+      "label": "배경",
+      "text": "시놉시스, 내년 매출 111억~112억 달러·1분기 28.25억~28.75억 달러 제시"
+     },
+     {
+      "label": "영향",
+      "text": "시놉시스 프리마켓 +3.6%, ARM·마벨·AMD는 −2% 안팎"
+     }
+    ],
+    "chips": [
+     {
+      "name": "시놉시스",
+      "chg": "+3.62%"
+     },
+     {
+      "name": "케이던스",
+      "chg": "+0.97%"
+     },
+     {
+      "name": "브로드컴",
+      "chg": "-1.75%"
+     },
+     {
+      "name": "AMD",
+      "chg": "-1.73%"
+     },
+     {
+      "name": "마벨",
+      "chg": "-2.13%"
+     }
+    ],
+    "source": "heygotrade, MarketBeat, 시나"
+   },
+   {
+    "company": "한국 · 일본 · 대만",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "코스피 −1.27% 5,260.88, SK하이닉스 −3.23%·삼성전자 −2.46%"
+     },
+     {
+      "label": "사실",
+      "text": "닛케이 −1.10%, 가권 −0.65%(TSMC −0.47%), 대만 외국인 357.3억 대만달러 순매도"
+     },
+     {
+      "label": "사실",
+      "text": "ASE 11월 매출 950.3억 대만달러(+61.6%), 5개월 연속 최대"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스",
+      "chg": "-3.23%"
+     },
+     {
+      "name": "삼성전자",
+      "chg": "-2.46%"
+     },
+     {
+      "name": "TSMC",
+      "chg": "-0.47%"
+     }
+    ],
+    "source": "야후 파이낸스, 중앙통신사, 시나"
+   }
+  ],
+  "others": [
+   {
+    "company": "비트코인 · 크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "비트코인 4만 9천 달러 회복(19:22), 하루 3%대 상승"
+     },
+     {
+      "label": "사실",
+      "text": "Cboe·온도파이낸스, 토큰화 증권 해외 접근 확대 검토 양해각서"
+     },
+     {
+      "label": "배경",
+      "text": "8일 현물 ETF 4.18억 달러 순유입"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "+2.98%"
+     },
+     {
+      "name": "불리시",
+      "chg": "+2.82%"
+     },
+     {
+      "name": "스트래티지",
+      "chg": "+2.45%"
+     },
+     {
+      "name": "서클",
+      "chg": "+2.02%"
+     },
+     {
+      "name": "코인베이스",
+      "chg": "+1.59%"
+     }
+    ],
+    "source": "시나, PR Newswire, CryptoDaily"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 9일 수요일 개장 전 주요 소식입니다.\n한국 장 마감(15:30)부터 21:23까지 나온 소식을 모았습니다.\n등락률은 화요일(8일) 종가 대비 프리마켓 기준이고, 오늘 밤에는 FOMC 결과와 브로드컴 실적이 함께 나옵니다.",
+ "commentary": {
+  "summary": "어제 소프트웨어 반등으로 3거래일 만에 오른 미국 증시가 오늘은 프리마켓에서 다시 밀리고 있습니다. 네오클라우드 Nscale의 자금난 소식과 대중 반도체 장비 통제를 담은 국방수권법안이 AI 인프라와 장비주를 함께 누르고 있습니다. 오늘 밤에는 FOMC 결과, 브로드컴·어도비 실적, 엔비디아 분기보고서 시한이 한꺼번에 몰려 있어 변동성이 커질 수 있습니다.",
+  "issue1#1": "Nscale은 MSFT와 대형 계약을 맺은 영국계 네오클라우드로, 지난주 상장을 2027년으로 미뤘습니다. 블룸버그에 따르면 엔비디아가 이 회사 데이터센터의 대출을 보증해 주는 협상이 늦어지고 있고, 일부 공급업체는 대금이 밀리자 작업 중단까지 경고했습니다. Nscale은 결국 상장을 조건으로 했던 애니스케일 인수를 접고 공동 서비스로 방향을 틀었습니다.",
+  "issue1#2": "보증 대상인 웨스트버지니아 캠퍼스는 앤트로픽이 쓸 예정인 곳이라, 협상 결과는 AI 연구소의 컴퓨팅 확보와도 연결됩니다. 상장과 외부 보증에 기대 확장해 온 네오클라우드의 자금 구조가 시험대에 오른 셈입니다. 코어위브·네비우스·애플라이드디지털이 프리마켓에서 3% 안팎 밀리고 있습니다. MSFT도 3% 가까이 내리고 있지만, 오늘 하락의 직접적인 이유는 확인되지 않았습니다.",
+  "issue2#1": "하원 군사위원회가 공개한 국방수권법 최종안에는 대중 반도체 3법이 들어갔고, 그중 MATCH법은 네덜란드·일본 같은 동맹국이 미국 수준으로 중국향 장비 판매를 막지 않으면 미국이 직접 통제하도록 하는 내용입니다. ASML은 업계 전반에 의도치 않은 결과가 생길 수 있다며 당국과 협의하고 있다고 밝혔습니다.",
+  "issue2#2": "삼성전자와 SK하이닉스의 중국 공장에는 5년 유예가 붙었지만, 장비 업체에는 중국 매출이 직접 걸려 있습니다. JP모건은 MATCH법이 시행되면 2028년 ASML 매출이 최대 10%가량 줄 수 있다고 추정했습니다. 같은 날 SEMI는 2028년 장비 시장이 2,790억 달러로 사상 최대가 될 것이라고 전망했습니다. 수요는 강하지만 어디에 팔 수 있느냐가 다시 변수가 된 하루입니다.",
+  "megatech": "빅테크는 프리마켓에서 모두 내리고 있고, 어제 4% 오른 MSFT가 가장 크게 밀리고 있습니다. 엔비디아는 오늘 17:30 ET까지 분기보고서를 내야 하는데, 한국시간 저녁까지는 아직 제출되지 않았습니다. 유럽에서는 애플이 18억 유로대 벌금을 두고 법정 다툼을 벌였고, 메타는 맞춤 광고 데이터 수집 금지 명령에 대한 소송에서 졌습니다.",
+  "mobility": [
+   "테슬라는 특별한 새 소식 없이 2%가량 내리고 있습니다. 어제 BNP파리바의 목표가 하향과 11월 중국 승용차 소매 판매 급감이 아직 부담이고, 미국·캐나다 자동차 관세 절충 논의는 정해진 것이 없습니다.",
+   "스페이스X는 어제 장 마감 뒤 마지막 보호예수가 풀린 뒤 첫 거래일을 2%대 하락으로 출발하고 있습니다. 한국은 고흥을 제2우주센터 부지로 확정했고, 재사용 발사체 중심으로 2034년 완공을 목표로 합니다."
+  ],
+  "ai_software#1": "백악관 초지능 태스크포스가 오늘 대형 은행과 IBM 등 CEO들을 불러 사이버보안 원탁회의를 엽니다. 미국 정부는 AI를 쓰는 사이버보안 엔지니어 1,000명 채용에도 나섰고, 워런 의원은 AI 연구소에 정부 감독관을 두자는 연설을 예고했습니다. 다만 어제 크게 오른 보안주는 오늘 프리마켓에서 쉬어 가고 있습니다.",
+  "ai_software#2": "앤트로픽은 라이트스피드가 이끈 punctua의 첫 투자에 참여했습니다. 대기업 안에 엔지니어를 보내 클로드를 핵심 시스템에 연결하는 회사로, 오픈AI가 밀레니엄과 맺은 계약처럼 AI 연구소들이 기업 현장에 직접 들어가는 흐름이 이어지고 있습니다. 어도비는 오늘 장 마감 뒤 실적을 냅니다. 나반은 연간 매출 가이던스를 올리며 프리마켓에서 11% 오르고 있지만, 어제 급등한 소프트웨어 대형주는 대부분 1~2% 내리고 있습니다.",
+  "ai_infra#1": "제프리스와 모건스탠리가 하루에 나란히 오라클 목표가를 낮췄습니다. 앞서 씨티도 목표가를 낮췄습니다. 세 곳 모두 의견은 유지했지만, 수요보다 실행과 자금 조달을 지켜봐야 한다는 시각입니다. 실적은 14일 장 마감 후입니다. 대만에서는 에이수스와 델타일렉트로닉스의 11월 매출이 40% 넘게 늘었고, 에이수스는 4분기 서버 매출이 전 분기의 두 배가 될 것으로 봤습니다. 그런데도 미국 서버·광통신주는 어제 반등 뒤 프리마켓에서 2~3%대 내리고 있습니다.",
+  "ai_infra#2": "원전과 연료전지주도 프리마켓에서 약세입니다. 루마니아가 뉴스케일 기술을 쓰려던 소형 원자로 계획을 접었다는 소식에 뉴스케일이 3%대 내리고 있습니다.",
+  "semis#1": "ASML이 MATCH법에 공개적으로 우려를 밝힌 가운데 ASML과 KLA, AMAT, 램리서치가 프리마켓에서 2~3%대 하락하고 있습니다. SEMI의 장기 전망은 밝지만, 법안이 통과되면 중국 매출이 얼마나 줄지가 당분간 주가를 좌우할 것으로 보입니다.",
+  "semis#2": "메모리는 목표가 하향이 이어지고 있습니다. 마이크론 목표가는 어제 스티펠에 이어 RBC도 1,500달러에서 1,000달러로 낮췄다는 보도가 나왔고, 샌디스크는 중국 NAND 증산과 AI 투자 둔화 우려에 4% 넘게 내리고 있습니다. DIGITIMES는 중국이 NAND 기술 수출 통제를 검토한다고 전했습니다.",
+  "semis#3": "브로드컴은 오늘 장 마감 뒤 실적을 냅니다. 회사가 제시한 4분기 AI 반도체 매출은 217억 달러로 1년 새 세 배가 넘는 수준이라, 이 숫자와 다음 분기 가이던스가 반도체 전반의 분위기를 바꿀 수 있습니다. 시놉시스는 내년 매출 가이던스를 111억~112억 달러로 내놓으며 프리마켓에서도 오르고 있습니다.",
+  "semis#4": "코스피는 1.27% 내렸고 SK하이닉스와 삼성전자가 각각 3.23%, 2.46% 빠지며 하락을 이끌었습니다. 대만에서도 외국인이 357억 대만달러어치를 팔았지만, ASE의 11월 매출은 62% 늘며 다섯 달 연속 최대를 기록해 후공정 수요는 여전히 강합니다.",
+  "others": "비트코인은 지난 주말 2024년 1월 이후 최저까지 밀린 뒤 반등을 이어 가며 4만 9천 달러를 회복했습니다. Cboe와 온도파이낸스는 해외 투자자용 토큰화 증권을 함께 검토하는 양해각서를 맺었고, 코인베이스·스트래티지·서클 등 관련주도 프리마켓에서 오르고 있습니다."
+ },
+ "sources": [
+  {
+   "title": "Nscale drops $1.65 billion Anyscale deal, plans joint service launch",
+   "outlet": "로이터(Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/nscale-drops-165-billion-anyscale-deal-plans-joint-service-launch-5076001"
+  },
+  {
+   "title": "Nscale drops Anyscale deal amid cash crunch",
+   "outlet": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/nscale-drops-anyscale-deal-cash-crunch"
+  },
+  {
+   "title": "NVIDIA talks to backstop NScale data center are delayed",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9886148/NVIDIA-talks-to-backstop-NScale-data-center-are-delayed.aspx?xy=rss"
+  },
+  {
+   "title": "NScale axes $1.65b Anyscale deal in deepening cash crunch",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9886459/NScale-axes-165b-anyscale-deal-in-deepening-cash-crunch.aspx?xy=rss"
+  },
+  {
+   "title": "Some Nscale suppliers threaten to halt work",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2792726.d.html"
+  },
+  {
+   "title": "US compute-cloud stocks fall premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2771465.d.html"
+  },
+  {
+   "title": "US optical stocks fall premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5622642.d.html"
+  },
+  {
+   "title": "US storage stocks fall premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5622622.d.html"
+  },
+  {
+   "title": "US space stocks fall premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2771436.d.html"
+  },
+  {
+   "title": "Magnificent Seven fall premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2399777.d.html"
+  },
+  {
+   "title": "US stock index futures lower",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2771650.d.html"
+  },
+  {
+   "title": "Microsoft falls more than 2% premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6376229.d.html"
+  },
+  {
+   "title": "Stock futures slide with Nvidia filing, Fed in focus",
+   "outlet": "MarketScreener",
+   "url": "https://www.marketscreener.com/news/stock-futures-slide-with-nvidia-filing-fed-in-focus-ce7850dad180fe21"
+  },
+  {
+   "title": "Nvidia 10-Q deadline day",
+   "outlet": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-nvidia-10-q-deadline-day-live-filing-watch"
+  },
+  {
+   "title": "Fed set to push interest rates to 4.25% today",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/fed-set-to-push-interest-rates-to-4-25-today-as-wall-street-questions-how-high-borrowing-costs-go-in-2027"
+  },
+  {
+   "title": "ASML warns chip industry could face knock-on effect from US curbs",
+   "outlet": "The Edge Singapore",
+   "url": "https://www.theedgesingapore.com/news/semiconductor/asml-warns-chip-industry-face-knock-effect-us-curbs"
+  },
+  {
+   "title": "US Congress advances chip bills with 5-year exemption",
+   "outlet": "서울경제",
+   "url": "https://en.sedaily.com/world/2026/12/09/us-congress-advances-chip-3-bills-with-5-year-exemption-for"
+  },
+  {
+   "title": "ASML concerned about MATCH Act",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5589709.d.html"
+  },
+  {
+   "title": "Global semiconductor equipment sales projected to reach a record $279 billion in 2028",
+   "outlet": "SEMI",
+   "url": "https://www.newswire.ca/news-releases/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028-semi-reports-837051459.html"
+  },
+  {
+   "title": "Global semiconductor equipment sales to hit record in 2028",
+   "outlet": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/09/global-semiconductor-equipment-sales-to-hit-record-us279bil-in-2028"
+  },
+  {
+   "title": "Apple fights EU antitrust fine over Spotify",
+   "outlet": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/09/apple-fights-eu-antitrust-fine-spotify/"
+  },
+  {
+   "title": "Meta loses EU court fight over using user data for ads",
+   "outlet": "Business Standard",
+   "url": "https://www.business-standard.com/world-news/meta-loses-eu-court-fight-over-using-facebook-instagram-user-data-for-ads-126120900693_1.html"
+  },
+  {
+   "title": "Google strikes hydro deal with TEPCO, Sumitomo for Japan data centers",
+   "outlet": "닛케이 아시아",
+   "url": "https://asia.nikkei.com/business/energy/google-strikes-hydro-deal-with-tepco-sumitomo-for-japan-data-centers"
+  },
+  {
+   "title": "Tesla stock risks 26% drop as analyst resumes Sell",
+   "outlet": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/63982881/tesla-stock-risks-26-drop-as-analyst-says-spacex-merger-collapse-removes-blanketed-valuation-support-resumes-sell-rating"
+  },
+  {
+   "title": "China November passenger car retail sales",
+   "outlet": "Longbridge",
+   "url": "https://longbridge.com/en/news/308037842"
+  },
+  {
+   "title": "U.S., Canada near compromise on auto tariffs",
+   "outlet": "폴리티코(야후)",
+   "url": "https://www.yahoo.com/news/politics/articles/u-canada-near-compromise-auto-233740577.html"
+  },
+  {
+   "title": "SpaceX premarket price slips as share lockup ends",
+   "outlet": "Coinpedia",
+   "url": "https://coinpedia.org/crypto-live-news/spacex-premarket-price-slips-below-133-as-share-lockup-ends/"
+  },
+  {
+   "title": "Korea confirms Goheung as second space center site",
+   "outlet": "아주경제",
+   "url": "https://www.ajunews.com/view/20261209114028437"
+  },
+  {
+   "title": "Trump superintelligence task force convenes cybersecurity roundtable",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6299432.d.html"
+  },
+  {
+   "title": "US Tech Force to hire AI cybersecurity engineers",
+   "outlet": "악시오스",
+   "url": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers"
+  },
+  {
+   "title": "Warren to call for inspectors in AI labs",
+   "outlet": "StockNow(WSJ)",
+   "url": "https://stocknow.ai/en/breaking-news/g59vf2y2jsfded5fvgdra5gh/incoming-senate-banking-chair-warren-will-say-the-nvidia-chip-export-drama-shows"
+  },
+  {
+   "title": "Anthropic, Lightspeed back new AI startup punctua",
+   "outlet": "악시오스",
+   "url": "https://www.axios.com/2026/12/09/anthropic-lightspeed-punctua-ai-startup"
+  },
+  {
+   "title": "OpenAI expands multiyear collaboration with Millennium",
+   "outlet": "ROIC",
+   "url": "https://www.roic.ai/news/openai-expands-multiyear-collaboration-with-millennium-for-chatgpt-and-codex-access-12-08-2026"
+  },
+  {
+   "title": "Adobe earnings report December 9, 2026",
+   "outlet": "MarketBeat",
+   "url": "https://www.marketbeat.com/earnings/reports/2026-12-9-adobe-inc-stock/"
+  },
+  {
+   "title": "Navan CFO on 2028 growth",
+   "outlet": "Benzinga",
+   "url": "https://www.benzinga.com/markets/earnings/26/12/63985567/navan-cfo-says-much-of-the-work-to-deliver-2028-growth-is-already-done"
+  },
+  {
+   "title": "Oracle price target lowered to $225 at Jefferies",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/oracle-price-target-lowered-to-225-from-290-at-jefferies-thefly-news"
+  },
+  {
+   "title": "Oracle price target lowered to $180 at Morgan Stanley",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/oracle-price-target-lowered-to-180-from-210-at-morgan-stanley-thefly-news"
+  },
+  {
+   "title": "Oracle sets date for Q2 FY2027 earnings",
+   "outlet": "오라클 IR",
+   "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+  },
+  {
+   "title": "Asus November revenue",
+   "outlet": "udn",
+   "url": "https://udn.com/news/story/7252/9930054"
+  },
+  {
+   "title": "Delta Electronics November 2026 sales",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/company-announcements/delta-electronics-announces-november-2026-sales-revenues"
+  },
+  {
+   "title": "Romania drops NuScale small reactor plan",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2769675.d.html"
+  },
+  {
+   "title": "RBC cuts Micron target to $1000",
+   "outlet": "FinancialJuice(X)",
+   "url": "https://x.com/financialjuice/status/2130554403174465571"
+  },
+  {
+   "title": "Why is Sandisk stock falling Wednesday",
+   "outlet": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/63986051/why-is-sandisk-stock-falling-wednesday-2"
+  },
+  {
+   "title": "DIGITIMES 주요 기사(NAND 수출 통제·SK하이닉스 지분 매각 보류)",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/"
+  },
+  {
+   "title": "Broadcom earnings preview: AI revenue guidance",
+   "outlet": "heygotrade",
+   "url": "https://www.heygotrade.com/en/news/broadcom-earnings-preview-ai-revenue-guidance/"
+  },
+  {
+   "title": "Synopsys issues Q1 2027 guidance",
+   "outlet": "MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/guidance-synopsys-nasdaq-snps-issues-q1-2027-earnings-guidance-2026-12-08/"
+  },
+  {
+   "title": "Synopsys surges on strong outlook",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-surges-6-7-strong-214223267.html"
+  },
+  {
+   "title": "Synopsys premarket +4.6%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc3966509.d.html"
+  },
+  {
+   "title": "Japan, Korea stocks close lower",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6377898.d.html"
+  },
+  {
+   "title": "Taiwan foreign net selling",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2430833.d.html"
+  },
+  {
+   "title": "ASE November sales",
+   "outlet": "중앙통신사",
+   "url": "https://www.cna.com.tw/news/afe/202612090234.aspx"
+  },
+  {
+   "title": "Bitcoin rises above $49,000",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4035082.d.html"
+  },
+  {
+   "title": "Cboe and Ondo Finance to explore expanding global access to tokenized securities",
+   "outlet": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/cboe-and-ondo-finance-to-explore-expanding-global-access-to-tokenized-securities-302961674.html"
+  }
+ ]
+}
