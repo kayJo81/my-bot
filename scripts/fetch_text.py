@@ -33,7 +33,7 @@ for url in [u for a in sys.argv[1:] for u in a.split() if u]:
         print("실패:", e)
         continue
     s = BeautifulSoup(h, "html.parser")
-    for t in s(["script", "style", "nav", "footer", "header"]):
+    for t in s(["script", "style", "nav", "footer", "header", "ix:header"]):  # ix:header=iXBRL 숨김 메타데이터
         t.decompose()
     for a in s.select("a[href]"):  # 실적·보고서 관련 링크는 주소도 함께 출력
         tx = a.get_text(" ", strip=True)
@@ -46,4 +46,4 @@ for url in [u for a in sys.argv[1:] for u in a.split() if u]:
             print(" | ".join(c.get_text(" ", strip=True) for c in tr.select("th,td")))
         tb.decompose()
     txt = "\n".join(l.strip() for l in main.get_text("\n").splitlines() if l.strip())
-    print(txt[:30000])
+    print(txt[: 400000 if "sec.gov/Archives" in url else 30000])  # SEC 공시 원문은 길어서 넉넉히
