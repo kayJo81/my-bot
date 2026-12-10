@@ -1,5 +1,5 @@
 {
- "last_ts": 1796857725,
+ "last_ts": 1796861357,
  "posted": [
   {
    "date": "2026-11-22",
@@ -936,6 +936,12 @@
    "ticker": "MKT",
    "topic": "(사용자 요청) 12월 10일 시장 동향 PDF(12/9 마감: FOMC 인상·워시 발언에 보합 회복, 반도체 나흘 만에 반등)",
    "url": "https://blog.naver.com/yidiar/224510721837"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "ANT",
+   "topic": "Nscale 모나크(앤트로픽용) 데이터센터 공사 단계적 중단, 자금 조달 미완",
+   "url": "https://blog.naver.com/yidiar/224510791050"
   }
  ]
 }
