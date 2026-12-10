@@ -35,6 +35,7 @@ for x in sorted(items, key=lambda x: x["ts"]):
         text = re.sub(r"(?i)micron|마이크론", "", text)
     if "超微电脑" in (x.get("h") or "") and not re.search(r"AMD|超威", x.get("h") or ""):  # 超微电脑(슈퍼마이크로)가 번역에서 AMD로 오역
         text = re.sub(r"AMD", "", text)
+    text = re.sub(r"(?i)IREN\s*S\.?\s*P\.?\s*A\.?", "", text)  # 이탈리아 전력회사 IREN S.p.A는 IREN(아이렌)과 다름
     for tk, (g, p) in pats.items():
         if p.search(text):
             out.setdefault(tk, {"group": g, "items": []})["items"].append({
