@@ -1,5 +1,5 @@
 {
- "last_ts": 1796915385,
+ "last_ts": 1796918939,
  "posted": [
   {
    "date": "2026-11-22",
@@ -972,6 +972,12 @@
    "ticker": "AMZN",
    "topic": "아마존 레오-렐러티비티 테란 R 발사 70회+ 계약(28회 확정)",
    "url": "https://blog.naver.com/yidiar/224511824408"
+  },
+  {
+   "date": "2026-12-11",
+   "ticker": "IBM",
+   "topic": "IBM 퀀텀 데이: 10년 안 양자 연 매출 잠재력 300억 달러, 2030년 수주잔고 50억 달러 가까이",
+   "url": "https://blog.naver.com/yidiar/224511861439"
   }
  ]
 }
