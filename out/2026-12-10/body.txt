@@ -1,0 +1,135 @@
+2026년 12월 10일 개장 전 섹터별 이슈체크
+
+2026년 12월 10일 목요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:23까지 나온 소식을 모았습니다.
+등락률은 수요일(9일) 종가 대비 프리마켓 기준이고, 오늘 밤 22:30에는 11월 소비자물가지수가 나옵니다.
+
+[그림1]
+
+어제 연준이 금리를 올리고 2027년 추가 인상을 시사한 뒤, 밤사이 브로드컴·어도비 실적과 엔비디아 분기보고서가 한꺼번에 나왔습니다. 브로드컴은 숫자가 좋았지만 마진 하락 예고에 목표가가 줄줄이 낮아졌고, 어도비는 내년 가이던스가 실망스러웠습니다. 데이터센터 자금 조달 우려도 이어지면서 나스닥 100 선물은 약세이고, 오늘 밤 소비자물가가 다음 방향을 가를 것으로 보입니다.
+
+[그림2]
+
+브로드컴의 4분기 AI 반도체 매출은 223억 달러로 1년 새 3.5배가 됐고, 1분기에는 260억 달러를 제시했습니다. 내년 AI 매출 목표도 1,150억 달러에서 1,250억 달러로 올렸습니다. 그런데도 RBC·모건스탠리·웰스파고가 목표가를 낮췄는데, 매출총이익률이 73%에서 71%로 내려간다는 가이던스와 반도체 전반의 밸류에이션 하락을 반영한 것입니다.
+
+[그림3]
+
+마진 하락은 AI 칩과 랙 단위 공급 비중이 늘고 메모리 탑재가 많아지는 데서 옵니다. 매출이 빠르게 늘수록 이익률은 내려가는 구조라, 시장이 '얼마나 파느냐'보다 '얼마나 남기느냐'를 보기 시작했다는 신호로 읽힙니다. 혹 탄 CEO는 2027년 최대 고객으로 앤트로픽과 오픈AI를 꼽았고, 씨티는 브로드컴을 2027년 최선호 종목으로 올렸습니다.
+
+[그림4]
+
+어도비의 4분기 실적과 1분기 가이던스는 예상을 넘었지만, 내년 연간 매출 가이던스 279억~281억 달러가 시장 예상보다 10억 달러가량 낮았습니다. 1분기 숫자가 좋아 보이는 것은 내년이 53주짜리 회계연도라 1분기에 한 주가 더 들어가기 때문이고, 이를 빼면 성장률이 3% 안팎으로 떨어집니다.
+
+[그림5]
+
+반복 매출(ARR) 성장 가이던스도 3% 수준으로 시장 예상 8%를 크게 밑돌았고, 크리에이티브 클라우드 매출은 내년 보합으로 제시됐습니다. 생성형 AI가 디자인 도구 수요를 대체한다는 우려를 숫자가 확인해 준 셈이라, 좌석 과금형 소프트웨어 전반으로 부담이 번질 수 있습니다.
+
+[그림6]
+
+엔비디아는 연장된 시한을 한 시간도 남기지 않고 분기보고서를 냈습니다. 실적 수치 재작성은 없었지만 경영진 기조 등 내부통제의 중대한 취약점은 그대로 남았고, 메가스피드 관련 매출도 재분류하지 않았습니다. 대만 고객 집중도가 높다는 점과 네오클라우드 파트너의 자금 위험도 새로 드러났습니다. 젠슨황은 오늘 하원 정보위원회 비공개 청문회에 출석합니다.
+
+[그림7]
+
+메타는 EU 반독점 조사에서 내부 문서를 대량으로 내라는 집행위원회 요구를 다툰 소송에서 최종 패소했습니다. 아마존은 AI 에이전트형 알렉사를 쓰는 모바일 기기를 2027년부터 여러 종 내놓겠다고 밝혔습니다. 빅테크는 프리마켓에서 메타를 빼고 대체로 약세입니다.
+
+[그림8]
+
+스페이스X는 애리조나에 최대 6GW 규모 데이터센터를 짓기 위한 카운티 구역 심의를 통과했습니다. 이의신청 기간과 전력 계약 승인이 남아 있지만, xAI를 합친 뒤 AI 인프라 투자를 본격화하는 흐름입니다. 테슬라는 이번 주 들어 15% 빠진 뒤 프리마켓에서 소폭 반등하고 있습니다.
+
+[그림9]
+
+로젠블랫이 앤트로픽에 대해 처음으로 매수 의견을 내며 클로드의 성장과 이익률 개선 여력이 아직 덜 반영됐다고 봤습니다. 팔란티어는 싱킹머신즈랩과 손잡고 기업 고객이 직접 오픈 모델을 미세조정해 소유하도록 했습니다. 어도비 여파로 소프트웨어는 프리마켓에서 약세입니다.
+
+[그림10]
+
+코튼 상원의원은 미국산 오픈 모델을 키우는 법안을 내놓으며 오픈 모델 금지를 명시적으로 막았습니다. 반대로 하원에서는 중국 등 우려국 이용자의 AI 모델 다운로드를 등록하게 하는 법안이 나와, 오픈 모델을 두고 육성과 통제가 동시에 논의되고 있습니다.
+
+[그림11]
+
+블루아울이 스택의 아시아태평양 데이터센터 매각을 가격 이견으로 멈췄고, 블룸버그는 Nscale 자금난이 투자심리를 누르고 있다고 전했습니다. 엔비디아도 분기보고서에서 네오클라우드 파트너의 자금 조달과 전력 지연 위험을 짚었습니다. 어제 반등했던 네오클라우드는 프리마켓에서 다시 2~3% 밀리고 있습니다.
+
+[그림12]
+
+광통신 장비 업체 시에나는 1분기 매출총이익률 가이던스가 예상에 못 미치며 프리마켓에서 6% 가까이 내리고 있습니다. 브로드컴과 마찬가지로 AI 수요가 커도 마진이 받쳐 주는지를 시장이 따지는 모습입니다. 서버·냉각·원자력주도 어제 반등 뒤 숨 고르기 중입니다.
+
+[그림13]
+
+씨티는 반도체 사이클이 후반부에 들어섰다고 보고 AMD와 인텔 목표가를 낮췄지만, 2027년 하반기 회복을 앞두고 사 둘 시점이라며 매수 의견은 유지했습니다. 인텔은 메모리 가격 부담으로 PC 시장이 내년에도 10%가량 줄 것으로 봤습니다. 어제 크게 오른 칩 설계주는 프리마켓에서 2% 안팎 내리고 있습니다.
+
+[그림14]
+
+씨티는 마이크론 목표가를 낮췄지만 17일 실적은 예상 수준일 것이고 D램 계약가도 보합에서 상승을 예상했습니다. SK하이닉스는 중국 의존을 줄이기 위해 말레이시아에 범용 메모리 후공정 공장을 추진합니다. DIGITIMES는 AI 메모리 열기가 식으며 슈퍼사이클에 균열이 생길 수 있다고 짚었습니다.
+
+[그림15]
+
+트렌드포스 집계로 3분기 파운드리 10대 업체 매출은 사상 최대였고 TSMC 점유율은 74%로 더 높아졌습니다. 일부 반도체 업체는 내년부터 가격을 올린다고 통보했습니다. 코스피는 연준 불확실성이 걷히고 미국 반도체가 강세를 보인 덕에 1.7% 올랐고, SK하이닉스는 장중 6% 넘게 오르기도 했습니다.
+
+[그림16]
+
+비트코인은 어제 5만 달러를 되찾았지만 연준의 추가 인상 시사와 소비자물가 경계에 다시 5% 가까이 밀려 4만 8천 달러 아래로 내려왔습니다. 관련주도 프리마켓에서 일제히 약세입니다. 바이낸스는 양자컴퓨터 위협에 대비해 시스템을 미국 표준기술연구소의 양자내성 암호 표준으로 옮기고 있다고 밝혔습니다.
+
+출처 링크 (2026-12-10 KST)
+· Broadcom posts Q4 double beat, strong outlook as AI revenue soars (Benzinga): https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars
+· Broadcom Q4 2026 earnings report (CNBC): https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
+· Broadcom Q4 profit surges, raises dividend 11% (RTTNews): https://www.rttnews.com/3721927/broadcom-q4-profit-surges-as-revenue-nearly-doubles-raises-dividend-11.aspx
+· Earnings call transcript: Broadcom tops Q4 2026 forecasts, lifts AI outlook (Investing.com): https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5077811
+· RBC cuts Broadcom target to $350 (FinancialJuice): https://www.financialjuice.com/News/9888110/Broadcom-RBC-cuts-target-price-to-350-from-400.aspx?xy=rss
+· Broadcom price target lowered to $470 at Morgan Stanley (TipRanks): https://www.tipranks.com/news/the-fly/broadcom-price-target-lowered-to-470-from-505-at-morgan-stanley-thefly-news
+· Broadcom price target lowered to $475 at Wells Fargo (TipRanks): https://www.tipranks.com/news/the-fly/broadcom-price-target-lowered-to-475-from-545-at-wells-fargo-thefly-news
+· Broadcom moved to top compute semis pick at Citi (TipRanks): https://www.tipranks.com/news/the-fly/broadcom-moved-to-top-compute-semis-pick-at-citi-thefly-news
+· Melius raises Broadcom target to $420 (Investing.com): https://www.investing.com/news/analyst-ratings/broadcom-stock-price-target-raised-to-420-by-melius-on-ai-demand-93CH-5078869
+· Broadcom up about 2% premarket (월스트리트견문): https://wallstreetcn.com/livenews/3213316
+· Adobe Q4 FY2026 investor datasheet (어도비 IR): https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf
+· Adobe Q4 FY2026 earnings, weak outlook (StockAnalysis): https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/
+· Adobe stock falls on fiscal 2027 revenue forecast (Quartz): https://qz.com/adobe-stock-falls-revenue-forecast-fiscal-2027-120926
+· Adobe price target lowered to $210 at Morgan Stanley (TipRanks): https://www.tipranks.com/news/the-fly/adobe-price-target-lowered-to-210-from-240-at-morgan-stanley-thefly-news
+· Adobe falls 5.6% premarket (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsf3719923.d.html
+· Morgan Stanley cuts Broadcom and Adobe targets (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsc6072966.d.html
+· Meta loses top court spat over EU antitrust document demands (블룸버그): https://www.bloomberg.com/news/articles/2026-12-10/meta-loses-top-court-spat-over-eu-s-antitrust-document-demands
+· Meta loses fight in EU data dispute (Business Recorder): https://www.brecorder.com/news/40452989/meta-loses-fight-in-eu-data-dispute-court-confirms-eu-regulatory-power
+· Amazon plans slew of mobile devices for Alexa agent starting in 2027 (블룸버그): https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027
+· Cochise County zoning commission approves SpaceX data center (Tucson Sentinel): https://www.tucsonsentinel.com/local/report/120926_cochise_data_center/cochise-county-zoning-commission-approves-spacex-data-center-by-7-2-vote
+· SpaceX Arizona supercomputer campus gets key approval (ANI): https://www.aninews.in/news/business/spacexs-arizona-supercomputer-campus-gets-key-approval-projected-community-investment-reaches-usd-164-billion20261210135350/
+· SpaceX clears key hurdle for Arizona data center (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcrskn6413453.d.html
+· New York Times sues SpaceX over alleged AI misuse (Jurist): https://www.jurist.org/news/2026/12/new-york-times-sues-spacex-over-alleged-ai-misuse-of-copyrighted-materials/
+· Renault Korea to distribute Geely brand (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsf3719764.d.html
+· Rosenblatt initiates Anthropic with Buy, $145 target (Investing.com): https://www.investing.com/news/analyst-ratings/rosenblatt-initiates-anthropic-stock-with-buy-sets-145-target-93CH-5077769
+· ChatGPT incident (오픈AI 상태 페이지): https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN
+· Palantir and Thinking Machines Lab partner (BusinessWire): https://www.financialcontent.com/article/bizwire-2026-12-10-palantir-and-thinking-machines-lab-partner-to-enable-commercial-customers-to-train-and-own-their-ai-models
+· Wedbush adds AppLovin to best ideas (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcsayc3725485.d.html
+· Cotton moves to bolster US AI models over Chinese competitors (세마포): https://www.semafor.com/article/12/10/2026/cotton-moves-to-bolster-us-ai-models-over-chinese-competitors
+· Gottheimer, Moolenaar introduce TRACE Act (고트하이머 의원실): https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools
+· NATO cyber experts warn of AI hacker threat (월스트리트견문): https://wallstreetcn.com/livenews/3213263
+· Blue Owl drops sale of Stack's Asia-Pacific data centers (로이터(WHBL)): https://whbl.com/2026/12/10/blue-owl-drops-sale-of-stacks-asia-pacific-data-centers-bloomberg-news-reports/
+· Nasdaq 100 futures fall as Nscale's cash crunch hits sentiment (블룸버그): https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment
+· US compute-cloud and optical stocks fall premarket (시나): https://finance.sina.com.cn/7x24/
+· Ciena Q1 gross margin guidance (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcsaym5404586.d.html
+· Ciena falls 6.2% premarket (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcsaxz6017191.d.html
+· Swiss National Bank on AI infrastructure (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsp5413644.d.html
+· US natural gas futures up 3% (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcsayc3725222.d.html
+· Bitcoin slips under $48,000 as traders brace for CPI (CoinDesk): https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike
+· Spot bitcoin ETFs take in $418M (GlobalEye24): https://globaleye24.com/news/spot-bitcoin-etfs-take-in-418m-biggest-day-in-over-a-month-4629
+· Bitcoin falls below $48,000 (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsc5991288.d.html
+· November inflation forecast at 3.7% (IndexBox): https://www.indexbox.io/blog/november-inflation-forecast-at-37-as-fed-signals-more-rate-hikes/
+· FactSet November CPI forecast (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcrskp8947356.d.html
+· Nasdaq 100 futures pare losses to 0.5% (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcsaxz5989373.d.html
+· Nvidia files 10-Q (악시오스): https://axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed
+· Nvidia SEC filing: what Wall Street is watching (Benzinga): https://www.benzinga.com/markets/tech/26/12/64021113/nvidia-sec-filing-huang-wall-street
+· CRWV, IREN, NBIS dip after Nvidia filing (야후 파이낸스): https://finance.yahoo.com/markets/stocks/articles/crwv-iren-nbis-dip-nvidia-041958065.html
+· About a quarter of Nvidia revenue from five Taiwan assemblers (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcrski3786212.d.html
+· Huang heads to House Intel committee for classified hearing (세마포): https://www.semafor.com/article/12/10/2026/huang-heads-to-house-intel-committee-for-classified-hearing
+· Micron price target lowered to $1,000 at Citi (TipRanks): https://www.tipranks.com/news/the-fly/micron-price-target-lowered-to-1000-from-1300-at-citi-thefly-news
+· AMD price target lowered to $720 at Citi (TipRanks): https://www.tipranks.com/news/the-fly/amd-price-target-lowered-to-720-from-800-at-citi-thefly-news
+· Intel price target lowered to $90 at Citi (TipRanks): https://www.tipranks.com/news/the-fly/intel-price-target-lowered-to-90-from-100-at-citi-thefly-news
+· Intel sees PC weakness in 2027 (야후 파이낸스): https://finance.yahoo.com/technology/articles/intel-sees-pc-weakness-2027-211216412.html
+· SK hynix plans Malaysia back-end plant for commodity memory (서울경제): https://en.sedaily.com/economy/2026/12/10/sk-hynix-plans-malaysia-back-end-plant-for-commodity-memory
+· SK hynix packaging plant (DIGITIMES): https://www.digitimes.com/news/a20261210VL222/sk-hynix-packaging-plant-testing-capacity.html
+· DIGITIMES 주요 기사(엔비디아·라피더스 협력, TSMC 11월 매출, 메모리 슈퍼사이클) (DIGITIMES): https://www.digitimes.com/
+· Global top ten foundry revenue rises 13.9% QoQ in 3Q26 (TechPowerUp): https://www.techpowerup.com/355673/global-top-ten-foundry-revenue-rises-13-9-qoq-in-3q26
+· Chipmakers issue new price-increase letters (차이롄서(시나)): https://k.sina.cn/article_1644983660_620c756c02001yzb8.html
+· KOSPI climbs nearly 2% as chip stocks rally, Fed concerns fade (코리아타임스): https://www.koreatimes.co.kr/economy/20261210/kospi-climbs-nearly-2-as-chip-stocks-rally-fed-concerns-fade
+· Nikkei 225 closes up 0.8% (월스트리트견문): https://wallstreetcn.com/livenews/3213237
+· Taiwan foreign net selling NT$8.3B (시나): https://finance.sina.cn/7x24/2026-12-10/detail-inkcrskf6019630.d.html
+· Stock market today: futures fall ahead of CPI (Benzinga): https://www.benzinga.com/markets/equities/26/12/64023892/stock-market-today-dow-jones-sp-500-futures-fall-ahead-of-cpi-report-avgo-adbe-mtn-resorts-in-focus
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크(1/2), 그림7=메가테크(2/2), 그림8=모빌리티, 그림9=AI 소프트웨어(1/2), 그림10=AI 소프트웨어(2/2), 그림11=AI 인프라(1/2), 그림12=AI 인프라(2/2), 그림13=반도체(1/3), 그림14=반도체(2/3), 그림15=반도체(3/3), 그림16=크립토

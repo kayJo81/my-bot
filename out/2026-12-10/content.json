@@ -1,0 +1,1055 @@
+{
+ "date": "2026-12-10",
+ "window": "15:30~21:23 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "브로드컴 AI 매출 +245%·가이던스 상향에도 목표가 줄하향",
+  "어도비 내년 매출 가이던스 예상 하회, 프리마켓 −6.6%",
+  "나스닥 100 선물 하락… AI 데이터센터 자금 우려 여진",
+  "스페이스X 애리조나 6GW 데이터센터, 카운티 심의 통과",
+  "코스피 +1.71%·SK하이닉스 +3.17%, 비트코인 4만 8천 달러 아래로"
+ ],
+ "checklist": [
+  "22:30 KST 11월 CPI(예상 전년비 3.7%, 근원 2.9%)",
+  "젠슨황 하원 정보위 비공개 청문회(14:00 ET)",
+  "장 마감 후 코스트코·플래닛랩스 실적",
+  "11일 예산 시한 · 나스닥 100 정기 변경 발표",
+  "14일 오라클 실적 · 17~18일 일본은행 회의"
+ ],
+ "issues": [
+  {
+   "title": "브로드컴 AI 매출 +245%, 그래도 목표가 줄하향",
+   "subtitle": "[신규] 1분기 AI 매출 가이던스 260억 달러·내년 AI 목표 1,250억 달러 · 매출총이익률 하락 예고에 증권사 목표가 하향",
+   "timeline": [
+    {
+     "t": "9일",
+     "text": "[배경] 장 마감 후 4분기 실적, 시간외 최대 +4%대"
+    },
+    {
+     "t": "15:39",
+     "text": "RBC 목표가 400 → 350달러(중립)… 매출총이익률 하락 반영"
+    },
+    {
+     "t": "19:15",
+     "text": "모건스탠리 505 → 470달러(비중확대)"
+    },
+    {
+     "t": "20:22",
+     "text": "씨티 \"2027년 최선호 컴퓨팅 반도체\"… 웰스파고는 545 → 475달러"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "4분기 매출",
+     "value": "354.4억 달러",
+     "note": "+97%, 예상 348.8억",
+     "dir": "up"
+    },
+    {
+     "label": "4분기 AI 반도체",
+     "value": "223억 달러",
+     "note": "+245%, 회사 가이던스 217억",
+     "dir": "up"
+    },
+    {
+     "label": "1분기 AI 가이던스",
+     "value": "260억 달러",
+     "note": "매출 가이던스 약 387억",
+     "dir": "up"
+    },
+    {
+     "label": "매출총이익률",
+     "value": "73% → 71%",
+     "note": "1분기 가이던스",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "내년 AI 매출 목표 1,150억 → 1,250억 달러, 네트워킹이 상향 주도(씨티)",
+    "AI 칩 비중·메모리 탑재 증가로 매출총이익률 하락… 혹 탄 \"마진이 그대로라고 가정하지 말라\"",
+    "2027년 최대 고객은 앤트로픽·오픈AI 예상, 배당 11% 인상"
+   ],
+   "chips": [
+    {
+     "name": "브로드컴",
+     "chg": "+1.67%"
+    },
+    {
+     "name": "마벨",
+     "chg": "-2.07%"
+    },
+    {
+     "name": "AMD",
+     "chg": "-2.08%"
+    },
+    {
+     "name": "TSMC",
+     "chg": "-1.35%"
+    }
+   ],
+   "checks": [
+    "정규장에서 상승 유지 여부",
+    "매출총이익률 하락 폭 해석",
+    "AI 칩 경쟁사로 번지는지"
+   ],
+   "source": "CNBC, Benzinga, TheFly(TipRanks), Investing.com, 시나"
+  },
+  {
+   "title": "어도비 내년 가이던스 실망, 프리마켓 −6.6%",
+   "subtitle": "[신규] 4분기는 예상 상회 · 내년 매출 가이던스 컨센서스 약 10억 달러 하회 · ARR 성장 약 3%로 둔화",
+   "timeline": [
+    {
+     "t": "9일",
+     "text": "[배경] 실적 앞두고 정규장 −5.66%"
+    },
+    {
+     "t": "9일",
+     "text": "[배경] 장 마감 후 4분기 매출 68.7억 달러, EPS 6.38달러로 예상 상회"
+    },
+    {
+     "t": "18:06",
+     "text": "내년 매출 가이던스 중간값이 예상 밑돌아 프리마켓 −5.6%"
+    },
+    {
+     "t": "19:15",
+     "text": "모건스탠리 목표가 240 → 210달러(비중축소)"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "내년 매출 가이던스",
+     "value": "279억~281억 달러",
+     "note": "예상 약 290.5억",
+     "dir": "down"
+    },
+    {
+     "label": "내년 ARR 성장",
+     "value": "약 3%",
+     "note": "예상 약 8%, 올해 9.5%",
+     "dir": "down"
+    },
+    {
+     "label": "1분기 매출 가이던스",
+     "value": "73억~73.5억 달러",
+     "note": "53주 회계연도 추가 1주 효과 약 5.2억",
+     "dir": ""
+    },
+    {
+     "label": "어도비",
+     "value": "-6.58%",
+     "note": "프리마켓 21:23 KST",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "크리에이티브 클라우드 매출 내년 보합 전망",
+    "1분기 가이던스 호조는 추가 1주 효과… 이를 빼면 내년 성장률 약 3%",
+    "모건스탠리: 분기 ARR 공개 중단도 부담"
+   ],
+   "chips": [
+    {
+     "name": "어도비",
+     "chg": "-6.58%"
+    },
+    {
+     "name": "허브스팟",
+     "chg": "-1.32%"
+    },
+    {
+     "name": "세일즈포스",
+     "chg": "-1.13%"
+    },
+    {
+     "name": "서비스나우",
+     "chg": "-0.74%"
+    }
+   ],
+   "checks": [
+    "정규장 낙폭과 저가 매수 유입 여부",
+    "다른 SaaS로 번지는지",
+    "신임 CEO의 AI 수익화 계획"
+   ],
+   "source": "어도비 IR, StockAnalysis, Quartz, TheFly(TipRanks), 시나"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "분기보고서 시한 직전 제출… 실적 재작성 없음, 내부통제 중대한 취약점은 유지"
+     },
+     {
+      "label": "사실",
+      "text": "대만 본사 직접 고객 5곳이 대만 매출의 91%, 전체의 약 4분의 1(16:54)"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 라피더스·어드밴테스트·TEL과 칩 제조 AI 협력 확대"
+     },
+     {
+      "label": "체크",
+      "text": "젠슨황 하원 정보위 비공개 청문회(14:00 ET 예정, 내용 비공개)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아",
+      "chg": "-0.20%"
+     }
+    ],
+    "source": "악시오스, Benzinga, DIGITIMES, 세마포, 시나"
+   },
+   {
+    "company": "메타 · 아마존 · 애플",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "EU 최고법원, 반독점 조사 자료 요구 다툰 메타 상고 기각… 확정 판결"
+     },
+     {
+      "label": "사실",
+      "text": "블룸버그: 아마존, 2027년부터 AI 에이전트 알렉사용 모바일 기기 여러 종 출시"
+     },
+     {
+      "label": "영향",
+      "text": "빅테크 프리마켓 대체로 하락, 메타만 소폭 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "메타",
+      "chg": "+0.58%"
+     },
+     {
+      "name": "알파벳",
+      "chg": "-0.49%"
+     },
+     {
+      "name": "MSFT",
+      "chg": "-0.67%"
+     },
+     {
+      "name": "아마존",
+      "chg": "-0.79%"
+     },
+     {
+      "name": "애플",
+      "chg": "-1.12%"
+     }
+    ],
+    "source": "블룸버그, Business Recorder, 시나"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "스페이스X",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "애리조나 코치스 카운티, 500억 달러·최대 6GW 데이터센터 특별사용 허가 7대 2 승인"
+     },
+     {
+      "label": "체크",
+      "text": "15일 이의신청 기간, 카운티 감독위·전력계약 승인 남음"
+     },
+     {
+      "label": "사실",
+      "text": "스페이스X \"미국 4개 슈퍼컴퓨팅 단지 지역 투자 1,640억 달러\"(회사 추산)"
+     },
+     {
+      "label": "배경",
+      "text": "뉴욕타임스, 그록 저작권 침해로 스페이스X(옛 xAI) 제소"
+     }
+    ],
+    "chips": [
+     {
+      "name": "스페이스X",
+      "chg": "+0.34%"
+     },
+     {
+      "name": "로켓랩",
+      "chg": "-1.06%"
+     },
+     {
+      "name": "AST스페이스모바일",
+      "chg": "-1.04%"
+     }
+    ],
+    "source": "Tucson Sentinel, ANI, Jurist"
+   },
+   {
+    "company": "테슬라 · 완성차",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "테슬라 이번 주 15% 급락 뒤 프리마켓 +0.8% 소폭 반등"
+     },
+     {
+      "label": "사실",
+      "text": "르노·지리 협력 확대… 르노코리아가 한국에서 지리 브랜드 공식 판매"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "+0.80%"
+     }
+    ],
+    "source": "시나, 월스트리트견문"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽 · 오픈AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "로젠블랫, 앤트로픽 매수 의견·목표가 145달러로 분석 개시… 1~9월 매출 332억 달러"
+     },
+     {
+      "label": "의미",
+      "text": "브로드컴 \"2027년 최대 고객은 앤트로픽·오픈AI\""
+     },
+     {
+      "label": "사실",
+      "text": "챗GPT 웹 대화 오류 18:33~19:40 KST 발생 후 복구"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽",
+      "chg": "+1.89%"
+     }
+    ],
+    "source": "Investing.com, 오픈AI 상태 페이지, Benzinga"
+   },
+   {
+    "company": "팔란티어 · 소프트웨어",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "팔란티어, 싱킹머신즈랩과 제휴… 고객이 AIP에서 오픈 모델을 미세조정해 가중치 소유"
+     },
+     {
+      "label": "사실",
+      "text": "웨드부시, 앱러빈을 최선호 종목 목록에 추가(21:07)"
+     },
+     {
+      "label": "영향",
+      "text": "어도비 여파에 소프트웨어 프리마켓 약세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "팔란티어",
+      "chg": "-1.50%"
+     },
+     {
+      "name": "허브스팟",
+      "chg": "-1.32%"
+     },
+     {
+      "name": "세일즈포스",
+      "chg": "-1.13%"
+     },
+     {
+      "name": "앱러빈",
+      "chg": "-1.03%"
+     }
+    ],
+    "source": "BusinessWire, 시나"
+   },
+   {
+    "company": "AI 정책",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "세마포: 코튼 상원의원, 미국 오픈 모델 육성 법안 추진… 오픈 모델 금지는 명시적으로 막음"
+     },
+     {
+      "label": "배경",
+      "text": "하원 TRACE법 발의: 중국 등 우려국 이용자의 AI 모델 업·다운로드 등록 의무"
+     },
+     {
+      "label": "사실",
+      "text": "NATO 사이버 방어 전문가 \"AI 해커 위협에 민감 데이터는 오프라인으로\""
+     }
+    ],
+    "chips": [],
+    "source": "세마포, 고트하이머 의원실, 시나"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "데이터센터 자금",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "블룸버그: 블루아울, 200억~250억 달러 규모 스택 아시아태평양 데이터센터 매각 중단… 가격 이견"
+     },
+     {
+      "label": "사실",
+      "text": "블룸버그: Nscale 자금난이 투자심리 눌러 나스닥 100 선물 하락"
+     },
+     {
+      "label": "배경",
+      "text": "엔비디아 분기보고서, 네오클라우드 파트너의 자금 조달·전력 지연 위험 명시"
+     },
+     {
+      "label": "영향",
+      "text": "컴퓨팅 클라우드 관련주 개장 전 일제히 하락(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "IREN",
+      "chg": "-2.88%"
+     },
+     {
+      "name": "코어위브",
+      "chg": "-2.39%"
+     },
+     {
+      "name": "네비우스",
+      "chg": "-2.36%"
+     },
+     {
+      "name": "테라울프",
+      "chg": "-2.32%"
+     },
+     {
+      "name": "애플라이드디지털",
+      "chg": "-1.92%"
+     }
+    ],
+    "source": "블룸버그, 로이터, 시나"
+   },
+   {
+    "company": "시에나 · 광통신",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "시에나, 4분기 실적 발표 뒤 프리마켓 −6.2%(21:05)"
+     },
+     {
+      "label": "사실",
+      "text": "1분기 조정 매출총이익률 가이던스 44~45%, 예상 45.1% 하회"
+     },
+     {
+      "label": "영향",
+      "text": "광통신주 개장 전 일제히 하락(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "시에나",
+      "chg": "-5.58%"
+     },
+     {
+      "name": "코닝",
+      "chg": "-1.83%"
+     },
+     {
+      "name": "코히런트",
+      "chg": "-1.18%"
+     },
+     {
+      "name": "루멘텀",
+      "chg": "-1.16%"
+     }
+    ],
+    "source": "시나"
+   },
+   {
+    "company": "서버 · 전력",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "전날 반등한 서버·냉각·원자력주 프리마켓 1~3% 하락"
+     },
+     {
+      "label": "사실",
+      "text": "스위스 중앙은행 \"AI 인프라 확장이 예상보다 세계 경제를 더 강하게 지지할 수도\""
+     },
+     {
+      "label": "사실",
+      "text": "미국 천연가스 선물 3% 넘게 상승, 3.758달러(21:07)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "센트러스",
+      "chg": "-3.17%"
+     },
+     {
+      "name": "오클로",
+      "chg": "-2.15%"
+     },
+     {
+      "name": "버티브",
+      "chg": "-1.83%"
+     },
+     {
+      "name": "슈퍼마이크로",
+      "chg": "-1.38%"
+     },
+     {
+      "name": "델",
+      "chg": "-1.21%"
+     }
+    ],
+    "source": "시나"
+   }
+  ],
+  "semis": [
+   {
+    "company": "칩 설계 · 씨티 전망",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "씨티 \"반도체 사이클 후반\"… AMD 800 → 720달러, 인텔 100 → 90달러(매수 유지)"
+     },
+     {
+      "label": "의미",
+      "text": "2027년 동남아 첨단칩 수출 점검에 변동성 예상, 하반기 회복 앞두고 매수 권고"
+     },
+     {
+      "label": "배경",
+      "text": "인텔 \"PC 시장 2026년 −12%, 2027년 −10%\"… 메모리 가격 부담"
+     },
+     {
+      "label": "영향",
+      "text": "전날 급등한 칩 설계주 프리마켓 −2% 안팎"
+     }
+    ],
+    "chips": [
+     {
+      "name": "인텔",
+      "chg": "-2.47%"
+     },
+     {
+      "name": "퀄컴",
+      "chg": "-2.12%"
+     },
+     {
+      "name": "AMD",
+      "chg": "-2.08%"
+     },
+     {
+      "name": "마벨",
+      "chg": "-2.07%"
+     },
+     {
+      "name": "ARM",
+      "chg": "-1.89%"
+     }
+    ],
+    "source": "TheFly(TipRanks), 야후 파이낸스, 시나"
+   },
+   {
+    "company": "메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "씨티, 마이크론 목표가 1,300 → 1,000달러(매수 유지)… 17일 실적은 예상 수준 전망"
+     },
+     {
+      "label": "사실",
+      "text": "SK하이닉스, 말레이시아에 범용 메모리 후공정 공장 추진… 부지·규모는 검토 중"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: \"AI 메모리 열기 식으며 슈퍼사이클 균열 우려\""
+     },
+     {
+      "label": "영향",
+      "text": "스토리지주 개장 전 일제히 하락(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "-2.46%"
+     },
+     {
+      "name": "시게이트",
+      "chg": "-2.41%"
+     },
+     {
+      "name": "샌디스크",
+      "chg": "-2.29%"
+     },
+     {
+      "name": "웨스턴디지털",
+      "chg": "-2.26%"
+     },
+     {
+      "name": "마이크론",
+      "chg": "-1.65%"
+     }
+    ],
+    "source": "TheFly(TipRanks), 서울경제, DIGITIMES, 시나"
+   },
+   {
+    "company": "파운드리 · 가격 인상",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "트렌드포스: 3분기 파운드리 10대 매출 609.4억 달러(+13.9%) 최대, TSMC 점유율 74%"
+     },
+     {
+      "label": "사실",
+      "text": "파워인티그레이션 내년 1분기, 알테라 1월 17일부터 가격 인상 통지"
+     },
+     {
+      "label": "배경",
+      "text": "TSMC 11월 매출 전년 대비 +63.5%"
+     }
+    ],
+    "chips": [
+     {
+      "name": "AMAT",
+      "chg": "-2.58%"
+     },
+     {
+      "name": "램리서치",
+      "chg": "-2.29%"
+     },
+     {
+      "name": "TSMC ADR",
+      "chg": "-1.35%"
+     },
+     {
+      "name": "ASML",
+      "chg": "-0.59%"
+     }
+    ],
+    "source": "TechPowerUp, 차이롄서(시나), DIGITIMES"
+   },
+   {
+    "company": "한국 · 일본 · 대만",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "코스피 +1.71% 5,351.09… 연준 불확실성 해소·미국 반도체 강세"
+     },
+     {
+      "label": "사실",
+      "text": "SK하이닉스 +3.17% 126만 8천 원(장중 +6.27%), 삼성전자 +2.47% 18만 6,900원"
+     },
+     {
+      "label": "사실",
+      "text": "닛케이 +0.8% 59,814.04, 가권 −0.25%(TSMC −0.14%), 대만 외국인 83억 대만달러 순매도"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스",
+      "chg": "+3.17%"
+     },
+     {
+      "name": "삼성전자",
+      "chg": "+2.47%"
+     },
+     {
+      "name": "TSMC",
+      "chg": "-0.14%"
+     }
+    ],
+    "source": "코리아타임스, 월스트리트견문, 시나"
+   }
+  ],
+  "others": [
+   {
+    "company": "비트코인 · 크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "비트코인 하루 5% 하락, 4만 8천 달러 아래로(17:42)… 연준 추가 인상 시사·CPI 경계"
+     },
+     {
+      "label": "배경",
+      "text": "8일 현물 ETF 4.18억 달러 순유입, 한 달여 만에 최대"
+     },
+     {
+      "label": "사실",
+      "text": "바이낸스, 시스템을 NIST 양자내성 암호 표준으로 전환 중"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "-4.36%"
+     },
+     {
+      "name": "스트래티지",
+      "chg": "-3.71%"
+     },
+     {
+      "name": "코인베이스",
+      "chg": "-2.77%"
+     },
+     {
+      "name": "로빈후드",
+      "chg": "-2.23%"
+     },
+     {
+      "name": "서클",
+      "chg": "-1.78%"
+     }
+    ],
+    "source": "CoinDesk, SoSoValue, 시나"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 10일 목요일 개장 전 주요 소식입니다.\n한국 장 마감(15:30)부터 21:23까지 나온 소식을 모았습니다.\n등락률은 수요일(9일) 종가 대비 프리마켓 기준이고, 오늘 밤 22:30에는 11월 소비자물가지수가 나옵니다.",
+ "commentary": {
+  "summary": "어제 연준이 금리를 올리고 2027년 추가 인상을 시사한 뒤, 밤사이 브로드컴·어도비 실적과 엔비디아 분기보고서가 한꺼번에 나왔습니다. 브로드컴은 숫자가 좋았지만 마진 하락 예고에 목표가가 줄줄이 낮아졌고, 어도비는 내년 가이던스가 실망스러웠습니다. 데이터센터 자금 조달 우려도 이어지면서 나스닥 100 선물은 약세이고, 오늘 밤 소비자물가가 다음 방향을 가를 것으로 보입니다.",
+  "issue1#1": "브로드컴의 4분기 AI 반도체 매출은 223억 달러로 1년 새 3.5배가 됐고, 1분기에는 260억 달러를 제시했습니다. 내년 AI 매출 목표도 1,150억 달러에서 1,250억 달러로 올렸습니다. 그런데도 RBC·모건스탠리·웰스파고가 목표가를 낮췄는데, 매출총이익률이 73%에서 71%로 내려간다는 가이던스와 반도체 전반의 밸류에이션 하락을 반영한 것입니다.",
+  "issue1#2": "마진 하락은 AI 칩과 랙 단위 공급 비중이 늘고 메모리 탑재가 많아지는 데서 옵니다. 매출이 빠르게 늘수록 이익률은 내려가는 구조라, 시장이 '얼마나 파느냐'보다 '얼마나 남기느냐'를 보기 시작했다는 신호로 읽힙니다. 혹 탄 CEO는 2027년 최대 고객으로 앤트로픽과 오픈AI를 꼽았고, 씨티는 브로드컴을 2027년 최선호 종목으로 올렸습니다.",
+  "issue2#1": "어도비의 4분기 실적과 1분기 가이던스는 예상을 넘었지만, 내년 연간 매출 가이던스 279억~281억 달러가 시장 예상보다 10억 달러가량 낮았습니다. 1분기 숫자가 좋아 보이는 것은 내년이 53주짜리 회계연도라 1분기에 한 주가 더 들어가기 때문이고, 이를 빼면 성장률이 3% 안팎으로 떨어집니다.",
+  "issue2#2": "반복 매출(ARR) 성장 가이던스도 3% 수준으로 시장 예상 8%를 크게 밑돌았고, 크리에이티브 클라우드 매출은 내년 보합으로 제시됐습니다. 생성형 AI가 디자인 도구 수요를 대체한다는 우려를 숫자가 확인해 준 셈이라, 좌석 과금형 소프트웨어 전반으로 부담이 번질 수 있습니다.",
+  "megatech#1": "엔비디아는 연장된 시한을 한 시간도 남기지 않고 분기보고서를 냈습니다. 실적 수치 재작성은 없었지만 경영진 기조 등 내부통제의 중대한 취약점은 그대로 남았고, 메가스피드 관련 매출도 재분류하지 않았습니다. 대만 고객 집중도가 높다는 점과 네오클라우드 파트너의 자금 위험도 새로 드러났습니다. 젠슨황은 오늘 하원 정보위원회 비공개 청문회에 출석합니다.",
+  "megatech#2": "메타는 EU 반독점 조사에서 내부 문서를 대량으로 내라는 집행위원회 요구를 다툰 소송에서 최종 패소했습니다. 아마존은 AI 에이전트형 알렉사를 쓰는 모바일 기기를 2027년부터 여러 종 내놓겠다고 밝혔습니다. 빅테크는 프리마켓에서 메타를 빼고 대체로 약세입니다.",
+  "mobility": "스페이스X는 애리조나에 최대 6GW 규모 데이터센터를 짓기 위한 카운티 구역 심의를 통과했습니다. 이의신청 기간과 전력 계약 승인이 남아 있지만, xAI를 합친 뒤 AI 인프라 투자를 본격화하는 흐름입니다. 테슬라는 이번 주 들어 15% 빠진 뒤 프리마켓에서 소폭 반등하고 있습니다.",
+  "ai_software#1": "로젠블랫이 앤트로픽에 대해 처음으로 매수 의견을 내며 클로드의 성장과 이익률 개선 여력이 아직 덜 반영됐다고 봤습니다. 팔란티어는 싱킹머신즈랩과 손잡고 기업 고객이 직접 오픈 모델을 미세조정해 소유하도록 했습니다. 어도비 여파로 소프트웨어는 프리마켓에서 약세입니다.",
+  "ai_software#2": "코튼 상원의원은 미국산 오픈 모델을 키우는 법안을 내놓으며 오픈 모델 금지를 명시적으로 막았습니다. 반대로 하원에서는 중국 등 우려국 이용자의 AI 모델 다운로드를 등록하게 하는 법안이 나와, 오픈 모델을 두고 육성과 통제가 동시에 논의되고 있습니다.",
+  "ai_infra#1": "블루아울이 스택의 아시아태평양 데이터센터 매각을 가격 이견으로 멈췄고, 블룸버그는 Nscale 자금난이 투자심리를 누르고 있다고 전했습니다. 엔비디아도 분기보고서에서 네오클라우드 파트너의 자금 조달과 전력 지연 위험을 짚었습니다. 어제 반등했던 네오클라우드는 프리마켓에서 다시 2~3% 밀리고 있습니다.",
+  "ai_infra#2": "광통신 장비 업체 시에나는 1분기 매출총이익률 가이던스가 예상에 못 미치며 프리마켓에서 6% 가까이 내리고 있습니다. 브로드컴과 마찬가지로 AI 수요가 커도 마진이 받쳐 주는지를 시장이 따지는 모습입니다. 서버·냉각·원자력주도 어제 반등 뒤 숨 고르기 중입니다.",
+  "semis#1": "씨티는 반도체 사이클이 후반부에 들어섰다고 보고 AMD와 인텔 목표가를 낮췄지만, 2027년 하반기 회복을 앞두고 사 둘 시점이라며 매수 의견은 유지했습니다. 인텔은 메모리 가격 부담으로 PC 시장이 내년에도 10%가량 줄 것으로 봤습니다. 어제 크게 오른 칩 설계주는 프리마켓에서 2% 안팎 내리고 있습니다.",
+  "semis#2": "씨티는 마이크론 목표가를 낮췄지만 17일 실적은 예상 수준일 것이고 D램 계약가도 보합에서 상승을 예상했습니다. SK하이닉스는 중국 의존을 줄이기 위해 말레이시아에 범용 메모리 후공정 공장을 추진합니다. DIGITIMES는 AI 메모리 열기가 식으며 슈퍼사이클에 균열이 생길 수 있다고 짚었습니다.",
+  "semis#3": "트렌드포스 집계로 3분기 파운드리 10대 업체 매출은 사상 최대였고 TSMC 점유율은 74%로 더 높아졌습니다. 일부 반도체 업체는 내년부터 가격을 올린다고 통보했습니다. 코스피는 연준 불확실성이 걷히고 미국 반도체가 강세를 보인 덕에 1.7% 올랐고, SK하이닉스는 장중 6% 넘게 오르기도 했습니다.",
+  "others": "비트코인은 어제 5만 달러를 되찾았지만 연준의 추가 인상 시사와 소비자물가 경계에 다시 5% 가까이 밀려 4만 8천 달러 아래로 내려왔습니다. 관련주도 프리마켓에서 일제히 약세입니다. 바이낸스는 양자컴퓨터 위협에 대비해 시스템을 미국 표준기술연구소의 양자내성 암호 표준으로 옮기고 있다고 밝혔습니다."
+ },
+ "sources": [
+  {
+   "title": "Broadcom posts Q4 double beat, strong outlook as AI revenue soars",
+   "outlet": "Benzinga",
+   "url": "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars"
+  },
+  {
+   "title": "Broadcom Q4 2026 earnings report",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+  },
+  {
+   "title": "Broadcom Q4 profit surges, raises dividend 11%",
+   "outlet": "RTTNews",
+   "url": "https://www.rttnews.com/3721927/broadcom-q4-profit-surges-as-revenue-nearly-doubles-raises-dividend-11.aspx"
+  },
+  {
+   "title": "Earnings call transcript: Broadcom tops Q4 2026 forecasts, lifts AI outlook",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5077811"
+  },
+  {
+   "title": "RBC cuts Broadcom target to $350",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9888110/Broadcom-RBC-cuts-target-price-to-350-from-400.aspx?xy=rss"
+  },
+  {
+   "title": "Broadcom price target lowered to $470 at Morgan Stanley",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/broadcom-price-target-lowered-to-470-from-505-at-morgan-stanley-thefly-news"
+  },
+  {
+   "title": "Broadcom price target lowered to $475 at Wells Fargo",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/broadcom-price-target-lowered-to-475-from-545-at-wells-fargo-thefly-news"
+  },
+  {
+   "title": "Broadcom moved to top compute semis pick at Citi",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/broadcom-moved-to-top-compute-semis-pick-at-citi-thefly-news"
+  },
+  {
+   "title": "Melius raises Broadcom target to $420",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/broadcom-stock-price-target-raised-to-420-by-melius-on-ai-demand-93CH-5078869"
+  },
+  {
+   "title": "Broadcom up about 2% premarket",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3213316"
+  },
+  {
+   "title": "Adobe Q4 FY2026 investor datasheet",
+   "outlet": "어도비 IR",
+   "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf"
+  },
+  {
+   "title": "Adobe Q4 FY2026 earnings, weak outlook",
+   "outlet": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/"
+  },
+  {
+   "title": "Adobe stock falls on fiscal 2027 revenue forecast",
+   "outlet": "Quartz",
+   "url": "https://qz.com/adobe-stock-falls-revenue-forecast-fiscal-2027-120926"
+  },
+  {
+   "title": "Adobe price target lowered to $210 at Morgan Stanley",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/adobe-price-target-lowered-to-210-from-240-at-morgan-stanley-thefly-news"
+  },
+  {
+   "title": "Adobe falls 5.6% premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsf3719923.d.html"
+  },
+  {
+   "title": "Morgan Stanley cuts Broadcom and Adobe targets",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsc6072966.d.html"
+  },
+  {
+   "title": "Meta loses top court spat over EU antitrust document demands",
+   "outlet": "블룸버그",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/meta-loses-top-court-spat-over-eu-s-antitrust-document-demands"
+  },
+  {
+   "title": "Meta loses fight in EU data dispute",
+   "outlet": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40452989/meta-loses-fight-in-eu-data-dispute-court-confirms-eu-regulatory-power"
+  },
+  {
+   "title": "Amazon plans slew of mobile devices for Alexa agent starting in 2027",
+   "outlet": "블룸버그",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027"
+  },
+  {
+   "title": "Cochise County zoning commission approves SpaceX data center",
+   "outlet": "Tucson Sentinel",
+   "url": "https://www.tucsonsentinel.com/local/report/120926_cochise_data_center/cochise-county-zoning-commission-approves-spacex-data-center-by-7-2-vote"
+  },
+  {
+   "title": "SpaceX Arizona supercomputer campus gets key approval",
+   "outlet": "ANI",
+   "url": "https://www.aninews.in/news/business/spacexs-arizona-supercomputer-campus-gets-key-approval-projected-community-investment-reaches-usd-164-billion20261210135350/"
+  },
+  {
+   "title": "SpaceX clears key hurdle for Arizona data center",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrskn6413453.d.html"
+  },
+  {
+   "title": "New York Times sues SpaceX over alleged AI misuse",
+   "outlet": "Jurist",
+   "url": "https://www.jurist.org/news/2026/12/new-york-times-sues-spacex-over-alleged-ai-misuse-of-copyrighted-materials/"
+  },
+  {
+   "title": "Renault Korea to distribute Geely brand",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsf3719764.d.html"
+  },
+  {
+   "title": "Rosenblatt initiates Anthropic with Buy, $145 target",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/rosenblatt-initiates-anthropic-stock-with-buy-sets-145-target-93CH-5077769"
+  },
+  {
+   "title": "ChatGPT incident",
+   "outlet": "오픈AI 상태 페이지",
+   "url": "https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN"
+  },
+  {
+   "title": "Palantir and Thinking Machines Lab partner",
+   "outlet": "BusinessWire",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-10-palantir-and-thinking-machines-lab-partner-to-enable-commercial-customers-to-train-and-own-their-ai-models"
+  },
+  {
+   "title": "Wedbush adds AppLovin to best ideas",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcsayc3725485.d.html"
+  },
+  {
+   "title": "Cotton moves to bolster US AI models over Chinese competitors",
+   "outlet": "세마포",
+   "url": "https://www.semafor.com/article/12/10/2026/cotton-moves-to-bolster-us-ai-models-over-chinese-competitors"
+  },
+  {
+   "title": "Gottheimer, Moolenaar introduce TRACE Act",
+   "outlet": "고트하이머 의원실",
+   "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
+  },
+  {
+   "title": "NATO cyber experts warn of AI hacker threat",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3213263"
+  },
+  {
+   "title": "Blue Owl drops sale of Stack's Asia-Pacific data centers",
+   "outlet": "로이터(WHBL)",
+   "url": "https://whbl.com/2026/12/10/blue-owl-drops-sale-of-stacks-asia-pacific-data-centers-bloomberg-news-reports/"
+  },
+  {
+   "title": "Nasdaq 100 futures fall as Nscale's cash crunch hits sentiment",
+   "outlet": "블룸버그",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment"
+  },
+  {
+   "title": "US compute-cloud and optical stocks fall premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.com.cn/7x24/"
+  },
+  {
+   "title": "Ciena Q1 gross margin guidance",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcsaym5404586.d.html"
+  },
+  {
+   "title": "Ciena falls 6.2% premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcsaxz6017191.d.html"
+  },
+  {
+   "title": "Swiss National Bank on AI infrastructure",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsp5413644.d.html"
+  },
+  {
+   "title": "US natural gas futures up 3%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcsayc3725222.d.html"
+  },
+  {
+   "title": "Bitcoin slips under $48,000 as traders brace for CPI",
+   "outlet": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
+  },
+  {
+   "title": "Spot bitcoin ETFs take in $418M",
+   "outlet": "GlobalEye24",
+   "url": "https://globaleye24.com/news/spot-bitcoin-etfs-take-in-418m-biggest-day-in-over-a-month-4629"
+  },
+  {
+   "title": "Bitcoin falls below $48,000",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsc5991288.d.html"
+  },
+  {
+   "title": "November inflation forecast at 3.7%",
+   "outlet": "IndexBox",
+   "url": "https://www.indexbox.io/blog/november-inflation-forecast-at-37-as-fed-signals-more-rate-hikes/"
+  },
+  {
+   "title": "FactSet November CPI forecast",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrskp8947356.d.html"
+  },
+  {
+   "title": "Nasdaq 100 futures pare losses to 0.5%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcsaxz5989373.d.html"
+  },
+  {
+   "title": "Nvidia files 10-Q",
+   "outlet": "악시오스",
+   "url": "https://axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed"
+  },
+  {
+   "title": "Nvidia SEC filing: what Wall Street is watching",
+   "outlet": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64021113/nvidia-sec-filing-huang-wall-street"
+  },
+  {
+   "title": "CRWV, IREN, NBIS dip after Nvidia filing",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crwv-iren-nbis-dip-nvidia-041958065.html"
+  },
+  {
+   "title": "About a quarter of Nvidia revenue from five Taiwan assemblers",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrski3786212.d.html"
+  },
+  {
+   "title": "Huang heads to House Intel committee for classified hearing",
+   "outlet": "세마포",
+   "url": "https://www.semafor.com/article/12/10/2026/huang-heads-to-house-intel-committee-for-classified-hearing"
+  },
+  {
+   "title": "Micron price target lowered to $1,000 at Citi",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/micron-price-target-lowered-to-1000-from-1300-at-citi-thefly-news"
+  },
+  {
+   "title": "AMD price target lowered to $720 at Citi",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/amd-price-target-lowered-to-720-from-800-at-citi-thefly-news"
+  },
+  {
+   "title": "Intel price target lowered to $90 at Citi",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/intel-price-target-lowered-to-90-from-100-at-citi-thefly-news"
+  },
+  {
+   "title": "Intel sees PC weakness in 2027",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/technology/articles/intel-sees-pc-weakness-2027-211216412.html"
+  },
+  {
+   "title": "SK hynix plans Malaysia back-end plant for commodity memory",
+   "outlet": "서울경제",
+   "url": "https://en.sedaily.com/economy/2026/12/10/sk-hynix-plans-malaysia-back-end-plant-for-commodity-memory"
+  },
+  {
+   "title": "SK hynix packaging plant",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261210VL222/sk-hynix-packaging-plant-testing-capacity.html"
+  },
+  {
+   "title": "DIGITIMES 주요 기사(엔비디아·라피더스 협력, TSMC 11월 매출, 메모리 슈퍼사이클)",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/"
+  },
+  {
+   "title": "Global top ten foundry revenue rises 13.9% QoQ in 3Q26",
+   "outlet": "TechPowerUp",
+   "url": "https://www.techpowerup.com/355673/global-top-ten-foundry-revenue-rises-13-9-qoq-in-3q26"
+  },
+  {
+   "title": "Chipmakers issue new price-increase letters",
+   "outlet": "차이롄서(시나)",
+   "url": "https://k.sina.cn/article_1644983660_620c756c02001yzb8.html"
+  },
+  {
+   "title": "KOSPI climbs nearly 2% as chip stocks rally, Fed concerns fade",
+   "outlet": "코리아타임스",
+   "url": "https://www.koreatimes.co.kr/economy/20261210/kospi-climbs-nearly-2-as-chip-stocks-rally-fed-concerns-fade"
+  },
+  {
+   "title": "Nikkei 225 closes up 0.8%",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3213237"
+  },
+  {
+   "title": "Taiwan foreign net selling NT$8.3B",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrskf6019630.d.html"
+  },
+  {
+   "title": "Stock market today: futures fall ahead of CPI",
+   "outlet": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64023892/stock-market-today-dow-jones-sp-500-futures-fall-ahead-of-cpi-report-avgo-adbe-mtn-resorts-in-focus"
+  }
+ ]
+}
