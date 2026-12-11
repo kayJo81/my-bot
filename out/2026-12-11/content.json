@@ -1,0 +1,915 @@
+{
+ "date": "2026-12-11",
+ "window": "15:30~21:23 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "코스피 −5.36%·SK하이닉스 −8.12%, AI 투자 우려에 아시아 급락",
+  "나스닥 100 선물 −1.2%에서 상승 전환… 유가·금리 하락",
+  "브렌트 −5%대, 8월 이후 첫 85달러 하회",
+  "델 프리마켓 한때 −8.5%, 네오클라우드 투자 축소 전망",
+  "오늘 자정 예산 시한 · 나스닥 100 변경 발표"
+ ],
+ "checklist": [
+  "장 마감 후 나스닥 100 정기 변경 발표(코어위브 제외 여부)",
+  "23:59 ET 임시예산 시한, 상원 절차 표결",
+  "14일 앤트로픽 주관사 분석 개시·오라클 실적",
+  "15일 EU 테슬라 FSD 표결 가능성·앤트로픽 보호예수 일부 해제",
+  "17일 마이크론 실적·러트닉 상원 청문회"
+ ],
+ "issues": [
+  {
+   "title": "코스피 −5.36%, AI 투자 우려가 아시아로",
+   "subtitle": "[신규] SK하이닉스 −8.12%·삼성전자 −5.89% · 가권 −5.31% · 닛케이 −3.76% · 미국 선물은 장중 반등",
+   "timeline": [
+    {
+     "t": "10일",
+     "text": "[배경] Nscale 공사 중단 여파에 다우 −1,586pt(−3.13%), 반도체지수 −4.69%"
+    },
+    {
+     "t": "15:30",
+     "text": "코스피 5,064.32(−5.36%) 마감, 장 초반 매도 사이드카"
+    },
+    {
+     "t": "18:02",
+     "text": "블룸버그: 나스닥 100 선물 −1.2%"
+    },
+    {
+     "t": "19:19",
+     "text": "유가 급락·금리 하락 속 나스닥 100 선물 상승 전환"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "코스피",
+     "value": "-5.36%",
+     "note": "5,064.32, 외국인 약 2.7조 원 순매도",
+     "dir": "down"
+    },
+    {
+     "label": "SK하이닉스",
+     "value": "-8.12%",
+     "note": "116만 5천 원",
+     "dir": "down"
+    },
+    {
+     "label": "가권",
+     "value": "-5.31%",
+     "note": "TSMC −4.74%, 외국인 501.9억 대만달러 순매도",
+     "dir": "down"
+    },
+    {
+     "label": "닛케이",
+     "value": "-3.76%",
+     "note": "어드밴테스트 −5.61%·도쿄일렉트론 −4.15%",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "Nscale의 앤트로픽용 데이터센터 공사 중단과 부지 매각 검토 보도에 AI 투자 자금 우려 확산",
+    "미국 반도체지수 −4.69% 급락이 한국·대만 반도체 대형주로 번짐",
+    "골드만삭스: SK하이닉스 \"내년 D램 공급 부족 지속, HBM 수익성 개선\"… 목표가 200만 원"
+   ],
+   "chips": [
+    {
+     "name": "SK하이닉스",
+     "chg": "-8.12%"
+    },
+    {
+     "name": "삼성전자",
+     "chg": "-5.89%"
+    },
+    {
+     "name": "TSMC",
+     "chg": "-4.74%"
+    },
+    {
+     "name": "마이크론",
+     "chg": "+2.76%"
+    }
+   ],
+   "checks": [
+    "미국 정규장 반도체 반등 여부",
+    "외국인 매도 지속 여부",
+    "Nscale 자금 조달 후속 소식"
+   ],
+   "source": "세계일보, 디지털데일리, 중앙통신사, 블룸버그, 시나"
+  },
+  {
+   "title": "브렌트 85달러 붕괴, 8월 이후 처음",
+   "subtitle": "[신규] 장중 최대 −6%대 · 기술주 급락에 공급 과잉 전망 겹쳐 · 이란 측 \"유조선 2척 기뢰 피격\" 주장에도 하락",
+   "timeline": [
+    {
+     "t": "16:39",
+     "text": "이란, 이스라엘 항구 기항 선박에 내년 1월부터 24개월 호르무즈 통항 금지 발표"
+    },
+    {
+     "t": "18:00",
+     "text": "IEA 월보: 내년 공급 초과 하루 250만 배럴, 회원국 비축유 5,000만 배럴 추가 방출 계획"
+    },
+    {
+     "t": "18:48",
+     "text": "이란 혁명수비대 \"유조선 2척 호르무즈서 기뢰 피격\"(이란 측 주장)"
+    },
+    {
+     "t": "19:49",
+     "text": "브렌트 −5.80% 85달러 하회, WTI −6.01% 77달러 하회"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "브렌트",
+     "value": "85달러 하회",
+     "note": "19:49 KST −5.80%, 8월 이후 처음",
+     "dir": "down"
+    },
+    {
+     "label": "WTI",
+     "value": "77달러 하회",
+     "note": "19:51 KST −6.01%",
+     "dir": "down"
+    },
+    {
+     "label": "내년 공급 초과",
+     "value": "하루 250만 배럴",
+     "note": "IEA, 직전 380만에서 축소",
+     "dir": ""
+    },
+    {
+     "label": "호르무즈 원유 흐름",
+     "value": "하루 1,180만 배럴",
+     "note": "IEA, 11월",
+     "dir": ""
+    }
+   ],
+   "cause": [
+    "블룸버그: 공급 과잉 전망이 기술주 급락과 겹치며 원자재로 매도 확산",
+    "IEA 회원국 비축유 5,000만 배럴 추가 방출 계획",
+    "이란 측 기뢰 피격 주장은 UKMTO·미 중부사령부 확인 없음"
+   ],
+   "chips": [],
+   "checks": [
+    "유가 하락이 물가·금리 기대를 낮추는지",
+    "호르무즈 실제 피해 확인 여부",
+    "에너지주와 항공주 반응"
+   ],
+   "source": "블룸버그, The National, FinancialJuice, Tasnim(이란 측), Iran International, 시나"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "알파벳 · 메타 · MSFT",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "구글 번역 엔지니어, AI 무기 개발 금지 약속 철회에 항의하며 14년 만에 공개 사직"
+     },
+     {
+      "label": "배경",
+      "text": "MSFT .NET 원격 코드 실행 취약점(CVSS 9.8), 8일 패치… 영국 NCSC \"실제 공격 진행\""
+     },
+     {
+      "label": "영향",
+      "text": "메타 프리마켓 +1~2%, 알파벳은 약세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "메타",
+      "chg": "+1.80%"
+     },
+     {
+      "name": "아마존",
+      "chg": "+0.48%"
+     },
+     {
+      "name": "애플",
+      "chg": "-0.02%"
+     },
+     {
+      "name": "MSFT",
+      "chg": "-0.57%"
+     },
+     {
+      "name": "알파벳",
+      "chg": "-1.64%"
+     }
+    ],
+    "source": "서울경제, 영국 NCSC, 시나"
+   },
+   {
+    "company": "엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 엔비디아, 밀수 방지 전 과정 준법 체계 도입… 젠슨황 세 번째 의회 증언"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: '엔비디아 분할' 주장, 트럼프가 과거 언급했던 구상과 닮아"
+     },
+     {
+      "label": "체크",
+      "text": "17일 러트닉 상원 청문회… 펀치볼 \"러트닉, 공화당 상원의원들에 칩 문제 전화\""
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아",
+      "chg": "+0.17%"
+     }
+    ],
+    "source": "DIGITIMES, 펀치볼"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "웰스파고, 비중유지·목표가 345달러로 분석 개시… 로보택시 가치 5,550억 달러"
+     },
+     {
+      "label": "체크",
+      "text": "15일 EU 자동차기술위원회 FSD 표결 가능성, 프랑스는 찬성 입장"
+     },
+     {
+      "label": "사실",
+      "text": "웰스파고, 우버 비중유지로 하향·목표가 87 → 64달러"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "-0.11%"
+     }
+    ],
+    "source": "Investing.com, Electrek, 시나"
+   },
+   {
+    "company": "스페이스X · 우주",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "스페이스X, 미국 항공사에 실시간 발사 정보 무료 제공"
+     },
+     {
+      "label": "사실",
+      "text": "플래닛랩스, 3분기 매출 1.071억 달러(+32%)로 예상 상회했지만 연간 가이던스 4.3억~4.35억 달러로 예상 하회"
+     },
+     {
+      "label": "영향",
+      "text": "플래닛랩스 프리마켓 −13.8%, 52주 신저가"
+     }
+    ],
+    "chips": [
+     {
+      "name": "플래닛랩스",
+      "chg": "-13.83%"
+     },
+     {
+      "name": "스페이스X",
+      "chg": "-0.44%"
+     },
+     {
+      "name": "로켓랩",
+      "chg": "-0.01%"
+     }
+    ],
+    "source": "Benzinga, 시나"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽 · 오픈AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "앤트로픽 주관사 애널리스트, 14일부터 분석 개시 예상… 골드만·모건스탠리 포함"
+     },
+     {
+      "label": "사실",
+      "text": "EU 집행위 \"오픈AI·앤트로픽, AI 사무국의 사고 건수 자료 요청에 답변 제출\""
+     },
+     {
+      "label": "배경",
+      "text": "앤트로픽 10일 종가 116.20달러, 공모가 83달러 대비 +40%"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽",
+      "chg": "+1.12%"
+     }
+    ],
+    "source": "로이터(야후), Odaily, PrimeXBT"
+   },
+   {
+    "company": "보안 · 소프트웨어",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "제프리스, 클라우드플레어 매수로 상향(목표가 315 → 500달러)·크라우드스트라이크 목표가 240 → 300달러"
+     },
+     {
+      "label": "사실",
+      "text": "씨티 IBM 목표가 280 → 345달러, 모건스탠리 217 → 258달러… 퀀텀 데이 후속"
+     },
+     {
+      "label": "사실",
+      "text": "바클레이즈 어도비 목표가 255 → 215달러(20:06)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앱러빈",
+      "chg": "+4.52%"
+     },
+     {
+      "name": "크라우드스트라이크",
+      "chg": "+1.29%"
+     },
+     {
+      "name": "IBM",
+      "chg": "+0.76%"
+     },
+     {
+      "name": "어도비",
+      "chg": "-0.95%"
+     }
+    ],
+    "source": "TheFly, 시나"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "델 · 서버",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "델 프리마켓 한때 −8.5%(18:13), 이후 −4%대로 축소"
+     },
+     {
+      "label": "사실",
+      "text": "블룸버그 인텔리전스, 2027~2030년 네오클라우드 설비투자 전망 1.27조 → 7,548억 달러로 하향"
+     },
+     {
+      "label": "배경",
+      "text": "10일 델 −6.86%, HPE −7.25%, 슈퍼마이크로 −6.28%"
+     }
+    ],
+    "chips": [
+     {
+      "name": "델",
+      "chg": "-4.69%"
+     },
+     {
+      "name": "HPE",
+      "chg": "+0.53%"
+     },
+     {
+      "name": "슈퍼마이크로",
+      "chg": "+0.58%"
+     }
+    ],
+    "source": "Benzinga, TrendingTopics, 시나"
+   },
+   {
+    "company": "Nscale · 데이터센터",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "Nscale \"부지를 팔지 않는다\"… FT 매각 검토 보도 부인"
+     },
+     {
+      "label": "사실",
+      "text": "FT: 2월 자금 조달 시한 놓치면 앤트로픽 계약 해지 가능, 수주잔고의 약 40%"
+     },
+     {
+      "label": "사실",
+      "text": "텍사스 전력망 운영사 점검: 데이터센터 신청 429건 중 67%가 최종 고객 없음"
+     },
+     {
+      "label": "영향",
+      "text": "네오클라우드 프리마켓 2% 안팎 반등"
+     }
+    ],
+    "chips": [
+     {
+      "name": "애플라이드디지털",
+      "chg": "+2.75%"
+     },
+     {
+      "name": "IREN",
+      "chg": "+2.69%"
+     },
+     {
+      "name": "테라울프",
+      "chg": "+2.45%"
+     },
+     {
+      "name": "코어위브",
+      "chg": "+2.05%"
+     },
+     {
+      "name": "네비우스",
+      "chg": "+1.71%"
+     }
+    ],
+    "source": "MarketScreener, WV MetroNews, Houston Chronicle, Fortune"
+   },
+   {
+    "company": "전력 · 광통신",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "광통신·컴퓨팅 클라우드주 개장 전 하락(18:00) 뒤 반등"
+     },
+     {
+      "label": "사실",
+      "text": "미국 천연가스 선물 +3%, 4.094달러(20:36)"
+     },
+     {
+      "label": "배경",
+      "text": "머스크, 미시시피 사우스헤이븐 데이터센터 주변에 64피트 방음벽 건설"
+     }
+    ],
+    "chips": [
+     {
+      "name": "nVent",
+      "chg": "+3.23%"
+     },
+     {
+      "name": "CEG",
+      "chg": "+2.67%"
+     },
+     {
+      "name": "오클로",
+      "chg": "+1.39%"
+     },
+     {
+      "name": "루멘텀",
+      "chg": "+0.80%"
+     },
+     {
+      "name": "코히런트",
+      "chg": "+0.80%"
+     }
+    ],
+    "source": "시나, WREG"
+   }
+  ],
+  "semis": [
+   {
+    "company": "메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "골드만삭스: SK하이닉스 \"내년 D램 공급 부족, 범용 D램 가격·마진 하락 없을 것\""
+     },
+     {
+      "label": "사실",
+      "text": "골드만삭스: 삼성 \"범용 D램 더 빠듯해지며 내년 HBM 강한 성장\""
+     },
+     {
+      "label": "사실",
+      "text": "마이크론, 1감마 공정 차량용 LPDDR6 인증 샘플 출하"
+     },
+     {
+      "label": "영향",
+      "text": "마이크론 프리마켓 +2~3% 반등"
+     }
+    ],
+    "chips": [
+     {
+      "name": "마이크론",
+      "chg": "+2.76%"
+     },
+     {
+      "name": "샌디스크",
+      "chg": "+2.07%"
+     },
+     {
+      "name": "시게이트",
+      "chg": "+1.37%"
+     },
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "+0.87%"
+     }
+    ],
+    "source": "골드만삭스(Futu), Micron, 시나"
+   },
+   {
+    "company": "브로드컴 · 인텔 · 장비",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "번스타인, 브로드컴 목표가 575 → 475달러(아웃퍼폼 유지)… 내년 AI 매출 1,250억 달러 반영"
+     },
+     {
+      "label": "사실",
+      "text": "인텔 EMIB-T 패키징 내년 양산 목표… DIGITIMES \"MSFT·구글, CoWoS 대안으로 EMIB 검토\""
+     },
+     {
+      "label": "사실",
+      "text": "유럽 반도체주 오전 3~4% 하락 뒤 낙폭 축소"
+     }
+    ],
+    "chips": [
+     {
+      "name": "KLA",
+      "chg": "+1.81%"
+     },
+     {
+      "name": "ASML",
+      "chg": "+1.46%"
+     },
+     {
+      "name": "AMAT",
+      "chg": "+1.33%"
+     },
+     {
+      "name": "인텔",
+      "chg": "+1.26%"
+     },
+     {
+      "name": "브로드컴",
+      "chg": "+0.95%"
+     }
+    ],
+    "source": "Longbridge, TechPowerUp, DIGITIMES, aktiencheck"
+   }
+  ],
+  "others": [
+   {
+    "company": "비트코인 · 크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "비트코인 4만 7천 달러대 보합, 관련주 혼조"
+     },
+     {
+      "label": "배경",
+      "text": "10일 비트코인 −6%, 연준 추가 인상 경계·위험자산 매도"
+     }
+    ],
+    "chips": [
+     {
+      "name": "불리시",
+      "chg": "+2.05%"
+     },
+     {
+      "name": "비트코인",
+      "chg": "-0.14%"
+     },
+     {
+      "name": "코인베이스",
+      "chg": "-0.48%"
+     },
+     {
+      "name": "로빈후드",
+      "chg": "-1.09%"
+     }
+    ],
+    "source": "시나"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 11일 금요일 개장 전 주요 소식입니다.\n한국 장 마감(15:30)부터 21:23까지 나온 소식을 모았습니다.\n등락률은 목요일(10일) 종가 대비 프리마켓 기준이고, 오늘 밤 장 마감 후에는 나스닥 100 정기 변경이 발표됩니다.",
+ "commentary": {
+  "summary": "어제 미국에서 Nscale의 데이터센터 공사 중단이 AI 투자 전반의 자금 우려로 번지며 다우가 1,586포인트 빠졌고, 그 충격이 오늘 아시아 증시를 덮쳤습니다. 코스피는 5% 넘게 급락했습니다. 다만 저녁 들어 유가와 금리가 크게 내리면서 미국 주가지수 선물은 하락분을 지우고 상승으로 돌아섰습니다.",
+  "issue1#1": "코스피는 장 초반 매도 사이드카가 걸린 뒤 5.36% 내린 5,064.32로 마감했고, 외국인이 2조 7천억 원가량을 팔았습니다. SK하이닉스는 8% 넘게, 삼성전자는 6% 가까이 빠졌습니다. 대만 가권도 5% 넘게 내렸고, 닛케이는 어드밴테스트와 도쿄일렉트론을 중심으로 3.8% 하락했습니다.",
+  "issue1#2": "아시아는 크게 빠졌지만 미국 선물은 저녁 들어 반등으로 돌아섰습니다. 유가가 6% 가까이 급락하고 10년물 금리가 2주 만의 최저로 내려오면서 물가 부담이 줄어든 영향입니다. 골드만삭스는 SK하이닉스 경영진을 만난 뒤 내년에도 D램 공급 부족이 이어지고 HBM 수익성이 좋아질 것이라고 전해, 메모리 업황 자체에 대한 시각은 아직 꺾이지 않았습니다.",
+  "issue2#1": "브렌트유가 8월 이후 처음으로 85달러 아래로 내려왔습니다. 블룸버그는 공급 과잉 전망에 기술주 급락이 겹치며 원자재까지 매도가 번졌다고 전했고, IEA 회원국들은 비축유 5,000만 배럴을 더 풀 계획입니다. IEA가 내다본 내년 공급 초과 규모는 오히려 줄었지만, 시장은 수요 둔화 쪽에 더 무게를 두는 모습입니다.",
+  "issue2#2": "이란 혁명수비대는 호르무즈에서 유조선 2척이 기뢰에 맞았다고 주장했지만, 영국 해사무역기구나 미 중부사령부의 확인은 아직 없습니다. 이란은 이스라엘 항구를 들른 선박의 호르무즈 통항을 내년부터 2년간 막겠다고도 했습니다. 지정학 위험이 남아 있는데도 유가가 크게 빠졌다는 점에서, 지금 시장을 움직이는 것은 공급보다 수요 쪽 걱정입니다.",
+  "megatech": "구글에서 14년 일한 엔지니어가 AI 무기 개발 금지 약속을 거둬들인 데 항의하며 공개적으로 회사를 떠났습니다. DIGITIMES는 엔비디아가 칩 밀수를 막는 전 과정 준법 체계를 도입한다고 전했고, 러트닉 상무장관이 공화당 상원의원들에게 칩 문제로 전화를 돌렸다는 보도도 나왔습니다. 빅테크는 프리마켓에서 메타가 오르고 알파벳이 약세입니다.",
+  "mobility": "웰스파고가 테슬라 분석을 비중유지와 목표가 345달러로 시작했고, 로보택시 사업 가치를 5,550억 달러로 봤습니다. 15일에는 EU가 테슬라 FSD 허용 여부를 표결할 수도 있습니다. 플래닛랩스는 분기 실적은 좋았지만 연간 가이던스가 예상에 못 미쳐 프리마켓에서 14% 가까이 빠지고 있습니다.",
+  "ai_software": "앤트로픽 상장을 맡은 주관사 애널리스트들이 14일부터 분석을 내놓을 것으로 보여 다음 주가 주가의 분기점이 될 수 있습니다. EU 집행위원회는 오픈AI와 앤트로픽이 AI 사고 건수에 대한 자료 요청에 답했다고 밝혔습니다. 보안주에서는 제프리스가 클라우드플레어를 매수로 올렸고, IBM은 양자 행사 이후 목표가 상향이 잇따랐습니다.",
+  "ai_infra#1": "델은 프리마켓에서 한때 8.5%까지 밀렸습니다. 블룸버그 인텔리전스가 2027~2030년 네오클라우드 설비투자 전망을 1조 2,700억 달러에서 7,548억 달러로 크게 낮춘 것이 서버 수요 걱정을 키웠습니다. Nscale은 부지 매각 보도를 부인했지만, 2월까지 자금을 마련하지 못하면 앤트로픽이 계약을 끊을 수 있다는 점은 그대로입니다.",
+  "ai_infra#2": "텍사스 전력망 운영사가 데이터센터 전력 신청 429건을 점검해 보니 67%가 아직 최종 고객이 없는 것으로 나타났습니다. 수요가 확정되지 않은 채 전력부터 잡아 두려는 프로젝트가 많다는 뜻이라, AI 인프라 투자의 거품 논란에 힘을 싣는 자료입니다. 어제 크게 빠진 전력·광통신주는 프리마켓에서 일부 반등하고 있습니다.",
+  "semis": "골드만삭스가 전한 SK하이닉스와 삼성의 시각은 내년에도 D램이 빠듯하다는 쪽입니다. 반면 DIGITIMES에는 메모리 공급 과잉을 경고하는 기사도 많이 읽히고 있어 정점 논쟁은 계속될 것으로 보입니다. 번스타인은 브로드컴 목표가를 낮추면서도 아웃퍼폼 의견을 유지했고, 반도체주는 프리마켓에서 1~3% 반등하고 있습니다.",
+  "others": "비트코인은 어제 6% 급락한 뒤 4만 7천 달러대에서 숨을 고르고 있습니다. 관련주는 종목별로 엇갈린 모습입니다."
+ },
+ "sources": [
+  {
+   "title": "KOSPI close 12/11",
+   "outlet": "세계일보",
+   "url": "https://www.segye.com/newsView/20261211512410"
+  },
+  {
+   "title": "KOSPI plunge, foreign selling",
+   "outlet": "디지털데일리",
+   "url": "https://www.ddaily.co.kr/page/view/2026121115522811536"
+  },
+  {
+   "title": "KOSPI plunges more than 5% as AI funding fears rattle Seoul",
+   "outlet": "코리아중앙데일리",
+   "url": "https://www.koreajoongangdaily.com/business/kospi-plunges-more-than-5-percent-as-ai-funding-fears-rattle-seoul-markets/13019077"
+  },
+  {
+   "title": "Japan, Korea stocks close lower",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3398041.d.html"
+  },
+  {
+   "title": "Nikkei closes 3.8% lower",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3213838"
+  },
+  {
+   "title": "Japan markets closing report",
+   "outlet": "IBTimes",
+   "url": "https://www.ibtimes.com.au/japanese-shares-fall-ai-funding-rate-fears-1880273"
+  },
+  {
+   "title": "Taiex close and foreign selling",
+   "outlet": "중앙통신사(CTS)",
+   "url": "https://news.cts.com.tw/cna/money/202612/202612113111015.html"
+  },
+  {
+   "title": "Taiwan foreign net selling",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrr6259249.d.html"
+  },
+  {
+   "title": "US stock index futures drop as AI selloff extends into Friday",
+   "outlet": "블룸버그",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday"
+  },
+  {
+   "title": "US stock futures jump today",
+   "outlet": "Finwire",
+   "url": "https://finwire.io/news/stock-markets-news/us-stock-futures-jump-today-5-things-to-know-before-wall-street-opens"
+  },
+  {
+   "title": "Nasdaq 100 futures turn positive",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3214020"
+  },
+  {
+   "title": "European chip stocks fall",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrf3368914.d.html"
+  },
+  {
+   "title": "TecDAX midday",
+   "outlet": "aktiencheck",
+   "url": "https://aktiencheck.de/artikel/tecdax-analyse-am-mittag-gewinner-verlierer-2026-12-11"
+  },
+  {
+   "title": "Goldman: SK hynix, Samsung DRAM outlook",
+   "outlet": "Futu",
+   "url": "https://news.futunn.com/en/post/1007148300/overseas-research-selection-daily-1211-goldman-sachs-samsung-expects-strong"
+  },
+  {
+   "title": "Goldman: SK hynix DRAM supply tight",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcunfm6258818.d.html"
+  },
+  {
+   "title": "Goldman: Samsung HBM growth",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcunfi4856250.d.html"
+  },
+  {
+   "title": "Micron first to ship automotive-grade LPDDR6",
+   "outlet": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419715/14450/en/micron-first-to-ship-automotive-grade-lpddr6-accelerating-ai-at-the-intelligent-edge.html"
+  },
+  {
+   "title": "Micron premarket +3%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcunfe5838942.d.html"
+  },
+  {
+   "title": "Bernstein cuts Broadcom target to $475",
+   "outlet": "Longbridge",
+   "url": "https://longbridge.com/en/news/308438318"
+  },
+  {
+   "title": "Intel EMIB-T",
+   "outlet": "TechPowerUp",
+   "url": "https://www.techpowerup.com/351274/"
+  },
+  {
+   "title": "Intel EMIB-T mass production next year",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrp4984169.d.html"
+  },
+  {
+   "title": "DIGITIMES 주요 기사(엔비디아 준법·분할론, EMIB, 메모리 공급 과잉 경고)",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/"
+  },
+  {
+   "title": "Google engineer quits over AI weapons pledge reversal",
+   "outlet": "서울경제",
+   "url": "https://en.sedaily.com/business/2026/12/11/google-engineer-quits-over-ai-safety-weapons-pledge-reversal"
+  },
+  {
+   "title": "Active exploitation of .NET Framework vulnerability",
+   "outlet": "영국 NCSC",
+   "url": "https://ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
+  },
+  {
+   "title": "Lutnick, Bessent and the chips spotlight",
+   "outlet": "펀치볼",
+   "url": "https://punchbowl.news/article/washington/lutnick-bessent-chips-spotlight/"
+  },
+  {
+   "title": "Wells Fargo initiates Tesla at Equal Weight, $345",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/wells-fargo-initiates-tesla-stock-coverage-with-equal-weight-345-target-93CH-5081553"
+  },
+  {
+   "title": "EU delays Tesla FSD vote to December 15",
+   "outlet": "Electrek",
+   "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/"
+  },
+  {
+   "title": "Wells Fargo cuts Uber target",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcufxp6360974.d.html"
+  },
+  {
+   "title": "Anthropic underwriters to start coverage",
+   "outlet": "Odaily",
+   "url": "https://www.odaily.news/zh-CN/newsflash/545753"
+  },
+  {
+   "title": "Anthropic quiet period ends December 14",
+   "outlet": "PrimeXBT",
+   "url": "https://primexbt.com/news/anthropics-december-14-brings-end-of-quiet-period-and-russell-index-addition/"
+  },
+  {
+   "title": "Anthropic, OpenAI filed replies to EU requests",
+   "outlet": "로이터(야후)",
+   "url": "https://www.yahoo.com/news/politics/articles/anthropic-openai-filed-replies-eus-114439943.html"
+  },
+  {
+   "title": "Jefferies raises CrowdStrike target",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrp4911022.d.html"
+  },
+  {
+   "title": "Senate set to vote on shutdown",
+   "outlet": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
+  },
+  {
+   "title": "House rule for NDAA fails",
+   "outlet": "Daily Caller",
+   "url": "https://dailycaller.com/2026/12/10/house-debate-fisa-ndaa-fails/"
+  },
+  {
+   "title": "Nebius, CoreWeave Nasdaq-100 removal risk",
+   "outlet": "CryptoBriefing",
+   "url": "https://cryptobriefing.com/nebius-coreweave-nasdaq-100-removal-risk/"
+  },
+  {
+   "title": "UBS GWM sees two more Fed hikes in 2027",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/economy-news/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-in-2027-5081277"
+  },
+  {
+   "title": "BofA's Hartnett staying risk-off",
+   "outlet": "블룸버그",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/bofa-s-hartnett-staying-risk-off-until-policymakers-flip-to-cuts"
+  },
+  {
+   "title": "Treasury yields",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/treasury-yields-bonds-fed.html"
+  },
+  {
+   "title": "US 10-year yield two-week low",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvir4995983.d.html"
+  },
+  {
+   "title": "US dollar rally takes a breather",
+   "outlet": "FXStreet",
+   "url": "https://www.fxstreet.com/news/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206"
+  },
+  {
+   "title": "Brent oil dives below $85 as surplus outlook compounds tech rout",
+   "outlet": "블룸버그",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/brent-oil-dives-below-85-as-surplus-outlook-compounds-tech-rout"
+  },
+  {
+   "title": "Gulf attacks wipe out oil supply recovery, IEA says",
+   "outlet": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+  },
+  {
+   "title": "IEA: member countries plan to release a further 50 million barrels",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9890079/IEA-Member-countries-plan-to-release-a-further-50-million-barrels-of-emergen"
+  },
+  {
+   "title": "IEA: Hormuz flows 11.8 mb/d in November",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrr6375071.d.html"
+  },
+  {
+   "title": "Two tankers hit sea mines near Strait of Hormuz (Iranian claim)",
+   "outlet": "Tasnim(이란 측)",
+   "url": "https://tasnimnews.ir/en/news/2026/12/11/3770241/two-tankers-hit-sea-mines-near-strait-of-hormuz"
+  },
+  {
+   "title": "Iran bans ships calling at Israeli ports from Hormuz",
+   "outlet": "Iran International",
+   "url": "https://www.iranintl.com/en/202612107460"
+  },
+  {
+   "title": "Brent falls below $85",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcufxc3379345.d.html"
+  },
+  {
+   "title": "Why is Dell stock falling Friday",
+   "outlet": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64066434/why-is-dell-technologies-stock-falling-friday"
+  },
+  {
+   "title": "AI stocks premarket after Nscale shock",
+   "outlet": "TrendingTopics",
+   "url": "https://www.trendingtopics.eu/ai-stocks-premarket-nscale-shock/"
+  },
+  {
+   "title": "Dell falls 8.5% premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrp5002774.d.html"
+  },
+  {
+   "title": "Nscale pauses data center construction, denies sale reports",
+   "outlet": "MarketScreener",
+   "url": "https://www.marketscreener.com/news/nscale-pauses-data-center-construction-in-u-s-denies-sale-reports-ce7850d8dc8af626"
+  },
+  {
+   "title": "Nscale's construction pause has impact from Mason County to Wall Street",
+   "outlet": "WV MetroNews",
+   "url": "https://wvmetronews.com/2026/12/10/nscales-construction-pause-has-impact-from-mason-county-to-wall-street/"
+  },
+  {
+   "title": "Texas data centers audit by ERCOT",
+   "outlet": "Houston Chronicle",
+   "url": "https://www.houstonchronicle.com/business/energy/article/texas-data-centers-audit-ercot-power-water-22573215.php"
+  },
+  {
+   "title": "AI financing: Texas data centers don't have customers",
+   "outlet": "Fortune",
+   "url": "https://fortune.com/2026/12/11/stocks-ai-financing-data-centers-texas-dont-have-customers/"
+  },
+  {
+   "title": "Southaven neighbors unsure wall can block data center sound",
+   "outlet": "WREG",
+   "url": "https://wreg.com/news/local/xai-memphis/southaven-neighbors-unsure-if-wall-can-block-data-center-sound/"
+  },
+  {
+   "title": "US compute-cloud and optical stocks fall premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrf3418001.d.html"
+  },
+  {
+   "title": "Planet Labs stock crashes to 52-week low",
+   "outlet": "Benzinga",
+   "url": "https://benzinga.com/trading-ideas/movers/26/12/64068092/planet-labs-stock-crashes-to-52-week-low-heres-why"
+  },
+  {
+   "title": "Jefferies upgrades Cloudflare to Buy",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/jefferies-upgrades-cloudflare-stock-rating-to-buy-lifts-price-target-to-500-93CH-5081133"
+  },
+  {
+   "title": "IBM price target raised to $258 at Morgan Stanley",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/ibm-price-target-raised-to-258-from-217-at-morgan-stanley-thefly-news"
+  },
+  {
+   "title": "Uber downgraded by Wells Fargo",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/uber-stock-rating-downgraded-by-wells-fargo-on-mobility-market-concerns-93CH-5081552"
+  },
+  {
+   "title": "Barclays cuts Adobe target to $215",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcufxc3393227.d.html"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+2026년 12월 11일 개장 전 섹터별 이슈체크
+
+2026년 12월 11일 금요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:23까지 나온 소식을 모았습니다.
+등락률은 목요일(10일) 종가 대비 프리마켓 기준이고, 오늘 밤 장 마감 후에는 나스닥 100 정기 변경이 발표됩니다.
+
+[그림1]
+
+어제 미국에서 Nscale의 데이터센터 공사 중단이 AI 투자 전반의 자금 우려로 번지며 다우가 1,586포인트 빠졌고, 그 충격이 오늘 아시아 증시를 덮쳤습니다. 코스피는 5% 넘게 급락했습니다. 다만 저녁 들어 유가와 금리가 크게 내리면서 미국 주가지수 선물은 하락분을 지우고 상승으로 돌아섰습니다.
+
+[그림2]
+
+코스피는 장 초반 매도 사이드카가 걸린 뒤 5.36% 내린 5,064.32로 마감했고, 외국인이 2조 7천억 원가량을 팔았습니다. SK하이닉스는 8% 넘게, 삼성전자는 6% 가까이 빠졌습니다. 대만 가권도 5% 넘게 내렸고, 닛케이는 어드밴테스트와 도쿄일렉트론을 중심으로 3.8% 하락했습니다.
+
+[그림3]
+
+아시아는 크게 빠졌지만 미국 선물은 저녁 들어 반등으로 돌아섰습니다. 유가가 6% 가까이 급락하고 10년물 금리가 2주 만의 최저로 내려오면서 물가 부담이 줄어든 영향입니다. 골드만삭스는 SK하이닉스 경영진을 만난 뒤 내년에도 D램 공급 부족이 이어지고 HBM 수익성이 좋아질 것이라고 전해, 메모리 업황 자체에 대한 시각은 아직 꺾이지 않았습니다.
+
+[그림4]
+
+브렌트유가 8월 이후 처음으로 85달러 아래로 내려왔습니다. 블룸버그는 공급 과잉 전망에 기술주 급락이 겹치며 원자재까지 매도가 번졌다고 전했고, IEA 회원국들은 비축유 5,000만 배럴을 더 풀 계획입니다. IEA가 내다본 내년 공급 초과 규모는 오히려 줄었지만, 시장은 수요 둔화 쪽에 더 무게를 두는 모습입니다.
+
+[그림5]
+
+이란 혁명수비대는 호르무즈에서 유조선 2척이 기뢰에 맞았다고 주장했지만, 영국 해사무역기구나 미 중부사령부의 확인은 아직 없습니다. 이란은 이스라엘 항구를 들른 선박의 호르무즈 통항을 내년부터 2년간 막겠다고도 했습니다. 지정학 위험이 남아 있는데도 유가가 크게 빠졌다는 점에서, 지금 시장을 움직이는 것은 공급보다 수요 쪽 걱정입니다.
+
+[그림6]
+
+구글에서 14년 일한 엔지니어가 AI 무기 개발 금지 약속을 거둬들인 데 항의하며 공개적으로 회사를 떠났습니다. DIGITIMES는 엔비디아가 칩 밀수를 막는 전 과정 준법 체계를 도입한다고 전했고, 러트닉 상무장관이 공화당 상원의원들에게 칩 문제로 전화를 돌렸다는 보도도 나왔습니다. 빅테크는 프리마켓에서 메타가 오르고 알파벳이 약세입니다.
+
+[그림7]
+
+웰스파고가 테슬라 분석을 비중유지와 목표가 345달러로 시작했고, 로보택시 사업 가치를 5,550억 달러로 봤습니다. 15일에는 EU가 테슬라 FSD 허용 여부를 표결할 수도 있습니다. 플래닛랩스는 분기 실적은 좋았지만 연간 가이던스가 예상에 못 미쳐 프리마켓에서 14% 가까이 빠지고 있습니다.
+
+[그림8]
+
+앤트로픽 상장을 맡은 주관사 애널리스트들이 14일부터 분석을 내놓을 것으로 보여 다음 주가 주가의 분기점이 될 수 있습니다. EU 집행위원회는 오픈AI와 앤트로픽이 AI 사고 건수에 대한 자료 요청에 답했다고 밝혔습니다. 보안주에서는 제프리스가 클라우드플레어를 매수로 올렸고, IBM은 양자 행사 이후 목표가 상향이 잇따랐습니다.
+
+[그림9]
+
+델은 프리마켓에서 한때 8.5%까지 밀렸습니다. 블룸버그 인텔리전스가 2027~2030년 네오클라우드 설비투자 전망을 1조 2,700억 달러에서 7,548억 달러로 크게 낮춘 것이 서버 수요 걱정을 키웠습니다. Nscale은 부지 매각 보도를 부인했지만, 2월까지 자금을 마련하지 못하면 앤트로픽이 계약을 끊을 수 있다는 점은 그대로입니다.
+
+[그림10]
+
+텍사스 전력망 운영사가 데이터센터 전력 신청 429건을 점검해 보니 67%가 아직 최종 고객이 없는 것으로 나타났습니다. 수요가 확정되지 않은 채 전력부터 잡아 두려는 프로젝트가 많다는 뜻이라, AI 인프라 투자의 거품 논란에 힘을 싣는 자료입니다. 어제 크게 빠진 전력·광통신주는 프리마켓에서 일부 반등하고 있습니다.
+
+[그림11]
+
+골드만삭스가 전한 SK하이닉스와 삼성의 시각은 내년에도 D램이 빠듯하다는 쪽입니다. 반면 DIGITIMES에는 메모리 공급 과잉을 경고하는 기사도 많이 읽히고 있어 정점 논쟁은 계속될 것으로 보입니다. 번스타인은 브로드컴 목표가를 낮추면서도 아웃퍼폼 의견을 유지했고, 반도체주는 프리마켓에서 1~3% 반등하고 있습니다.
+
+[그림12]
+
+비트코인은 어제 6% 급락한 뒤 4만 7천 달러대에서 숨을 고르고 있습니다. 관련주는 종목별로 엇갈린 모습입니다.
+
+출처 링크 (2026-12-11 KST)
+· KOSPI close 12/11 (세계일보): https://www.segye.com/newsView/20261211512410
+· KOSPI plunge, foreign selling (디지털데일리): https://www.ddaily.co.kr/page/view/2026121115522811536
+· KOSPI plunges more than 5% as AI funding fears rattle Seoul (코리아중앙데일리): https://www.koreajoongangdaily.com/business/kospi-plunges-more-than-5-percent-as-ai-funding-fears-rattle-seoul-markets/13019077
+· Japan, Korea stocks close lower (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3398041.d.html
+· Nikkei closes 3.8% lower (월스트리트견문): https://wallstreetcn.com/livenews/3213838
+· Japan markets closing report (IBTimes): https://www.ibtimes.com.au/japanese-shares-fall-ai-funding-rate-fears-1880273
+· Taiex close and foreign selling (중앙통신사(CTS)): https://news.cts.com.tw/cna/money/202612/202612113111015.html
+· Taiwan foreign net selling (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrr6259249.d.html
+· US stock index futures drop as AI selloff extends into Friday (블룸버그): https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday
+· US stock futures jump today (Finwire): https://finwire.io/news/stock-markets-news/us-stock-futures-jump-today-5-things-to-know-before-wall-street-opens
+· Nasdaq 100 futures turn positive (월스트리트견문): https://wallstreetcn.com/livenews/3214020
+· European chip stocks fall (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrf3368914.d.html
+· TecDAX midday (aktiencheck): https://aktiencheck.de/artikel/tecdax-analyse-am-mittag-gewinner-verlierer-2026-12-11
+· Goldman: SK hynix, Samsung DRAM outlook (Futu): https://news.futunn.com/en/post/1007148300/overseas-research-selection-daily-1211-goldman-sachs-samsung-expects-strong
+· Goldman: SK hynix DRAM supply tight (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkcunfm6258818.d.html
+· Goldman: Samsung HBM growth (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkcunfi4856250.d.html
+· Micron first to ship automotive-grade LPDDR6 (GlobeNewswire): https://www.globenewswire.com/news-release/2026/12/11/3419715/14450/en/micron-first-to-ship-automotive-grade-lpddr6-accelerating-ai-at-the-intelligent-edge.html
+· Micron premarket +3% (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkcunfe5838942.d.html
+· Bernstein cuts Broadcom target to $475 (Longbridge): https://longbridge.com/en/news/308438318
+· Intel EMIB-T (TechPowerUp): https://www.techpowerup.com/351274/
+· Intel EMIB-T mass production next year (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrp4984169.d.html
+· DIGITIMES 주요 기사(엔비디아 준법·분할론, EMIB, 메모리 공급 과잉 경고) (DIGITIMES): https://www.digitimes.com/
+· Google engineer quits over AI weapons pledge reversal (서울경제): https://en.sedaily.com/business/2026/12/11/google-engineer-quits-over-ai-safety-weapons-pledge-reversal
+· Active exploitation of .NET Framework vulnerability (영국 NCSC): https://ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
+· Lutnick, Bessent and the chips spotlight (펀치볼): https://punchbowl.news/article/washington/lutnick-bessent-chips-spotlight/
+· Wells Fargo initiates Tesla at Equal Weight, $345 (Investing.com): https://www.investing.com/news/analyst-ratings/wells-fargo-initiates-tesla-stock-coverage-with-equal-weight-345-target-93CH-5081553
+· EU delays Tesla FSD vote to December 15 (Electrek): https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/
+· Wells Fargo cuts Uber target (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkcufxp6360974.d.html
+· Anthropic underwriters to start coverage (Odaily): https://www.odaily.news/zh-CN/newsflash/545753
+· Anthropic quiet period ends December 14 (PrimeXBT): https://primexbt.com/news/anthropics-december-14-brings-end-of-quiet-period-and-russell-index-addition/
+· Anthropic, OpenAI filed replies to EU requests (로이터(야후)): https://www.yahoo.com/news/politics/articles/anthropic-openai-filed-replies-eus-114439943.html
+· Jefferies raises CrowdStrike target (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrp4911022.d.html
+· Senate set to vote on shutdown (The Hill): https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/
+· House rule for NDAA fails (Daily Caller): https://dailycaller.com/2026/12/10/house-debate-fisa-ndaa-fails/
+· Nebius, CoreWeave Nasdaq-100 removal risk (CryptoBriefing): https://cryptobriefing.com/nebius-coreweave-nasdaq-100-removal-risk/
+· UBS GWM sees two more Fed hikes in 2027 (Investing.com): https://www.investing.com/news/economy-news/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-in-2027-5081277
+· BofA's Hartnett staying risk-off (블룸버그): https://www.bloomberg.com/news/articles/2026-12-11/bofa-s-hartnett-staying-risk-off-until-policymakers-flip-to-cuts
+· Treasury yields (CNBC): https://www.cnbc.com/2026/12/11/treasury-yields-bonds-fed.html
+· US 10-year yield two-week low (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkctvir4995983.d.html
+· US dollar rally takes a breather (FXStreet): https://www.fxstreet.com/news/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206
+· Brent oil dives below $85 as surplus outlook compounds tech rout (블룸버그): https://www.bloomberg.com/news/articles/2026-12-11/brent-oil-dives-below-85-as-surplus-outlook-compounds-tech-rout
+· Gulf attacks wipe out oil supply recovery, IEA says (The National): https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/
+· IEA: member countries plan to release a further 50 million barrels (FinancialJuice): https://www.financialjuice.com/News/9890079/IEA-Member-countries-plan-to-release-a-further-50-million-barrels-of-emergen
+· IEA: Hormuz flows 11.8 mb/d in November (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrr6375071.d.html
+· Two tankers hit sea mines near Strait of Hormuz (Iranian claim) (Tasnim(이란 측)): https://tasnimnews.ir/en/news/2026/12/11/3770241/two-tankers-hit-sea-mines-near-strait-of-hormuz
+· Iran bans ships calling at Israeli ports from Hormuz (Iran International): https://www.iranintl.com/en/202612107460
+· Brent falls below $85 (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkcufxc3379345.d.html
+· Why is Dell stock falling Friday (Benzinga): https://www.benzinga.com/trading-ideas/movers/26/12/64066434/why-is-dell-technologies-stock-falling-friday
+· AI stocks premarket after Nscale shock (TrendingTopics): https://www.trendingtopics.eu/ai-stocks-premarket-nscale-shock/
+· Dell falls 8.5% premarket (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrp5002774.d.html
+· Nscale pauses data center construction, denies sale reports (MarketScreener): https://www.marketscreener.com/news/nscale-pauses-data-center-construction-in-u-s-denies-sale-reports-ce7850d8dc8af626
+· Nscale's construction pause has impact from Mason County to Wall Street (WV MetroNews): https://wvmetronews.com/2026/12/10/nscales-construction-pause-has-impact-from-mason-county-to-wall-street/
+· Texas data centers audit by ERCOT (Houston Chronicle): https://www.houstonchronicle.com/business/energy/article/texas-data-centers-audit-ercot-power-water-22573215.php
+· AI financing: Texas data centers don't have customers (Fortune): https://fortune.com/2026/12/11/stocks-ai-financing-data-centers-texas-dont-have-customers/
+· Southaven neighbors unsure wall can block data center sound (WREG): https://wreg.com/news/local/xai-memphis/southaven-neighbors-unsure-if-wall-can-block-data-center-sound/
+· US compute-cloud and optical stocks fall premarket (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrf3418001.d.html
+· Planet Labs stock crashes to 52-week low (Benzinga): https://benzinga.com/trading-ideas/movers/26/12/64068092/planet-labs-stock-crashes-to-52-week-low-heres-why
+· Jefferies upgrades Cloudflare to Buy (Investing.com): https://www.investing.com/news/analyst-ratings/jefferies-upgrades-cloudflare-stock-rating-to-buy-lifts-price-target-to-500-93CH-5081133
+· IBM price target raised to $258 at Morgan Stanley (TipRanks): https://www.tipranks.com/news/the-fly/ibm-price-target-raised-to-258-from-217-at-morgan-stanley-thefly-news
+· Uber downgraded by Wells Fargo (Investing.com): https://www.investing.com/news/analyst-ratings/uber-stock-rating-downgraded-by-wells-fargo-on-mobility-market-concerns-93CH-5081552
+· Barclays cuts Adobe target to $215 (시나): https://finance.sina.cn/7x24/2026-12-11/detail-inkcufxc3393227.d.html
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라(1/2), 그림10=AI 인프라(2/2), 그림11=반도체, 그림12=크립토
