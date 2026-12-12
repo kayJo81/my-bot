@@ -1,0 +1,612 @@
+{
+ "date": "2026-12-12",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "나스닥 100: 앤트로픽·GM 편입, 코어위브 제외(21일 적용)",
+  "미 상원 임시예산안 82 대 14 통과, 셧다운 피함",
+  "메릴랜드 'AI 기반' 사이버 공격에 비상사태, 유럽 항공·ANA도 피해",
+  "화웨이 \"메모리값 상승에 내년 단말 일시 어려움\"",
+  "이란 측 \"초대형 유조선 호르무즈서 기뢰 피격\" 주장"
+ ],
+ "checklist": [
+  "14일 앤트로픽 주관사 분석 개시·러셀 편입, 오라클 실적",
+  "15일 EU 테슬라 FSD 표결 가능성·11월 PPI",
+  "15일 앤트로픽 첫 보호예수 해제",
+  "16일 11월 소매판매 · 17일 마이크론 실적",
+  "18일 일본은행 · 21일 나스닥 100 변경 적용"
+ ],
+ "issues": [
+  {
+   "title": "나스닥 100, 앤트로픽 넣고 코어위브 뺐다",
+   "subtitle": "[배경] 11일 장 마감 후 연례 정기 변경 발표 · 편입 5곳·제외 5곳 · 21일 개장 전 적용 · 네비우스는 잔류",
+   "timeline": [
+    {
+     "t": "3일",
+     "text": "[배경] 나스닥, 앤트로픽 신속 편입 방침 발표"
+    },
+    {
+     "t": "10~11일",
+     "text": "[배경] Nscale 쇼크·엔비디아 판매 방식 변경에 코어위브 이틀간 13% 넘게 하락"
+    },
+    {
+     "t": "12일 10시",
+     "text": "[배경] 연례 변경 발표: 앤트로픽·GM·힐튼·킴벌리클라크·메드라인 편입"
+    },
+    {
+     "t": "21일",
+     "text": "코어위브·마이크로칩·알나일람·덱스컴·올드도미니언 제외 적용"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "편입",
+     "value": "5곳",
+     "note": "앤트로픽·GM·힐튼·킴벌리클라크·메드라인",
+     "dir": "up"
+    },
+    {
+     "label": "제외",
+     "value": "5곳",
+     "note": "코어위브·마이크로칩·알나일람·덱스컴·올드도미니언",
+     "dir": "down"
+    },
+    {
+     "label": "코어위브(금)",
+     "value": "-7.24%",
+     "note": "주간 −15.0%",
+     "dir": "down"
+    },
+    {
+     "label": "네비우스(금)",
+     "value": "-6.58%",
+     "note": "잔류, 주간 −17.1%",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "연례 변경은 시가총액 순위로 결정… 코어위브는 11월 말 기준 약 245억 달러로 경계선",
+    "6월 함께 편입된 네비우스는 약 260억 달러로 잔류",
+    "앤트로픽은 상장 직후 대형 시가총액으로 신속 편입 규정 적용"
+   ],
+   "chips": [
+    {
+     "name": "코어위브(금)",
+     "chg": "-7.24%"
+    },
+    {
+     "name": "네비우스(금)",
+     "chg": "-6.58%"
+    },
+    {
+     "name": "마이크로칩(금)",
+     "chg": "+4.02%"
+    },
+    {
+     "name": "GM(금)",
+     "chg": "+2.94%"
+    }
+   ],
+   "checks": [
+    "21일 전 지수 추종 자금의 코어위브 매도",
+    "앤트로픽 편입 수요와 14일 분석 개시",
+    "네오클라우드 투자심리 회복 여부"
+   ],
+   "source": "나스닥(야후·Stockhouse 전재), securities.io, CryptoBriefing"
+  },
+  {
+   "title": "'AI 기반' 사이버 공격, 메릴랜드 비상사태",
+   "subtitle": "[신규] 미국 10여 개 주 실업수당 시스템 공격 · 결제대행사 해킹으로 유럽 항공 승객 약 57만 명 정보 노출 · ANA·AXA 홍콩도 피해",
+   "timeline": [
+    {
+     "t": "10일",
+     "text": "[배경] 영국 원자력청 사이버 사고, MS 일부 서비스 선제 차단"
+    },
+    {
+     "t": "11일",
+     "text": "[배경] 메릴랜드 주지사 \"조직적 AI 기반 공격\"… 미국 첫 주 비상사태"
+    },
+    {
+     "t": "11일",
+     "text": "[배경] 라이언에어 \"결제대행사 APEXX 해킹으로 승객 약 50만 명 정보 노출\""
+    },
+    {
+     "t": "12일",
+     "text": "ANA 마일리지 서비스 중단, 사이버 공격 여부 조사·AXA 홍콩 고객정보 무단 접근"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "미국 피해 주",
+     "value": "10여 곳",
+     "note": "실업수당·결제 시스템, 연방 수사",
+     "dir": "down"
+    },
+    {
+     "label": "라이언에어",
+     "value": "약 50만 명",
+     "note": "이름·연락처·예약번호, 결제정보는 제외",
+     "dir": "down"
+    },
+    {
+     "label": "제트2",
+     "value": "약 7.5만 명",
+     "note": "같은 결제대행사, 23명 결제정보 접근",
+     "dir": "down"
+    },
+    {
+     "label": "크라우드스트라이크(금)",
+     "value": "-1.35%",
+     "note": "주간 −13.4%",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "메릴랜드는 이번 공격을 'AI 기반'으로 규정한 유일한 사례",
+    "유럽 항공사 피해는 결제대행사 한 곳을 거친 공급망 공격",
+    "판젠웨이 \"2035년께 양자컴퓨터가 현 공개키 암호 위협\"… 양자내성 암호 전환 촉구"
+   ],
+   "chips": [
+    {
+     "name": "팔로알토(금)",
+     "chg": "+0.16%"
+    },
+    {
+     "name": "크라우드스트라이크(금)",
+     "chg": "-1.35%"
+    },
+    {
+     "name": "클라우드플레어(금)",
+     "chg": "-6.42%"
+    }
+   ],
+   "checks": [
+    "연방 수사에서 AI 활용 여부 확인",
+    "보안주가 주간 급락 뒤 반등하는지",
+    "공공·금융 보안 예산 반영"
+   ],
+   "source": "AP(PBS), Maryland Matters, Security Affairs, 닛케이, 블룸버그, UKAEA"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아 · 메타",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "11일 메타 +5.85%… JP모건, 메타·아마존·알파벳을 2027년 인터넷 최선호주로"
+     },
+     {
+      "label": "배경",
+      "text": "상원의원, 엔비디아에 18일까지 자료 보존 조치 답변 요구·워터스 의원 SEC 조사 요청"
+     },
+     {
+      "label": "배경",
+      "text": "WSJ: 엔비디아, 베라 루빈부터 지역 클라우드용 AI 시스템을 직접 소유"
+     },
+     {
+      "label": "체크",
+      "text": "주말 사이 빅테크 개별 새 소식 없음"
+     }
+    ],
+    "chips": [
+     {
+      "name": "메타(금)",
+      "chg": "+5.85%"
+     },
+     {
+      "name": "엔비디아(금)",
+      "chg": "+1.56%"
+     },
+     {
+      "name": "아마존(금)",
+      "chg": "+1.00%"
+     },
+     {
+      "name": "알파벳(금)",
+      "chg": "-1.15%"
+     }
+    ],
+    "source": "StreetInsider, FinancialJuice, Investing.com"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라 · GM",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "중국 상무부, 커넥티드카 법안 관련 GM 등 미국 완성차 업체 면담… \"미·중 경제무역 안정 해치지 말라\""
+     },
+     {
+      "label": "배경",
+      "text": "미 하원 9일 커넥티드카 보안법 통과, 중국차 2042년까지 금지"
+     },
+     {
+      "label": "배경",
+      "text": "테슬라 \"칠레·콜롬비아·우루과이·아르헨티나에 FSD 곧 출시\""
+     },
+     {
+      "label": "체크",
+      "text": "15일 EU FSD 표결 가능성, 프랑스는 찬성 입장"
+     }
+    ],
+    "chips": [
+     {
+      "name": "GM(금)",
+      "chg": "+2.94%"
+     },
+     {
+      "name": "테슬라(금)",
+      "chg": "+0.37%"
+     }
+    ],
+    "source": "CnEVPost, Global Times, Drive Tesla Canada, Electrek"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "블룸버그: 14일 조용한 기간 끝나 골드만·모건스탠리 등 주관사 22곳 분석 개시"
+     },
+     {
+      "label": "배경",
+      "text": "비주관사 의견은 매수 22·보유 4, 평균 목표가 약 136달러(공모가 83달러)"
+     },
+     {
+      "label": "체크",
+      "text": "14일 러셀 편입, 15일 첫 보호예수 해제, 21일 나스닥 100 편입"
+     }
+    ],
+    "chips": [],
+    "source": "Business Post(블룸버그), Investing.com"
+   },
+   {
+    "company": "양자 · 보안",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "판젠웨이 \"내결함성 양자컴퓨터 2035년 전후 등장, 공개키 암호에 실질적 위협\""
+     },
+     {
+      "label": "의미",
+      "text": "양자내성 암호와 양자키분배 병행 전환 촉구… 미국 NIST도 2035년 이후 취약 알고리즘 금지 예정"
+     },
+     {
+      "label": "사실",
+      "text": "영국 원자력청, 사이버 사고 대응 중… 시설은 안전"
+     }
+    ],
+    "chips": [
+     {
+      "name": "IBM(금)",
+      "chg": "-1.00%"
+     },
+     {
+      "name": "아이온큐(금)",
+      "chg": "-3.48%"
+     }
+    ],
+    "source": "TokenPost, UKAEA"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "네오클라우드 · 서버",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "브로드컴 \"상위 5개 고객 수요가 아니면 네오클라우드 거래 관심 없다\""
+     },
+     {
+      "label": "배경",
+      "text": "엔비디아 시스템 직접 소유 방침에 델 이틀간 15% 넘게 하락"
+     },
+     {
+      "label": "배경",
+      "text": "코어위브 나스닥 100 제외, 네비우스는 잔류"
+     },
+     {
+      "label": "체크",
+      "text": "14일 오라클 실적, 옵션시장은 ±16% 변동 반영"
+     }
+    ],
+    "chips": [
+     {
+      "name": "IREN(금)",
+      "chg": "-12.23%"
+     },
+     {
+      "name": "델(금)",
+      "chg": "-9.05%"
+     },
+     {
+      "name": "코어위브(금)",
+      "chg": "-7.24%"
+     },
+     {
+      "name": "오라클(금)",
+      "chg": "+0.43%"
+     }
+    ],
+    "source": "24/7 Wall St, Investing.com, TipRanks"
+   }
+  ],
+  "semis": [
+   {
+    "company": "화웨이 · 중국 AI 칩",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "쉬즈쥔 화웨이 순환회장 \"메모리값 상승에 내년·내후년 단말 일시 어려움\""
+     },
+     {
+      "label": "사실",
+      "text": "어센드 칩 올해 출하 100만 개 돌파, 5년간 10배·매년 새 세대 목표"
+     },
+     {
+      "label": "의미",
+      "text": "세계 칩·메모리 공급은 2029년께 균형 가능, 중국은 더 걸릴 것"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 중국 AI 연구소들, 최첨단 학습을 어센드로 본격 이전"
+     }
+    ],
+    "chips": [],
+    "source": "HuaweiCentral(블룸버그), DIGITIMES, 시나"
+   },
+   {
+    "company": "메모리 · 기판",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: LG이노텍, 북미 빅테크에 PC CPU용 FC-BGA 기판 공급"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 다이요유덴, AI 수요 겨냥 말레이시아 MLCC 공장"
+     },
+     {
+      "label": "배경",
+      "text": "ABF 기판 부족 2029년 이후까지 이어질 전망"
+     }
+    ],
+    "chips": [
+     {
+      "name": "마이크론(금)",
+      "chg": "+6.62%"
+     },
+     {
+      "name": "SK하이닉스 ADR(금)",
+      "chg": "+3.39%"
+     }
+    ],
+    "source": "DIGITIMES"
+   }
+  ],
+  "others": [
+   {
+    "company": "비트코인 · 크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "비트코인 4만 7천 달러대 회복, 주말 1%대 반등(21:26)"
+     },
+     {
+      "label": "배경",
+      "text": "공포탐욕지수 5, 연간 저점 4만 832달러 재시험 경고도"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "+1.48%"
+     },
+     {
+      "name": "이더리움",
+      "chg": "+1.00%"
+     },
+     {
+      "name": "스트래티지(금)",
+      "chg": "-6.48%"
+     },
+     {
+      "name": "코인베이스(금)",
+      "chg": "-3.04%"
+     }
+    ],
+    "source": "야후 파이낸스, Invezz"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 12일 토요일 주요 소식입니다.\n한국 시간 15:30부터 21:22까지 나온 소식에, 금요일 미국 장 마감 뒤 나온 주요 발표를 더했습니다.\n미국 증시는 주말 휴장이며, 미국 종목 등락률은 11일(금) 종가 기준입니다.",
+ "commentary": {
+  "summary": "주말이라 시장은 쉬었지만, 금요일 미국 장 마감 뒤 나스닥 100 정기 변경과 임시예산안 통과라는 큰 결정이 나왔습니다. 앤트로픽과 GM이 나스닥 100에 들어가고 코어위브가 빠지며 이번 주 AI 인프라 매도 흐름이 지수 구성에도 반영됐습니다. 한국 시간 오후에는 미국과 유럽, 일본, 홍콩에서 사이버 공격 소식이 잇따랐습니다.",
+  "issue1#1": "나스닥은 금요일 장 마감 뒤 연례 정기 변경을 발표했습니다. 앤트로픽은 상장 직후 큰 시가총액으로 신속 편입 규정이 적용됐고, GM·힐튼·킴벌리클라크·메드라인도 새로 들어갑니다. 반대로 코어위브와 마이크로칩, 알나일람, 덱스컴, 올드도미니언이 빠지며, 변경은 21일 개장 전에 적용됩니다.",
+  "issue1#2": "코어위브는 6월 네비우스와 함께 편입됐지만 반년 만에 빠지게 됐습니다. 이번 주 Nscale 공사 중단과 엔비디아의 판매 방식 변경으로 이틀 동안 13% 넘게 빠지면서 시가총액 순위가 밀렸습니다. 21일 전까지 지수 추종 자금의 매도가 나올 수 있고, 앤트로픽은 14일 주관사 분석 개시와 겹쳐 편입 수요가 몰릴 수 있습니다.",
+  "issue2#1": "메릴랜드 주지사가 실업수당 시스템을 노린 공격을 '조직적인 AI 기반 공격'으로 규정하고 미국 주 가운데 처음으로 비상사태를 선포했습니다. 비슷한 공격이 10여 개 주에서 확인돼 연방 수사가 진행 중입니다. 유럽에서는 결제대행사 한 곳이 뚫리며 라이언에어와 제트2 승객 약 57만 명의 정보가 노출됐습니다.",
+  "issue2#2": "오늘은 일본 ANA가 마일리지 서비스 장애를 겪으며 사이버 공격 여부를 조사하고 있고, AXA 홍콩·마카오도 고객 정보 무단 접근을 확인했습니다. 중국의 양자 연구 권위자 판젠웨이는 2035년께 양자컴퓨터가 지금의 공개키 암호를 위협할 수 있다고 했습니다. 이번 주 급락한 보안주에는 공공·금융 보안 수요가 다시 부각될 수 있는 재료입니다.",
+  "megatech": "주말 사이 빅테크에서는 새 소식이 거의 없었습니다. 금요일에는 JP모건이 메타를 2027년 인터넷 최선호주로 꼽으며 메타가 6% 가까이 올랐고, 엔비디아는 의회 조사 부담 속에 소폭 상승에 그쳤습니다. 엔비디아가 지역 클라우드용 AI 시스템을 직접 소유하겠다는 방침은 다음 주에도 서버 업체에 부담으로 남을 것으로 보입니다.",
+  "mobility": "중국 상무부가 GM 등 미국 완성차 업체를 불러 미국 하원을 통과한 커넥티드카 보안법에 대해 경고했습니다. 이 법은 중국산 차량을 2042년까지 미국에서 막는 내용입니다. 테슬라는 남미 4개국에 FSD를 곧 내놓겠다고 밝혔고, 15일에는 EU가 FSD 허용 여부를 표결할 수도 있습니다.",
+  "ai_software": "앤트로픽은 다음 주가 중요한 한 주입니다. 14일에는 상장 주관사 22곳이 처음으로 투자의견을 내고 러셀 지수에도 편입됩니다. 15일에는 첫 보호예수가 풀리고 21일에는 나스닥 100에 들어갑니다. 분석 개시로 기대가 커지는 동시에 매도 가능 물량도 늘어나는 구간입니다.",
+  "ai_infra": "이번 주 AI 인프라는 '누가 돈을 내느냐'에 따라 크게 갈렸습니다. 브로드컴은 상위 고객 수요가 아닌 네오클라우드 거래에는 관심이 없다고 했고, 엔비디아의 시스템 직접 소유 방침에 델은 이틀 동안 15% 넘게 빠졌습니다. 14일 오라클 실적이 AI 인프라 투자 심리를 가를 다음 분기점입니다.",
+  "semis": "화웨이 쉬즈쥔 순환회장은 메모리 가격 상승으로 단말 사업이 내년과 내후년 일시적인 어려움을 겪을 수 있다고 했습니다. 그러면서도 어센드 칩 출하가 올해 100만 개를 넘었고 5년간 10배로 늘리겠다고 밝혀, 중국 AI 칩 생태계가 빠르게 커지고 있음을 보여 줬습니다. 메모리 가격 상승이 반도체 업체에는 호재지만 스마트폰·PC 수요에는 부담이 되는 흐름이 이어지고 있습니다.",
+  "others": "비트코인은 금요일까지 약세였다가 주말에 1%대 반등해 4만 7천 달러대를 되찾았습니다. 다만 공포탐욕지수가 5로 극단적 공포 구간이라, 연간 저점 재시험 가능성을 경고하는 목소리도 있습니다."
+ },
+ "sources": [
+  {
+   "title": "Nasdaq announces annual reconstitution of the Nasdaq-100 Index",
+   "outlet": "나스닥(야후 전재)",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html"
+  },
+  {
+   "title": "Nasdaq announces annual reconstitution of the Nasdaq-100 Index",
+   "outlet": "Stockhouse",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/11/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index-xae"
+  },
+  {
+   "title": "Nasdaq-100 to add five companies and remove five",
+   "outlet": "securities.io",
+   "url": "https://www.securities.io/nasdaq-100-to-add-five-companies-and-remove-five-in-annual-reset/"
+  },
+  {
+   "title": "Nebius, CoreWeave Nasdaq-100 removal risk",
+   "outlet": "CryptoBriefing",
+   "url": "https://cryptobriefing.com/nebius-coreweave-nasdaq-100-removal-risk/"
+  },
+  {
+   "title": "Anthropic to join Nasdaq-100 with annual reconstitution",
+   "outlet": "나스닥 IR",
+   "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+  },
+  {
+   "title": "Government shutdown averted as Senate clears stopgap",
+   "outlet": "Washington Times",
+   "url": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
+  },
+  {
+   "title": "Shutdown averted as Senate approves CR through March 19, 2027",
+   "outlet": "SpacePolicyOnline",
+   "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/"
+  },
+  {
+   "title": "Maryland is first state to declare emergency over cyberattacks",
+   "outlet": "AP(PBS)",
+   "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies"
+  },
+  {
+   "title": "Moore declares state of emergency following AI attack on unemployment insurance site",
+   "outlet": "Maryland Matters",
+   "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+  },
+  {
+   "title": "Ryanair confirms 500,000 passengers exposed in breach at payment firm APEXX",
+   "outlet": "Security Affairs",
+   "url": "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html"
+  },
+  {
+   "title": "Wizz Air and Jet2 confirm data breaches",
+   "outlet": "Security Affairs",
+   "url": "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html"
+  },
+  {
+   "title": "ANA member services outage",
+   "outlet": "닛케이",
+   "url": "https://www.nikkei.com/article/DGXZQOUC121NA0S6A211C2000000/"
+  },
+  {
+   "title": "AXA identifies unauthorized access to some HK, Macau client data",
+   "outlet": "블룸버그",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/axa-identifies-unauthorized-access-to-some-hk-macau-client-data"
+  },
+  {
+   "title": "UKAEA cyber incident",
+   "outlet": "UKAEA",
+   "url": "https://www.ukaea.org/news/incident/"
+  },
+  {
+   "title": "Pan Jianwei on quantum threat to public-key cryptography",
+   "outlet": "TokenPost",
+   "url": "https://www.tokenpost.com/news/technology/73725"
+  },
+  {
+   "title": "Meta shares rise after JPMorgan names it a top 2027 pick",
+   "outlet": "StreetInsider",
+   "url": "https://www.streetinsider.com/Investing/Meta+Platforms+shares+rise+after+JPMorgan+names+it+a+top+2027+pick/27465594.html"
+  },
+  {
+   "title": "Senator seeks Nvidia answer on preservation hold by Dec 18",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9890852/Senator-seeks-Nvidia-answer-on-preservation-hold-by-Dec-18-NVDA.aspx?xy=rss"
+  },
+  {
+   "title": "Dell falls as Nvidia changes AI server sales model",
+   "outlet": "Investing.com",
+   "url": "https://za.investing.com/news/stock-market-news/dell-falls-as-nvidia-changes-ai-server-sales-model-4624455"
+  },
+  {
+   "title": "China summons GM, other US automakers",
+   "outlet": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers/"
+  },
+  {
+   "title": "China summons GM, other US automakers over connected-vehicle security bill",
+   "outlet": "Investing.com",
+   "url": "https://investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill-5083484"
+  },
+  {
+   "title": "Tesla FSD Supervised coming to South America",
+   "outlet": "Drive Tesla Canada",
+   "url": "https://driveteslacanada.ca/news/tesla-fsd-supervised-south-america-launch/"
+  },
+  {
+   "title": "EU delays Tesla FSD vote to December 15",
+   "outlet": "Electrek",
+   "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/"
+  },
+  {
+   "title": "Anthropic set for Wall Street's verdict as analyst coverage looms",
+   "outlet": "Business Post",
+   "url": "https://www.businesspost.ie/article/anthropic-set-for-wall-streets-verdict-as-analyst-coverage-looms/"
+  },
+  {
+   "title": "Broadcom's Kawwas on neocloud deals",
+   "outlet": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/12/11/if-its-not-1-of-the-5-we-are-not-interested-says-broadcoms-charlie-kawwas-of-neocloud-deals-iren-just-tumbled-8-and-nebius-is-sliding-6/"
+  },
+  {
+   "title": "Oracle Q2 earnings preview",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/oracle-stock-price-forecast-what-to-expect-from-orcls-q2-earnings-on-december-14"
+  },
+  {
+   "title": "Memory prices could slow smartphone sales, warns Huawei",
+   "outlet": "HuaweiCentral",
+   "url": "https://www.huaweicentral.com/memory-prices-could-slow-smartphone-sales-for-the-next-two-years-warns-huawei/"
+  },
+  {
+   "title": "Chinese AI labs move frontier workloads onto Huawei Ascend",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261211VL204/huawei-ascend-chips-nvidia-deepseek.html"
+  },
+  {
+   "title": "DIGITIMES 주요 기사(LG이노텍 FC-BGA, 다이요유덴 MLCC, ABF 기판)",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/"
+  },
+  {
+   "title": "Bitcoin price today",
+   "outlet": "Invezz",
+   "url": "https://invezz.com/sg/news/2026/12/11/bitcoin-price-today-is-another-12percent-crash-looming-as-crypto-recovery-unravels/"
+  },
+  {
+   "title": "IRGC: supertanker that struck mine was carrying over 2 million barrels (Iranian claim)",
+   "outlet": "APA",
+   "url": "https://en.apa.az/asia/irgc-supertanker-that-struck-mine-overnight-was-carrying-over-2-million-barrels-of-crude-oil-541835"
+  },
+  {
+   "title": "Tanker struck by unidentified projectile in Strait of Hormuz",
+   "outlet": "Anadolu",
+   "url": "https://aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4156437"
+  },
+  {
+   "title": "Oil prices plunge on Iran peace hopes",
+   "outlet": "EnergyNow",
+   "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+  }
+ ]
+}

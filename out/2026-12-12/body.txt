@@ -1,0 +1,85 @@
+2026년 12월 12일 개장 전 섹터별 이슈체크
+
+2026년 12월 12일 토요일 주요 소식입니다.
+한국 시간 15:30부터 21:22까지 나온 소식에, 금요일 미국 장 마감 뒤 나온 주요 발표를 더했습니다.
+미국 증시는 주말 휴장이며, 미국 종목 등락률은 11일(금) 종가 기준입니다.
+
+[그림1]
+
+주말이라 시장은 쉬었지만, 금요일 미국 장 마감 뒤 나스닥 100 정기 변경과 임시예산안 통과라는 큰 결정이 나왔습니다. 앤트로픽과 GM이 나스닥 100에 들어가고 코어위브가 빠지며 이번 주 AI 인프라 매도 흐름이 지수 구성에도 반영됐습니다. 한국 시간 오후에는 미국과 유럽, 일본, 홍콩에서 사이버 공격 소식이 잇따랐습니다.
+
+[그림2]
+
+나스닥은 금요일 장 마감 뒤 연례 정기 변경을 발표했습니다. 앤트로픽은 상장 직후 큰 시가총액으로 신속 편입 규정이 적용됐고, GM·힐튼·킴벌리클라크·메드라인도 새로 들어갑니다. 반대로 코어위브와 마이크로칩, 알나일람, 덱스컴, 올드도미니언이 빠지며, 변경은 21일 개장 전에 적용됩니다.
+
+[그림3]
+
+코어위브는 6월 네비우스와 함께 편입됐지만 반년 만에 빠지게 됐습니다. 이번 주 Nscale 공사 중단과 엔비디아의 판매 방식 변경으로 이틀 동안 13% 넘게 빠지면서 시가총액 순위가 밀렸습니다. 21일 전까지 지수 추종 자금의 매도가 나올 수 있고, 앤트로픽은 14일 주관사 분석 개시와 겹쳐 편입 수요가 몰릴 수 있습니다.
+
+[그림4]
+
+메릴랜드 주지사가 실업수당 시스템을 노린 공격을 '조직적인 AI 기반 공격'으로 규정하고 미국 주 가운데 처음으로 비상사태를 선포했습니다. 비슷한 공격이 10여 개 주에서 확인돼 연방 수사가 진행 중입니다. 유럽에서는 결제대행사 한 곳이 뚫리며 라이언에어와 제트2 승객 약 57만 명의 정보가 노출됐습니다.
+
+[그림5]
+
+오늘은 일본 ANA가 마일리지 서비스 장애를 겪으며 사이버 공격 여부를 조사하고 있고, AXA 홍콩·마카오도 고객 정보 무단 접근을 확인했습니다. 중국의 양자 연구 권위자 판젠웨이는 2035년께 양자컴퓨터가 지금의 공개키 암호를 위협할 수 있다고 했습니다. 이번 주 급락한 보안주에는 공공·금융 보안 수요가 다시 부각될 수 있는 재료입니다.
+
+[그림6]
+
+주말 사이 빅테크에서는 새 소식이 거의 없었습니다. 금요일에는 JP모건이 메타를 2027년 인터넷 최선호주로 꼽으며 메타가 6% 가까이 올랐고, 엔비디아는 의회 조사 부담 속에 소폭 상승에 그쳤습니다. 엔비디아가 지역 클라우드용 AI 시스템을 직접 소유하겠다는 방침은 다음 주에도 서버 업체에 부담으로 남을 것으로 보입니다.
+
+[그림7]
+
+중국 상무부가 GM 등 미국 완성차 업체를 불러 미국 하원을 통과한 커넥티드카 보안법에 대해 경고했습니다. 이 법은 중국산 차량을 2042년까지 미국에서 막는 내용입니다. 테슬라는 남미 4개국에 FSD를 곧 내놓겠다고 밝혔고, 15일에는 EU가 FSD 허용 여부를 표결할 수도 있습니다.
+
+[그림8]
+
+앤트로픽은 다음 주가 중요한 한 주입니다. 14일에는 상장 주관사 22곳이 처음으로 투자의견을 내고 러셀 지수에도 편입됩니다. 15일에는 첫 보호예수가 풀리고 21일에는 나스닥 100에 들어갑니다. 분석 개시로 기대가 커지는 동시에 매도 가능 물량도 늘어나는 구간입니다.
+
+[그림9]
+
+이번 주 AI 인프라는 '누가 돈을 내느냐'에 따라 크게 갈렸습니다. 브로드컴은 상위 고객 수요가 아닌 네오클라우드 거래에는 관심이 없다고 했고, 엔비디아의 시스템 직접 소유 방침에 델은 이틀 동안 15% 넘게 빠졌습니다. 14일 오라클 실적이 AI 인프라 투자 심리를 가를 다음 분기점입니다.
+
+[그림10]
+
+화웨이 쉬즈쥔 순환회장은 메모리 가격 상승으로 단말 사업이 내년과 내후년 일시적인 어려움을 겪을 수 있다고 했습니다. 그러면서도 어센드 칩 출하가 올해 100만 개를 넘었고 5년간 10배로 늘리겠다고 밝혀, 중국 AI 칩 생태계가 빠르게 커지고 있음을 보여 줬습니다. 메모리 가격 상승이 반도체 업체에는 호재지만 스마트폰·PC 수요에는 부담이 되는 흐름이 이어지고 있습니다.
+
+[그림11]
+
+비트코인은 금요일까지 약세였다가 주말에 1%대 반등해 4만 7천 달러대를 되찾았습니다. 다만 공포탐욕지수가 5로 극단적 공포 구간이라, 연간 저점 재시험 가능성을 경고하는 목소리도 있습니다.
+
+출처 링크 (2026-12-12 KST)
+· Nasdaq announces annual reconstitution of the Nasdaq-100 Index (나스닥(야후 전재)): https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html
+· Nasdaq announces annual reconstitution of the Nasdaq-100 Index (Stockhouse): https://stockhouse.com/news/press-releases/2026/12/11/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index-xae
+· Nasdaq-100 to add five companies and remove five (securities.io): https://www.securities.io/nasdaq-100-to-add-five-companies-and-remove-five-in-annual-reset/
+· Nebius, CoreWeave Nasdaq-100 removal risk (CryptoBriefing): https://cryptobriefing.com/nebius-coreweave-nasdaq-100-removal-risk/
+· Anthropic to join Nasdaq-100 with annual reconstitution (나스닥 IR): https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual
+· Government shutdown averted as Senate clears stopgap (Washington Times): https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/
+· Shutdown averted as Senate approves CR through March 19, 2027 (SpacePolicyOnline): https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/
+· Maryland is first state to declare emergency over cyberattacks (AP(PBS)): https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies
+· Moore declares state of emergency following AI attack on unemployment insurance site (Maryland Matters): https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/
+· Ryanair confirms 500,000 passengers exposed in breach at payment firm APEXX (Security Affairs): https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html
+· Wizz Air and Jet2 confirm data breaches (Security Affairs): https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html
+· ANA member services outage (닛케이): https://www.nikkei.com/article/DGXZQOUC121NA0S6A211C2000000/
+· AXA identifies unauthorized access to some HK, Macau client data (블룸버그): https://www.bloomberg.com/news/articles/2026-12-12/axa-identifies-unauthorized-access-to-some-hk-macau-client-data
+· UKAEA cyber incident (UKAEA): https://www.ukaea.org/news/incident/
+· Pan Jianwei on quantum threat to public-key cryptography (TokenPost): https://www.tokenpost.com/news/technology/73725
+· Meta shares rise after JPMorgan names it a top 2027 pick (StreetInsider): https://www.streetinsider.com/Investing/Meta+Platforms+shares+rise+after+JPMorgan+names+it+a+top+2027+pick/27465594.html
+· Senator seeks Nvidia answer on preservation hold by Dec 18 (FinancialJuice): https://www.financialjuice.com/News/9890852/Senator-seeks-Nvidia-answer-on-preservation-hold-by-Dec-18-NVDA.aspx?xy=rss
+· Dell falls as Nvidia changes AI server sales model (Investing.com): https://za.investing.com/news/stock-market-news/dell-falls-as-nvidia-changes-ai-server-sales-model-4624455
+· China summons GM, other US automakers (CnEVPost): https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers/
+· China summons GM, other US automakers over connected-vehicle security bill (Investing.com): https://investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill-5083484
+· Tesla FSD Supervised coming to South America (Drive Tesla Canada): https://driveteslacanada.ca/news/tesla-fsd-supervised-south-america-launch/
+· EU delays Tesla FSD vote to December 15 (Electrek): https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/
+· Anthropic set for Wall Street's verdict as analyst coverage looms (Business Post): https://www.businesspost.ie/article/anthropic-set-for-wall-streets-verdict-as-analyst-coverage-looms/
+· Broadcom's Kawwas on neocloud deals (24/7 Wall St): https://247wallst.com/investing/2026/12/11/if-its-not-1-of-the-5-we-are-not-interested-says-broadcoms-charlie-kawwas-of-neocloud-deals-iren-just-tumbled-8-and-nebius-is-sliding-6/
+· Oracle Q2 earnings preview (TipRanks): https://www.tipranks.com/news/oracle-stock-price-forecast-what-to-expect-from-orcls-q2-earnings-on-december-14
+· Memory prices could slow smartphone sales, warns Huawei (HuaweiCentral): https://www.huaweicentral.com/memory-prices-could-slow-smartphone-sales-for-the-next-two-years-warns-huawei/
+· Chinese AI labs move frontier workloads onto Huawei Ascend (DIGITIMES): https://www.digitimes.com/news/a20261211VL204/huawei-ascend-chips-nvidia-deepseek.html
+· DIGITIMES 주요 기사(LG이노텍 FC-BGA, 다이요유덴 MLCC, ABF 기판) (DIGITIMES): https://www.digitimes.com/
+· Bitcoin price today (Invezz): https://invezz.com/sg/news/2026/12/11/bitcoin-price-today-is-another-12percent-crash-looming-as-crypto-recovery-unravels/
+· IRGC: supertanker that struck mine was carrying over 2 million barrels (Iranian claim) (APA): https://en.apa.az/asia/irgc-supertanker-that-struck-mine-overnight-was-carrying-over-2-million-barrels-of-crude-oil-541835
+· Tanker struck by unidentified projectile in Strait of Hormuz (Anadolu): https://aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4156437
+· Oil prices plunge on Iran peace hopes (EnergyNow): https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체, 그림11=크립토
