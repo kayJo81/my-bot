@@ -1,0 +1,82 @@
+2026년 12월 13일 개장 전 섹터별 이슈체크
+
+2026년 12월 13일 일요일 주요 소식입니다.
+한국 시간 15:30부터 21:22까지 나온 소식을 모았습니다.
+미국 증시는 주말 휴장이며, 미국 종목 등락률은 11일(금) 종가 기준입니다.
+
+[그림1]
+
+주말 동안 시장은 쉬었지만 AI와 반도체 쪽에서 눈에 띄는 소식이 나왔습니다. 오픈AI가 내부 모델로 수학의 오랜 난제를 증명했다는 원고를 공개했고, 중국의 11월 휴대폰 출하는 메모리 가격 부담 속에 30% 넘게 줄었습니다. 내일은 앤트로픽 주관사들의 첫 투자의견과 오라클 실적이 함께 나오는 중요한 하루입니다.
+
+[그림2]
+
+오픈AI가 내부 AI 모델이 쓴 수학 원고 12편을 깃허브에 추가로 공개했습니다. 확장 리만 가설과 수체 위 abc 추측, 샤누엘 추측을 증명했다는 주장으로, 핵심 결과마다 컴퓨터로 증명을 검증하는 린(Lean) 파일을 붙였습니다. MIT 서덜랜드 교수의 독립 검증에서 abc 추측 변형이 통과됐다는 소식도 나왔습니다.
+
+[그림3]
+
+다만 아직 수학자가 공식적으로 승인한 증명은 없고, 오픈AI 스스로도 abc 원고의 검토 상태를 '미확인'으로 두고 있습니다. 수학계 반응은 놀라움과 경계가 섞여 있습니다. 증명이 인정되면 AI가 연구 자체를 자동화하는 단계에 들어섰다는 신호가 돼, AI 모델 경쟁과 연구 자동화 논쟁이 함께 커질 수 있습니다.
+
+[그림4]
+
+중국정보통신기술원 집계로 11월 중국 내 휴대폰 출하는 2,090만 대로 1년 전보다 30.7% 줄었고, 신제품 출시는 절반 넘게 감소했습니다. 1~11월 누적도 15% 감소했습니다. 화웨이가 하루 전 메모리값 상승으로 내년 단말 사업이 어려울 수 있다고 경고한 내용이 숫자로 확인된 셈입니다.
+
+[그림5]
+
+메모리 가격이 오르면 메모리 업체 실적에는 좋지만, 스마트폰과 PC처럼 메모리를 사서 쓰는 완제품 수요는 줄어듭니다. 이 흐름이 길어지면 결국 메모리 수요에도 부담이 돌아올 수 있습니다. 17일 마이크론 실적에서 모바일 수요와 가격 전망을 어떻게 설명하는지가 관건입니다.
+
+[그림6]
+
+메가테크는 주말 동안 새 소식이 없었습니다. 금요일에는 JP모건이 메타를 2027년 인터넷 최선호주로 꼽으며 메타가 6% 가까이 올랐습니다.
+
+[그림7]
+
+15일 EU 자동차기술위원회 회의에 테슬라 FSD 허용 여부가 '표결 가능' 안건으로 올라 있습니다. 가중다수결이 필요하고 프랑스와 스웨덴에서 신중론이 나와 결정이 2027년으로 밀릴 수 있다는 관측도 있습니다.
+
+[그림8]
+
+내일은 앤트로픽 상장 주관사 22곳이 조용한 기간을 끝내고 첫 투자의견을 내며, 러셀 지수 편입도 같은 날 이뤄집니다. 홍콩에서는 미니맥스가 새 모델 M4를 중국산 칩에 올리며 한 주 동안 46% 급등하는 등 중국 AI 모델주가 강세였습니다. 한국에서는 롯데온 회원 714만 명의 정보가 유출됐을 수 있다는 소식이 이어지며 유통업계 해킹 우려가 커졌습니다.
+
+[그림9]
+
+오라클은 14일 장 마감 뒤 실적을 냅니다. 직전 실적 이후 주가가 40% 넘게 빠진 만큼, 매출 성장보다 900억 달러가 넘는 설비투자를 감당할 현금흐름을 보여 줄 수 있는지가 관건입니다. 이번 주 네오클라우드 급락 이후 AI 인프라 투자 심리를 가를 첫 시험대입니다.
+
+[그림10]
+
+마이크론은 17일 실적에서 매출 615억 달러 안팎을 제시한 상태입니다. DIGITIMES는 미국의 대중 장비 규제가 중국 메모리 증설을 늦춰 공급 부족을 길게 만들 수 있다고 짚었습니다. 중국 휴대폰 출하 급감과 공급 부족 장기화라는 상반된 신호 속에서 가격 전망이 주목됩니다.
+
+[그림11]
+
+비트코인은 주말 동안 4만 7천 달러대에서 큰 움직임 없이 보합을 보였습니다.
+
+출처 링크 (2026-12-13 KST)
+· Math professor calls OpenAI's new extended Riemann hypothesis proof a psychedelic dream (The Decoder): https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai
+· OpenAI abc, Schanuel, Riemann proofs in Lean (MadRobot): https://madrobot.blog/2026/12/13/openai-abc-schanuel-riemann-proofs-lean
+· OpenAI math manuscripts (BigGo): https://finance.biggo.com/news/d612e1d9-c799-49a4-ae85-a53fb0ceefe5
+· OpenAI publishes 12 manuscripts (월스트리트견문): https://wallstreetcn.com/livenews/3214449
+· CAICT November phone shipments (시나): https://finance.sina.cn/7x24/2026-12-13/detail-inkcypvc2211475.d.html
+· CAICT November phone shipments detail (시나 테크): https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvm3626108.shtml
+· CAICT November phone shipments (10jqka): http://stock.10jqka.com.cn/20261213/c682823446.shtml
+· Memory prices could slow smartphone sales, warns Huawei (HuaweiCentral): https://www.huaweicentral.com/memory-prices-could-slow-smartphone-sales-for-the-next-two-years-warns-huawei/
+· EU delays Tesla FSD vote to December 15 (Electrek): https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/
+· Wells Fargo initiates Tesla at Equal Weight (Investing.com): https://www.investing.com/news/analyst-ratings/wells-fargo-initiates-tesla-stock-coverage-with-equal-weight-345-target-93CH-5081553
+· Dec 14 shaping up to be a massive day for Anthropic (Motley Fool): https://www.fool.com/investing/2026/11/30/circle-your-calendars-dec-14-shaping-up-to-be-massive-day-for-anthropic/
+· Anthropic IPO's moment of truth nears as waiting period expires (BGOV): https://news.bgov.com/artificial-intelligence/anthropic-ipos-moment-of-truth-nears-as-waiting-period-expires
+· Introducing GPT-6.3 Astra (오픈AI): https://openai.com/index/introducing-gpt-6-3-astra/
+· OpenAI launches GPT-6.3 Astra (VentureBeat): https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode
+· Hong Kong AI model stocks rally this week (21세기경제보도): https://m.21jingji.com/article/20261213/herald/41604ad051c583dcbdd53f9c4bf121b3.html
+· Hong Kong AI stocks weekly gains (시나): https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipf2284722.d.html
+· Lotte ON data breach (아주경제): https://ajunews.com/view/20261210175002155
+· Lotte ON data breach (지디넷코리아): https://zdnet.co.kr/view?no=20261210162445
+· Oracle cloud surge faces cash flow test (Finviz): https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report
+· Oracle Q2 2027 earnings estimates (FMP): https://site.financialmodelingprep.com/market-news/oracle-q2-2027-earnings-report-analyst-estimates-stock-decline
+· Oracle target cut to $250 by Mizuho (Investing.com): https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-to-250-by-mizuho-ahead-of-q2-earnings-93CH-5081714
+· Micron reports Dec 17 (Motley Fool): https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch
+· US chip tool curbs on China could prolong memory shortages (DIGITIMES): https://www.digitimes.com/news/a20261211VL209/dram-nand-flash-usa-exports-regulation-capacity-equipment-2027.html
+· DeepSeek reportedly seeks $250 billion valuation in Shanghai IPO (DIGITIMES): https://www.digitimes.com/news/a20261211VL208/
+· Memory costs hit notebook panel orders (DIGITIMES): https://www.digitimes.com/news/a20261211PD217/demand-auo-panel-revenue-hannstar.html
+· IRGC says three tankers exploded after hitting mines (Iranian claim) (IranWire): https://iranwire.com/en/news/161293-irgc-says-three-tankers-exploded-after-hitting-mines-in-strait-of-hormuz/
+· US rejects Iran's mine claim as Hormuz shipping threat remains severe (gCaptain): https://gcaptain.com/u-s-rejects-irans-mine-claim-as-hormuz-shipping-threat-remains-severe/
+· IRGC: three tankers hit mines (시나): https://finance.sina.cn/7x24/2026-12-13/detail-inkcypvm3615600.d.html
+· Meta shares rise after JPMorgan names it a top 2027 pick (StreetInsider): https://www.streetinsider.com/Investing/Meta+Platforms+shares+rise+after+JPMorgan+names+it+a+top+2027+pick/27465594.html
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체, 그림11=크립토

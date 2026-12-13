@@ -1,0 +1,479 @@
+{
+ "date": "2026-12-13",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "오픈AI 내부 모델 \"리만 가설·abc 추측 증명\" 원고 12편",
+  "중국 11월 휴대폰 출하 −30.7%, 신제품도 반토막",
+  "내일 앤트로픽 주관사 22곳 분석 개시·오라클 실적",
+  "홍콩 AI주 급등, 미니맥스 주간 +46%",
+  "이란 측 \"유조선 3척 호르무즈서 기뢰 폭발\" 주장"
+ ],
+ "checklist": [
+  "14일 앤트로픽 분석 개시·러셀 편입, 오라클 실적",
+  "15일 EU 테슬라 FSD 표결 가능성·11월 PPI",
+  "16일 11월 소매판매",
+  "17일 마이크론 실적(가이던스 매출 615억 달러)",
+  "18일 일본은행 · 21일 나스닥 100 변경 적용"
+ ],
+ "issues": [
+  {
+   "title": "오픈AI \"리만 가설 증명\" 원고 12편",
+   "subtitle": "[신규] 내부 모델이 쓴 원고를 깃허브에 공개 · 확장 리만 가설·abc 추측·샤누엘 추측 증명 주장 · 수학계 검증은 아직",
+   "timeline": [
+    {
+     "t": "10월",
+     "text": "[배경] 오픈AI, 내부 모델이 쓴 수학 원고 722편 공개"
+    },
+    {
+     "t": "12일",
+     "text": "[배경] 깃허브 'openai/math'에 원고 12편 추가, 748편으로"
+    },
+    {
+     "t": "12~13일",
+     "text": "[배경] MIT 서덜랜드, 린(Lean) 독립 검증서 abc 변형 통과 확인"
+    },
+    {
+     "t": "15:33",
+     "text": "중국 매체 보도로 아시아에 확산"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "새 원고",
+     "value": "12편",
+     "note": "누적 748편",
+     "dir": "up"
+    },
+    {
+     "label": "abc 추측 원고",
+     "value": "82쪽",
+     "note": "오픈AI 목록상 검토 상태 '미확인'",
+     "dir": ""
+    },
+    {
+     "label": "검증 방식",
+     "value": "린 증명 파일",
+     "note": "핵심 결과마다 첨부",
+     "dir": ""
+    },
+    {
+     "label": "수학자 공식 승인",
+     "value": "없음",
+     "note": "현재까지",
+     "dir": ""
+    }
+   ],
+   "cause": [
+    "확장 리만 가설(모든 수체의 데데킨트 제타 함수 영점) 증명 주장",
+    "고정된 수체 위 abc 추측, 샤누엘 추측과 p진 버전도 포함",
+    "사하 교수 \"초인적 AI가 불러낸 환각 같은 꿈\", 로플러 \"30년 정수론이 무의미해질 수도\""
+   ],
+   "chips": [],
+   "checks": [
+    "수학계 검증 결과",
+    "증명 오류·철회 여부",
+    "AI 연구 자동화 논쟁으로 번지는지"
+   ],
+   "source": "The Decoder, MadRobot, BigGo, 월스트리트견문"
+  },
+  {
+   "title": "중국 11월 휴대폰 출하 −30.7%",
+   "subtitle": "[신규] 중국정보통신기술원 집계 · 5G폰 −30.2% · 신제품 출시 −58.1% · 메모리값 상승이 단말 수요 눌러",
+   "timeline": [
+    {
+     "t": "12일",
+     "text": "[배경] 화웨이 쉬즈쥔 \"메모리값 상승에 내년·내후년 단말 일시 어려움\""
+    },
+    {
+     "t": "17:22",
+     "text": "중국정보통신기술원, 11월 휴대폰 출하 2,090만 대(−30.7%)"
+    },
+    {
+     "t": "1~11월",
+     "text": "누적 2.39억 대(−15.2%), 5G폰 2.17억 대(−11.0%)"
+    },
+    {
+     "t": "17일",
+     "text": "마이크론 실적, 메모리 가격 가이던스 확인"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "11월 휴대폰 출하",
+     "value": "2,090만 대",
+     "note": "전년 대비 −30.7%",
+     "dir": "down"
+    },
+    {
+     "label": "5G폰",
+     "value": "1,927만 대",
+     "note": "−30.2%, 비중 92.2%",
+     "dir": "down"
+    },
+    {
+     "label": "중국 브랜드",
+     "value": "1,620만 대",
+     "note": "−30.3%, 점유율 77.5%",
+     "dir": "down"
+    },
+    {
+     "label": "신제품",
+     "value": "13종",
+     "note": "−58.1%",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "[의미] 메모리 가격 급등으로 단말 원가 부담, 출시·출하 모두 위축",
+    "1~11월 누적도 15% 감소… 연말 성수기 효과 미약",
+    "DIGITIMES: 메모리 비용 부담에 4분기 노트북 패널 주문 최대 25% 감소 가능"
+   ],
+   "chips": [
+    {
+     "name": "마이크론(금)",
+     "chg": "+6.62%"
+    },
+    {
+     "name": "퀄컴(금)",
+     "chg": "+2.43%"
+    },
+    {
+     "name": "애플(금)",
+     "chg": "-0.81%"
+    }
+   ],
+   "checks": [
+    "마이크론 실적의 수요 언급",
+    "퀄컴·미디어텍 등 모바일 칩 영향",
+    "메모리 가격 상승 지속 여부"
+   ],
+   "source": "중국정보통신기술원(시나), 10jqka, HuaweiCentral, DIGITIMES"
+  }
+ ],
+ "sections": {
+  "megatech": [],
+  "mobility": [
+   {
+    "company": "테슬라",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "체크",
+      "text": "15일 EU 자동차기술위원회, FSD 표결 가능성(안건 '표결 가능')"
+     },
+     {
+      "label": "의미",
+      "text": "가중다수결 필요(15개국·인구 65%)… 프랑스·스웨덴 신중론에 2027년으로 밀릴 수도"
+     },
+     {
+      "label": "배경",
+      "text": "11일 웰스파고 비중유지·목표가 345달러로 분석 개시"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라(금)",
+      "chg": "+0.37%"
+     }
+    ],
+    "source": "Electrek, Automotive World, Investing.com"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽 · 오픈AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "체크",
+      "text": "내일 조용한 기간 종료, 상장 주관사 22곳 첫 투자의견… 러셀 지수 편입도 같은 날"
+     },
+     {
+      "label": "배경",
+      "text": "비주관사 목표가: 멜리어스 155달러, 니덤 150달러, 뉴스트리트 105달러"
+     },
+     {
+      "label": "배경",
+      "text": "GPT-6.3 Astra, 밸스 지수 1위·아티피셜 애널리시스 지수는 페이블 5.2가 앞서"
+     }
+    ],
+    "chips": [],
+    "source": "Motley Fool, BGOV, 오픈AI, VentureBeat"
+   },
+   {
+    "company": "중국 AI · 보안",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "홍콩 미니맥스 주간 +46.46%, 11월 저점 대비 160% 넘게 반등… 즈푸 +15.11%"
+     },
+     {
+      "label": "의미",
+      "text": "새 모델 M4의 추론을 화웨이 어센드·알리바바 칩에 배치"
+     },
+     {
+      "label": "배경",
+      "text": "한국 유통업계 해킹 잇따라: 롯데온 회원 714만 명 정보 유출 가능(10일 공개)"
+     }
+    ],
+    "chips": [],
+    "source": "21세기경제보도, 아주경제, 지디넷코리아"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "오라클",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "체크",
+      "text": "14일 장 마감 후 2분기 실적… 예상 EPS 1.88~1.89달러, 매출 약 213억 달러(+33%)"
+     },
+     {
+      "label": "의미",
+      "text": "직전 실적 이후 주가 −42.4%, 900억~950억 달러 설비투자의 현금흐름 부담이 관건"
+     },
+     {
+      "label": "배경",
+      "text": "11일 미즈호 320 → 250달러, 씨티 330 → 270달러로 목표가 하향"
+     }
+    ],
+    "chips": [
+     {
+      "name": "오라클(금)",
+      "chg": "+0.43%"
+     },
+     {
+      "name": "코어위브(금)",
+      "chg": "-7.24%"
+     }
+    ],
+    "source": "Finviz, FMP, Investing.com"
+   }
+  ],
+  "semis": [
+   {
+    "company": "마이크론 · 메모리",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "체크",
+      "text": "17일 실적: 회사 가이던스 매출 615억 달러±15억, EPS 38.15달러, 매출총이익률 약 86%"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 미국의 대중 장비 규제가 메모리 공급 부족을 늘릴 수도"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 딥시크, 상하이 상장서 기업가치 2,500억 달러 추진 보도"
+     }
+    ],
+    "chips": [
+     {
+      "name": "마이크론(금)",
+      "chg": "+6.62%"
+     },
+     {
+      "name": "SK하이닉스 ADR(금)",
+      "chg": "+3.39%"
+     },
+     {
+      "name": "샌디스크(금)",
+      "chg": "+0.19%"
+     }
+    ],
+    "source": "Motley Fool, DIGITIMES"
+   }
+  ],
+  "others": [
+   {
+    "company": "비트코인 · 크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "비트코인 4만 7천 달러대 보합, 이더리움 1,400달러대 소폭 상승(21:26)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "+0.06%"
+     },
+     {
+      "name": "이더리움",
+      "chg": "+0.75%"
+     }
+    ],
+    "source": "야후 파이낸스"
+   }
+  ]
+ },
+ "empty_notes": {
+  "megatech": "11일(금) 메타 +5.85%(JP모건 2027 최선호), 엔비디아 +1.56%"
+ },
+ "greeting": "2026년 12월 13일 일요일 주요 소식입니다.\n한국 시간 15:30부터 21:22까지 나온 소식을 모았습니다.\n미국 증시는 주말 휴장이며, 미국 종목 등락률은 11일(금) 종가 기준입니다.",
+ "commentary": {
+  "summary": "주말 동안 시장은 쉬었지만 AI와 반도체 쪽에서 눈에 띄는 소식이 나왔습니다. 오픈AI가 내부 모델로 수학의 오랜 난제를 증명했다는 원고를 공개했고, 중국의 11월 휴대폰 출하는 메모리 가격 부담 속에 30% 넘게 줄었습니다. 내일은 앤트로픽 주관사들의 첫 투자의견과 오라클 실적이 함께 나오는 중요한 하루입니다.",
+  "issue1#1": "오픈AI가 내부 AI 모델이 쓴 수학 원고 12편을 깃허브에 추가로 공개했습니다. 확장 리만 가설과 수체 위 abc 추측, 샤누엘 추측을 증명했다는 주장으로, 핵심 결과마다 컴퓨터로 증명을 검증하는 린(Lean) 파일을 붙였습니다. MIT 서덜랜드 교수의 독립 검증에서 abc 추측 변형이 통과됐다는 소식도 나왔습니다.",
+  "issue1#2": "다만 아직 수학자가 공식적으로 승인한 증명은 없고, 오픈AI 스스로도 abc 원고의 검토 상태를 '미확인'으로 두고 있습니다. 수학계 반응은 놀라움과 경계가 섞여 있습니다. 증명이 인정되면 AI가 연구 자체를 자동화하는 단계에 들어섰다는 신호가 돼, AI 모델 경쟁과 연구 자동화 논쟁이 함께 커질 수 있습니다.",
+  "issue2#1": "중국정보통신기술원 집계로 11월 중국 내 휴대폰 출하는 2,090만 대로 1년 전보다 30.7% 줄었고, 신제품 출시는 절반 넘게 감소했습니다. 1~11월 누적도 15% 감소했습니다. 화웨이가 하루 전 메모리값 상승으로 내년 단말 사업이 어려울 수 있다고 경고한 내용이 숫자로 확인된 셈입니다.",
+  "issue2#2": "메모리 가격이 오르면 메모리 업체 실적에는 좋지만, 스마트폰과 PC처럼 메모리를 사서 쓰는 완제품 수요는 줄어듭니다. 이 흐름이 길어지면 결국 메모리 수요에도 부담이 돌아올 수 있습니다. 17일 마이크론 실적에서 모바일 수요와 가격 전망을 어떻게 설명하는지가 관건입니다.",
+  "megatech": "메가테크는 주말 동안 새 소식이 없었습니다. 금요일에는 JP모건이 메타를 2027년 인터넷 최선호주로 꼽으며 메타가 6% 가까이 올랐습니다.",
+  "mobility": "15일 EU 자동차기술위원회 회의에 테슬라 FSD 허용 여부가 '표결 가능' 안건으로 올라 있습니다. 가중다수결이 필요하고 프랑스와 스웨덴에서 신중론이 나와 결정이 2027년으로 밀릴 수 있다는 관측도 있습니다.",
+  "ai_software": "내일은 앤트로픽 상장 주관사 22곳이 조용한 기간을 끝내고 첫 투자의견을 내며, 러셀 지수 편입도 같은 날 이뤄집니다. 홍콩에서는 미니맥스가 새 모델 M4를 중국산 칩에 올리며 한 주 동안 46% 급등하는 등 중국 AI 모델주가 강세였습니다. 한국에서는 롯데온 회원 714만 명의 정보가 유출됐을 수 있다는 소식이 이어지며 유통업계 해킹 우려가 커졌습니다.",
+  "ai_infra": "오라클은 14일 장 마감 뒤 실적을 냅니다. 직전 실적 이후 주가가 40% 넘게 빠진 만큼, 매출 성장보다 900억 달러가 넘는 설비투자를 감당할 현금흐름을 보여 줄 수 있는지가 관건입니다. 이번 주 네오클라우드 급락 이후 AI 인프라 투자 심리를 가를 첫 시험대입니다.",
+  "semis": "마이크론은 17일 실적에서 매출 615억 달러 안팎을 제시한 상태입니다. DIGITIMES는 미국의 대중 장비 규제가 중국 메모리 증설을 늦춰 공급 부족을 길게 만들 수 있다고 짚었습니다. 중국 휴대폰 출하 급감과 공급 부족 장기화라는 상반된 신호 속에서 가격 전망이 주목됩니다.",
+  "others": "비트코인은 주말 동안 4만 7천 달러대에서 큰 움직임 없이 보합을 보였습니다."
+ },
+ "sources": [
+  {
+   "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof a psychedelic dream",
+   "outlet": "The Decoder",
+   "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai"
+  },
+  {
+   "title": "OpenAI abc, Schanuel, Riemann proofs in Lean",
+   "outlet": "MadRobot",
+   "url": "https://madrobot.blog/2026/12/13/openai-abc-schanuel-riemann-proofs-lean"
+  },
+  {
+   "title": "OpenAI math manuscripts",
+   "outlet": "BigGo",
+   "url": "https://finance.biggo.com/news/d612e1d9-c799-49a4-ae85-a53fb0ceefe5"
+  },
+  {
+   "title": "OpenAI publishes 12 manuscripts",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3214449"
+  },
+  {
+   "title": "CAICT November phone shipments",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcypvc2211475.d.html"
+  },
+  {
+   "title": "CAICT November phone shipments detail",
+   "outlet": "시나 테크",
+   "url": "https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvm3626108.shtml"
+  },
+  {
+   "title": "CAICT November phone shipments",
+   "outlet": "10jqka",
+   "url": "http://stock.10jqka.com.cn/20261213/c682823446.shtml"
+  },
+  {
+   "title": "Memory prices could slow smartphone sales, warns Huawei",
+   "outlet": "HuaweiCentral",
+   "url": "https://www.huaweicentral.com/memory-prices-could-slow-smartphone-sales-for-the-next-two-years-warns-huawei/"
+  },
+  {
+   "title": "EU delays Tesla FSD vote to December 15",
+   "outlet": "Electrek",
+   "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/"
+  },
+  {
+   "title": "Wells Fargo initiates Tesla at Equal Weight",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/wells-fargo-initiates-tesla-stock-coverage-with-equal-weight-345-target-93CH-5081553"
+  },
+  {
+   "title": "Dec 14 shaping up to be a massive day for Anthropic",
+   "outlet": "Motley Fool",
+   "url": "https://www.fool.com/investing/2026/11/30/circle-your-calendars-dec-14-shaping-up-to-be-massive-day-for-anthropic/"
+  },
+  {
+   "title": "Anthropic IPO's moment of truth nears as waiting period expires",
+   "outlet": "BGOV",
+   "url": "https://news.bgov.com/artificial-intelligence/anthropic-ipos-moment-of-truth-nears-as-waiting-period-expires"
+  },
+  {
+   "title": "Introducing GPT-6.3 Astra",
+   "outlet": "오픈AI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  },
+  {
+   "title": "OpenAI launches GPT-6.3 Astra",
+   "outlet": "VentureBeat",
+   "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+  },
+  {
+   "title": "Hong Kong AI model stocks rally this week",
+   "outlet": "21세기경제보도",
+   "url": "https://m.21jingji.com/article/20261213/herald/41604ad051c583dcbdd53f9c4bf121b3.html"
+  },
+  {
+   "title": "Hong Kong AI stocks weekly gains",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipf2284722.d.html"
+  },
+  {
+   "title": "Lotte ON data breach",
+   "outlet": "아주경제",
+   "url": "https://ajunews.com/view/20261210175002155"
+  },
+  {
+   "title": "Lotte ON data breach",
+   "outlet": "지디넷코리아",
+   "url": "https://zdnet.co.kr/view?no=20261210162445"
+  },
+  {
+   "title": "Oracle cloud surge faces cash flow test",
+   "outlet": "Finviz",
+   "url": "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report"
+  },
+  {
+   "title": "Oracle Q2 2027 earnings estimates",
+   "outlet": "FMP",
+   "url": "https://site.financialmodelingprep.com/market-news/oracle-q2-2027-earnings-report-analyst-estimates-stock-decline"
+  },
+  {
+   "title": "Oracle target cut to $250 by Mizuho",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-to-250-by-mizuho-ahead-of-q2-earnings-93CH-5081714"
+  },
+  {
+   "title": "Micron reports Dec 17",
+   "outlet": "Motley Fool",
+   "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
+  },
+  {
+   "title": "US chip tool curbs on China could prolong memory shortages",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261211VL209/dram-nand-flash-usa-exports-regulation-capacity-equipment-2027.html"
+  },
+  {
+   "title": "DeepSeek reportedly seeks $250 billion valuation in Shanghai IPO",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261211VL208/"
+  },
+  {
+   "title": "Memory costs hit notebook panel orders",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261211PD217/demand-auo-panel-revenue-hannstar.html"
+  },
+  {
+   "title": "IRGC says three tankers exploded after hitting mines (Iranian claim)",
+   "outlet": "IranWire",
+   "url": "https://iranwire.com/en/news/161293-irgc-says-three-tankers-exploded-after-hitting-mines-in-strait-of-hormuz/"
+  },
+  {
+   "title": "US rejects Iran's mine claim as Hormuz shipping threat remains severe",
+   "outlet": "gCaptain",
+   "url": "https://gcaptain.com/u-s-rejects-irans-mine-claim-as-hormuz-shipping-threat-remains-severe/"
+  },
+  {
+   "title": "IRGC: three tankers hit mines",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcypvm3615600.d.html"
+  },
+  {
+   "title": "Meta shares rise after JPMorgan names it a top 2027 pick",
+   "outlet": "StreetInsider",
+   "url": "https://www.streetinsider.com/Investing/Meta+Platforms+shares+rise+after+JPMorgan+names+it+a+top+2027+pick/27465594.html"
+  }
+ ]
+}
