@@ -1,5 +1,5 @@
 {
- "last_ts": 1797203331,
+ "last_ts": 1797206902,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1044,6 +1044,12 @@
    "ticker": "OPENAI",
    "topic": "오픈AI 수학 저장소 확장 리만 가설·abc·샤누엘 논문 12편 공개(알푀게·클로드와 경쟁)",
    "url": "https://blog.naver.com/yidiar/224514527567"
+  },
+  {
+   "date": "2026-12-14",
+   "ticker": "MSFT",
+   "topic": "MS 부산 AI 데이터센터 3단계(125MW) 증설 표류, 일본행 내부 검토(한경 단독)",
+   "url": "PENDING: 네이버 로그인 만료로 미게시 (blog/2026-12-14-msft-busan-dc)"
   }
  ]
 }
