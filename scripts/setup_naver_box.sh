@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# 서울 상시 서버(Ubuntu 22.04/24.04, x86_64) 준비 스크립트.
-# 원격 데스크톱(크롬 원격 데스크톱용 Xfce), 한글 글꼴, Playwright 브라우저, 네이버 로그인 아이콘을 설치합니다.
-# 사용: Lightsail 브라우저 SSH에서 ubuntu 사용자로
+# 상시 서버(Ubuntu 22.04/24.04, x86_64 또는 ARM) 준비 스크립트.
+# 원격 데스크톱(x86은 크롬 원격 데스크톱, ARM은 xrdp + Xfce), 한글 글꼴, Playwright 브라우저, 네이버 로그인 아이콘을 설치합니다.
+# 사용: 서버에 ubuntu 사용자로 SSH 접속해서
 #   curl -fsSL https://raw.githubusercontent.com/kayJo81/my-bot/main/scripts/setup_naver_box.sh | bash
 set -euo pipefail
 BOT="$HOME/naverbot"
@@ -18,12 +18,26 @@ sudo apt-get update -y
 sudo apt-get install -y xfce4 xfce4-terminal dbus-x11 fonts-nanum fonts-noto-cjk poppler-utils python3-venv wget git
 sudo timedatectl set-timezone Asia/Seoul || true
 
-echo "== 3/5 크롬 원격 데스크톱 =="
-if ! dpkg -s chrome-remote-desktop >/dev/null 2>&1; then
-  wget -q -O /tmp/crd.deb https://dl.google.com/linux/direct/chrome-remote-desktop_current_amd64.deb
-  sudo apt-get install -y /tmp/crd.deb
+ARCH=$(uname -m)
+if [ "$ARCH" = "x86_64" ]; then
+  echo "== 3/5 크롬 원격 데스크톱 =="
+  if ! dpkg -s chrome-remote-desktop >/dev/null 2>&1; then
+    wget -q -O /tmp/crd.deb https://dl.google.com/linux/direct/chrome-remote-desktop_current_amd64.deb
+    sudo apt-get install -y /tmp/crd.deb
+  fi
+  echo "exec /etc/X11/Xsession /usr/bin/xfce4-session" > "$HOME/.chrome-remote-desktop-session"
+else
+  echo "== 3/5 원격 데스크톱(xrdp, ARM 서버용) =="
+  sudo apt-get install -y xrdp
+  echo "xfce4-session" > "$HOME/.xsession"
+  sudo adduser xrdp ssl-cert || true
+  sudo systemctl enable --now xrdp
+  # 오라클 우분투 이미지는 기본 방화벽이 22번만 엽니다. 3389(원격 데스크톱)를 엽니다.
+  if ! sudo iptables -C INPUT -p tcp --dport 3389 -j ACCEPT 2>/dev/null; then
+    sudo iptables -I INPUT 5 -p tcp --dport 3389 -j ACCEPT
+    sudo apt-get install -y netfilter-persistent iptables-persistent && sudo netfilter-persistent save || true
+  fi
 fi
-echo "exec /etc/X11/Xsession /usr/bin/xfce4-session" > "$HOME/.chrome-remote-desktop-session"
 
 echo "== 4/5 Playwright (게시 스크립트와 같은 버전) =="
 mkdir -p "$BOT/profile"
@@ -58,7 +72,13 @@ chmod +x "$HOME/Desktop/naver-login.desktop"
 
 echo
 echo "준비 완료. 다음 단계:"
-echo " 1) PC나 휴대폰 브라우저에서 remotedesktop.google.com/headless 로 가서 받은 명령을 이 창에 붙여 넣고 PIN을 정하세요."
-echo " 2) 크롬 원격 데스크톱으로 접속해 바탕화면의 '네이버 로그인' 아이콘으로 로그인(로그인 상태 유지 체크) 후 창을 닫으세요."
-echo " 3) GitHub 저장소 Settings → Actions → Runners → New self-hosted runner(Linux) 명령을 이 창에 붙여 넣으세요."
+if [ "$ARCH" = "x86_64" ]; then
+  echo " 1) PC나 휴대폰 브라우저에서 remotedesktop.google.com/headless 로 가서 받은 명령을 이 창에 붙여 넣고 PIN을 정하세요."
+  echo " 2) 크롬 원격 데스크톱으로 접속해 바탕화면의 '네이버 로그인' 아이콘으로 로그인(로그인 상태 유지 체크) 후 창을 닫으세요."
+else
+  echo " 1) 원격 데스크톱용 비밀번호를 정하세요:  sudo passwd ubuntu"
+  echo " 2) 오라클 콘솔: 인스턴스 → 서브넷 → 보안 목록 → 수신 규칙 추가: 소스 CIDR = 내 집 IP/32, TCP 대상 포트 3389"
+  echo " 3) 윈도우 '원격 데스크톱 연결'(mstsc)로 이 서버 공용 IP에 ubuntu/비밀번호로 접속 → 바탕화면 '네이버 로그인' 아이콘으로 로그인 후 창을 닫으세요."
+fi
+echo " 4) GitHub 저장소 Settings → Actions → Runners → New self-hosted runner(Linux, 아키텍처 $( [ "$ARCH" = x86_64 ] && echo x64 || echo ARM64 )) 명령을 이 창에 붙여 넣으세요."
 echo "    config.sh 실행 때 라벨을 묻으면 naver 라고 입력하고, 끝나면: sudo ./svc.sh install && sudo ./svc.sh start"
