@@ -30,17 +30,24 @@ on:
         required: false
         default: ""
 
+# 저장소 Variable NAVER_RUNNER(예: naver)가 있으면 서울 상시 서버(self-hosted runner)에서
+# 그 서버 브라우저에 로그인해 둔 프로필로 올립니다. 없으면 예전처럼 GitHub 서버 + NAVER_COOKIES.
+concurrency:
+  group: naver-post
+  cancel-in-progress: false
+
 jobs:
   post:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.NAVER_RUNNER || 'ubuntu-latest' }}
     steps:
       - name: Check settings
         id: cfg
         env:
           HAS_COOKIES: ${{ secrets.NAVER_COOKIES != '' }}
           BLOG_ID: ${{ vars.NAVER_BLOG_ID }}
+          RUNNER_SET: ${{ vars.NAVER_RUNNER != '' }}
         run: |
-          if [ "$HAS_COOKIES" != "true" ] || [ -z "$BLOG_ID" ]; then
+          if { [ "$HAS_COOKIES" != "true" ] && [ "$RUNNER_SET" != "true" ]; } || [ -z "$BLOG_ID" ]; then
             echo "NAVER_COOKIES 또는 NAVER_BLOG_ID가 없어 건너뜁니다."
             echo "skip=1" >> "$GITHUB_OUTPUT"
           fi
@@ -68,11 +75,11 @@ jobs:
           echo "dirs=$dirs" >> "$GITHUB_OUTPUT"
           echo "to post: $dirs"
       - uses: actions/setup-python@v5
-        if: steps.cfg.outputs.skip != '1' && steps.find.outputs.dirs != ''
+        if: steps.cfg.outputs.skip != '1' && steps.find.outputs.dirs != '' && vars.NAVER_RUNNER == ''
         with:
           python-version: "3.12"
       - name: Install Playwright
-        if: steps.cfg.outputs.skip != '1' && steps.find.outputs.dirs != ''
+        if: steps.cfg.outputs.skip != '1' && steps.find.outputs.dirs != '' && vars.NAVER_RUNNER == ''
         run: |
           pip install playwright==1.47.0
           python -m playwright install --with-deps chromium
@@ -80,7 +87,8 @@ jobs:
       - name: Post
         if: steps.cfg.outputs.skip != '1' && steps.find.outputs.dirs != ''
         env:
-          NAVER_COOKIES: ${{ secrets.NAVER_COOKIES }}
+          NAVER_COOKIES: ${{ vars.NAVER_RUNNER == '' && secrets.NAVER_COOKIES || '' }}
+          NAVER_RUNNER: ${{ vars.NAVER_RUNNER }}
           NAVER_BLOG_ID: ${{ vars.NAVER_BLOG_ID }}
           NAVER_PUBLISH: ${{ github.event.inputs.publish || vars.NAVER_PUBLISH || '1' }}
           NAVER_CATEGORY: ${{ github.event.inputs.category || vars.NAVER_CATEGORY }}
@@ -89,8 +97,13 @@ jobs:
           NAVER_ALIGN: ${{ vars.NAVER_ALIGN || 'left' }}
           SHOT_DIR: naver_shots
         run: |
+          PY=python
+          if [ -n "$NAVER_RUNNER" ]; then
+            PY="$HOME/naverbot/venv/bin/python"
+            export NAVER_PROFILE_DIR="$HOME/naverbot/profile"
+          fi
           for d in ${{ steps.find.outputs.dirs }}; do
-            python scripts/post_naver_blog.py "$d"
+            "$PY" scripts/post_naver_blog.py "$d"
           done
       - name: Upload screenshots
         if: always() && steps.cfg.outputs.skip != '1'

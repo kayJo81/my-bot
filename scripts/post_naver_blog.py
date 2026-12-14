@@ -291,21 +291,30 @@ def main() -> None:
     print(f"제목: {title} / 블록 {len(blocks)}개 / {'발행' if publish else '임시저장'}")
 
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        ctx = browser.new_context(
-            locale="ko-KR",
-            timezone_id="Asia/Seoul",
-            viewport={"width": 1400, "height": 1000},
-            user_agent=(
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-            ),
-        )
-        cookies = load_cookies()
-        names = sorted({c["name"] for c in cookies})
-        print(f"쿠키 {len(cookies)}개, 로그인 쿠키 NID_AUT={'NID_AUT' in names} NID_SES={'NID_SES' in names}")
-        print("쿠키 이름:", ", ".join(names))
-        ctx.add_cookies(cookies)
+        profile = os.environ.get("NAVER_PROFILE_DIR", "").strip()
+        if profile:
+            # 상시 켜 둔 서버: 그 서버 브라우저에서 직접 로그인해 둔 프로필을 그대로 씁니다(쿠키 복사 없음)
+            browser = None
+            ctx = p.chromium.launch_persistent_context(
+                profile, headless=True, locale="ko-KR", timezone_id="Asia/Seoul",
+                viewport={"width": 1400, "height": 1000}, args=["--password-store=basic"])
+            print("로그인 방식: 서버 브라우저 프로필")
+        else:
+            browser = p.chromium.launch(headless=True)
+            ctx = browser.new_context(
+                locale="ko-KR",
+                timezone_id="Asia/Seoul",
+                viewport={"width": 1400, "height": 1000},
+                user_agent=(
+                    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                    "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+                ),
+            )
+            cookies = load_cookies()
+            names = sorted({c["name"] for c in cookies})
+            print(f"쿠키 {len(cookies)}개, 로그인 쿠키 NID_AUT={'NID_AUT' in names} NID_SES={'NID_SES' in names}")
+            print("쿠키 이름:", ", ".join(names))
+            ctx.add_cookies(cookies)
         page = ctx.new_page()
         page.set_default_timeout(20000)
 
@@ -326,6 +335,8 @@ def main() -> None:
         print("이동한 주소:", page.url.split("?")[0])
         if "nid.naver.com" in page.url:
             shot(page, "login_required")
+            if profile:
+                sys.exit("로그인이 풀려 있습니다: 서버 원격 데스크톱에서 '네이버 로그인' 아이콘으로 다시 로그인하세요.")
             sys.exit("로그인이 풀려 있습니다: 쿠키를 다시 내보내 NAVER_COOKIES를 갱신하세요.")
 
         fr = editor_frame(page)
@@ -438,7 +449,9 @@ def main() -> None:
             shot(page, "saved")
             print("임시저장했습니다. 네이버 블로그 글쓰기 → 임시저장 글에서 확인하세요.")
 
-        browser.close()
+        ctx.close()
+        if browser:
+            browser.close()
 
 
 if __name__ == "__main__":
