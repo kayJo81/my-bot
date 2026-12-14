@@ -1,5 +1,5 @@
 {
- "last_ts": 1797275365,
+ "last_ts": 1797279668,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1086,6 +1086,12 @@
    "ticker": "OPENAI",
    "topic": "오픈AI 스카이다이브(맥 ChatGPT 음성·텍스트 컴퓨터 조작) 공개, 반응 17배/26배, OSWorld 11분→2분, 주간 한도 Pro100 5h~Pro500 25h, EEA·영국·스위스 제외",
    "url": "https://blog.naver.com/yidiar/224516474331"
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "SKHY",
+   "topic": "SK하이닉스 일본 첫 공장 추진(닛케이): 미야기현 후공정 조립·테스트, 한·일 정부 조율, 2027년 공식 발표 목표, 2월 부인·말레이시아 후공정 흐름",
+   "url": "https://blog.naver.com/yidiar/224516489448"
   }
  ]
 }
