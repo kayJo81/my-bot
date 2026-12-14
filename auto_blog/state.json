@@ -1,5 +1,5 @@
 {
- "last_ts": 1797282508,
+ "last_ts": 1797286088,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1098,6 +1098,12 @@
    "ticker": "ORCL",
    "topic": "FY27 2분기 실적: 매출 221억 +38%, OCI +146%, RPO 6,380억, FCF -244억",
    "url": "https://blog.naver.com/yidiar/224516506760"
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "ANT",
+   "topic": "(업데이트) Nscale 12/10 글: 로이터 — 아이오닉 디지털 합병 검토 무산, 구글·브로드컴 접촉·구글 칩 연계 지분 투자 협의",
+   "url": "https://blog.naver.com/yidiar/224510791050"
   }
  ]
 }
