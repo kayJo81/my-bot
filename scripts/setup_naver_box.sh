@@ -34,7 +34,7 @@ else
   sudo systemctl enable --now xrdp
   # 오라클 우분투 이미지는 기본 방화벽이 22번만 엽니다. 3389(원격 데스크톱)를 엽니다.
   if ! sudo iptables -C INPUT -p tcp --dport 3389 -j ACCEPT 2>/dev/null; then
-    sudo iptables -I INPUT 5 -p tcp --dport 3389 -j ACCEPT
+    sudo iptables -I INPUT -p tcp --dport 3389 -j ACCEPT
     sudo apt-get install -y netfilter-persistent iptables-persistent && sudo netfilter-persistent save || true
   fi
 fi
