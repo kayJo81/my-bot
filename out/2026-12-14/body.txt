@@ -1,0 +1,123 @@
+2026년 12월 14일 개장 전 섹터별 이슈체크
+
+2026년 12월 14일 월요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.
+등락률은 금요일(11일) 종가 대비 프리마켓 기준이고, 오늘 장 마감 후에는 오라클 실적이 나옵니다.
+
+[그림1]
+
+앤트로픽 상장 주관사들이 조용한 기간을 끝내고 일제히 매수 의견을 냈고, BofA는 엔비디아 목표가를 3분의 1 넘게 깎았습니다. 같은 AI라도 증권가의 시선이 모델 회사와 칩 회사 사이에서 엇갈린 하루입니다. 오늘 밤 오라클 실적과 내일 앤트로픽 보호예수 해제가 이번 주 AI 투자 심리의 첫 시험대입니다.
+
+[그림2]
+
+앤트로픽 상장 주관사 14곳이 한꺼번에 분석을 시작했고, 매도나 중립 의견은 하나도 없었습니다. 목표가는 140~185달러로 평균 161달러 안팎이며, 금요일 종가보다 30% 넘게 높습니다. 모건스탠리는 앤트로픽의 연산 능력이 2028년 말 약 23GW까지 늘고 2031년 매출이 9,500억 달러에 이를 수 있다고 봤습니다.
+
+[그림3]
+
+그런데도 주가는 프리마켓에서 3%대 내리고 있습니다. 내일 최대 3억 3백만 주의 첫 보호예수가 풀리면서 시가로 350억 달러 안팎의 물량이 시장에 나올 수 있기 때문입니다. 21일 나스닥 100 편입으로 들어올 지수 자금과 보호예수 해제 물량 중 어느 쪽이 더 크게 작용할지가 이번 주 주가를 좌우할 것으로 보입니다.
+
+[그림4]
+
+BofA는 엔비디아 목표가를 280달러에서 180달러로 낮췄습니다. 매수 의견은 유지했지만, 지연된 분기보고서에서 드러난 경영진과 재무보고 문제가 해소되기까지 시간이 걸리고 맞춤형 칩 경쟁도 커진다는 판단입니다. 에버코어도 목표가를 낮췄고, 중국 파트너 H3C는 엔비디아 칩 구매 신용보증을 절반으로 줄였습니다.
+
+[그림5]
+
+반대로 BofA는 마벨과 코히런트를 매수로 올렸습니다. 특히 코히런트는 서버 안 연결이 구리에서 광으로 바뀌는 흐름이 데이터센터 설비투자 주기와 별개로 이어진다고 봤습니다. 반도체 안에서도 GPU에서 광통신·맞춤형 칩으로 시선이 옮겨 가는 흐름이고, 두 종목은 프리마켓에서 각각 3%, 2%가량 오르고 있습니다.
+
+[그림6]
+
+씨티는 스마트폰 시장 둔화 속에서도 아이폰 수요가 상대적으로 견조하다며 애플 목표가를 400달러로 올렸습니다. 웰스파고는 AI 모드와 제미나이 확산을 근거로 알파벳 목표가를 올린 반면 메타 목표가는 낮췄습니다. 빅테크는 프리마켓에서 대체로 소폭 오르고 있습니다.
+
+[그림7]
+
+엔비디아는 목표가 하향에 더해 중국 H3C의 신용보증 축소 소식까지 겹쳤지만 프리마켓에서는 보합입니다. 딥시크가 엔비디아와 화웨이 칩을 함께 써서 새 플래시 모델을 학습시켰다는 점도 중국 시장에서 엔비디아의 위치가 흔들리고 있음을 보여 줍니다. 주말 사이에는 MSFT 애저 장애로 인도 인디고 항공 282편이 결항되기도 했습니다.
+
+[그림8]
+
+테슬라는 지난주 15% 급락한 뒤 프리마켓에서 1%대 반등하고 있습니다. 머스크는 사이버캡 1세대가 마일당 비용을 극단적으로 줄이는 데 맞춘 차량이며 AI4가 들어간 모든 차가 로보택시가 될 수 있다고 했습니다. 내일 EU 회의에서 FSD 허용 표결이 이뤄질지가 관심입니다.
+
+[그림9]
+
+딥시크가 엔비디아와 화웨이 칩으로 함께 학습한 새 플래시 모델을 내놨고, 센스타임과 바이트댄스도 잇따라 새 모델을 공개하며 중국 AI 모델 경쟁이 이어지고 있습니다. EU는 사이버 공격과 관련해 이란인과 기관을 제재했습니다. 보안주는 프리마켓에서 1% 안팎 약세입니다.
+
+[그림10]
+
+오라클은 오늘 장 마감 뒤 실적을 냅니다. 직전 분기 수주잔고 6,640억 달러 가운데 절반가량이 오픈AI 몫이라, 900억 달러가 넘는 설비투자를 감당할 현금흐름을 어떻게 설명하는지가 관건입니다. 코어위브는 21일 나스닥 100에서 빠지고, 키뱅크는 AI 데이터센터로 사업을 바꾸는 허트8을 비중확대로 분석하기 시작했습니다.
+
+[그림11]
+
+삼성전자가 내년 3월 HBM4E를 세계 처음으로 양산한다는 보도가 나왔고, 골드만삭스는 SK하이닉스가 내년에도 D램이 빠듯할 것으로 본다고 전했습니다. 반면 모건스탠리는 PC와 스마트폰 수요 약세를 이유로 마이크론 목표가를 낮췄고, DIGITIMES는 NAND와 범용 D램 가격이 내년 상반기 중 하락할 수 있다고 봤습니다. 17일 마이크론 실적이 이 엇갈린 전망을 가를 것입니다.
+
+[그림12]
+
+코스피는 금요일 5% 넘게 빠진 뒤 SK하이닉스 자사주 매입에 힘입어 1.3% 반등했고, 닛케이와 대만 증시도 올랐습니다. 대만에서는 외국인이 다시 순매수로 돌아섰습니다. 다만 미국의 대중 AI 칩 수출 통제 강화 우려는 여전히 상단을 누르고 있습니다.
+
+[그림13]
+
+비트코인은 4만 7천 달러대에서 1%대 약세입니다. 바이낸스는 보안 우려를 덜기 위해 외부 보안 업체 세 곳에 독립 점검을 맡겼습니다.
+
+출처 링크 (2026-12-14 KST)
+· Wall Street bullish on Anthropic as analysts initiate coverage after IPO (로이터(Investing.com)): https://www.investing.com/news/stock-market-news/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo-5084729
+· Anthropic scores fresh wave of buy ratings as research curbs end (블룸버그): https://bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end
+· Morgan Stanley initiates Anthropic at Overweight, $175 (Investing.com): https://www.investing.com/news/analyst-ratings/morgan-stanley-initiates-anthropic-stock-coverage-with-overweight-rating-175-target-93CH-5084520
+· Goldman Sachs initiates Anthropic with Buy, $164 (Investing.com): https://www.investing.com/news/analyst-ratings/goldman-sachs-initiates-anthropic-stock-with-buy-rating-164-target-93CH-5084504
+· TD Cowen initiates Anthropic with Buy, $175 (Investing.com): https://www.investing.com/news/analyst-ratings/td-cowen-initiates-anthropic-stock-with-buy-rating-175-price-target-93CH-5084494
+· RBC: Anthropic Outperform, $154 (Investing.com): https://www.investing.com/news/analyst-ratings/anthropic-stock-gets-outperform-rating-154-target-from-rbc-capital-93CH-5084464
+· Wells Fargo initiates Anthropic at Overweight, $150 (Investing.com): https://www.investing.com/news/analyst-ratings/wells-fargo-initiates-anthropic-stock-with-overweight-rating-150-target-93CH-5084958
+· JPMorgan initiates Anthropic at Overweight (TipRanks): https://www.tipranks.com/news/the-fly/anthropic-initiated-with-an-overweight-at-jpmorgan-thefly-news
+· Citi sets $185 target for Anthropic (HuggingNews): https://huggingnews.com/us-markets/citigroup-sets-185-price-target-for-anthropic-highest-among-ipo-underwri-7c95dde4
+· Jefferies initiates Anthropic, Buy $165 (시나): https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuc1702834.d.html
+· Scotiabank initiates Anthropic (시나): https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2939391.d.html
+· BTIG initiates Anthropic, Buy $155 (GuruFocus): https://www.gurufocus.com/news/9254516/ant-initiated-buy-at-btig-155-price-target
+· Anthropic falls ahead of lockup expiry (StockAnalysis): https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/
+· Anthropic shares fall in extended trade as big lockup expiry looms (Investing.com): https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250
+· Anthropic to join Nasdaq-100 at annual index review (BGOV): https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review
+· Citi raises Apple target to $400 (TipRanks): https://www.tipranks.com/news/the-fly/apple-price-target-raised-to-400-from-365-at-citi-thefly-news
+· Wells Fargo raises Alphabet target to $375 (TipRanks): https://www.tipranks.com/news/the-fly/alphabet-price-target-raised-to-375-from-365-at-wells-fargo-thefly-news
+· Wells Fargo cuts Meta target to $900 (TipRanks): https://www.tipranks.com/news/the-fly/meta-platforms-price-target-lowered-to-900-from-995-at-wells-fargo-thefly-news
+· Magnificent Seven rise premarket (시나): https://finance.sina.cn/7x24/2026-12-14/detail-inkeaxai3008494.d.html
+· Microsoft Azure outage hit IndiGo check-in systems (ANI): https://www.aninews.in/news/national/general-news/microsoft-azure-outage-hit-indigo-check-in-systems-for-6-hrs-282-flights-cancelled-civil-aviation-minister-ram-mohan-naidu20261214133425/
+· Musk on Cybercab V1 (X(머스크)): https://x.com/elonmusk/status/2132279060260642980
+· Tesla receives boost ahead of EU vote (야후 파이낸스): https://finance.yahoo.com/technology/ai/articles/tesla-receives-boost-ahead-eu-140927642.html
+· Tesla FSD EU vote December 15 TCMV (Tesla Mag): https://www.tesla-mag.com/en/tesla-fsd-eu-vote-december-15-tcmv/
+· US space stocks rise premarket (시나): https://finance.sina.com.cn/7x24/
+· DeepSeek upgrades flash model using NVIDIA and Huawei chips (FinancialJuice): https://www.financialjuice.com/News/9892964/DeepSeek-upgrades-flash-model-using-NVIDIA-and-Huawei-chips---Report-NVDA.aspx?xy=rss
+· SenseTime SenseNova 6.9 Flash (월스트리트견문): https://wallstreetcn.com/livenews/3214939
+· EU Council sanctions Iranians over cyberattacks (시나): https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2362952.d.html
+· Jefferies cuts Reddit target (TipRanks): https://www.tipranks.com/news/the-fly/reddit-price-target-lowered-to-125-from-155-at-jefferies-thefly-news
+· Oracle Q2 2027 preview (AlphaStreet): https://news.alphastreet.com/oracle-orcl-q2-2027-preview-eps-est-1-89-reports-on-december-14/
+· Oracle Q2 earnings: buy, sell or hold (Nasdaq): https://www.nasdaq.com/articles/oracle-q2-earnings-should-you-buy-sell-or-hold-stock
+· US optical and compute-cloud stocks rise premarket (시나): https://finance.sina.cn/7x24/2026-12-14/detail-inkeaxai3008473.d.html
+· CoreWeave stock gets kicked out of Nasdaq-100 (야후 파이낸스): https://finance.yahoo.com/markets/stocks/articles/coreweave-stock-gets-kicked-nasdaq-142240421.html
+· Hut 8 initiated by KeyBanc at Overweight (GuruFocus): https://www.gurufocus.com/news/9254515/hut-initiated-by-keybanc-at-overweight-77-price-target
+· Omantel consortium AI data center (월스트리트견문): https://wallstreetcn.com/livenews/3214679
+· US denies any ships hit after Iran claims mines hit five tankers (Al Arabiya): https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz
+· Iran claims drone attack on Kuwaiti airbase (Al Jazeera): https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase
+· UKMTO: tanker struck by projectile off Oman (InvestingLive): https://investinglive.com/commodities/ukmto-says-tanker-struck-by-projectile-and-set-alight-off-oman-as-it-left-strait-of-hormuz/
+· BofA slashes Nvidia price target by 36% to $180 (ROIC): https://www.roic.ai/news/bofa-slashes-nvidia-price-target-by-36-to-180-keeps-buy-rating-12-14-2026
+· BofA cuts Nvidia target to $180 (시나): https://finance.sina.cn/7x24/2026-12-14/detail-inkecckn7853849.d.html
+· BofA cuts Micron target (Futu): https://news.futunn.com/en/post/1007297271/bank-of-america-lowered-the-target-price-for-micron-technology
+· BofA upgrades Coherent on AI networking demand (Investing.com): https://www.investing.com/news/analyst-ratings/bofa-securities-upgrades-coherent-stock-rating-on-ai-networking-demand-93CH-5085014
+· Why is Marvell stock climbing today (Investing.com): https://www.investing.com/news/stock-market-news/why-is-marvell-technology-stock-climbing-today-93CH-5084914
+· BofA: Marvell, Coherent upgraded (시나): https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2996314.d.html
+· BofA cuts Arm target (시나): https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4668253.d.html
+· BofA cuts Intel target (시나): https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2994311.d.html
+· BofA cuts AMD target (시나): https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4669085.d.html
+· Morgan Stanley cuts Micron target (Futu): https://news.futunn.com/en/post/1007276739/
+· NVIDIA China partner H3C cuts financial backing for chip purchases (FinancialJuice): https://www.financialjuice.com/News/9892617/NVIDIA-China-partner-H3C-cuts-financial-backing-for-chip-purchases---FT.aspx?xy=rss
+· H3C halves China chip credit to $1B (FourWeekMBA): https://fourweekmba.com/ai-nvidia-partner-h3c-halves-its-china-chip-credit-to-1b-ft/
+· Overnight trading first week (TokenPost): https://www.tokenpost.com/news/investing/74115
+· DeepSeek V4.1 Flash (펑황망): https://tech.ifeng.com/c/8yr5CLLL87D
+· Samsung to begin world's first HBM4E mass production in March (서울경제): https://en.sedaily.com/business/2026/12/14/samsung-to-begin-worlds-first-hbm4e-mass-production-in-march
+· Goldman: SK hynix management outlook (Futu): https://news.futunn.com/en/post/1007266201/
+· Goldman: SK hynix positive outlook (시나): https://finance.sina.cn/7x24/2026-12-14/detail-inkeasum3013468.d.html
+· Hygon DCU-4G (10jqka): http://stock.10jqka.com.cn/20261214/c682863053.shtml
+· KOSPI close 12/14 (머니투데이): https://www.mt.co.kr/en/stock/2026/12/14/2026121416111131398
+· SK hynix buyback props up Seoul stock market (코리아타임스): https://www.koreatimes.co.kr/economy/20261214/sk-hynix-buyback-props-up-seoul-stock-market
+· Nikkei close 12/14 (가부탄): https://kabutan.jp/news/marketnews/?b=n202612140972
+· Taiex close 12/14 (포커스타이완): https://focustaiwan.tw/business/202612140015
+· Omantel-led consortium to build $1.5bln AI data center (Zawya): https://www.zawya.com/en/special-coverage/swf/omantel-led-consortium-to-build-1.5bln-ai-data-center-designed-for-nvidia-chips-2941293
+· US stock futures muted as AI stocks steady (US News(로이터)): https://money.usnews.com/investing/news/articles/2026-12-14/us-stock-futures-muted-as-ai-stocks-steady-after-selloff
+· DIGITIMES 주요 기사(NAND·D램 가격 하락 전망) (DIGITIMES): https://www.digitimes.com/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크(1/2), 그림7=메가테크(2/2), 그림8=모빌리티, 그림9=AI 소프트웨어, 그림10=AI 인프라, 그림11=반도체(1/2), 그림12=반도체(2/2), 그림13=크립토

@@ -1,0 +1,905 @@
+{
+ "date": "2026-12-14",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "앤트로픽 주관사 일제히 '매수', 평균 목표가 약 161달러",
+  "앤트로픽 프리마켓 −3%대… 내일 3.03억 주 보호예수 해제",
+  "BofA 엔비디아 목표가 280 → 180달러, 마벨·코히런트는 매수 상향",
+  "이란 측 \"유조선 기뢰 피격·쿠웨이트 미군 시설 공격\", 미 중부사령부는 부인",
+  "오늘 장 마감 후 오라클 실적, 내일 EU 테슬라 FSD 표결 가능성"
+ ],
+ "checklist": [
+  "장 마감 후 오라클 실적(예상 EPS 1.89달러·매출 213억 달러)",
+  "15일 앤트로픽 보호예수 해제·11월 PPI·EU FSD 표결 가능성",
+  "16일 11월 소매판매",
+  "17일 마이크론 실적·러트닉 상원 청문회",
+  "18일 일본은행 · 21일 나스닥 100 변경 적용"
+ ],
+ "issues": [
+  {
+   "title": "앤트로픽, 주관사 일제히 '매수'",
+   "subtitle": "[신규] 조용한 기간 끝나고 14곳 분석 개시 · 목표가 140~185달러 · 매도·중립 의견 없음 · 그래도 프리마켓은 약세",
+   "timeline": [
+    {
+     "t": "11일",
+     "text": "[배경] 앤트로픽 종가 121.64달러(+4.68%), 공모가 83달러"
+    },
+    {
+     "t": "15:44",
+     "text": "TD코웬 매수 175달러, 제프리스 매수 165달러, 모건스탠리 비중확대 175달러"
+    },
+    {
+     "t": "19:05",
+     "text": "씨티 매수 185달러로 최고, JP모건 비중확대 175달러"
+    },
+    {
+     "t": "20:59",
+     "text": "BTIG 매수 155달러까지 분석 개시 이어짐"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "분석 개시",
+     "value": "14곳",
+     "note": "전부 매수·비중확대·아웃퍼폼",
+     "dir": "up"
+    },
+    {
+     "label": "평균 목표가",
+     "value": "약 161달러",
+     "note": "11일 종가 대비 약 32% 상승 여력",
+     "dir": "up"
+    },
+    {
+     "label": "최고·최저",
+     "value": "185 / 140달러",
+     "note": "씨티 / 스코샤뱅크",
+     "dir": ""
+    },
+    {
+     "label": "앤트로픽",
+     "value": "-3.40%",
+     "note": "프리마켓 21:22 KST",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "모건스탠리: 연산 능력 2028년 말 약 23GW, 2031년 매출 약 9,500억 달러 전망",
+    "웰스파고: 오픈 모델 대비 최첨단 모델 격차가 다시 벌어지는 중",
+    "골드만삭스 매수 164달러: '지능 해자'와 추론 단가 개선에 따른 영업 레버리지"
+   ],
+   "chips": [
+    {
+     "name": "앤트로픽",
+     "chg": "-3.40%"
+    }
+   ],
+   "checks": [
+    "15일 보호예수 해제 물량(최대 3.03억 주) 출회",
+    "21일 나스닥 100 편입 수요(JP모건 약 127억 달러 추정)",
+    "정규장 반등 여부"
+   ],
+   "source": "로이터(Investing.com), 블룸버그, Investing.com, TipRanks, 시나"
+  },
+  {
+   "title": "BofA, 엔비디아 목표가 36% 하향",
+   "subtitle": "[신규] 엔비디아 280 → 180달러(매수 유지) · 마이크론 목표가 줄하향 · 마벨·코히런트는 매수로 상향",
+   "timeline": [
+    {
+     "t": "9일",
+     "text": "[배경] 엔비디아 지연 분기보고서에 내부통제 취약점·대배심 소환장"
+    },
+    {
+     "t": "15:32",
+     "text": "FT: 엔비디아 중국 파트너 H3C, 칩 구매 신용보증 20억 → 10억 달러로 축소"
+    },
+    {
+     "t": "20:28",
+     "text": "BofA, 엔비디아 목표가 280 → 180달러… 모건스탠리는 마이크론 1,200 → 1,080달러"
+    },
+    {
+     "t": "20:45",
+     "text": "BofA, 마이크론 1,550 → 950달러… 마벨·코히런트는 중립 → 매수"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "엔비디아 목표가",
+     "value": "180달러",
+     "note": "BofA, 기존 280달러(−36%)",
+     "dir": "down"
+    },
+    {
+     "label": "마이크론 목표가",
+     "value": "950달러",
+     "note": "BofA, 기존 1,550달러",
+     "dir": "down"
+    },
+    {
+     "label": "코히런트",
+     "value": "+3.24%",
+     "note": "프리마켓, BofA 매수·목표가 325달러",
+     "dir": "up"
+    },
+    {
+     "label": "마벨",
+     "value": "+1.77%",
+     "note": "프리마켓, BofA 매수 상향",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "BofA: 엔비디아 경영진·재무보고 우려가 해소되기까지 시간 걸리고 맞춤형 칩 경쟁도 부담",
+    "코히런트: 구리에서 광으로 넘어가는 스케일업 연결, '데이터센터 설비투자 주기와 별개'",
+    "에버코어도 엔비디아 목표가 184 → 151달러(중립)"
+   ],
+   "chips": [
+    {
+     "name": "코히런트",
+     "chg": "+3.24%"
+    },
+    {
+     "name": "마벨",
+     "chg": "+1.77%"
+    },
+    {
+     "name": "엔비디아",
+     "chg": "-0.05%"
+    },
+    {
+     "name": "마이크론",
+     "chg": "+1.09%"
+    }
+   ],
+   "checks": [
+    "엔비디아 정규장 반응",
+    "17일 마이크론 실적 전 추가 하향",
+    "광통신·맞춤형 칩으로 자금 이동 여부"
+   ],
+   "source": "ROIC, Investing.com, Futu, FT(FourWeekMBA), 시나"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "애플 · 알파벳 · 메타",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "씨티, 애플 목표가 365 → 400달러… \"아이폰 수요 상대적으로 견조, 2027년에도 시장 상회\""
+     },
+     {
+      "label": "사실",
+      "text": "웰스파고, 알파벳 365 → 375달러(AI 모드·제미나이 확산), 메타 995 → 900달러"
+     },
+     {
+      "label": "영향",
+      "text": "빅테크 프리마켓 일제히 소폭 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "알파벳",
+      "chg": "+0.35%"
+     },
+     {
+      "name": "아마존",
+      "chg": "+0.24%"
+     },
+     {
+      "name": "애플",
+      "chg": "+0.16%"
+     },
+     {
+      "name": "MSFT",
+      "chg": "-0.25%"
+     },
+     {
+      "name": "메타",
+      "chg": "-0.28%"
+     }
+    ],
+    "source": "TipRanks(TheFly), 시나"
+   },
+   {
+    "company": "엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "BofA 목표가 280 → 180달러(매수 유지), 에버코어 184 → 151달러(중립)"
+     },
+     {
+      "label": "사실",
+      "text": "FT: 중국 H3C, 2027년 4월부터 엔비디아 칩 구매 신용보증 20억 → 10억 달러"
+     },
+     {
+      "label": "사실",
+      "text": "미국 주식 야간 거래 첫 주 거래대금 1위 약 22억 달러"
+     },
+     {
+      "label": "사실",
+      "text": "딥시크 V4.1 플래시, 엔비디아·화웨이 어센드 950DT로 함께 학습"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아",
+      "chg": "-0.05%"
+     }
+    ],
+    "source": "ROIC, FT(FourWeekMBA), TokenPost, 펑황망"
+   },
+   {
+    "company": "MSFT 애저 장애",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "애저 스토리지 장애 약 6시간, 인도 인디고 항공편 282편 결항·승객 약 5.1만 명 영향"
+     },
+     {
+      "label": "배경",
+      "text": "한국 시간 오전 9시 40분께 복구"
+     }
+    ],
+    "chips": [],
+    "source": "ANI, Open"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "머스크 \"사이버캡 V1은 마일당 총비용 극한 최적화, AI4 탑재 차는 모두 로보택시 가능\""
+     },
+     {
+      "label": "체크",
+      "text": "내일 EU 자동차기술위원회 FSD 표결 가능성(10:40~11:10 CET 안건)"
+     },
+     {
+      "label": "영향",
+      "text": "주간 15% 급락 뒤 프리마켓 +1.6%"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "+1.57%"
+     }
+    ],
+    "source": "X(머스크), 야후 파이낸스, Tesla Mag"
+   },
+   {
+    "company": "우주",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "우주 관련주 개장 전 대체로 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "인튜이티브머신스",
+      "chg": "+1.91%"
+     },
+     {
+      "name": "로켓랩",
+      "chg": "+0.36%"
+     },
+     {
+      "name": "스페이스X",
+      "chg": "-0.43%"
+     }
+    ],
+    "source": "시나"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "오픈AI · 중국 AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "딥시크, 엔비디아·화웨이 칩으로 플래시 모델 업그레이드"
+     },
+     {
+      "label": "사실",
+      "text": "센스타임 '센스노바 6.9 플래시', 바이트댄스 '시드 2.2' 미리보기 출시… 중국 동영상 모델 가격 경쟁"
+     },
+     {
+      "label": "배경",
+      "text": "GPT-6.3 Astra 호평이 앤트로픽 주가에 부담이라는 분석도"
+     }
+    ],
+    "chips": [],
+    "source": "FinancialJuice, 시나, StockAnalysis"
+   },
+   {
+    "company": "보안 · 소프트웨어",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "EU 이사회, 사이버 공격 관련 이란인 3명·기관 1곳 제재"
+     },
+     {
+      "label": "사실",
+      "text": "제프리스, 레딧 목표가 155 → 125달러(2027 인터넷 전망)"
+     },
+     {
+      "label": "영향",
+      "text": "보안주 프리마켓 약세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "서비스나우",
+      "chg": "+1.06%"
+     },
+     {
+      "name": "팔란티어",
+      "chg": "+0.33%"
+     },
+     {
+      "name": "크라우드스트라이크",
+      "chg": "-1.04%"
+     },
+     {
+      "name": "팔로알토",
+      "chg": "-1.10%"
+     }
+    ],
+    "source": "시나, TipRanks"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "오라클",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "체크",
+      "text": "장 마감 후 2분기 실적: 예상 EPS 1.89달러, 매출 약 213억 달러(+33%), OCI 약 91억 달러"
+     },
+     {
+      "label": "의미",
+      "text": "직전 분기 수주잔고 6,640억 달러 중 절반가량이 오픈AI… 설비투자 900억~950억 달러 대비 현금흐름이 관건"
+     },
+     {
+      "label": "영향",
+      "text": "컴퓨팅 클라우드·광통신주 개장 전 일제히 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "오라클",
+      "chg": "+1.98%"
+     },
+     {
+      "name": "GE버노바",
+      "chg": "+2.49%"
+     },
+     {
+      "name": "델",
+      "chg": "+0.79%"
+     },
+     {
+      "name": "IREN",
+      "chg": "+0.71%"
+     }
+    ],
+    "source": "AlphaStreet, Nasdaq, MarketBeat, 시나"
+   },
+   {
+    "company": "코어위브 · 데이터센터",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "코어위브 프리마켓 −1.2%, 21일 나스닥 100 제외… 6월 편입 이후 60%대 하락"
+     },
+     {
+      "label": "사실",
+      "text": "키뱅크, 허트8 비중확대·목표가 77달러로 분석 개시… \"AI 데이터센터 전환 가치 저평가\""
+     },
+     {
+      "label": "사실",
+      "text": "오만텔 주도 컨소시엄, 엔비디아 칩 전용 AI 데이터센터 구축"
+     }
+    ],
+    "chips": [
+     {
+      "name": "허트8",
+      "chg": "+1.75%"
+     },
+     {
+      "name": "코어위브",
+      "chg": "-0.25%"
+     }
+    ],
+    "source": "야후 파이낸스, GuruFocus, 월스트리트견문"
+   }
+  ],
+  "semis": [
+   {
+    "company": "메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "서울경제: 삼성전자, 내년 3월 HBM4E 세계 첫 양산… 계획보다 3개월 앞당겨 베라 루빈 울트라 대응"
+     },
+     {
+      "label": "사실",
+      "text": "골드만삭스: SK하이닉스 \"내년 D램 빠듯, D램·NAND 가격 전년 대비 하락 없을 것\""
+     },
+     {
+      "label": "사실",
+      "text": "모건스탠리, 마이크론 목표가 1,200 → 1,080달러(비중확대)… PC·폰 수요 약세 반영"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: NAND 가격 내년 1분기, 범용 D램은 2분기부터 하락 가능"
+     }
+    ],
+    "chips": [
+     {
+      "name": "마이크론",
+      "chg": "+1.09%"
+     },
+     {
+      "name": "샌디스크",
+      "chg": "+0.46%"
+     },
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "-1.03%"
+     }
+    ],
+    "source": "서울경제, Futu, DIGITIMES"
+   },
+   {
+    "company": "설계 · 중국 칩",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "BofA, ARM 230 → 175달러·인텔 80 → 60달러·AMD 700 → 550달러·ST 72 → 59유로(시나)"
+     },
+     {
+      "label": "사실",
+      "text": "하이광, 차세대 DCU '심산 4호' 공개… 고객 샘플 단계"
+     },
+     {
+      "label": "영향",
+      "text": "스토리지주 개장 전 약세, 광통신주 강세(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "마벨",
+      "chg": "+1.77%"
+     },
+     {
+      "name": "ARM",
+      "chg": "+0.00%"
+     },
+     {
+      "name": "인텔",
+      "chg": "-0.22%"
+     },
+     {
+      "name": "AMD",
+      "chg": "-0.25%"
+     }
+    ],
+    "source": "시나, 10jqka"
+   },
+   {
+    "company": "한국 · 일본 · 대만",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "코스피 +1.32% 5,131.24, SK하이닉스 +2.23%(자사주 매입), 삼성전자 −0.23%"
+     },
+     {
+      "label": "사실",
+      "text": "닛케이 +1.94% 58,683.56, 미국 반도체 반등·유가 하락에 AI주 주도"
+     },
+     {
+      "label": "사실",
+      "text": "가권 +0.87%, TSMC +1.99%, 외국인 249.1억 대만달러 순매수"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스",
+      "chg": "+2.23%"
+     },
+     {
+      "name": "TSMC",
+      "chg": "+1.99%"
+     },
+     {
+      "name": "삼성전자",
+      "chg": "-0.23%"
+     }
+    ],
+    "source": "머니투데이, 코리아타임스, 가부탄, 포커스타이완"
+   }
+  ],
+  "others": [
+   {
+    "company": "비트코인 · 크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "비트코인 프리마켓 시간대 −1.6%, 4만 7천 달러대"
+     },
+     {
+      "label": "사실",
+      "text": "바이낸스, 맨디언트·슬로우미스트·베리체인스에 독립 보안 점검 맡겨"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "-1.59%"
+     },
+     {
+      "name": "서클",
+      "chg": "+1.38%"
+     },
+     {
+      "name": "코인베이스",
+      "chg": "+0.79%"
+     },
+     {
+      "name": "스트래티지",
+      "chg": "+0.73%"
+     }
+    ],
+    "source": "야후 파이낸스, 시나"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 14일 월요일 개장 전 주요 소식입니다.\n한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.\n등락률은 금요일(11일) 종가 대비 프리마켓 기준이고, 오늘 장 마감 후에는 오라클 실적이 나옵니다.",
+ "commentary": {
+  "summary": "앤트로픽 상장 주관사들이 조용한 기간을 끝내고 일제히 매수 의견을 냈고, BofA는 엔비디아 목표가를 3분의 1 넘게 깎았습니다. 같은 AI라도 증권가의 시선이 모델 회사와 칩 회사 사이에서 엇갈린 하루입니다. 오늘 밤 오라클 실적과 내일 앤트로픽 보호예수 해제가 이번 주 AI 투자 심리의 첫 시험대입니다.",
+  "issue1#1": "앤트로픽 상장 주관사 14곳이 한꺼번에 분석을 시작했고, 매도나 중립 의견은 하나도 없었습니다. 목표가는 140~185달러로 평균 161달러 안팎이며, 금요일 종가보다 30% 넘게 높습니다. 모건스탠리는 앤트로픽의 연산 능력이 2028년 말 약 23GW까지 늘고 2031년 매출이 9,500억 달러에 이를 수 있다고 봤습니다.",
+  "issue1#2": "그런데도 주가는 프리마켓에서 3%대 내리고 있습니다. 내일 최대 3억 3백만 주의 첫 보호예수가 풀리면서 시가로 350억 달러 안팎의 물량이 시장에 나올 수 있기 때문입니다. 21일 나스닥 100 편입으로 들어올 지수 자금과 보호예수 해제 물량 중 어느 쪽이 더 크게 작용할지가 이번 주 주가를 좌우할 것으로 보입니다.",
+  "issue2#1": "BofA는 엔비디아 목표가를 280달러에서 180달러로 낮췄습니다. 매수 의견은 유지했지만, 지연된 분기보고서에서 드러난 경영진과 재무보고 문제가 해소되기까지 시간이 걸리고 맞춤형 칩 경쟁도 커진다는 판단입니다. 에버코어도 목표가를 낮췄고, 중국 파트너 H3C는 엔비디아 칩 구매 신용보증을 절반으로 줄였습니다.",
+  "issue2#2": "반대로 BofA는 마벨과 코히런트를 매수로 올렸습니다. 특히 코히런트는 서버 안 연결이 구리에서 광으로 바뀌는 흐름이 데이터센터 설비투자 주기와 별개로 이어진다고 봤습니다. 반도체 안에서도 GPU에서 광통신·맞춤형 칩으로 시선이 옮겨 가는 흐름이고, 두 종목은 프리마켓에서 각각 3%, 2%가량 오르고 있습니다.",
+  "megatech#1": "씨티는 스마트폰 시장 둔화 속에서도 아이폰 수요가 상대적으로 견조하다며 애플 목표가를 400달러로 올렸습니다. 웰스파고는 AI 모드와 제미나이 확산을 근거로 알파벳 목표가를 올린 반면 메타 목표가는 낮췄습니다. 빅테크는 프리마켓에서 대체로 소폭 오르고 있습니다.",
+  "megatech#2": "엔비디아는 목표가 하향에 더해 중국 H3C의 신용보증 축소 소식까지 겹쳤지만 프리마켓에서는 보합입니다. 딥시크가 엔비디아와 화웨이 칩을 함께 써서 새 플래시 모델을 학습시켰다는 점도 중국 시장에서 엔비디아의 위치가 흔들리고 있음을 보여 줍니다. 주말 사이에는 MSFT 애저 장애로 인도 인디고 항공 282편이 결항되기도 했습니다.",
+  "mobility": "테슬라는 지난주 15% 급락한 뒤 프리마켓에서 1%대 반등하고 있습니다. 머스크는 사이버캡 1세대가 마일당 비용을 극단적으로 줄이는 데 맞춘 차량이며 AI4가 들어간 모든 차가 로보택시가 될 수 있다고 했습니다. 내일 EU 회의에서 FSD 허용 표결이 이뤄질지가 관심입니다.",
+  "ai_software": "딥시크가 엔비디아와 화웨이 칩으로 함께 학습한 새 플래시 모델을 내놨고, 센스타임과 바이트댄스도 잇따라 새 모델을 공개하며 중국 AI 모델 경쟁이 이어지고 있습니다. EU는 사이버 공격과 관련해 이란인과 기관을 제재했습니다. 보안주는 프리마켓에서 1% 안팎 약세입니다.",
+  "ai_infra": "오라클은 오늘 장 마감 뒤 실적을 냅니다. 직전 분기 수주잔고 6,640억 달러 가운데 절반가량이 오픈AI 몫이라, 900억 달러가 넘는 설비투자를 감당할 현금흐름을 어떻게 설명하는지가 관건입니다. 코어위브는 21일 나스닥 100에서 빠지고, 키뱅크는 AI 데이터센터로 사업을 바꾸는 허트8을 비중확대로 분석하기 시작했습니다.",
+  "semis#1": "삼성전자가 내년 3월 HBM4E를 세계 처음으로 양산한다는 보도가 나왔고, 골드만삭스는 SK하이닉스가 내년에도 D램이 빠듯할 것으로 본다고 전했습니다. 반면 모건스탠리는 PC와 스마트폰 수요 약세를 이유로 마이크론 목표가를 낮췄고, DIGITIMES는 NAND와 범용 D램 가격이 내년 상반기 중 하락할 수 있다고 봤습니다. 17일 마이크론 실적이 이 엇갈린 전망을 가를 것입니다.",
+  "semis#2": "코스피는 금요일 5% 넘게 빠진 뒤 SK하이닉스 자사주 매입에 힘입어 1.3% 반등했고, 닛케이와 대만 증시도 올랐습니다. 대만에서는 외국인이 다시 순매수로 돌아섰습니다. 다만 미국의 대중 AI 칩 수출 통제 강화 우려는 여전히 상단을 누르고 있습니다.",
+  "others": "비트코인은 4만 7천 달러대에서 1%대 약세입니다. 바이낸스는 보안 우려를 덜기 위해 외부 보안 업체 세 곳에 독립 점검을 맡겼습니다."
+ },
+ "sources": [
+  {
+   "title": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
+   "outlet": "로이터(Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo-5084729"
+  },
+  {
+   "title": "Anthropic scores fresh wave of buy ratings as research curbs end",
+   "outlet": "블룸버그",
+   "url": "https://bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end"
+  },
+  {
+   "title": "Morgan Stanley initiates Anthropic at Overweight, $175",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-initiates-anthropic-stock-coverage-with-overweight-rating-175-target-93CH-5084520"
+  },
+  {
+   "title": "Goldman Sachs initiates Anthropic with Buy, $164",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-initiates-anthropic-stock-with-buy-rating-164-target-93CH-5084504"
+  },
+  {
+   "title": "TD Cowen initiates Anthropic with Buy, $175",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/td-cowen-initiates-anthropic-stock-with-buy-rating-175-price-target-93CH-5084494"
+  },
+  {
+   "title": "RBC: Anthropic Outperform, $154",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/anthropic-stock-gets-outperform-rating-154-target-from-rbc-capital-93CH-5084464"
+  },
+  {
+   "title": "Wells Fargo initiates Anthropic at Overweight, $150",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/wells-fargo-initiates-anthropic-stock-with-overweight-rating-150-target-93CH-5084958"
+  },
+  {
+   "title": "JPMorgan initiates Anthropic at Overweight",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/anthropic-initiated-with-an-overweight-at-jpmorgan-thefly-news"
+  },
+  {
+   "title": "Citi sets $185 target for Anthropic",
+   "outlet": "HuggingNews",
+   "url": "https://huggingnews.com/us-markets/citigroup-sets-185-price-target-for-anthropic-highest-among-ipo-underwri-7c95dde4"
+  },
+  {
+   "title": "Jefferies initiates Anthropic, Buy $165",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuc1702834.d.html"
+  },
+  {
+   "title": "Scotiabank initiates Anthropic",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2939391.d.html"
+  },
+  {
+   "title": "BTIG initiates Anthropic, Buy $155",
+   "outlet": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9254516/ant-initiated-buy-at-btig-155-price-target"
+  },
+  {
+   "title": "Anthropic falls ahead of lockup expiry",
+   "outlet": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/"
+  },
+  {
+   "title": "Anthropic shares fall in extended trade as big lockup expiry looms",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250"
+  },
+  {
+   "title": "Anthropic to join Nasdaq-100 at annual index review",
+   "outlet": "BGOV",
+   "url": "https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review"
+  },
+  {
+   "title": "Citi raises Apple target to $400",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/apple-price-target-raised-to-400-from-365-at-citi-thefly-news"
+  },
+  {
+   "title": "Wells Fargo raises Alphabet target to $375",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/alphabet-price-target-raised-to-375-from-365-at-wells-fargo-thefly-news"
+  },
+  {
+   "title": "Wells Fargo cuts Meta target to $900",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/meta-platforms-price-target-lowered-to-900-from-995-at-wells-fargo-thefly-news"
+  },
+  {
+   "title": "Magnificent Seven rise premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeaxai3008494.d.html"
+  },
+  {
+   "title": "Microsoft Azure outage hit IndiGo check-in systems",
+   "outlet": "ANI",
+   "url": "https://www.aninews.in/news/national/general-news/microsoft-azure-outage-hit-indigo-check-in-systems-for-6-hrs-282-flights-cancelled-civil-aviation-minister-ram-mohan-naidu20261214133425/"
+  },
+  {
+   "title": "Musk on Cybercab V1",
+   "outlet": "X(머스크)",
+   "url": "https://x.com/elonmusk/status/2132279060260642980"
+  },
+  {
+   "title": "Tesla receives boost ahead of EU vote",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/technology/ai/articles/tesla-receives-boost-ahead-eu-140927642.html"
+  },
+  {
+   "title": "Tesla FSD EU vote December 15 TCMV",
+   "outlet": "Tesla Mag",
+   "url": "https://www.tesla-mag.com/en/tesla-fsd-eu-vote-december-15-tcmv/"
+  },
+  {
+   "title": "US space stocks rise premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.com.cn/7x24/"
+  },
+  {
+   "title": "DeepSeek upgrades flash model using NVIDIA and Huawei chips",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9892964/DeepSeek-upgrades-flash-model-using-NVIDIA-and-Huawei-chips---Report-NVDA.aspx?xy=rss"
+  },
+  {
+   "title": "SenseTime SenseNova 6.9 Flash",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3214939"
+  },
+  {
+   "title": "EU Council sanctions Iranians over cyberattacks",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckm2362952.d.html"
+  },
+  {
+   "title": "Jefferies cuts Reddit target",
+   "outlet": "TipRanks",
+   "url": "https://www.tipranks.com/news/the-fly/reddit-price-target-lowered-to-125-from-155-at-jefferies-thefly-news"
+  },
+  {
+   "title": "Oracle Q2 2027 preview",
+   "outlet": "AlphaStreet",
+   "url": "https://news.alphastreet.com/oracle-orcl-q2-2027-preview-eps-est-1-89-reports-on-december-14/"
+  },
+  {
+   "title": "Oracle Q2 earnings: buy, sell or hold",
+   "outlet": "Nasdaq",
+   "url": "https://www.nasdaq.com/articles/oracle-q2-earnings-should-you-buy-sell-or-hold-stock"
+  },
+  {
+   "title": "US optical and compute-cloud stocks rise premarket",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeaxai3008473.d.html"
+  },
+  {
+   "title": "CoreWeave stock gets kicked out of Nasdaq-100",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-stock-gets-kicked-nasdaq-142240421.html"
+  },
+  {
+   "title": "Hut 8 initiated by KeyBanc at Overweight",
+   "outlet": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9254515/hut-initiated-by-keybanc-at-overweight-77-price-target"
+  },
+  {
+   "title": "Omantel consortium AI data center",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3214679"
+  },
+  {
+   "title": "US denies any ships hit after Iran claims mines hit five tankers",
+   "outlet": "Al Arabiya",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz"
+  },
+  {
+   "title": "Iran claims drone attack on Kuwaiti airbase",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+  },
+  {
+   "title": "UKMTO: tanker struck by projectile off Oman",
+   "outlet": "InvestingLive",
+   "url": "https://investinglive.com/commodities/ukmto-says-tanker-struck-by-projectile-and-set-alight-off-oman-as-it-left-strait-of-hormuz/"
+  },
+  {
+   "title": "BofA slashes Nvidia price target by 36% to $180",
+   "outlet": "ROIC",
+   "url": "https://www.roic.ai/news/bofa-slashes-nvidia-price-target-by-36-to-180-keeps-buy-rating-12-14-2026"
+  },
+  {
+   "title": "BofA cuts Nvidia target to $180",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckn7853849.d.html"
+  },
+  {
+   "title": "BofA cuts Micron target",
+   "outlet": "Futu",
+   "url": "https://news.futunn.com/en/post/1007297271/bank-of-america-lowered-the-target-price-for-micron-technology"
+  },
+  {
+   "title": "BofA upgrades Coherent on AI networking demand",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/bofa-securities-upgrades-coherent-stock-rating-on-ai-networking-demand-93CH-5085014"
+  },
+  {
+   "title": "Why is Marvell stock climbing today",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-marvell-technology-stock-climbing-today-93CH-5084914"
+  },
+  {
+   "title": "BofA: Marvell, Coherent upgraded",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2996314.d.html"
+  },
+  {
+   "title": "BofA cuts Arm target",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4668253.d.html"
+  },
+  {
+   "title": "BofA cuts Intel target",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2994311.d.html"
+  },
+  {
+   "title": "BofA cuts AMD target",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4669085.d.html"
+  },
+  {
+   "title": "Morgan Stanley cuts Micron target",
+   "outlet": "Futu",
+   "url": "https://news.futunn.com/en/post/1007276739/"
+  },
+  {
+   "title": "NVIDIA China partner H3C cuts financial backing for chip purchases",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9892617/NVIDIA-China-partner-H3C-cuts-financial-backing-for-chip-purchases---FT.aspx?xy=rss"
+  },
+  {
+   "title": "H3C halves China chip credit to $1B",
+   "outlet": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-nvidia-partner-h3c-halves-its-china-chip-credit-to-1b-ft/"
+  },
+  {
+   "title": "Overnight trading first week",
+   "outlet": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/74115"
+  },
+  {
+   "title": "DeepSeek V4.1 Flash",
+   "outlet": "펑황망",
+   "url": "https://tech.ifeng.com/c/8yr5CLLL87D"
+  },
+  {
+   "title": "Samsung to begin world's first HBM4E mass production in March",
+   "outlet": "서울경제",
+   "url": "https://en.sedaily.com/business/2026/12/14/samsung-to-begin-worlds-first-hbm4e-mass-production-in-march"
+  },
+  {
+   "title": "Goldman: SK hynix management outlook",
+   "outlet": "Futu",
+   "url": "https://news.futunn.com/en/post/1007266201/"
+  },
+  {
+   "title": "Goldman: SK hynix positive outlook",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasum3013468.d.html"
+  },
+  {
+   "title": "Hygon DCU-4G",
+   "outlet": "10jqka",
+   "url": "http://stock.10jqka.com.cn/20261214/c682863053.shtml"
+  },
+  {
+   "title": "KOSPI close 12/14",
+   "outlet": "머니투데이",
+   "url": "https://www.mt.co.kr/en/stock/2026/12/14/2026121416111131398"
+  },
+  {
+   "title": "SK hynix buyback props up Seoul stock market",
+   "outlet": "코리아타임스",
+   "url": "https://www.koreatimes.co.kr/economy/20261214/sk-hynix-buyback-props-up-seoul-stock-market"
+  },
+  {
+   "title": "Nikkei close 12/14",
+   "outlet": "가부탄",
+   "url": "https://kabutan.jp/news/marketnews/?b=n202612140972"
+  },
+  {
+   "title": "Taiex close 12/14",
+   "outlet": "포커스타이완",
+   "url": "https://focustaiwan.tw/business/202612140015"
+  },
+  {
+   "title": "Omantel-led consortium to build $1.5bln AI data center",
+   "outlet": "Zawya",
+   "url": "https://www.zawya.com/en/special-coverage/swf/omantel-led-consortium-to-build-1.5bln-ai-data-center-designed-for-nvidia-chips-2941293"
+  },
+  {
+   "title": "US stock futures muted as AI stocks steady",
+   "outlet": "US News(로이터)",
+   "url": "https://money.usnews.com/investing/news/articles/2026-12-14/us-stock-futures-muted-as-ai-stocks-steady-after-selloff"
+  },
+  {
+   "title": "DIGITIMES 주요 기사(NAND·D램 가격 하락 전망)",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/"
+  }
+ ]
+}
