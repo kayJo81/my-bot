@@ -31,6 +31,8 @@ for x in sorted(items, key=lambda x: x["ts"]):
     text = (x.get("h") or "") + " | " + (x.get("ko") or "")
     if re.search(r"苹果(连续|主力|期货|合约|进口|出口)|期货.*苹果|苹果.*期货", x.get("h") or ""):  # 사과 선물: 번역문의 'Apple'도 무시
         text = re.sub(r"(?i)apple|애플|苹果", "", text)
+    if re.search(r"(?i)马士基|赫伯罗特|maersk|hapag", x.get("h") or ""):  # 해운 동맹 'Gemini Cooperation'(머스크·하파크로이트)을 제미니로 오탐
+        text = re.sub(r"(?i)gemini|제미니|双子座", "", text)
     if re.search(r"星座(?!能源)", x.get("h") or ""):  # 위성 별자리(星座)가 번역에서 Constellation으로 나와 CEG로 오탐
         text = re.sub(r"(?i)constellation|컨스텔레이션", "", text)
     if "中微" in (x.get("h") or "") and "美光" not in (x.get("h") or ""):  # 中微公司(AMEC)가 번역에서 마이크론으로 오역
