@@ -19,7 +19,7 @@ for g, m in W.items():
             elif re.match(r"[가-힣]", n) and len(n) <= 3:  # 짧은 한글 이름(델·줌·메타)은 다른 단어 속 글자와 구분
                 alts.append(r"(?<![가-힣])" + re.escape(n) + r"(?!리전스|리젠스|타|리케|라웨어|시 |리)")
             elif n == "苹果":  # 사과 선물(苹果主力合约 등)과 구분
-                alts.append(r"苹果(?!连续|主力|期货|合约|价格|产区|种植|期权)")
+                alts.append(r"苹果(?!连续|主力|期货|合约|价格|产区|种植|期权|进口|出口)")
             else:
                 alts.append(re.escape(n))
         pats[tk] = (g, re.compile("|".join(alts)))
@@ -29,7 +29,7 @@ for x in sorted(items, key=lambda x: x["ts"]):
     if ts <= since: continue
     maxts = max(maxts, ts)
     text = (x.get("h") or "") + " | " + (x.get("ko") or "")
-    if re.search(r"苹果(连续|主力|期货|合约)|期货.*苹果|苹果.*期货", x.get("h") or ""):  # 사과 선물: 번역문의 'Apple'도 무시
+    if re.search(r"苹果(连续|主力|期货|合约|进口|出口)|期货.*苹果|苹果.*期货", x.get("h") or ""):  # 사과 선물: 번역문의 'Apple'도 무시
         text = re.sub(r"(?i)apple|애플|苹果", "", text)
     if "中微" in (x.get("h") or "") and "美光" not in (x.get("h") or ""):  # 中微公司(AMEC)가 번역에서 마이크론으로 오역
         text = re.sub(r"(?i)micron|마이크론", "", text)
