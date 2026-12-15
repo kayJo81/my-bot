@@ -1,5 +1,5 @@
 {
- "last_ts": 1797296945,
+ "last_ts": 1797300494,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1110,6 +1110,12 @@
    "ticker": "AAPL",
    "topic": "애플 인텔리전스 중국 정식 출시(iOS 27.3, 알리바바 큐원, 차세대 시리 제외, 아이패드·맥 범위 보도 엇갈림)",
    "url": "https://blog.naver.com/yidiar/224516635025"
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "ANT",
+   "topic": "앤트로픽 한국·일본 클로드 리셀러 프로그램(삼성SDS·LG CNS·SK AX·메가존 등 9곳) + 맥쿼리 테크놀로지 시드니 IC3 15년 임대 A$11억",
+   "url": "https://blog.naver.com/yidiar/224516804539"
   }
  ]
 }
