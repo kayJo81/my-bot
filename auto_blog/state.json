@@ -1,5 +1,5 @@
 {
- "last_ts": 1797459000,
+ "last_ts": 1797462561,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1242,6 +1242,12 @@
    "ticker": "OPENAI",
    "topic": "[업데이트] 포천·FT: 오픈AI 투자 라운드 미달(200억 달러 목표 중 110억 달러 1차 마감, 기업가치 1.4조→1.25조 달러), 앤트로픽 비교 부담",
    "url": "https://blog.naver.com/yidiar/224519570577"
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "HOOD",
+   "topic": "로빈후드 OCC 신탁은행(Robinhood National Trust Bank) 인가 신청: 뉴욕 본사, 크립토 수탁 전담, 예금·대출 없음, 2019 일반은행 신청 철회, 페이워드 조건부 승인 선례, HOOD +1.0%",
+   "url": "https://blog.naver.com/yidiar/224519781328"
   }
  ]
 }
