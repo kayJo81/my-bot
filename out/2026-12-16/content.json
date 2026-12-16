@@ -1,0 +1,743 @@
+{
+ "date": "2026-12-16",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "ST마이크로, AWS와 AI 데이터센터용 레이저 공급 계약… 프리마켓 +7%",
+  "4개 주, 오픈AI·앤트로픽·구글 등에 '새 프런티어 모델 학습 중단' 소송",
+  "앤트로픽, 파이퍼샌들러 '비중확대' 개시에 프리마켓 +4%",
+  "엔비디아, EU 법원서 Run:ai 인수 심사 다툼 승소",
+  "메모리·AI칩 반등: 마이크론·ARM·마벨 +3~4%, 나스닥 선물 +1%"
+ ],
+ "checklist": [
+  "22:30 11월 소매판매(예상 0.0%)",
+  "골드만삭스, 마지막 금리 인상 예상 시점 3월 → 1월",
+  "17일 마이크론 실적(가이던스 매출 615억 달러·EPS 38.15달러)",
+  "17일 러트닉 상무장관 상원 은행위 출석",
+  "17~18일 일본은행(1.5%로 인상 예상) · 21일 나스닥 100 변경"
+ ],
+ "issues": [
+  {
+   "title": "ST마이크로, AWS에 AI용 레이저",
+   "subtitle": "[신규] 두 번째 다년·수십억 달러 규모 공급 계약 · AWS에 최대 1,360만 주 워런트 · 유럽·미국 프리마켓 동반 급등",
+   "timeline": [
+    {
+     "t": "15일",
+     "text": "[배경] BofA, ST마이크로를 2027년 아날로그 최선호주로 선정"
+    },
+    {
+     "t": "15:15",
+     "text": "[배경] ST, AWS와 AI 데이터센터 광연결용 InP 레이저 공급 계약 발표"
+    },
+    {
+     "t": "17:02",
+     "text": "유럽 증시에서 ST 3.8% 상승, 장중 5.5%까지"
+    },
+    {
+     "t": "18:00",
+     "text": "미국 광통신주 개장 전 일제히 상승"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "AWS 워런트",
+     "value": "최대 1,360만 주",
+     "note": "레이저 구매량 따라 행사, 7년",
+     "dir": ""
+    },
+    {
+     "label": "행사가",
+     "value": "40.80달러",
+     "note": "초기 기준",
+     "dir": ""
+    },
+    {
+     "label": "설비 투자",
+     "value": "2.5억 달러 이상",
+     "note": "프랑스 투르 공장, 수억 개 생산",
+     "dir": "up"
+    },
+    {
+     "label": "ST마이크로",
+     "value": "+7.26%",
+     "note": "미국 프리마켓 21:21 KST",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "AI 데이터센터가 구리에서 광연결로 넘어가며 연속파(CW) 레이저 수요 급증",
+    "ST, 알마에 테크놀로지스의 레이저 기술·생산 능력 인수, 광연결 플랫폼 'ST 뤼미에르' 공개",
+    "트렌드포스: EML·CW-DFB 레이저 칩 수요 2031년 49.5억 개 전망"
+   ],
+   "chips": [
+    {
+     "name": "ST마이크로",
+     "chg": "+7.26%"
+    },
+    {
+     "name": "루멘텀",
+     "chg": "+3.35%"
+    },
+    {
+     "name": "코히런트",
+     "chg": "+2.66%"
+    }
+   ],
+   "checks": [
+    "계약 금액·출하 시점 공개 여부",
+    "광통신 업체 간 레이저 공급 경쟁",
+    "정규장 상승폭 유지"
+   ],
+   "source": "야후 파이낸스, Investing.com, 벤징가, 월스트리트견문, 시나"
+  },
+  {
+   "title": "4개 주, AI 학습 중단 소송",
+   "subtitle": "[신규] 로드아일랜드·뉴멕시코·켄터키·뉴햄프셔 · 오픈AI·앤트로픽·구글·메타·스페이스X 등 대상 · 앤트로픽 주가는 강세",
+   "timeline": [
+    {
+     "t": "15일",
+     "text": "[배경] 앤트로픽 보호예수 첫 해제일에 사상 최고 종가"
+    },
+    {
+     "t": "17:37",
+     "text": "파이퍼샌들러, 앤트로픽 '비중확대'·목표가 170달러로 분석 개시"
+    },
+    {
+     "t": "18:01",
+     "text": "앤트로픽 프리마켓 +3.76%"
+    },
+    {
+     "t": "21:03",
+     "text": "악시오스: 4개 주 법무장관, 프런티어 모델 학습 중단 소송 제기"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "원고",
+     "value": "4개 주",
+     "note": "공화 2·민주 2, 로드아일랜드 연방법원",
+     "dir": ""
+    },
+    {
+     "label": "요구",
+     "value": "학습 중단 가처분",
+     "note": "안전성 입증 전까지, 금전 배상 없음",
+     "dir": "down"
+    },
+    {
+     "label": "대상",
+     "value": "새 프런티어 모델",
+     "note": "현재 챗봇 서비스는 제외",
+     "dir": ""
+    },
+    {
+     "label": "앤트로픽",
+     "value": "+4.08%",
+     "note": "프리마켓 21:23 KST",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "피고: 오픈AI·앤트로픽·구글·메타·스페이스X AI 부문, 딥시크·알리바바 등 중국 업체",
+    "앤트로픽 \"모델을 내부에 둔다고 안전해지는 것은 아니다\"",
+    "블룸버그: 새 모델 기대와 칩 우려 완화에 앤트로픽이 AI주 반등 주도"
+   ],
+   "chips": [
+    {
+     "name": "앤트로픽",
+     "chg": "+4.08%"
+    },
+    {
+     "name": "알파벳",
+     "chg": "+0.51%"
+    },
+    {
+     "name": "메타",
+     "chg": "+1.46%"
+    }
+   ],
+   "checks": [
+    "법원의 긴급 가처분 심리 일정",
+    "다른 주의 소송 합류 여부",
+    "앤트로픽 4거래일 연속 상승 여부"
+   ],
+   "source": "악시오스, Investing.com, 블룸버그, 월스트리트견문, 시나"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "EU 일반법원, 이탈리아 요청을 받아들인 집행위의 Run:ai 인수 심사 결정 취소"
+     },
+     {
+      "label": "사실",
+      "text": "상원 정보위, 2020년 이후 칩·장비의 중국 우회 반출 정보 요청… 엔비디아 직원 등 거론"
+     },
+     {
+      "label": "배경",
+      "text": "캘리포니아 도난 트레일러서 2억 달러어치 엔비디아 칩 회수"
+     },
+     {
+      "label": "영향",
+      "text": "전날 3%대 급락 뒤 프리마켓 반등"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아",
+      "chg": "+1.31%"
+     }
+    ],
+    "source": "로이터(KFGO), CBS, 블룸버그"
+   },
+   {
+    "company": "메타 · 알파벳",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "이스라엘 법원, 메타의 왓츠앱 외부 AI 에이전트 추가 제한 금지"
+     },
+     {
+      "label": "사실",
+      "text": "구글 클라우드 데디케이티드(독일·탈레스) 운영 전환 단계, 2027년 정식 출시"
+     },
+     {
+      "label": "배경",
+      "text": "구글 \"9월 AI 대화의 약 90%는 업무와 무관\""
+     }
+    ],
+    "chips": [
+     {
+      "name": "메타",
+      "chg": "+1.46%"
+     },
+     {
+      "name": "알파벳",
+      "chg": "+0.51%"
+     }
+    ],
+    "source": "예루살렘포스트, 이스라엘하욤, 구글 클라우드"
+   },
+   {
+    "company": "MSFT · 애플 · 아마존",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "아마존 AWS, ST마이크로와 AI 데이터센터용 레이저 공급 계약"
+     },
+     {
+      "label": "영향",
+      "text": "'매그니피센트 7' 개장 전 일제히 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "MSFT",
+      "chg": "+0.52%"
+     },
+     {
+      "name": "애플",
+      "chg": "+0.45%"
+     },
+     {
+      "name": "아마존",
+      "chg": "+0.13%"
+     }
+    ],
+    "source": "야후 파이낸스, 시나"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "EU 회원국 표결로 FSD 유럽 승인, 집행위 공식 결정은 1월 예상"
+     },
+     {
+      "label": "배경",
+      "text": "머스크, '옵티머스가 2027년 말 사이버캡 청소' 전망에 동의 표시"
+     },
+     {
+      "label": "영향",
+      "text": "프리마켓 1%대 상승"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "+1.19%"
+     }
+    ],
+    "source": "벤징가, 테슬라노스"
+   },
+   {
+    "company": "우주",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "우주 관련주 개장 전 대체로 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "스페이스X",
+      "chg": "+1.04%"
+     },
+     {
+      "name": "로켓랩",
+      "chg": "+0.46%"
+     }
+    ],
+    "source": "시나"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "파이퍼샌들러 '비중확대'·목표가 170달러로 분석 개시(2031년 FCF 40배)"
+     },
+     {
+      "label": "배경",
+      "text": "잭 클라크 공동창업자 \"2027년은 체감상 10배 빨라질 것\""
+     },
+     {
+      "label": "배경",
+      "text": "자체 경제지수: AI가 2025년 이후 미국 노동생산성 연 0.3~1%p 끌어올려, 임금엔 아직 영향 없어"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽",
+      "chg": "+4.08%"
+     }
+    ],
+    "source": "Investing.com, 야후 테크, 패스트컴퍼니"
+   },
+   {
+    "company": "오픈AI · 소프트웨어",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "4개 주, 오픈AI 등 상대로 새 프런티어 모델 학습 중단 소송"
+     },
+     {
+      "label": "배경",
+      "text": "오픈AI 음성 컴퓨터 제어 에이전트 '스카이다이브' 출시에 로지텍 3%대 하락"
+     },
+     {
+      "label": "영향",
+      "text": "소프트웨어주 프리마켓 강보합"
+     }
+    ],
+    "chips": [
+     {
+      "name": "클라우드플레어",
+      "chg": "+1.81%"
+     },
+     {
+      "name": "팔란티어",
+      "chg": "+1.08%"
+     }
+    ],
+    "source": "악시오스, CNBC"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "광통신",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "ST마이크로, AWS에 InP 연속파 레이저 공급… 2.5억 달러 이상 증설"
+     },
+     {
+      "label": "사실",
+      "text": "트렌드포스: EML·CW-DFB 레이저 칩, AI 시대 핵심 부품으로 2031년 49.5억 개 수요"
+     },
+     {
+      "label": "영향",
+      "text": "광통신주 개장 전 일제히 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "루멘텀",
+      "chg": "+3.35%"
+     },
+     {
+      "name": "코히런트",
+      "chg": "+2.66%"
+     }
+    ],
+    "source": "야후 파이낸스, 월스트리트견문, 시나"
+   },
+   {
+    "company": "네오클라우드 · 데이터센터",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: AWS 트레이니엄3 주문 유지, 2027년 1분기 이후 회복 가능"
+     },
+     {
+      "label": "배경",
+      "text": "코어위브, 21일 나스닥 100 제외 예정"
+     },
+     {
+      "label": "영향",
+      "text": "컴퓨팅 클라우드주 개장 전 일제히 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "코어위브",
+      "chg": "+3.69%"
+     },
+     {
+      "name": "테라울프",
+      "chg": "+2.61%"
+     },
+     {
+      "name": "네비우스",
+      "chg": "+1.58%"
+     }
+    ],
+    "source": "DIGITIMES, 나스닥, 시나"
+   }
+  ],
+  "semis": [
+   {
+    "company": "메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "마이크론·샌디스크 프리마켓 3%대 상승, 17일 마이크론 실적 앞둔 반등"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 메모리 가격 랠리 정점 근접, 서버 D램 2027년 말 하락 가능"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: SK하이닉스, 일본 공장에 TSMC 수준 보조금 요청 보도"
+     },
+     {
+      "label": "배경",
+      "text": "IEDM: 삼성 16단 수직 D램, SK하이닉스 커패시터 없는 4F² D램 시제품"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "+4.21%"
+     },
+     {
+      "name": "마이크론",
+      "chg": "+3.86%"
+     },
+     {
+      "name": "샌디스크",
+      "chg": "+3.31%"
+     }
+    ],
+    "source": "Invezz, DIGITIMES, 이데일리, 전자신문"
+   },
+   {
+    "company": "파운드리 · 설계",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 대만 장관 \"1.6나노 미만 공정은 2030년까지 대만에\"… TSMC 텍사스 226억 달러 캠퍼스"
+     },
+     {
+      "label": "사실",
+      "text": "닛케이: BofA·JP모건, 일본국제협력은행과 글로벌파운드리 뉴욕 공장 대출"
+     },
+     {
+      "label": "사실",
+      "text": "씨티 반도체 콘퍼런스: 중소형 칩·장비 업체 \"2027년 낙관, AI 수요 둔화 없어\""
+     },
+     {
+      "label": "사실",
+      "text": "UBS \"모멘텀 매도 끝나는 1~2개월 뒤 AI주 매수 기회, 반도체·하이퍼스케일러 선호\""
+     }
+    ],
+    "chips": [
+     {
+      "name": "ARM",
+      "chg": "+4.19%"
+     },
+     {
+      "name": "마벨",
+      "chg": "+3.88%"
+     },
+     {
+      "name": "AMD",
+      "chg": "+3.42%"
+     },
+     {
+      "name": "인텔",
+      "chg": "+3.06%"
+     },
+     {
+      "name": "TSMC",
+      "chg": "+2.60%"
+     },
+     {
+      "name": "브로드컴",
+      "chg": "+2.31%"
+     }
+    ],
+    "source": "DIGITIMES, 닛케이, Longbridge"
+   }
+  ],
+  "others": []
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 16일 수요일 개장 전 주요 소식입니다.\n한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.\n등락률은 화요일(15일) 종가 대비 프리마켓 기준이고, 오늘 밤 22:30에 11월 소매판매가 나옵니다.",
+ "commentary": {
+  "summary": "다우가 786포인트 빠진 다음 날, 나스닥 선물은 1% 안팎 오르며 반도체와 AI주 중심으로 반등을 시도하고 있습니다. ST마이크로의 AWS 레이저 계약과 엔비디아의 EU 법원 승소가 분위기를 바꿨고, 마이크론 실적을 하루 앞둔 메모리주도 강합니다. 반면 미국 4개 주가 AI 연구소들을 상대로 새 모델 학습을 멈춰 달라는 소송을 내면서 규제 위험이 새로 떠올랐습니다. 골드만삭스는 윌리엄스 총재 발언 뒤 연준의 마지막 인상 시점 예상을 1월로 앞당겼습니다.",
+  "issue1#1": "ST마이크로는 AWS와 두 번째 다년 공급 계약을 맺고 AI 데이터센터 광연결에 쓰이는 인듐인(InP) 연속파 레이저를 공급하기로 했습니다. AWS는 레이저 구매량에 따라 최대 1,360만 주를 살 수 있는 워런트를 받습니다. 계약 금액과 출하 시점은 공개하지 않았습니다.",
+  "issue1#2": "ST는 프랑스 투르 공장에 2억 5천만 달러 넘게 투자해 레이저를 수억 개 규모로 생산할 계획입니다. 데이터센터 내부 연결이 구리에서 광으로 넘어가면서 레이저가 새 병목으로 꼽히고 있어, 루멘텀·코히런트 같은 기존 광통신 업체에는 수요 확인이자 경쟁자 등장이라는 양면이 있습니다. 전날 BofA가 ST를 2027년 아날로그 최선호주로 꼽은 데 이어 나온 소식입니다.",
+  "issue2#1": "로드아일랜드·뉴멕시코·켄터키·뉴햄프셔 법무장관이 오픈AI·앤트로픽·구글·메타·스페이스X AI 부문과 딥시크·알리바바 등을 상대로 소송을 냈다고 악시오스가 보도했습니다. 안전성이 입증될 때까지 새 프런티어 모델 학습을 멈추라는 긴급 가처분을 구하며, 지금 서비스 중인 챗봇은 대상이 아니고 금전 배상도 요구하지 않습니다.",
+  "issue2#2": "앤트로픽은 '모델을 내부에 둔다고 안전해지지는 않는다'고 반박했습니다. 주가는 파이퍼샌들러의 비중확대 분석 개시와 새 모델 기대에 프리마켓에서 4% 오르고 있지만, 시장에서 거론되는 새 모델 출시는 회사가 확인하지 않았습니다. 법원이 가처분 심리를 언제 잡는지와 다른 주의 합류 여부가 관건입니다.",
+  "megatech#1": "EU 일반법원은 이탈리아의 요청을 받아 엔비디아의 Run:ai 인수를 심사하기로 한 집행위 결정을 취소했습니다. 작은 인수도 심사할 수는 있지만 요청이 너무 늦었다는 판단이며, 집행위는 상고할 수 있습니다. 한편 상원 정보위원회는 2020년 이후 칩과 장비가 중국으로 우회 반출된 정보를 정보당국에 요청했고, 서한에는 엔비디아 직원도 거론됐습니다.",
+  "megatech#2": "이스라엘 법원은 메타가 왓츠앱에서 외부 AI 에이전트를 더 제한하거나 수수료를 올리지 못하게 했습니다. 영국에 이어 이스라엘까지, 메신저를 AI 에이전트의 관문으로 쓰려는 메타의 전략에 제동이 잇따르고 있습니다. 구글은 독일 탈레스와 함께 운영하는 주권 클라우드를 2027년 정식 출시하기 전 단계에 들어갔습니다.",
+  "mobility": "테슬라는 새 소식은 없지만 EU 회원국 표결로 승인된 감독형 FSD의 집행위 공식 결정이 1월에 나올 것으로 예상됩니다. 머스크는 옵티머스가 2027년 말 사이버캡을 청소할 것이라는 투자자 전망에 동의를 표했습니다. 우주 관련주는 대체로 강보합입니다.",
+  "ai_software": "파이퍼샌들러는 앤트로픽 목표가를 2031년 잉여현금흐름의 40배로 잡았고, 오픈 모델의 가격 경쟁을 위험 요인으로 꼽았습니다. 앤트로픽은 자체 경제지수에서 AI가 미국 노동생산성을 끌어올렸지만 임금에는 아직 뚜렷한 영향이 없다고 밝혔습니다. 오픈AI의 음성 컴퓨터 제어 에이전트 출시는 키보드·마우스 업체 로지텍에 구조적 위협이라는 평가를 받았습니다.",
+  "ai_infra": "레이저 칩이 AI 데이터센터의 핵심 부품으로 떠오르면서 광통신주가 개장 전 일제히 오르고 있습니다. DIGITIMES는 AWS 자체 칩 트레이니엄3 주문이 유지되고 있다고 전했고, 네오클라우드도 프리마켓에서 강세입니다. 코어위브는 21일 나스닥 100에서 빠집니다.",
+  "semis#1": "마이크론과 샌디스크가 17일 실적을 앞두고 3%대 오르고 있고, SK하이닉스 ADR도 4% 넘게 반등하고 있습니다. 다만 DIGITIMES는 메모리 가격 랠리가 정점에 가까워지고 서버 D램 가격이 2027년 말부터 내릴 수 있다고 봤습니다. 실적 자체보다 다음 분기 가격 전망이 주가를 가를 가능성이 큽니다.",
+  "semis#2": "대만 정부는 1.6나노 미만 최첨단 공정을 2030년까지 대만에 두겠다고 했고, 닛케이는 BofA와 JP모건이 일본국제협력은행과 함께 글로벌파운드리 뉴욕 공장에 대출한다고 전했습니다. 씨티 콘퍼런스에 나온 중소형 반도체 업체들은 AI 수요 둔화를 보지 못했다고 했고, UBS는 모멘텀 매도가 끝나는 1~2개월 뒤를 AI주 재진입 시점으로 제시했습니다. ARM·마벨·AMD가 3~4%대 오르며 반등을 이끌고 있습니다."
+ },
+ "sources": [
+  {
+   "title": "STMicroelectronics further expands strategic engagement with AWS",
+   "outlet": "야후 파이낸스",
+   "url": "https://sg.finance.yahoo.com/news/stmicroelectronics-further-expands-strategic-engagement-061500383.html"
+  },
+  {
+   "title": "STMicroelectronics lands another multibillion-dollar Amazon AI deal",
+   "outlet": "벤징가",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64194306/stmicroelectronics-lands-another-multibillion-dollar-amazon-ai-deal"
+  },
+  {
+   "title": "Why is STMicroelectronics stock surging today",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-stmicroelectronics-stock-surging-today-93CH-5089203"
+  },
+  {
+   "title": "意法半导体股价上涨3.8%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeimhs1221474.d.html"
+  },
+  {
+   "title": "集邦咨询：EML、CW-DFB LD芯片成AI时代核心元件",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3216102"
+  },
+  {
+   "title": "美股光通信股盘前普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeimhs1278467.d.html"
+  },
+  {
+   "title": "State lawsuit targets OpenAI, Anthropic and other AI labs",
+   "outlet": "악시오스",
+   "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+  },
+  {
+   "title": "4 states sue OpenAI, Anthropic, Google to halt AI training - Axios",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9896696/4-state-sue-OpenAI-Anthropic-Google-to-halt-AI-training---Axios.aspx?xy=rss"
+  },
+  {
+   "title": "Piper Sandler首次给予Anthropic“增持”评级",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3216103"
+  },
+  {
+   "title": "Anthropic盘前涨3.76%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeimhm1878326.d.html"
+  },
+  {
+   "title": "Piper Sandler initiates Anthropic stock with Overweight, $170 target",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/piper-sandler-initiates-anthropic-stock-with-overweight-170-target-93CH-5089276"
+  },
+  {
+   "title": "Anthropic leads AI stock rebound as chip demand fears ease",
+   "outlet": "블룸버그",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease"
+  },
+  {
+   "title": "Anthropic co-founder: AI 10x",
+   "outlet": "야후 테크",
+   "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-co-founder-ai-10-151748474.html"
+  },
+  {
+   "title": "AI is making workers more productive without leading to higher pay",
+   "outlet": "패스트컴퍼니",
+   "url": "https://www.fastcompany.com/91658550/ai-is-making-workers-more-productive-without-leading-to-higher-pay"
+  },
+  {
+   "title": "OpenAI rolls out Skydive",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+  },
+  {
+   "title": "EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup",
+   "outlet": "로이터(KFGO)",
+   "url": "https://kfgo.com/2026/12/16/eu-court-backs-nvidia-in-fight-against-eu-antitrust-scrutiny-of-ai-startup/"
+  },
+  {
+   "title": "EU court annuls Nvidia Run:ai merger review",
+   "outlet": "더넥스트웹",
+   "url": "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled"
+  },
+  {
+   "title": "Senate Intelligence seeks intel on chip diversion to China",
+   "outlet": "CBS",
+   "url": "https://www.cbsnews.com/news/senate-intelligence-tech-chip-diversion-china/"
+  },
+  {
+   "title": "Nvidia chips worth $200 million found in stolen big-rig trucks",
+   "outlet": "블룸버그",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chips-worth-200-million-found-in-stolen-big-rig-trucks"
+  },
+  {
+   "title": "Court bars Meta from restricting AI agents on WhatsApp",
+   "outlet": "예루살렘포스트",
+   "url": "https://www.jpost.com/israel-news/article-918405"
+  },
+  {
+   "title": "WhatsApp Meta AI agents injunction",
+   "outlet": "이스라엘하욤",
+   "url": "https://www.israelhayom.com/2026/12/16/whatsapp-meta-ai-agents-injunction-competition-tribunal/"
+  },
+  {
+   "title": "Advancing sovereign hyperscaler innovation in Germany",
+   "outlet": "구글 클라우드",
+   "url": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany"
+  },
+  {
+   "title": "美股盘前：七姐妹普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.com.cn/7x24/"
+  },
+  {
+   "title": "Tesla removes China from FSD list",
+   "outlet": "벤징가",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64176216/tesla-removes-china-fsd-list"
+  },
+  {
+   "title": "Elon Musk: Optimus cleaning Cybercabs",
+   "outlet": "테슬라노스",
+   "url": "https://teslanorth.com/2026/12/15/elon-musk-optimus-cleaning-cybercabs/"
+  },
+  {
+   "title": "美股太空概念股盘前普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.com.cn/7x24/"
+  },
+  {
+   "title": "AWS Trainium 3 orders intact as momentum may recover after 1Q27",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261216PD224/aws-supply-2027-shipments-data-center.html"
+  },
+  {
+   "title": "Nasdaq announces annual reconstitution of the Nasdaq-100",
+   "outlet": "나스닥",
+   "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+  },
+  {
+   "title": "美股算力云相关股票盘前普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.com.cn/7x24/"
+  },
+  {
+   "title": "Why Micron, SanDisk stocks surging premarket",
+   "outlet": "Invezz",
+   "url": "https://invezz.com/news/2026/12/16/why-micron-sandisk-stocks-surging-premarket/"
+  },
+  {
+   "title": "Memory price rally nears peak as server DRAM may decline by late 2027",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261216PD223/dram-nand-ssd-price-demand-2027.html"
+  },
+  {
+   "title": "SK Hynix reportedly seeks TSMC-style subsidies for Japan chip plant",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261216VL218/sk-hynix-japan-memory-packaging-plant-subsidies-tsmc.html"
+  },
+  {
+   "title": "Samsung, SK hynix next-gen DRAM at IEDM",
+   "outlet": "이데일리",
+   "url": "https://en.edaily.co.kr/news/eda202612165574/"
+  },
+  {
+   "title": "SK hynix capacitorless 4F2 DRAM",
+   "outlet": "전자신문",
+   "url": "https://en.etnews.com/20261215200007"
+  },
+  {
+   "title": "TSMC expands US investment; sub-1.6nm chips to stay in Taiwan through 2030",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261216PD237/tsmc-texas-investment-taiwan-chips.html"
+  },
+  {
+   "title": "TSMC picks Texas site for US$22.6 billion chip campus",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261216VL213/tsmc-texas-taiwan-manufacturing-investment.html"
+  },
+  {
+   "title": "BofA, JPMorgan to give loans for Japan chip plant in US",
+   "outlet": "닛케이",
+   "url": "https://www.nikkei.com/article/DGXZQOUB207930Q6A021C2000000/"
+  },
+  {
+   "title": "Citi: small/mid-cap semis upbeat on 2027",
+   "outlet": "Longbridge",
+   "url": "https://longbridge.com/en/news/308890985"
+  },
+  {
+   "title": "UBS: AI stocks attractive re-entry in 1-2 months",
+   "outlet": "Longbridge",
+   "url": "https://longbridge.com/en/news/308918977"
+  },
+  {
+   "title": "Goldman Sachs shifts Fed rate hike forecast to January",
+   "outlet": "Global Banking & Finance",
+   "url": "https://www.globalbankingandfinance.com/goldman-sachs-shifts-fed-rate-hike-forecast-january-williams/"
+  },
+  {
+   "title": "Micron Q1 2027 preview",
+   "outlet": "AlphaStreet",
+   "url": "https://news.alphastreet.com/micron-technology-mu-q1-2027-preview-eps-est-38-32-reports-december-17/"
+  },
+  {
+   "title": "Commerce Secretary Lutnick will appear before Senate",
+   "outlet": "미 상무부",
+   "url": "https://www.commerce.gov/news/press-releases/2026/12/us-department-commerce-secretary-howard-lutnick-will-appear-senate"
+  }
+ ]
+}
