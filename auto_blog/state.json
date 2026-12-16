@@ -1,5 +1,5 @@
 {
- "last_ts": 1797401403,
+ "last_ts": 1797404914,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1164,6 +1164,12 @@
    "ticker": "NVDA",
    "topic": "엔비디아 vs 시스코 비교(PER·이익)",
    "url": "https://blog.naver.com/yidiar/224518251209"
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "STM",
+   "topic": "ST마이크로·AWS 두 번째 다년·수십억$ 레이저 계약(InP CW, 광 인터커넥트), 워런트 1,360만 주·40.7966$·7년, 로이터 합산 4.3%, Almae 인수·ST 루미에르·투르 2.5억$+",
+   "url": "https://blog.naver.com/yidiar/224519046692"
   }
  ]
 }
