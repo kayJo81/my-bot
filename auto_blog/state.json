@@ -1,5 +1,5 @@
 {
- "last_ts": 1797433743,
+ "last_ts": 1797437239,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1206,6 +1206,18 @@
    "ticker": "OPENAI",
    "topic": "로이터 단독: 오픈AI 리볼빙 신용한도(약 52억 달러, 미사용) 증액 추진에 일부 은행 난색, 앤트로픽 9월 150억 달러 한도 비교",
    "url": "https://blog.naver.com/yidiar/224519570577"
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "GOOGL",
+   "topic": "로이터 단독: 구글 FTC에 10억 달러 합의(13세 미만 제미나이 COPPA 위반 혐의), 부모·학교 AI 없는 웹 검색 모드·제미나이 끄기, COPPA 사상 최대(틱톡 4억 달러)",
+   "url": "https://blog.naver.com/yidiar/224519605431"
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "TSLA",
+   "topic": "테슬라 캘리포니아 DMV 운전자 없는 시험 허가 신청(블룸버그), DMV 검토 중, 현재 안전요원 시험만 보유, 유료 로보택시는 DMV 배치·CPUC 허가 필요",
+   "url": "https://blog.naver.com/yidiar/224519606259"
   }
  ]
 }
