@@ -1,0 +1,113 @@
+2026년 12월 17일 개장 전 섹터별 이슈체크
+
+2026년 12월 17일 목요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.
+등락률은 수요일(16일) 종가 대비 프리마켓 기준이고, 오늘 밤에는 러트닉 상무장관 청문회와 장 마감 후 마이크론 실적이 이어집니다.
+
+[그림1]
+
+반도체지수가 6% 급등한 다음 날에도 나스닥 선물은 2% 가까이 오르며 기술주 반등이 이어지고 있습니다. 엔비디아가 5% 안팎 오르며 앞장섰지만, 의회는 엔비디아 이사회를 공개 청문회에 세우려 하고 있어 정치 위험은 오히려 커지는 모습입니다. 오늘 밤 러트닉 장관 청문회에서 대중 칩 수출의 실제 범위가, 장 마감 후 마이크론 실적에서 메모리 가격 전망이 확인됩니다. 영국은행은 5대 4로 금리를 동결했고, 일본은행은 내일 인상이 유력합니다.
+
+[그림2]
+
+엔비디아는 트럼프 대통령이 '고급이 아닌 칩'은 중국과 협력하고 싶다고 밝힌 데다, 앤트로픽이 엔비디아 칩 구매를 위해 약 170억 달러 조달을 협의 중이라는 보도에 이틀째 오르고 있습니다. 하지만 같은 시간 상원 은행위는 엔비디아 이사회 의장과 수출통제 담당 이사 3명, 법무책임자를 공개 청문회에 부르기로 했고, 하원에서는 FBI와 법무부의 대응을 따지는 조사 요구가 나왔습니다.
+
+[그림3]
+
+웰스파고는 비중확대 의견은 유지했지만 목표가를 200달러로 낮췄습니다. 백악관이 러트닉 장관에게 '혼란이 번지지 않게 하라'고 경고했다는 보도까지 나와, 오늘 청문회는 수출 정책뿐 아니라 행정부 내부 갈등을 드러내는 자리가 될 수 있습니다. 주가가 고점의 절반 수준이라 반등 탄력은 크지만, 의회 일정이 이어지는 한 변동성도 클 수밖에 없습니다.
+
+[그림4]
+
+마이크론은 오늘 장 마감 후 실적을 발표합니다. 회사 가이던스는 매출 615억 달러, EPS 38.15달러 안팎이고 시장 예상치는 이보다 조금 높습니다. 모건스탠리는 HBM 계약가가 내년 초 두 배로 오를 것으로 봤지만, 웰스파고는 이익 정점을 2028년으로 보고 투자의견을 중립으로 내렸습니다.
+
+[그림5]
+
+웰스파고는 정점 이익의 4.5배를 적용해 목표가를 1,400달러에서 860달러로 크게 낮췄습니다. 메모리 업종은 이제 숫자가 좋은지보다 언제 꺾이는지를 두고 다투는 단계라는 뜻입니다. 실적 발표에서 다음 분기 가격 전망과 설비투자 계획이 어떻게 나오느냐에 따라 SK하이닉스와 샌디스크도 함께 움직일 가능성이 큽니다.
+
+[그림6]
+
+상원 은행위는 엔비디아 이사들과 법무책임자, 상무부 케슬러 차관의 공개 증언을 추진하고 있습니다. 뉴욕주 검찰총장도 젠슨황 관련 사안으로 민사 조사에 들어간 상태입니다. 그래도 프리마켓에서는 테슬라와 함께 상승을 이끌고 있습니다.
+
+[그림7]
+
+MSFT는 유럽과 인도에서 M365 로그인 장애를 겪었고, 자동 재시도로 일부 사용자는 정상화됐다고 밝혔습니다. 트럼프 대통령은 아마존과 MSFT가 백악관 초지능 안전 협약에 가입했다고 밝혔습니다. 구글은 13세 미만 아동에게 제미나이를 제공한 문제로 FTC와 아동 개인정보보호법 사상 최대인 10억 달러 규모의 합의안을 마련했습니다.
+
+[그림8]
+
+테슬라는 새 소식 없이 프리마켓에서 3%대 오르며 기술주 반등을 이끌고 있습니다. 머스크는 스페이스X가 브로드컴과 자체 AI 칩을 만든다는 보도를 부인했고, '트럼프 어카운트'에 스페이스X 주식을 증여할 수 있도록 보호예수 예외를 받았습니다. 우주 관련주도 대체로 오르고 있습니다.
+
+[그림9]
+
+액센츄어는 매출과 신규 수주가 예상을 웃돌았고 연간 매출 성장률 전망도 유지했습니다. EPS 가이던스를 낮춘 것은 환율 때문으로, 환율을 빼면 그대로입니다. AI가 IT 서비스 수요를 잠식한다는 우려 속에서 나온 실적이라 소프트웨어주 전반에 안도감을 주고 있습니다. 오픈AI는 최신 투자 라운드를 다 채우지 못했다는 보도와 봄 상장 검토 보도가 함께 나왔습니다.
+
+[그림10]
+
+산업은행이 현대차그룹 AI 팩토리의 GPU 약 2만 개 구매에 1조 7,633억 원을 빌려주는 등, AI 인프라 금융이 미국 밖으로도 넓어지고 있습니다. 아폴로와 골드만삭스는 GPU를 담보로 쓰는 엔비디아 칩 금융 구조를 설계했다고 디인포메이션이 전했습니다. 네오클라우드와 서버, 광통신주가 프리마켓에서 일제히 4%대 오르고 있습니다.
+
+[그림11]
+
+웰스파고는 마이크론과 함께 샌디스크 목표가도 163달러에서 100달러로 낮췄습니다. 그래도 HDD와 낸드 업체는 마이크론 실적을 앞두고 4~5%대 오르고 있습니다. DIGITIMES는 SK하이닉스가 범용 D램 가격 급등에도 HBM 생산을 늘리고 있다고 전했습니다.
+
+[그림12]
+
+전날 미국 반도체 급등을 이어받아 유럽에서도 ST마이크로와 인피니언, ASML이 4~6% 올랐습니다. ARM은 앤트로픽의 AI 에이전트 하드웨어 표준 공동 개발사로 지명된 뒤 이틀째 강세입니다. DIGITIMES는 삼성전자가 텍사스 투자를 1,330억 달러로 늘렸다고 전했고, UMC는 실리콘 포토닉스와 첨단 패키징에 투자하는 설비 예산을 승인했습니다.
+
+[그림13]
+
+비트코인은 16일 2024년 1월 이후 최저인 4만 2,660달러까지 밀린 뒤, 숏 포지션 청산이 이어지며 4만 5천 달러를 회복했습니다. 다만 현물 ETF에서는 5거래일째 자금이 빠지고 있어 반등의 힘은 아직 약합니다. 스트래티지와 코인베이스가 프리마켓에서 5~7%대 오르고 있습니다.
+
+출처 링크 (2026-12-17 KST)
+· Exclusive: US Senate panel to seek testimony from Nvidia directors (로이터(야후)): https://www.yahoo.com/news/politics/articles/exclusive-us-senate-panel-seek-113605828.html
+· US Senate Panel to Seek Public Testimony From Three Nvidia Directors (FinancialJuice): https://www.financialjuice.com/News/9898575/US-Senate-Panel-to-Seek-Public-Testimony-From-Three-Nvidia-Directors-Overseeing-National-Security-Export-Controls-Nvidia-General-Counsel-Tim-Teter-Commerces-Jeffrey-Kessler---Committee-Aide.aspx?xy=rss
+· Nvidia fallout prompts probe of FBI, DOJ (블룸버그(야후)): https://finance.yahoo.com/technology/articles/nvidia-fallout-prompts-probe-fbi-094500966.html
+· Wells Fargo cuts NVIDIA target price to $200 (FinancialJuice): https://www.financialjuice.com/News/9898566/Wells-Fargo-cuts-NVIDIA-target-price-to-200-from-250.aspx?xy=rss
+· Wall St futures rise as chips extend rally, Micron results awaited (로이터(Investing.com)): https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050
+· Trump tells Reuters that he and Xi discussed AI guardrails (로이터(US News)): https://www.usnews.com/news/top-news/articles/2026-12-16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails
+· White House tells Lutnick to control chaos (세마포): https://www.semafor.com/article/12/17/2026/white-house-tells-lutnick-to-control-chaos
+· New York's attorney general opens investigation into Nvidia (워싱턴포스트): https://www.washingtonpost.com/business/2026/12/16/new-yorks-attorney-general-opens-investigation-into-nvidia/
+· 英伟达股价盘前上涨5% (시나): https://finance.sina.cn/7x24/2026-12-17/detail-inkemupi1554269.d.html
+· Micron downgraded to Equal Weight at Wells Fargo (TipRanks(TheFly)): https://www.tipranks.com/news/the-fly/micron-downgraded-to-equal-weight-from-overweight-at-wells-fargo-thefly-news
+· 富国银行下调美光科技评级至中性 (시나): https://finance.sina.cn/7x24/2026-12-17/detail-inkemupk6494313.d.html
+· Micron may double HBM prices next year: Morgan Stanley (서울경제): https://en.sedaily.com/world/2026/12/17/micron-may-double-hbm-prices-next-year-morgan-stanley-says
+· Goldman HBM tracker: Samsung ASP (Longbridge): https://longbridge.com/en/news/309032388
+· Micron Q1 2027 preview (AlphaStreet): https://news.alphastreet.com/micron-technology-mu-q1-2027-preview-eps-est-38-32-reports-december-17/
+· SK海力士完成20万亿韩元股票回购 (월스트리트견문): https://wallstreetcn.com/livenews/3216704
+· 美股存储板块盘前普涨 (시나): https://finance.sina.cn/7x24/2026-12-17/detail-inkemupi1528174.d.html
+· Microsoft 365 outage disrupts Teams (사이버시큐리티뉴스): https://cybersecuritynews.com/microsoft-365-outage-disrupts-teams/
+· 微软：正在调查Microsoft 365问题 (시나): https://finance.sina.cn/7x24/2026-12-17/detail-inkemupq0928668.d.html
+· Trump: Amazon, Microsoft join AI pact (CNBC): https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html
+· 美股盘前：七姐妹普涨 (시나): https://finance.sina.cn/7x24/2026-12-17/detail-inkemupi1528172.d.html
+· Google FTC settlement $1 billion kids privacy (CBS): https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/
+· Tesla France 250,000 deliveries (테슬라노스): https://teslanorth.com/2026/12/16/tesla-france-250000-deliveries/
+· Elon Musk denies report of SpaceX-Broadcom AI chip (비즈니스스탠더드): https://www.business-standard.com/world-news/elon-musk-denies-report-of-spacex-broadcom-ai-chip-development-plans-126121700176_1.html
+· Musk cleared to make SpaceX stock donation to Trump Accounts (포브스): https://www.forbes.com/sites/siladityaray/2026/12/17/elon-musk-cleared-to-make-potential-10-billion-spacex-stock-donation-to-trump-accounts-early/
+· 美股太空概念股盘前普涨 (시나): https://finance.sina.cn/7x24/2026-12-17/detail-inkemupk6432222.d.html
+· Accenture Q1 FY27 earnings 8-K (SEC): https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm
+· Accenture beats quarterly revenue estimates (로이터(Investing.com)): https://investing.com/news/stock-market-news/accenture-beats-quarterly-revenue-estimates-on-consulting-demand-5092275
+· 埃森哲第一财季营收194.4亿美元 (월스트리트견문): https://wallstreetcn.com/livenews/3216860
+· OpenAI struggles to close funding round (포춘): https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/
+· Anthropic pauses Mercor after cyberattack (사이버뉴스): https://cybernews.com/news/anthropic-mercor-ai-data-startup-cyberattack/
+· Anthropic盘前涨3.04% (시나): https://finance.sina.cn/7x24/2026-12-17/detail-inkemupz0343684.d.html
+· KDB arranges $1.3 billion GPU loan for Hyundai AI project (Let's Data Science): https://letsdatascience.com/news/kdb-arranges-13-billion-gpu-loan-for-hyundai-ai-project-78812780
+· 现代汽车AI项目获13亿美元贷款 (시나): https://finance.sina.cn/7x24/2026-12-17/detail-inkemupi1562560.d.html
+· Khazna secures funding for Ajman and Abu Dhabi data centres (더내셔널): https://www.thenationalnews.com/future/technology/2026/12/17/khazna-secures-133bn-funding-for-ajman-and-abu-dhabi-data-centres-in-ai-push/
+· Apollo, Goldman structure for Nvidia chip project (The Information) (PANews): https://panews.io/articles/01a2814d-c2a1-7659-bca2-e6d22ce83d26
+· 美股算力云相关股票盘前普涨 (시나): https://finance.sina.cn/7x24/2026-12-17/detail-inkemupq0929671.d.html
+· Oracle price target lowered to $184 at Goldman Sachs (TipRanks(TheFly)): https://www.tipranks.com/news/the-fly/oracle-price-target-lowered-to-184-from-206-at-goldman-sachs-thefly-news
+· Inspur-linked firms reportedly sold US$4B in servers to ByteDance (DIGITIMES): https://www.digitimes.com/news/a20261217VL214/bytedance-asia-equipment-inspur-chips.html
+· 美股光通信股盘前普涨 (시나): https://finance.sina.com.cn/7x24/
+· Wells Fargo SanDisk target (price-target.com): https://price-target.com/2026/12/17/180907/
+· SK Hynix boosts HBM output despite DRAM price surge (DIGITIMES): https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html
+· European shares rebound on tech boost (로이터(AOL)): https://www.aol.com/articles/european-shares-rebound-tech-boost-080954000.html
+· 欧股开盘普涨 (월스트리트견문): https://wallstreetcn.com/livenews/3216712
+· Samsung raises Texas chip investment to US$133B (DIGITIMES): https://www.digitimes.com/news/a20261217VL208/samsung-investment-texas-hbm-austin.html
+· Anthropic names Arm co-developer of standard for AI agents (DIGITIMES): https://www.digitimes.com/news/a20261217PR200/anthropic-arm-hardware-robot-chips.html
+· UMC board approves capital budget (DIGITIMES): https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&Cat=40&id=0000778558_PA94MEEG6HJZ3W7QGSQUJ
+· Crypto today: Bitcoin, Ethereum, XRP rebound despite capital outflows (FXStreet): https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022
+· 纳指期货持续走高 (월스트리트견문): https://wallstreetcn.com/livenews/3216777
+· Jobless claims and Philly Fed among key data due Thursday (Investing.com): https://www.investing.com/news/stock-market-news/pending-home-sales-jobless-claims-and-philly-fed-among-key-data-due-thursday-93CH-5090743
+· Senate Banking: Oversight of U.S. export controls (미 상원 은행위): https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/
+· Bank of England interest rates live (머니위크): https://moneyweek.com/economy/news/live/bank-of-england-interest-rates
+· BOJ expected to raise rates to 1.5% (네이션): https://www.nationthailand.com/news/world/40074498
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크(1/2), 그림7=메가테크(2/2), 그림8=모빌리티, 그림9=AI 소프트웨어, 그림10=AI 인프라, 그림11=반도체(1/2), 그림12=반도체(2/2), 그림13=크립토

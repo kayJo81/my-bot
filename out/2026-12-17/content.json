@@ -1,0 +1,835 @@
+{
+ "date": "2026-12-17",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "엔비디아 프리마켓 +5%… 상원 은행위는 이사회 의장·이사 3명 공개 증언 요구",
+  "마이크론 실적 당일, 웰스파고 '중립' 하향·목표가 1,400 → 860달러",
+  "액센츄어 매출·수주 예상 상회, 프리마켓 +7%대",
+  "현대차 AI 팩토리, GPU 2만 개 구매에 1.76조 원 대출… AI 인프라 금융 확대",
+  "나스닥 선물 +2%, 비트코인 4만 5천 달러 회복"
+ ],
+ "checklist": [
+  "22:30 신규 실업수당·필라델피아 연은·주택착공",
+  "러트닉 상무장관 상원 은행위 수출통제 청문회",
+  "장 마감 후 마이크론(콜 18일 06:30)·나이키 실적",
+  "18일 일본은행(1.5%로 인상 예상) · 쿼드러플 위칭",
+  "21일 나스닥 100 변경(앤트로픽 편입·코어위브 제외)"
+ ],
+ "issues": [
+  {
+   "title": "엔비디아 +5%, 의회는 이사회 소환",
+   "subtitle": "[신규] 반도체 반등 이틀째 · 상원 은행위, 이사회 의장·수출통제 담당 이사 3명·법무책임자 공개 증언 추진 · 웰스파고 목표가 하향",
+   "timeline": [
+    {
+     "t": "16일",
+     "text": "[배경] 트럼프, 로이터 인터뷰서 \"고급이 아닌 칩은 (중국과) 협력하고 싶다\""
+    },
+    {
+     "t": "18:45",
+     "text": "블룸버그: 래스킨 하원의원, 엔비디아 사안 관련 FBI·법무부 설명 요구"
+    },
+    {
+     "t": "20:21",
+     "text": "웰스파고, 엔비디아 목표가 250 → 200달러(비중확대 유지)"
+    },
+    {
+     "t": "20:36",
+     "text": "로이터: 상원 은행위, 엔비디아 이사들·법무책임자·상무부 케슬러 차관 공개 증언 추진"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "엔비디아",
+     "value": "+4.82%",
+     "note": "프리마켓 21:22 KST",
+     "dir": "up"
+    },
+    {
+     "label": "웰스파고 목표가",
+     "value": "200달러",
+     "note": "기존 250달러",
+     "dir": "down"
+    },
+    {
+     "label": "증언 요구",
+     "value": "의장 + 이사 3명",
+     "note": "수출통제 위원회 소속, 법무책임자 포함",
+     "dir": ""
+    },
+    {
+     "label": "고점 대비",
+     "value": "약 −50%",
+     "note": "16일 종가 기준",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "블룸버그: 앤트로픽, 골드만삭스·아폴로·블랙스톤 주선으로 엔비디아 칩 구매용 약 170억 달러 조달 협의",
+    "세마포: 백악관, 러트닉에 \"당신의 혼란이 모두의 혼란이 되지 않게 하라\"",
+    "[배경] 뉴욕주 검찰총장 민사 조사, 의료 부문 부사장 승진 인사"
+   ],
+   "chips": [
+    {
+     "name": "엔비디아",
+     "chg": "+4.82%"
+    },
+    {
+     "name": "AMD",
+     "chg": "+4.07%"
+    },
+    {
+     "name": "TSMC",
+     "chg": "+3.22%"
+    }
+   ],
+   "checks": [
+    "러트닉 청문회에서 대중 수출 범위 언급",
+    "엔비디아 이사회의 증언 수용 여부",
+    "정규장 상승폭 유지"
+   ],
+   "source": "로이터(야후), 블룸버그(야후), Investing.com, 세마포, FinancialJuice"
+  },
+  {
+   "title": "마이크론 실적 당일, 엇갈린 시선",
+   "subtitle": "[신규] 웰스파고 '중립' 하향·목표가 860달러 · HBM 가격은 두 배 전망",
+   "timeline": [
+    {
+     "t": "16일",
+     "text": "[배경] 모건스탠리 \"마이크론 HBM 계약가, 2027년 초 재협상 때 약 두 배\""
+    },
+    {
+     "t": "16:47",
+     "text": "[배경] SK하이닉스, 2차 20조 원 자사주 매입 완료"
+    },
+    {
+     "t": "18:00",
+     "text": "미국 스토리지주 개장 전 일제히 상승"
+    },
+    {
+     "t": "19:24",
+     "text": "웰스파고, 마이크론 비중확대 → 중립, 목표가 1,400 → 860달러"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "매출 가이던스",
+     "value": "615억 달러",
+     "note": "±15억, 컨센서스 약 620억",
+     "dir": ""
+    },
+    {
+     "label": "EPS 가이던스",
+     "value": "38.15달러",
+     "note": "±1.00, 컨센서스 약 38.3달러",
+     "dir": ""
+    },
+    {
+     "label": "웰스파고 목표가",
+     "value": "860달러",
+     "note": "2028년 정점 EPS 약 190달러의 4.5배",
+     "dir": "down"
+    },
+    {
+     "label": "마이크론",
+     "value": "+2.57%",
+     "note": "프리마켓 21:22 KST",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "웰스파고: 이익 정점을 2028년으로 보고 정점 이익 배수로 평가",
+    "[배경] 골드만삭스 \"삼성 HBM 평균가 2027년 163% 상승\""
+   ],
+   "chips": [
+    {
+     "name": "마이크론",
+     "chg": "+2.57%"
+    },
+    {
+     "name": "샌디스크",
+     "chg": "+4.62%"
+    },
+    {
+     "name": "SK하이닉스 ADR",
+     "chg": "+2.53%"
+    }
+   ],
+   "checks": [
+    "다음 분기 가이던스와 D램·HBM 가격 전망",
+    "설비투자 계획",
+    "콜 이후 메모리주 동반 반응"
+   ],
+   "source": "TipRanks(TheFly), 서울경제, Longbridge, AlphaStreet, 시나"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "상원 은행위, 이사회 의장·이사 3명·법무책임자 공개 증언 추진(로이터)"
+     },
+     {
+      "label": "사실",
+      "text": "웰스파고 목표가 250 → 200달러, 비중확대 유지"
+     },
+     {
+      "label": "배경",
+      "text": "뉴욕주 검찰총장 민사 조사(워싱턴포스트), 11월 소환장"
+     },
+     {
+      "label": "영향",
+      "text": "프리마켓 +4%대, 테슬라와 함께 상승 주도"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아",
+      "chg": "+4.82%"
+     }
+    ],
+    "source": "로이터(야후), 워싱턴포스트, FinancialJuice"
+   },
+   {
+    "company": "MSFT · 아마존",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "MSFT, M365 로그인 장애 조사… 유럽·인도 중심, 자동 재시도로 일부 해소"
+     },
+     {
+      "label": "배경",
+      "text": "트럼프 \"아마존·MSFT, 백악관 초지능 협약 가입\""
+     },
+     {
+      "label": "영향",
+      "text": "'매그니피센트 7' 개장 전 일제히 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "MSFT",
+      "chg": "+1.81%"
+     },
+     {
+      "name": "아마존",
+      "chg": "+1.53%"
+     }
+    ],
+    "source": "사이버시큐리티뉴스, CNBC, 시나"
+   },
+   {
+    "company": "알파벳 · 메타 · 애플",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "구글, 아동 개인정보 문제로 FTC와 10억 달러 합의안… 학교·부모가 AI 모드 끌 수 있어"
+     },
+     {
+      "label": "영향",
+      "text": "빅테크 프리마켓 동반 상승"
+     }
+    ],
+    "chips": [
+     {
+      "name": "알파벳",
+      "chg": "+2.23%"
+     },
+     {
+      "name": "메타",
+      "chg": "+1.74%"
+     },
+     {
+      "name": "애플",
+      "chg": "+0.68%"
+     }
+    ],
+    "source": "CBS, 시나"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "프리마켓 3%대 상승, 엔비디아와 함께 상승 주도"
+     },
+     {
+      "label": "배경",
+      "text": "프랑스 누적 인도 25만 대 돌파"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "+3.50%"
+     }
+    ],
+    "source": "야후 파이낸스, 테슬라노스"
+   },
+   {
+    "company": "스페이스X · 우주",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "머스크, 스페이스X·브로드컴 자체 AI 칩 개발 보도 \"사실 아니다\""
+     },
+     {
+      "label": "배경",
+      "text": "머스크의 '트럼프 어카운트' 주식 증여 위해 보호예수 예외 허용(매도 불가)"
+     },
+     {
+      "label": "영향",
+      "text": "우주 관련주 개장 전 대체로 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "로켓랩",
+      "chg": "+3.27%"
+     },
+     {
+      "name": "스페이스X",
+      "chg": "+1.79%"
+     }
+    ],
+    "source": "비즈니스스탠더드, 포브스, 시나"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "액센츄어",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "1분기 매출 194.4억 달러(+4%), 예상 193.3억 달러 상회… 신규 수주 214.5억 달러"
+     },
+     {
+      "label": "사실",
+      "text": "EPS 4.06달러, 연간 매출 성장률 3~6% 유지… EPS 가이던스는 환율 탓에 하향"
+     },
+     {
+      "label": "영향",
+      "text": "프리마켓 7%대 상승, 소프트웨어주 동반 강세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "액센츄어",
+      "chg": "+7.69%"
+     },
+     {
+      "name": "서비스나우",
+      "chg": "+2.34%"
+     },
+     {
+      "name": "세일즈포스",
+      "chg": "+1.10%"
+     }
+    ],
+    "source": "SEC 8-K, 로이터(Investing.com), 월스트리트견문"
+   },
+   {
+    "company": "앤트로픽 · 오픈AI",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "포춘: 오픈AI 최신 투자 라운드 미완료… 4분기 매출·현금 소진 우려"
+     },
+     {
+      "label": "배경",
+      "text": "디인포메이션: 오픈AI 경영진, 2월 말 상장 서류 제출 논의"
+     },
+     {
+      "label": "배경",
+      "text": "앤트로픽, 해킹 사고 뒤 데이터 업체 머코어와 작업 중단… \"모델·고객 데이터 접근 증거 없어\""
+     },
+     {
+      "label": "영향",
+      "text": "앤트로픽 프리마켓 3%대 상승"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽",
+      "chg": "+3.16%"
+     }
+    ],
+    "source": "포춘, 사이버뉴스, 시나"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "AI 인프라 금융",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "산업은행, 현대차 AI 팩토리에 1.76조 원 대출… GPU 약 2만 개 구매"
+     },
+     {
+      "label": "사실",
+      "text": "아랍에미리트 카즈나, 아지만·아부다비 데이터센터에 최대 49억 디르함 조달"
+     },
+     {
+      "label": "배경",
+      "text": "디인포메이션: 아폴로·골드만삭스, GPU 담보 활용한 엔비디아 칩 금융 구조 설계"
+     },
+     {
+      "label": "영향",
+      "text": "컴퓨팅 클라우드주 개장 전 일제히 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "네비우스",
+      "chg": "+4.72%"
+     },
+     {
+      "name": "코어위브",
+      "chg": "+4.63%"
+     },
+     {
+      "name": "슈퍼마이크로",
+      "chg": "+3.99%"
+     },
+     {
+      "name": "델",
+      "chg": "+3.91%"
+     }
+    ],
+    "source": "Let's Data Science, 더내셔널, PANews, 시나"
+   },
+   {
+    "company": "오라클 · 광통신",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "골드만삭스, 오라클 목표가 206 → 184달러(매수 유지)"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 인스퍼 관계사, 동남아에서 바이트댄스에 40억 달러어치 서버 판매 보도"
+     },
+     {
+      "label": "영향",
+      "text": "광통신주 개장 전 일제히 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "코히런트",
+      "chg": "+4.49%"
+     },
+     {
+      "name": "루멘텀",
+      "chg": "+4.37%"
+     },
+     {
+      "name": "오라클",
+      "chg": "+3.36%"
+     }
+    ],
+    "source": "TipRanks(TheFly), DIGITIMES, 시나"
+   }
+  ],
+  "semis": [
+   {
+    "company": "메모리 · 스토리지",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "웰스파고, 샌디스크 목표가 163 → 100달러"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: SK하이닉스, D램 가격 급등에도 HBM 생산 확대"
+     },
+     {
+      "label": "영향",
+      "text": "스토리지주 개장 전 일제히 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "시게이트",
+      "chg": "+5.28%"
+     },
+     {
+      "name": "샌디스크",
+      "chg": "+4.62%"
+     },
+     {
+      "name": "웨스턴디지털",
+      "chg": "+4.54%"
+     }
+    ],
+    "source": "price-target.com, Investing.com, DIGITIMES, 시나"
+   },
+   {
+    "company": "유럽 · 파운드리 · 설계",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "유럽 반도체 동반 강세: ST마이크로 +6.3%, 인피니언 +4.8%, ASML·BESI 4~6%"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 삼성전자, 텍사스 투자 1,330억 달러로 확대"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 앤트로픽, AI 에이전트 하드웨어 표준 공동 개발사로 ARM 지명"
+     },
+     {
+      "label": "사실",
+      "text": "UMC 이사회, 실리콘 포토닉스·첨단 패키징 등 약 1,389억 대만달러 설비 예산 승인"
+     }
+    ],
+    "chips": [
+     {
+      "name": "ARM",
+      "chg": "+9.08%"
+     },
+     {
+      "name": "AMD",
+      "chg": "+4.07%"
+     },
+     {
+      "name": "마벨",
+      "chg": "+4.05%"
+     },
+     {
+      "name": "ASML",
+      "chg": "+3.57%"
+     },
+     {
+      "name": "TSMC",
+      "chg": "+3.22%"
+     }
+    ],
+    "source": "로이터(AOL), DIGITIMES"
+   }
+  ],
+  "others": [
+   {
+    "company": "비트코인 · 크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "비트코인 약 2% 올라 4만 5천 달러 회복… 16일 4만 2,660달러로 2024년 1월 이후 최저"
+     },
+     {
+      "label": "사실",
+      "text": "숏 청산이 반등 주도, 현물 ETF는 5거래일 연속 순유출"
+     }
+    ],
+    "chips": [
+     {
+      "name": "스트래티지",
+      "chg": "+7.51%"
+     },
+     {
+      "name": "코인베이스",
+      "chg": "+5.50%"
+     }
+    ],
+    "source": "FXStreet"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 17일 목요일 개장 전 주요 소식입니다.\n한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.\n등락률은 수요일(16일) 종가 대비 프리마켓 기준이고, 오늘 밤에는 러트닉 상무장관 청문회와 장 마감 후 마이크론 실적이 이어집니다.",
+ "commentary": {
+  "summary": "반도체지수가 6% 급등한 다음 날에도 나스닥 선물은 2% 가까이 오르며 기술주 반등이 이어지고 있습니다. 엔비디아가 5% 안팎 오르며 앞장섰지만, 의회는 엔비디아 이사회를 공개 청문회에 세우려 하고 있어 정치 위험은 오히려 커지는 모습입니다. 오늘 밤 러트닉 장관 청문회에서 대중 칩 수출의 실제 범위가, 장 마감 후 마이크론 실적에서 메모리 가격 전망이 확인됩니다. 영국은행은 5대 4로 금리를 동결했고, 일본은행은 내일 인상이 유력합니다.",
+  "issue1#1": "엔비디아는 트럼프 대통령이 '고급이 아닌 칩'은 중국과 협력하고 싶다고 밝힌 데다, 앤트로픽이 엔비디아 칩 구매를 위해 약 170억 달러 조달을 협의 중이라는 보도에 이틀째 오르고 있습니다. 하지만 같은 시간 상원 은행위는 엔비디아 이사회 의장과 수출통제 담당 이사 3명, 법무책임자를 공개 청문회에 부르기로 했고, 하원에서는 FBI와 법무부의 대응을 따지는 조사 요구가 나왔습니다.",
+  "issue1#2": "웰스파고는 비중확대 의견은 유지했지만 목표가를 200달러로 낮췄습니다. 백악관이 러트닉 장관에게 '혼란이 번지지 않게 하라'고 경고했다는 보도까지 나와, 오늘 청문회는 수출 정책뿐 아니라 행정부 내부 갈등을 드러내는 자리가 될 수 있습니다. 주가가 고점의 절반 수준이라 반등 탄력은 크지만, 의회 일정이 이어지는 한 변동성도 클 수밖에 없습니다.",
+  "issue2#1": "마이크론은 오늘 장 마감 후 실적을 발표합니다. 회사 가이던스는 매출 615억 달러, EPS 38.15달러 안팎이고 시장 예상치는 이보다 조금 높습니다. 모건스탠리는 HBM 계약가가 내년 초 두 배로 오를 것으로 봤지만, 웰스파고는 이익 정점을 2028년으로 보고 투자의견을 중립으로 내렸습니다.",
+  "issue2#2": "웰스파고는 정점 이익의 4.5배를 적용해 목표가를 1,400달러에서 860달러로 크게 낮췄습니다. 메모리 업종은 이제 숫자가 좋은지보다 언제 꺾이는지를 두고 다투는 단계라는 뜻입니다. 실적 발표에서 다음 분기 가격 전망과 설비투자 계획이 어떻게 나오느냐에 따라 SK하이닉스와 샌디스크도 함께 움직일 가능성이 큽니다.",
+  "megatech#1": "상원 은행위는 엔비디아 이사들과 법무책임자, 상무부 케슬러 차관의 공개 증언을 추진하고 있습니다. 뉴욕주 검찰총장도 젠슨황 관련 사안으로 민사 조사에 들어간 상태입니다. 그래도 프리마켓에서는 테슬라와 함께 상승을 이끌고 있습니다.",
+  "megatech#2": "MSFT는 유럽과 인도에서 M365 로그인 장애를 겪었고, 자동 재시도로 일부 사용자는 정상화됐다고 밝혔습니다. 트럼프 대통령은 아마존과 MSFT가 백악관 초지능 안전 협약에 가입했다고 밝혔습니다. 구글은 13세 미만 아동에게 제미나이를 제공한 문제로 FTC와 아동 개인정보보호법 사상 최대인 10억 달러 규모의 합의안을 마련했습니다.",
+  "mobility": "테슬라는 새 소식 없이 프리마켓에서 3%대 오르며 기술주 반등을 이끌고 있습니다. 머스크는 스페이스X가 브로드컴과 자체 AI 칩을 만든다는 보도를 부인했고, '트럼프 어카운트'에 스페이스X 주식을 증여할 수 있도록 보호예수 예외를 받았습니다. 우주 관련주도 대체로 오르고 있습니다.",
+  "ai_software": "액센츄어는 매출과 신규 수주가 예상을 웃돌았고 연간 매출 성장률 전망도 유지했습니다. EPS 가이던스를 낮춘 것은 환율 때문으로, 환율을 빼면 그대로입니다. AI가 IT 서비스 수요를 잠식한다는 우려 속에서 나온 실적이라 소프트웨어주 전반에 안도감을 주고 있습니다. 오픈AI는 최신 투자 라운드를 다 채우지 못했다는 보도와 봄 상장 검토 보도가 함께 나왔습니다.",
+  "ai_infra": "산업은행이 현대차그룹 AI 팩토리의 GPU 약 2만 개 구매에 1조 7,633억 원을 빌려주는 등, AI 인프라 금융이 미국 밖으로도 넓어지고 있습니다. 아폴로와 골드만삭스는 GPU를 담보로 쓰는 엔비디아 칩 금융 구조를 설계했다고 디인포메이션이 전했습니다. 네오클라우드와 서버, 광통신주가 프리마켓에서 일제히 4%대 오르고 있습니다.",
+  "semis#1": "웰스파고는 마이크론과 함께 샌디스크 목표가도 163달러에서 100달러로 낮췄습니다. 그래도 HDD와 낸드 업체는 마이크론 실적을 앞두고 4~5%대 오르고 있습니다. DIGITIMES는 SK하이닉스가 범용 D램 가격 급등에도 HBM 생산을 늘리고 있다고 전했습니다.",
+  "semis#2": "전날 미국 반도체 급등을 이어받아 유럽에서도 ST마이크로와 인피니언, ASML이 4~6% 올랐습니다. ARM은 앤트로픽의 AI 에이전트 하드웨어 표준 공동 개발사로 지명된 뒤 이틀째 강세입니다. DIGITIMES는 삼성전자가 텍사스 투자를 1,330억 달러로 늘렸다고 전했고, UMC는 실리콘 포토닉스와 첨단 패키징에 투자하는 설비 예산을 승인했습니다.",
+  "others": "비트코인은 16일 2024년 1월 이후 최저인 4만 2,660달러까지 밀린 뒤, 숏 포지션 청산이 이어지며 4만 5천 달러를 회복했습니다. 다만 현물 ETF에서는 5거래일째 자금이 빠지고 있어 반등의 힘은 아직 약합니다. 스트래티지와 코인베이스가 프리마켓에서 5~7%대 오르고 있습니다."
+ },
+ "sources": [
+  {
+   "title": "Exclusive: US Senate panel to seek testimony from Nvidia directors",
+   "outlet": "로이터(야후)",
+   "url": "https://www.yahoo.com/news/politics/articles/exclusive-us-senate-panel-seek-113605828.html"
+  },
+  {
+   "title": "US Senate Panel to Seek Public Testimony From Three Nvidia Directors",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9898575/US-Senate-Panel-to-Seek-Public-Testimony-From-Three-Nvidia-Directors-Overseeing-National-Security-Export-Controls-Nvidia-General-Counsel-Tim-Teter-Commerces-Jeffrey-Kessler---Committee-Aide.aspx?xy=rss"
+  },
+  {
+   "title": "Nvidia fallout prompts probe of FBI, DOJ",
+   "outlet": "블룸버그(야후)",
+   "url": "https://finance.yahoo.com/technology/articles/nvidia-fallout-prompts-probe-fbi-094500966.html"
+  },
+  {
+   "title": "Wells Fargo cuts NVIDIA target price to $200",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9898566/Wells-Fargo-cuts-NVIDIA-target-price-to-200-from-250.aspx?xy=rss"
+  },
+  {
+   "title": "Wall St futures rise as chips extend rally, Micron results awaited",
+   "outlet": "로이터(Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050"
+  },
+  {
+   "title": "Trump tells Reuters that he and Xi discussed AI guardrails",
+   "outlet": "로이터(US News)",
+   "url": "https://www.usnews.com/news/top-news/articles/2026-12-16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails"
+  },
+  {
+   "title": "White House tells Lutnick to control chaos",
+   "outlet": "세마포",
+   "url": "https://www.semafor.com/article/12/17/2026/white-house-tells-lutnick-to-control-chaos"
+  },
+  {
+   "title": "New York's attorney general opens investigation into Nvidia",
+   "outlet": "워싱턴포스트",
+   "url": "https://www.washingtonpost.com/business/2026/12/16/new-yorks-attorney-general-opens-investigation-into-nvidia/"
+  },
+  {
+   "title": "英伟达股价盘前上涨5%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemupi1554269.d.html"
+  },
+  {
+   "title": "Micron downgraded to Equal Weight at Wells Fargo",
+   "outlet": "TipRanks(TheFly)",
+   "url": "https://www.tipranks.com/news/the-fly/micron-downgraded-to-equal-weight-from-overweight-at-wells-fargo-thefly-news"
+  },
+  {
+   "title": "富国银行下调美光科技评级至中性",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemupk6494313.d.html"
+  },
+  {
+   "title": "Micron may double HBM prices next year: Morgan Stanley",
+   "outlet": "서울경제",
+   "url": "https://en.sedaily.com/world/2026/12/17/micron-may-double-hbm-prices-next-year-morgan-stanley-says"
+  },
+  {
+   "title": "Goldman HBM tracker: Samsung ASP",
+   "outlet": "Longbridge",
+   "url": "https://longbridge.com/en/news/309032388"
+  },
+  {
+   "title": "Micron Q1 2027 preview",
+   "outlet": "AlphaStreet",
+   "url": "https://news.alphastreet.com/micron-technology-mu-q1-2027-preview-eps-est-38-32-reports-december-17/"
+  },
+  {
+   "title": "SK海力士完成20万亿韩元股票回购",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3216704"
+  },
+  {
+   "title": "美股存储板块盘前普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemupi1528174.d.html"
+  },
+  {
+   "title": "Microsoft 365 outage disrupts Teams",
+   "outlet": "사이버시큐리티뉴스",
+   "url": "https://cybersecuritynews.com/microsoft-365-outage-disrupts-teams/"
+  },
+  {
+   "title": "微软：正在调查Microsoft 365问题",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemupq0928668.d.html"
+  },
+  {
+   "title": "Trump: Amazon, Microsoft join AI pact",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+  },
+  {
+   "title": "美股盘前：七姐妹普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemupi1528172.d.html"
+  },
+  {
+   "title": "Google FTC settlement $1 billion kids privacy",
+   "outlet": "CBS",
+   "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/"
+  },
+  {
+   "title": "Tesla France 250,000 deliveries",
+   "outlet": "테슬라노스",
+   "url": "https://teslanorth.com/2026/12/16/tesla-france-250000-deliveries/"
+  },
+  {
+   "title": "Elon Musk denies report of SpaceX-Broadcom AI chip",
+   "outlet": "비즈니스스탠더드",
+   "url": "https://www.business-standard.com/world-news/elon-musk-denies-report-of-spacex-broadcom-ai-chip-development-plans-126121700176_1.html"
+  },
+  {
+   "title": "Musk cleared to make SpaceX stock donation to Trump Accounts",
+   "outlet": "포브스",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/12/17/elon-musk-cleared-to-make-potential-10-billion-spacex-stock-donation-to-trump-accounts-early/"
+  },
+  {
+   "title": "美股太空概念股盘前普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemupk6432222.d.html"
+  },
+  {
+   "title": "Accenture Q1 FY27 earnings 8-K",
+   "outlet": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+  },
+  {
+   "title": "Accenture beats quarterly revenue estimates",
+   "outlet": "로이터(Investing.com)",
+   "url": "https://investing.com/news/stock-market-news/accenture-beats-quarterly-revenue-estimates-on-consulting-demand-5092275"
+  },
+  {
+   "title": "埃森哲第一财季营收194.4亿美元",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3216860"
+  },
+  {
+   "title": "OpenAI struggles to close funding round",
+   "outlet": "포춘",
+   "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/"
+  },
+  {
+   "title": "Anthropic pauses Mercor after cyberattack",
+   "outlet": "사이버뉴스",
+   "url": "https://cybernews.com/news/anthropic-mercor-ai-data-startup-cyberattack/"
+  },
+  {
+   "title": "Anthropic盘前涨3.04%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemupz0343684.d.html"
+  },
+  {
+   "title": "KDB arranges $1.3 billion GPU loan for Hyundai AI project",
+   "outlet": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/kdb-arranges-13-billion-gpu-loan-for-hyundai-ai-project-78812780"
+  },
+  {
+   "title": "现代汽车AI项目获13亿美元贷款",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemupi1562560.d.html"
+  },
+  {
+   "title": "Khazna secures funding for Ajman and Abu Dhabi data centres",
+   "outlet": "더내셔널",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/17/khazna-secures-133bn-funding-for-ajman-and-abu-dhabi-data-centres-in-ai-push/"
+  },
+  {
+   "title": "Apollo, Goldman structure for Nvidia chip project (The Information)",
+   "outlet": "PANews",
+   "url": "https://panews.io/articles/01a2814d-c2a1-7659-bca2-e6d22ce83d26"
+  },
+  {
+   "title": "美股算力云相关股票盘前普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemupq0929671.d.html"
+  },
+  {
+   "title": "Oracle price target lowered to $184 at Goldman Sachs",
+   "outlet": "TipRanks(TheFly)",
+   "url": "https://www.tipranks.com/news/the-fly/oracle-price-target-lowered-to-184-from-206-at-goldman-sachs-thefly-news"
+  },
+  {
+   "title": "Inspur-linked firms reportedly sold US$4B in servers to ByteDance",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261217VL214/bytedance-asia-equipment-inspur-chips.html"
+  },
+  {
+   "title": "美股光通信股盘前普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.com.cn/7x24/"
+  },
+  {
+   "title": "Wells Fargo SanDisk target",
+   "outlet": "price-target.com",
+   "url": "https://price-target.com/2026/12/17/180907/"
+  },
+  {
+   "title": "SK Hynix boosts HBM output despite DRAM price surge",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html"
+  },
+  {
+   "title": "European shares rebound on tech boost",
+   "outlet": "로이터(AOL)",
+   "url": "https://www.aol.com/articles/european-shares-rebound-tech-boost-080954000.html"
+  },
+  {
+   "title": "欧股开盘普涨",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3216712"
+  },
+  {
+   "title": "Samsung raises Texas chip investment to US$133B",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261217VL208/samsung-investment-texas-hbm-austin.html"
+  },
+  {
+   "title": "Anthropic names Arm co-developer of standard for AI agents",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261217PR200/anthropic-arm-hardware-robot-chips.html"
+  },
+  {
+   "title": "UMC board approves capital budget",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&Cat=40&id=0000778558_PA94MEEG6HJZ3W7QGSQUJ"
+  },
+  {
+   "title": "Crypto today: Bitcoin, Ethereum, XRP rebound despite capital outflows",
+   "outlet": "FXStreet",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022"
+  },
+  {
+   "title": "纳指期货持续走高",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3216777"
+  },
+  {
+   "title": "Jobless claims and Philly Fed among key data due Thursday",
+   "outlet": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/pending-home-sales-jobless-claims-and-philly-fed-among-key-data-due-thursday-93CH-5090743"
+  },
+  {
+   "title": "Senate Banking: Oversight of U.S. export controls",
+   "outlet": "미 상원 은행위",
+   "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+  },
+  {
+   "title": "Bank of England interest rates live",
+   "outlet": "머니위크",
+   "url": "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates"
+  },
+  {
+   "title": "BOJ expected to raise rates to 1.5%",
+   "outlet": "네이션",
+   "url": "https://www.nationthailand.com/news/world/40074498"
+  }
+ ]
+}
