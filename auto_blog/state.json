@@ -1,5 +1,5 @@
 {
- "last_ts": 1797523740,
+ "last_ts": 1797527264,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1320,6 +1320,18 @@
    "ticker": "NVDA",
    "topic": "[업데이트] 루트닉 청문회: 황 CEO 기소 반대, H200 라이선스, 이사 4명 1/29까지 증언 요청",
    "url": "https://blog.naver.com/yidiar/224520950731"
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "ANT",
+   "topic": "앤트로픽 클로드 컨젝처스(AI 생물학 가설 카탈로그, 최대 1억 달러 연구비)",
+   "url": "https://blog.naver.com/yidiar/224521026908"
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "ORCL",
+   "topic": "FERC, 오라클·오픈AI 프로젝트 주피터 그린 칠레 가스관 5-0 승인",
+   "url": "https://blog.naver.com/yidiar/224521027553"
   }
  ]
 }
