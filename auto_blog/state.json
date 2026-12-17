@@ -1,5 +1,5 @@
 {
- "last_ts": 1797527264,
+ "last_ts": 1797530861,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1332,6 +1332,12 @@
    "ticker": "ORCL",
    "topic": "FERC, 오라클·오픈AI 프로젝트 주피터 그린 칠레 가스관 5-0 승인",
    "url": "https://blog.naver.com/yidiar/224521027553"
+  },
+  {
+   "date": "2026-12-17",
+   "ticker": "MSFT",
+   "topic": "디 인포메이션: MS 365 코파일럿 유료 좌석 9월 말 약 3,800만, 증가 둔화에 10월 실적서 미공개",
+   "url": "https://blog.naver.com/yidiar/224521052777"
   }
  ]
 }
