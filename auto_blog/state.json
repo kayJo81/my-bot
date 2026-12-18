@@ -1,5 +1,5 @@
 {
- "last_ts": 1797606436,
+ "last_ts": 1797610197,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1374,6 +1374,12 @@
    "ticker": "NVDA",
    "topic": "엔비디아 네오클라우드 수출통제 위반 신고·하위 고객 점검 요구(CNBC)",
    "url": "https://blog.naver.com/yidiar/224522202563"
+  },
+  {
+   "date": "2026-12-19",
+   "ticker": "OPENAI",
+   "topic": "오픈AI GPT-Live-1.2 실시간 영상 음성 모델 공개",
+   "url": "https://blog.naver.com/yidiar/224522288884"
   }
  ]
 }
