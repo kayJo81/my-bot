@@ -1,0 +1,736 @@
+{
+ "date": "2026-12-18",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "마이크론, 매출·가이던스 예상 상회에도 프리마켓 −5%… 스마트폰·PC 출하 감소 전망",
+  "로이터: 법무부, 엔비디아 칩 밀수 수사 관련 상무부 케슬러 차관 조사 추진",
+  "싱가포르 3대 은행 시총 440억 달러 증발, 베인 데이터센터는 임차인 계약 종료",
+  "일본은행 1.5%로 인상(7대 2)… 우에다 \"1월 포함 매 회의 검토\"",
+  "앤트로픽 프리마켓 +2%, 21일 나스닥 100 편입 앞두고 사상 최고 행진"
+ ],
+ "checklist": [
+  "쿼드러플 위칭(만기 규모 약 7.6조 달러)",
+  "00:00 미시간대 소비자심리 확정치(잠정 55.7)",
+  "장 마감 지수 리밸런싱 매매(21일 앤트로픽 편입·코어위브 제외)",
+  "반도체 이틀 급등 뒤 차익 실현 강도",
+  "23일 11월 PCE·3분기 GDP 확정치 · 24일 조기 폐장"
+ ],
+ "issues": [
+  {
+   "title": "마이크론, 숫자는 넘었지만 −5%",
+   "subtitle": "[신규] 1분기 매출·2분기 가이던스 모두 예상 상회 · 스마트폰·PC 출하 감소 전망과 비용 증가에 프리마켓 약세 · 메모리주 동반 하락",
+   "timeline": [
+    {
+     "t": "17일",
+     "text": "[배경] 뉴욕주 마시 250억 달러 HBM 첨단 패키징 공장 발표, 7.24% 상승 마감"
+    },
+    {
+     "t": "06:00",
+     "text": "[배경] 1분기 실적: 매출 636.1억 달러, 2분기 매출 가이던스 680억 달러"
+    },
+    {
+     "t": "18:05",
+     "text": "프리마켓 −5.6%, SK하이닉스 ADR도 동반 하락"
+    },
+    {
+     "t": "19:55",
+     "text": "모건스탠리 목표가 1,080 → 1,000달러(비중확대 유지)"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "1분기 매출",
+     "value": "636.1억 달러",
+     "note": "예상 약 621.6억 달러",
+     "dir": "up"
+    },
+    {
+     "label": "2분기 매출 가이던스",
+     "value": "680억 달러",
+     "note": "±15억, LSEG 예상 676.4억 달러",
+     "dir": "up"
+    },
+    {
+     "label": "자사주 매입",
+     "value": "360억 달러",
+     "note": "12월 한도 추가 승인",
+     "dir": ""
+    },
+    {
+     "label": "마이크론",
+     "value": "−5.21%",
+     "note": "프리마켓 21:22 KST",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "스마트폰 출하 감소 폭이 예상보다 크고 PC 출하도 줄 것이라고 밝힘",
+    "향후 두 분기 신규 라인 가동 비용 증가, 700억 달러 이상을 기대한 일부 눈높이에는 못 미침",
+    "로이터: 수출 규제와 중국 수요 약세도 부담 요인으로 지목"
+   ],
+   "chips": [
+    {
+     "name": "마이크론",
+     "chg": "-5.21%"
+    },
+    {
+     "name": "샌디스크",
+     "chg": "-5.08%"
+    },
+    {
+     "name": "SK하이닉스 ADR",
+     "chg": "-4.98%"
+    }
+   ],
+   "checks": [
+    "정규장 낙폭과 저가 매수 유입",
+    "JP모건(1,540 → 1,075달러) 등 목표가 하향 확산",
+    "삼성전자·SK하이닉스 주가 반응"
+   ],
+   "source": "마이크론 IR, SEC, 로이터, 시나, FinancialJuice"
+  },
+  {
+   "title": "칩 밀수 수사, 상무부 차관까지",
+   "subtitle": "[신규] 로이터: 법무부, 케슬러 상무부 차관 조사 추진 · 베인 데이터센터는 말레이시아 임차인 계약 종료 · 싱가포르 은행 시총 급감",
+   "timeline": [
+    {
+     "t": "17일",
+     "text": "[배경] 러트닉 청문회: \"메가스피드는 밀수업자\", 칩 추적·작동 중지 규칙 예고"
+    },
+    {
+     "t": "18:33",
+     "text": "블룸버그: 싱가포르 3대 은행, 11월 중순 이후 시총 약 440억 달러 감소"
+    },
+    {
+     "t": "19:43",
+     "text": "블룸버그: 베인 소유 BDC, 미국 칩 규제 준수 위해 임차인 젠레이어와 계약 종료"
+    },
+    {
+     "t": "20:00",
+     "text": "로이터: 법무부, 엔비디아 칩 밀수 수사 관련 케슬러 차관 조사 시도"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "싱가포르 3대 은행",
+     "value": "−440억 달러",
+     "note": "DBS·UOB·OCBC 시가총액, 11월 중순 이후",
+     "dir": "down"
+    },
+    {
+     "label": "데이터센터 대출 비중",
+     "value": "2~3%",
+     "note": "DBS·UOB 2% 미만, OCBC 약 3%",
+     "dir": ""
+    },
+    {
+     "label": "상원 증언 요청",
+     "value": "1월 29일 전",
+     "note": "엔비디아 이사회·케슬러 차관",
+     "dir": ""
+    },
+    {
+     "label": "엔비디아",
+     "value": "−0.30%",
+     "note": "프리마켓 21:22 KST",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "엔비디아 법무책임자, 2025년 8월 케슬러 차관의 허락을 언급하며 상무부 조사관에 이메일",
+    "상무부 \"수출통제국 직원이 지도부에 보고하는 것은 통상적\"",
+    "젠레이어는 블랙리스트 기업 아님… 4월 메가스피드 자리를 이어받은 재임대 업체"
+   ],
+   "chips": [
+    {
+     "name": "엔비디아",
+     "chg": "-0.30%"
+    },
+    {
+     "name": "코어위브",
+     "chg": "-1.34%"
+    },
+    {
+     "name": "네비우스",
+     "chg": "-1.78%"
+    }
+   ],
+   "checks": [
+    "케슬러 차관의 상원 증언 수용 여부",
+    "원격 접속·칩 추적 규칙 발표 시점",
+    "동남아 데이터센터 임차 계약 추가 해지"
+   ],
+   "source": "로이터(US News), 블룸버그(더스타, 야후), FinancialJuice, 시나"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "로이터: 법무부, 밀수 수사 관련 케슬러 상무부 차관 조사 시도"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 해외 AI 서버 소유권 유지·수익 공유 모델 제안"
+     },
+     {
+      "label": "영향",
+      "text": "이틀 급등 뒤 프리마켓 약보합"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아",
+      "chg": "-0.30%"
+     }
+    ],
+    "source": "로이터(US News), DIGITIMES"
+   },
+   {
+    "company": "MSFT · 빅테크",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "씨티, MSFT 목표가 680 → 650달러(매수 유지)… M365 성장 둔화 위험"
+     },
+     {
+      "label": "영향",
+      "text": "'매그니피센트 7' 개장 전 혼조(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "MSFT",
+      "chg": "+0.82%"
+     },
+     {
+      "name": "메타",
+      "chg": "+0.33%"
+     },
+     {
+      "name": "애플",
+      "chg": "+0.29%"
+     },
+     {
+      "name": "아마존",
+      "chg": "+0.22%"
+     },
+     {
+      "name": "알파벳",
+      "chg": "-0.72%"
+     }
+    ],
+    "source": "TipRanks(TheFly), 시나"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "옵티머스 학습 데이터 수집 인력 22명 채용 공고, 캘리포니아 중심"
+     },
+     {
+      "label": "배경",
+      "text": "라스롭 메가팩토리, 메가팩 2 XL 3만 번째 생산… 4년간 누적 117GWh"
+     },
+     {
+      "label": "영향",
+      "text": "프리마켓 보합"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "-0.11%"
+     }
+    ],
+    "source": "FourWeekMBA, 테슬라노스, 시나"
+   },
+   {
+    "company": "우주",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "우주 관련주 개장 전 대체로 하락(18:00), 스페이스X는 강보합"
+     }
+    ],
+    "chips": [
+     {
+      "name": "스페이스X",
+      "chg": "+0.39%"
+     }
+    ],
+    "source": "시나"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "17일 종가 137.50달러(+4.64%), 사상 최고 종가"
+     },
+     {
+      "label": "사실",
+      "text": "영국 법인 2025년 인건비 1.208억 파운드, 평균 103명… 주식보상 8,250만 파운드 포함"
+     },
+     {
+      "label": "체크",
+      "text": "21일 나스닥 100 편입, JP모건 패시브 매수 약 127억 달러 추정"
+     },
+     {
+      "label": "영향",
+      "text": "프리마켓 2%대 상승"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽",
+      "chg": "+2.00%"
+     }
+    ],
+    "source": "FinanceFeeds, StockAnalysis, 월스트리트견문"
+   },
+   {
+    "company": "AI 수요 · 투자 심리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "디인포메이션: 알리바바 AI 제품 연환산 매출 300억 위안(약 45억 달러) 돌파"
+     },
+     {
+      "label": "사실",
+      "text": "JP모건체이스연구소: 9월 개인 투자자 포트폴리오의 34%가 AI 관련주"
+     },
+     {
+      "label": "사실",
+      "text": "야데니 \"AI 거품은 터지는 게 아니라 바람이 빠지는 중\""
+     }
+    ],
+    "chips": [],
+    "source": "디인포메이션, 야후 파이낸스, 월스트리트견문"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "데이터센터 금융 · 광통신",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "싱가포르 3대 은행, 데이터센터 대출 우려에 시총 약 440억 달러 감소"
+     },
+     {
+      "label": "사실",
+      "text": "베인 소유 BDC, 말레이시아 임차인 젠레이어와 계약 종료"
+     },
+     {
+      "label": "영향",
+      "text": "컴퓨팅 클라우드주 개장 전 일제히 하락, 광통신주는 혼조(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "루멘텀",
+      "chg": "-1.92%"
+     },
+     {
+      "name": "네비우스",
+      "chg": "-1.78%"
+     },
+     {
+      "name": "코히런트",
+      "chg": "-1.38%"
+     },
+     {
+      "name": "코어위브",
+      "chg": "-1.34%"
+     }
+    ],
+    "source": "블룸버그(야후, 더스타), 시나"
+   }
+  ],
+  "semis": [
+   {
+    "company": "메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "JP모건, 마이크론 목표가 1,540 → 1,075달러(비중확대 유지)"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 마이크론 \"중국 고객과 전략적 메모리 계약 없다\""
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 삼성전자 \"KV 캐시 수요 연 150% 늘 수 있어\""
+     },
+     {
+      "label": "영향",
+      "text": "스토리지주 개장 전 일제히 하락(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "샌디스크",
+      "chg": "-5.08%"
+     },
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "-4.98%"
+     },
+     {
+      "name": "웨스턴디지털",
+      "chg": "-1.59%"
+     },
+     {
+      "name": "시게이트",
+      "chg": "-1.20%"
+     }
+    ],
+    "source": "로이터, DIGITIMES, 시나"
+   },
+   {
+    "company": "설계 · 파운드리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "퀄컴, 전사 감원 일환으로 옛 알파웨이브 인력 약 5% 감축"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 미국 후면전력 기술 통제로 대만 A16 설계 일정 불확실"
+     },
+     {
+      "label": "영향",
+      "text": "마이크론 실적 뒤 반도체주 프리마켓 동반 약세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "인텔",
+      "chg": "-2.54%"
+     },
+     {
+      "name": "TSMC",
+      "chg": "-1.52%"
+     },
+     {
+      "name": "ARM",
+      "chg": "-1.40%"
+     },
+     {
+      "name": "브로드컴",
+      "chg": "-0.76%"
+     },
+     {
+      "name": "퀄컴",
+      "chg": "-0.65%"
+     }
+    ],
+    "source": "더넥스트웹, DIGITIMES, 로이터(KFGO)"
+   }
+  ],
+  "others": [
+   {
+    "company": "비트코인 · 크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "비트코인 4만 4천 달러대 약보합, 공포·탐욕지수 5로 '극단적 공포'"
+     },
+     {
+      "label": "영향",
+      "text": "관련주 프리마켓 약세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "스트래티지",
+      "chg": "-4.81%"
+     },
+     {
+      "name": "코인베이스",
+      "chg": "-3.29%"
+     }
+    ],
+    "source": "크립토티커"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 18일 금요일 개장 전 주요 소식입니다.\n한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.\n등락률은 목요일(17일) 종가 대비 프리마켓 기준이고, 오늘 밤은 옵션·선물이 동시에 만기되는 쿼드러플 위칭입니다.",
+ "commentary": {
+  "summary": "S&P 500이 3% 넘게 오른 다음 날, 지수 선물은 소폭 내리며 숨을 고르고 있습니다. 마이크론이 기대를 웃도는 실적을 냈는데도 주가가 5% 밀리면서 메모리주가 약세이고, 이틀 급등한 반도체주도 차익 실현 매물이 나오고 있습니다. 엔비디아 칩 밀수 수사는 상무부 차관에게까지 번졌고, 동남아에서는 데이터센터 대출을 둘러싼 경계가 커지고 있습니다. 일본은행은 낮 12시께 금리를 1.5%로 올렸습니다.",
+  "issue1#1": "마이크론의 1분기 매출은 636억 달러로 시장 예상을 15억 달러가량 웃돌았고, 2분기 매출 가이던스 680억 달러도 예상보다 높았습니다. 자사주 매입 한도도 360억 달러 늘렸습니다. 그런데도 주가는 실적 발표 직후 시간외 거래에서 7% 넘게 밀렸고, 프리마켓에서도 5% 안팎 약세입니다.",
+  "issue1#2": "회사는 스마트폰 출하 감소 폭이 예상보다 크고 PC 출하도 줄 것이라고 밝혔고, 새 라인 가동 비용도 앞으로 두 분기 늘어난다고 했습니다. 실적 전 이틀 동안 메모리주가 15% 안팎 오르며 기대가 먼저 반영된 탓도 큽니다. HBM이 아닌 범용 메모리의 수요 둔화가 숫자로 확인되기 시작했다는 점에서, 메모리 가격 정점 논쟁은 더 커질 수 있습니다.",
+  "issue2#1": "로이터는 법무부가 엔비디아 칩 밀수 수사와 관련해 상무부 수출통제국을 이끄는 케슬러 차관을 조사하려 했다고 단독 보도했습니다. 엔비디아 법무책임자가 2025년 8월 케슬러 차관의 허락을 언급하며 상무부 조사관에게 이메일을 보낸 것이 쟁점입니다. 상무부는 직원이 지도부에 보고하는 것은 통상적인 일이라고 해명했습니다.",
+  "issue2#2": "규제 강화의 여파는 동남아로 번지고 있습니다. 베인캐피털이 소유한 BDC는 말레이시아 데이터센터 임차인 젠레이어와 계약을 끝냈는데, 젠레이어는 블랙리스트 기업이 아니라 메가스피드 자리를 이어받은 재임대 업체입니다. 싱가포르 3대 은행은 데이터센터 대출 비중이 2~3%에 불과한데도 11월 중순 이후 시가총액이 약 440억 달러 줄었습니다.",
+  "megatech": "엔비디아는 이틀 동안 15% 넘게 오른 뒤 프리마켓에서 보합권에 머물고 있습니다. 씨티는 MSFT가 1분기 실적 이후 경쟁사보다 17%가량 부진했다며 M365 성장 둔화 위험을 이유로 목표가를 650달러로 낮췄습니다. 빅테크는 대체로 보합권입니다.",
+  "mobility": "테슬라는 옵티머스 학습용 데이터를 모을 인력 22명을 캘리포니아 중심으로 뽑고 있습니다. 라스롭 공장에서는 메가팩 2 XL 3만 번째 제품이 나와 4년간 누적 생산량이 117GWh를 넘었습니다. 우주 관련주는 대체로 약세지만 스페이스X는 강보합입니다.",
+  "ai_software": "앤트로픽은 21일 나스닥 100 편입을 앞두고 17일 사상 최고 종가를 기록했고, 프리마켓에서도 2% 오르고 있습니다. 영국 법인의 1인당 인건비는 약 117만 파운드지만 상당 부분이 주식보상이고, 현금 급여는 1인당 약 30만 파운드입니다. 디인포메이션은 알리바바의 AI 제품 연환산 매출이 300억 위안을 넘어 목표를 석 달 앞당겨 달성했다고 전했습니다.",
+  "ai_infra": "싱가포르 은행 주가 급락과 BDC의 임차 계약 종료는 동남아 데이터센터 금융이 미국 칩 규제의 직접 영향권에 들어갔다는 신호입니다. 네오클라우드와 광통신주는 이틀 급등 뒤 프리마켓에서 1~2% 내리고 있습니다.",
+  "semis#1": "JP모건과 모건스탠리는 비중확대 의견을 유지하면서도 마이크론 목표가를 각각 1,075달러와 1,000달러로 낮췄습니다. 마이크론은 중국 고객과 전략적 메모리 계약이 없다고 밝혔고, 삼성전자는 AI 추론에 쓰이는 KV 캐시 수요가 해마다 150% 늘 수 있다고 봤습니다. SK하이닉스 ADR과 샌디스크도 5% 안팎 내리고 있습니다.",
+  "semis#2": "퀄컴은 전사 감원의 하나로 옛 알파웨이브 인력의 약 5%를 줄이기로 했습니다. DIGITIMES는 미국의 후면전력 기술 통제가 TSMC A16 공정의 대만 설계 일정에 불확실성을 더한다고 전했습니다. 인텔·TSMC·ARM 등 이틀 급등했던 반도체주가 프리마켓에서 1~3% 내리고 있습니다.",
+  "others": "비트코인은 4만 4천 달러대에서 약보합이고, 공포·탐욕지수는 5로 '극단적 공포' 구간입니다. 전날 급반등했던 스트래티지와 코인베이스는 프리마켓에서 3~5% 내리고 있습니다."
+ },
+ "sources": [
+  {
+   "title": "Micron Technology reports record results for the first quarter of fiscal 2027",
+   "outlet": "마이크론 IR",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+  },
+  {
+   "title": "Micron Q1 FY27 press release (EX-99.1)",
+   "outlet": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+  },
+  {
+   "title": "Micron 10-Q (repurchase authorization)",
+   "outlet": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000044/mu-20261203.htm"
+  },
+  {
+   "title": "Micron Q1 2027 earnings: guidance details",
+   "outlet": "Panabee",
+   "url": "https://www.panabee.com/news/micron-earnings-q1-2027"
+  },
+  {
+   "title": "Micron shares slide as export curbs, weak China demand weigh",
+   "outlet": "로이터(러프킨데일리)",
+   "url": "https://lufkindailynews.com/news_reuters/business/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook/article_3c126ac9-8efd-563e-a069-712db02ec14e.html"
+  },
+  {
+   "title": "Micron forecasts smartphone, PC shipment decline",
+   "outlet": "크립토브리핑",
+   "url": "https://cryptobriefing.com/micron-forecasts-smartphone-pc-shipment-decline-2027"
+  },
+  {
+   "title": "美光科技公布业绩后盘前下跌5.6%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0699132.d.html"
+  },
+  {
+   "title": "美光公布业绩后SK海力士美股盘前下跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxni1298974.d.html"
+  },
+  {
+   "title": "Morgan Stanley cuts Micron target price to $1,000",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9900570/Morgan-Stanley-cuts-Micron-target-price-to-100000-from-108000.aspx?xy=rss"
+  },
+  {
+   "title": "Samsung, SK hynix stocks dip as Micron signals cracks in NAND demand",
+   "outlet": "코리아중앙데일리",
+   "url": "https://www.koreajoongangdaily.com/business/samsung-sk-hynix-stocks-dip-as-micron-signals-cracks-in-nand-demand/13029336"
+  },
+  {
+   "title": "Exclusive: US Justice Department sought to question Lutnick lieutenant over Nvidia chip smuggling probe",
+   "outlet": "로이터(US News)",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-18/exclusive-us-justice-department-sought-to-question-lutnick-lieutenant-over-role-in-nvidia-chip-smuggling-probe-sources-say"
+  },
+  {
+   "title": "US Justice Department sought to question commerce official",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9900575/US-Justice-Department-sought-to-question-commerce-official-following-his-intervention-in-NVIDIA-chip-smuggling-probe.aspx?xy=rss"
+  },
+  {
+   "title": "After dropping Megaspeed, data centre in Malaysia cuts another tenant",
+   "outlet": "블룸버그(더스타)",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/18/after-dropping-megaspeed-data-centre-in-malaysia-cuts-another-tenant"
+  },
+  {
+   "title": "贝恩数据中心切断与租户联系",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcvf5985305.d.html"
+  },
+  {
+   "title": "Singapore banks suffer $44 billion rout as AI lending fears grow",
+   "outlet": "블룸버그(야후)",
+   "url": "https://sg.news.yahoo.com/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow-062903423.html"
+  },
+  {
+   "title": "新加坡三大银行市值缩水440亿美元",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3217505"
+  },
+  {
+   "title": "Nvidia reportedly proposes ownership and revenue-sharing model for overseas AI servers",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261218VL209/nvidia-revenue-business-rubin-data-center.html"
+  },
+  {
+   "title": "Microsoft price target lowered to $650 at Citi",
+   "outlet": "TipRanks(TheFly)",
+   "url": "https://www.tipranks.com/news/the-fly/microsoft-price-target-lowered-to-650-from-680-at-citi-thefly-news"
+  },
+  {
+   "title": "Citigroup cuts Microsoft target price to $650",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9900590/Citigroup-cuts-Microsoft-target-price-to-650-from-680.aspx?xy=rss"
+  },
+  {
+   "title": "美股盘前：七姐妹涨跌不一",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxpf9481849.d.html"
+  },
+  {
+   "title": "Tesla lists 22 jobs gathering data to train Optimus robots",
+   "outlet": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-tesla-lists-22-jobs-gathering-data-to-train-optimus-robots/"
+  },
+  {
+   "title": "Tesla Lathrop 30,000 Megapack",
+   "outlet": "테슬라노스",
+   "url": "https://teslanorth.com/2026/12/17/tesla-lathrop-30000-megapack-california/"
+  },
+  {
+   "title": "特斯拉在加州训练Optimus",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxni1269036.d.html"
+  },
+  {
+   "title": "美股太空概念股盘前普跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0694632.d.html"
+  },
+  {
+   "title": "Anthropic stock $137, Nasdaq-100 entry Monday",
+   "outlet": "FinanceFeeds",
+   "url": "https://financefeeds.com/anthropic-ant-stock-137-friday-index-funds-buy-at-close-nasdaq-100-entry-monday-bull-148-bear-116/"
+  },
+  {
+   "title": "Anthropic UK staff pay 2025 accounts",
+   "outlet": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/anthropic-uk-staff-pay-2025-accounts/"
+  },
+  {
+   "title": "Anthropic英国员工2025年人均薪酬",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3217530"
+  },
+  {
+   "title": "Anthropic美股盘前涨超3%",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3217557"
+  },
+  {
+   "title": "Alibaba's annualized revenue from AI products crosses $4.5 billion",
+   "outlet": "디인포메이션",
+   "url": "https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion"
+  },
+  {
+   "title": "Alibaba annualized revenue from AI products tops $4.5b",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9900557/Alibaba-annualized-revenue-from-AI-products-tops-45b---Information.aspx?xy=rss"
+  },
+  {
+   "title": "Retail investors have a lot of AI exposure",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/retail-investors-lot-ai-exposure-121005207.html"
+  },
+  {
+   "title": "Yardeni: AI泡沫正在漏气而非破裂",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3217507"
+  },
+  {
+   "title": "美股算力云相关股票盘前普跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxpf9481857.d.html"
+  },
+  {
+   "title": "美股光通信股盘前涨跌不一",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxni1293043.d.html"
+  },
+  {
+   "title": "Micron says it has no strategic memory deals with China-based customers",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html"
+  },
+  {
+   "title": "Samsung says KV cache demand could rise 150% a year",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html"
+  },
+  {
+   "title": "美股存储板块盘前普跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxpf9481846.d.html"
+  },
+  {
+   "title": "Qualcomm job cuts at Alphawave",
+   "outlet": "더넥스트웹",
+   "url": "https://thenextweb.com/news/qualcomm-job-cuts-alphawave-5-percent"
+  },
+  {
+   "title": "高通计划裁减约5%的Alphawave员工（彭博）",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3217360"
+  },
+  {
+   "title": "US backside-power controls add uncertainty to Taiwan's A16 design schedule",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261218PD221/taiwan-design-technology-tsmc-gaa.html"
+  },
+  {
+   "title": "US stock futures dip as chip rally pauses; Micron, Nike slide after results",
+   "outlet": "로이터(KFGO)",
+   "url": "https://kfgo.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/"
+  },
+  {
+   "title": "美光业绩公布后美国芯片股盘前下跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxpf9491321.d.html"
+  },
+  {
+   "title": "Crypto market December 18, 2026",
+   "outlet": "크립토티커",
+   "url": "https://cryptoticker.io/en/crypto-market-december-18-2026/"
+  },
+  {
+   "title": "Japanese yen faces pressure as BoJ raises rates by 25 bps to 1.5%",
+   "outlet": "FXStreet",
+   "url": "https://fxstreet.com/news/japanese-yen-faces-pressure-against-us-dollar-as-boj-raises-rates-by-25-bps-to-15-202612180300"
+  },
+  {
+   "title": "Micron guidance underwhelms, Bank of Japan hikes",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
+  },
+  {
+   "title": "Micron earnings, quadruple witching volatility Friday",
+   "outlet": "벤징가",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64248331/micron-earnings-quadruple-witching-volatility-friday-ackman"
+  },
+  {
+   "title": "University of Michigan December 2026 preliminary report",
+   "outlet": "Advisor Perspectives",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/consumer-sentiment-university-michigan-december-2026-preliminary-report"
+  },
+  {
+   "title": "Nasdaq announces annual reconstitution of the Nasdaq-100",
+   "outlet": "나스닥",
+   "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+  }
+ ]
+}

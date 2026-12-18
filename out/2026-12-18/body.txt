@@ -1,0 +1,105 @@
+2026년 12월 18일 개장 전 섹터별 이슈체크
+
+2026년 12월 18일 금요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.
+등락률은 목요일(17일) 종가 대비 프리마켓 기준이고, 오늘 밤은 옵션·선물이 동시에 만기되는 쿼드러플 위칭입니다.
+
+[그림1]
+
+S&P 500이 3% 넘게 오른 다음 날, 지수 선물은 소폭 내리며 숨을 고르고 있습니다. 마이크론이 기대를 웃도는 실적을 냈는데도 주가가 5% 밀리면서 메모리주가 약세이고, 이틀 급등한 반도체주도 차익 실현 매물이 나오고 있습니다. 엔비디아 칩 밀수 수사는 상무부 차관에게까지 번졌고, 동남아에서는 데이터센터 대출을 둘러싼 경계가 커지고 있습니다. 일본은행은 낮 12시께 금리를 1.5%로 올렸습니다.
+
+[그림2]
+
+마이크론의 1분기 매출은 636억 달러로 시장 예상을 15억 달러가량 웃돌았고, 2분기 매출 가이던스 680억 달러도 예상보다 높았습니다. 자사주 매입 한도도 360억 달러 늘렸습니다. 그런데도 주가는 실적 발표 직후 시간외 거래에서 7% 넘게 밀렸고, 프리마켓에서도 5% 안팎 약세입니다.
+
+[그림3]
+
+회사는 스마트폰 출하 감소 폭이 예상보다 크고 PC 출하도 줄 것이라고 밝혔고, 새 라인 가동 비용도 앞으로 두 분기 늘어난다고 했습니다. 실적 전 이틀 동안 메모리주가 15% 안팎 오르며 기대가 먼저 반영된 탓도 큽니다. HBM이 아닌 범용 메모리의 수요 둔화가 숫자로 확인되기 시작했다는 점에서, 메모리 가격 정점 논쟁은 더 커질 수 있습니다.
+
+[그림4]
+
+로이터는 법무부가 엔비디아 칩 밀수 수사와 관련해 상무부 수출통제국을 이끄는 케슬러 차관을 조사하려 했다고 단독 보도했습니다. 엔비디아 법무책임자가 2025년 8월 케슬러 차관의 허락을 언급하며 상무부 조사관에게 이메일을 보낸 것이 쟁점입니다. 상무부는 직원이 지도부에 보고하는 것은 통상적인 일이라고 해명했습니다.
+
+[그림5]
+
+규제 강화의 여파는 동남아로 번지고 있습니다. 베인캐피털이 소유한 BDC는 말레이시아 데이터센터 임차인 젠레이어와 계약을 끝냈는데, 젠레이어는 블랙리스트 기업이 아니라 메가스피드 자리를 이어받은 재임대 업체입니다. 싱가포르 3대 은행은 데이터센터 대출 비중이 2~3%에 불과한데도 11월 중순 이후 시가총액이 약 440억 달러 줄었습니다.
+
+[그림6]
+
+엔비디아는 이틀 동안 15% 넘게 오른 뒤 프리마켓에서 보합권에 머물고 있습니다. 씨티는 MSFT가 1분기 실적 이후 경쟁사보다 17%가량 부진했다며 M365 성장 둔화 위험을 이유로 목표가를 650달러로 낮췄습니다. 빅테크는 대체로 보합권입니다.
+
+[그림7]
+
+테슬라는 옵티머스 학습용 데이터를 모을 인력 22명을 캘리포니아 중심으로 뽑고 있습니다. 라스롭 공장에서는 메가팩 2 XL 3만 번째 제품이 나와 4년간 누적 생산량이 117GWh를 넘었습니다. 우주 관련주는 대체로 약세지만 스페이스X는 강보합입니다.
+
+[그림8]
+
+앤트로픽은 21일 나스닥 100 편입을 앞두고 17일 사상 최고 종가를 기록했고, 프리마켓에서도 2% 오르고 있습니다. 영국 법인의 1인당 인건비는 약 117만 파운드지만 상당 부분이 주식보상이고, 현금 급여는 1인당 약 30만 파운드입니다. 디인포메이션은 알리바바의 AI 제품 연환산 매출이 300억 위안을 넘어 목표를 석 달 앞당겨 달성했다고 전했습니다.
+
+[그림9]
+
+싱가포르 은행 주가 급락과 BDC의 임차 계약 종료는 동남아 데이터센터 금융이 미국 칩 규제의 직접 영향권에 들어갔다는 신호입니다. 네오클라우드와 광통신주는 이틀 급등 뒤 프리마켓에서 1~2% 내리고 있습니다.
+
+[그림10]
+
+JP모건과 모건스탠리는 비중확대 의견을 유지하면서도 마이크론 목표가를 각각 1,075달러와 1,000달러로 낮췄습니다. 마이크론은 중국 고객과 전략적 메모리 계약이 없다고 밝혔고, 삼성전자는 AI 추론에 쓰이는 KV 캐시 수요가 해마다 150% 늘 수 있다고 봤습니다. SK하이닉스 ADR과 샌디스크도 5% 안팎 내리고 있습니다.
+
+[그림11]
+
+퀄컴은 전사 감원의 하나로 옛 알파웨이브 인력의 약 5%를 줄이기로 했습니다. DIGITIMES는 미국의 후면전력 기술 통제가 TSMC A16 공정의 대만 설계 일정에 불확실성을 더한다고 전했습니다. 인텔·TSMC·ARM 등 이틀 급등했던 반도체주가 프리마켓에서 1~3% 내리고 있습니다.
+
+[그림12]
+
+비트코인은 4만 4천 달러대에서 약보합이고, 공포·탐욕지수는 5로 '극단적 공포' 구간입니다. 전날 급반등했던 스트래티지와 코인베이스는 프리마켓에서 3~5% 내리고 있습니다.
+
+출처 링크 (2026-12-18 KST)
+· Micron Technology reports record results for the first quarter of fiscal 2027 (마이크론 IR): https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx
+· Micron Q1 FY27 press release (EX-99.1) (SEC): https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm
+· Micron 10-Q (repurchase authorization) (SEC): https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000044/mu-20261203.htm
+· Micron Q1 2027 earnings: guidance details (Panabee): https://www.panabee.com/news/micron-earnings-q1-2027
+· Micron shares slide as export curbs, weak China demand weigh (로이터(러프킨데일리)): https://lufkindailynews.com/news_reuters/business/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook/article_3c126ac9-8efd-563e-a069-712db02ec14e.html
+· Micron forecasts smartphone, PC shipment decline (크립토브리핑): https://cryptobriefing.com/micron-forecasts-smartphone-pc-shipment-decline-2027
+· 美光科技公布业绩后盘前下跌5.6% (시나): https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0699132.d.html
+· 美光公布业绩后SK海力士美股盘前下跌 (시나): https://finance.sina.cn/7x24/2026-12-18/detail-inkepxni1298974.d.html
+· Morgan Stanley cuts Micron target price to $1,000 (FinancialJuice): https://www.financialjuice.com/News/9900570/Morgan-Stanley-cuts-Micron-target-price-to-100000-from-108000.aspx?xy=rss
+· Samsung, SK hynix stocks dip as Micron signals cracks in NAND demand (코리아중앙데일리): https://www.koreajoongangdaily.com/business/samsung-sk-hynix-stocks-dip-as-micron-signals-cracks-in-nand-demand/13029336
+· Exclusive: US Justice Department sought to question Lutnick lieutenant over Nvidia chip smuggling probe (로이터(US News)): https://www.usnews.com/news/world/articles/2026-12-18/exclusive-us-justice-department-sought-to-question-lutnick-lieutenant-over-role-in-nvidia-chip-smuggling-probe-sources-say
+· US Justice Department sought to question commerce official (FinancialJuice): https://www.financialjuice.com/News/9900575/US-Justice-Department-sought-to-question-commerce-official-following-his-intervention-in-NVIDIA-chip-smuggling-probe.aspx?xy=rss
+· After dropping Megaspeed, data centre in Malaysia cuts another tenant (블룸버그(더스타)): https://www.thestar.com.my/news/nation/2026/12/18/after-dropping-megaspeed-data-centre-in-malaysia-cuts-another-tenant
+· 贝恩数据中心切断与租户联系 (시나): https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcvf5985305.d.html
+· Singapore banks suffer $44 billion rout as AI lending fears grow (블룸버그(야후)): https://sg.news.yahoo.com/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow-062903423.html
+· 新加坡三大银行市值缩水440亿美元 (월스트리트견문): https://wallstreetcn.com/livenews/3217505
+· Nvidia reportedly proposes ownership and revenue-sharing model for overseas AI servers (DIGITIMES): https://www.digitimes.com/news/a20261218VL209/nvidia-revenue-business-rubin-data-center.html
+· Microsoft price target lowered to $650 at Citi (TipRanks(TheFly)): https://www.tipranks.com/news/the-fly/microsoft-price-target-lowered-to-650-from-680-at-citi-thefly-news
+· Citigroup cuts Microsoft target price to $650 (FinancialJuice): https://www.financialjuice.com/News/9900590/Citigroup-cuts-Microsoft-target-price-to-650-from-680.aspx?xy=rss
+· 美股盘前：七姐妹涨跌不一 (시나): https://finance.sina.cn/7x24/2026-12-18/detail-inkepxpf9481849.d.html
+· Tesla lists 22 jobs gathering data to train Optimus robots (FourWeekMBA): https://fourweekmba.com/ai-tesla-lists-22-jobs-gathering-data-to-train-optimus-robots/
+· Tesla Lathrop 30,000 Megapack (테슬라노스): https://teslanorth.com/2026/12/17/tesla-lathrop-30000-megapack-california/
+· 特斯拉在加州训练Optimus (시나): https://finance.sina.cn/7x24/2026-12-18/detail-inkepxni1269036.d.html
+· 美股太空概念股盘前普跌 (시나): https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0694632.d.html
+· Anthropic stock $137, Nasdaq-100 entry Monday (FinanceFeeds): https://financefeeds.com/anthropic-ant-stock-137-friday-index-funds-buy-at-close-nasdaq-100-entry-monday-bull-148-bear-116/
+· Anthropic UK staff pay 2025 accounts (StockAnalysis): https://stockanalysis.com/news/anthropic-uk-staff-pay-2025-accounts/
+· Anthropic英国员工2025年人均薪酬 (월스트리트견문): https://wallstreetcn.com/livenews/3217530
+· Anthropic美股盘前涨超3% (월스트리트견문): https://wallstreetcn.com/livenews/3217557
+· Alibaba's annualized revenue from AI products crosses $4.5 billion (디인포메이션): https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion
+· Alibaba annualized revenue from AI products tops $4.5b (FinancialJuice): https://www.financialjuice.com/News/9900557/Alibaba-annualized-revenue-from-AI-products-tops-45b---Information.aspx?xy=rss
+· Retail investors have a lot of AI exposure (야후 파이낸스): https://finance.yahoo.com/markets/stocks/articles/retail-investors-lot-ai-exposure-121005207.html
+· Yardeni: AI泡沫正在漏气而非破裂 (월스트리트견문): https://wallstreetcn.com/livenews/3217507
+· 美股算力云相关股票盘前普跌 (시나): https://finance.sina.cn/7x24/2026-12-18/detail-inkepxpf9481857.d.html
+· 美股光通信股盘前涨跌不一 (시나): https://finance.sina.cn/7x24/2026-12-18/detail-inkepxni1293043.d.html
+· Micron says it has no strategic memory deals with China-based customers (DIGITIMES): https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html
+· Samsung says KV cache demand could rise 150% a year (DIGITIMES): https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html
+· 美股存储板块盘前普跌 (시나): https://finance.sina.cn/7x24/2026-12-18/detail-inkepxpf9481846.d.html
+· Qualcomm job cuts at Alphawave (더넥스트웹): https://thenextweb.com/news/qualcomm-job-cuts-alphawave-5-percent
+· 高通计划裁减约5%的Alphawave员工（彭博） (월스트리트견문): https://wallstreetcn.com/livenews/3217360
+· US backside-power controls add uncertainty to Taiwan's A16 design schedule (DIGITIMES): https://www.digitimes.com/news/a20261218PD221/taiwan-design-technology-tsmc-gaa.html
+· US stock futures dip as chip rally pauses; Micron, Nike slide after results (로이터(KFGO)): https://kfgo.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/
+· 美光业绩公布后美国芯片股盘前下跌 (시나): https://finance.sina.cn/7x24/2026-12-18/detail-inkepxpf9491321.d.html
+· Crypto market December 18, 2026 (크립토티커): https://cryptoticker.io/en/crypto-market-december-18-2026/
+· Japanese yen faces pressure as BoJ raises rates by 25 bps to 1.5% (FXStreet): https://fxstreet.com/news/japanese-yen-faces-pressure-against-us-dollar-as-boj-raises-rates-by-25-bps-to-15-202612180300
+· Micron guidance underwhelms, Bank of Japan hikes (야후 파이낸스): https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html
+· Micron earnings, quadruple witching volatility Friday (벤징가): https://www.benzinga.com/markets/equities/26/12/64248331/micron-earnings-quadruple-witching-volatility-friday-ackman
+· University of Michigan December 2026 preliminary report (Advisor Perspectives): https://www.advisorperspectives.com/dshort/updates/2026/12/04/consumer-sentiment-university-michigan-december-2026-preliminary-report
+· Nasdaq announces annual reconstitution of the Nasdaq-100 (나스닥): https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체(1/2), 그림11=반도체(2/2), 그림12=크립토
