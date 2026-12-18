@@ -1,5 +1,5 @@
 {
- "last_ts": 1797628199,
+ "last_ts": 1797631726,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1410,6 +1410,18 @@
    "ticker": "MU",
    "topic": "[업데이트] 마이크론 정규장 -6.2%(장중 -11%), 목표주가 엇갈림",
    "url": "https://blog.naver.com/yidiar/224521192259"
+  },
+  {
+   "date": "2026-12-19",
+   "ticker": "OPENAI",
+   "topic": "오픈AI 7월 안전 조직 개편 되돌림, 마크 첸 CRO 안전팀 직접 감독(WSJ)",
+   "url": "https://blog.naver.com/yidiar/224522415371"
+  },
+  {
+   "date": "2026-12-19",
+   "ticker": "NVDA",
+   "topic": "[업데이트] 스콧 상원 은행위원장, 법무·재무·국무부·CIA에 엔비디아·메가스피드 기록 보존 요청; 트럼프 대리인 통해 황과 대화",
+   "url": "https://blog.naver.com/yidiar/224522314420"
   }
  ]
 }
