@@ -1,5 +1,5 @@
 {
- "last_ts": 1797566950,
+ "last_ts": 1797570510,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1362,6 +1362,12 @@
    "ticker": "MU",
    "topic": "마이크론 시간외 하락 요인 4가지",
    "url": "https://blog.naver.com/yidiar/224521192259"
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "GFS",
+   "topic": "글로벌파운드리 뉴욕 공장 JP모건·BofA·JBIC 자금 조달",
+   "url": "https://blog.naver.com/yidiar/224521634555"
   }
  ]
 }
