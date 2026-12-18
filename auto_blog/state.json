@@ -1,5 +1,5 @@
 {
- "last_ts": 1797613614,
+ "last_ts": 1797617115,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1392,6 +1392,12 @@
    "ticker": "GOOGL",
    "topic": "구글 제미나이 헬륨 출시(입력 1.50·출력 7.50달러, 출력 토큰 40%↓)",
    "url": "https://blog.naver.com/yidiar/224522314865"
+  },
+  {
+   "date": "2026-12-19",
+   "ticker": "MSFT",
+   "topic": "MS 핵심 제품 하이브리드(양자 내성) 암호 전환 목표 2027년 말로 앞당김, PQC 연합 가입",
+   "url": "https://blog.naver.com/yidiar/224522335051"
   }
  ]
 }
