@@ -1,5 +1,5 @@
 {
- "last_ts": 1797599380,
+ "last_ts": 1797603006,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1368,6 +1368,12 @@
    "ticker": "GFS",
    "topic": "글로벌파운드리 뉴욕 공장 JP모건·BofA·JBIC 자금 조달",
    "url": "https://blog.naver.com/yidiar/224521634555"
+  },
+  {
+   "date": "2026-12-18",
+   "ticker": "NVDA",
+   "topic": "엔비디아 네오클라우드 수출통제 위반 신고·하위 고객 점검 요구(CNBC)",
+   "url": "https://blog.naver.com/yidiar/224522202563"
   }
  ]
 }
