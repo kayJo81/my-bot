@@ -1,0 +1,543 @@
+{
+ "date": "2026-12-19",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "트럼프 \"대만산 칩은 중국산\" 발언에 대만 외교부 \"사실 아니다\" 반박",
+  "앤트로픽, 차세대 오퍼스서 LLM 사전학습 연구 차단… 머스크 \"범위 너무 넓다\"",
+  "앤트로픽 (금) +12.78%로 시총 2조 달러 돌파, 21일 나스닥 100 편입",
+  "디인포메이션: 중국 빅테크, 삼성·SK하이닉스 메모리 장기계약 물량 축소 추진",
+  "말레이시아 사이버 위협 경보 상향, 은행 디지털 결제 건당 1만 링깃 제한"
+ ],
+ "checklist": [
+  "21일 나스닥 100 변경(앤트로픽·GM 편입, 코어위브 제외)",
+  "22일 트럼프·아이젠코트 이스라엘 총리 회담(현지 오후 4시)",
+  "23일 11월 PCE·3분기 GDP 확정치",
+  "24일 조기 폐장(현지 오후 1시) · 25일 성탄절 휴장",
+  "호르무즈 유조선 공격 확산 여부"
+ ],
+ "issues": [
+  {
+   "title": "트럼프 \"칩은 중국산\", 대만 반박",
+   "subtitle": "[신규] 18일(현지) 마러라고 발언 \"정확히는 대만산\" 뒤에도 '중국산' 반복 · 대만 외교부 \"사실이 아니다\" · 미 관리 \"정책 변화 없다\"",
+   "timeline": [
+    {
+     "t": "18일",
+     "text": "[배경] 트럼프, 러트닉 청문회 관련 질문에 \"칩은 중국에서 만든다… 정확히는 대만\""
+    },
+    {
+     "t": "19일",
+     "text": "[배경] 트럼프 \"시진핑과 만찬에서 대만은 거의 이야기하지 않았다\""
+    },
+    {
+     "t": "19일",
+     "text": "대만 외교부 \"사실이 아니다… '메이드 인 대만'은 오랜 기술 축적의 결과\""
+    },
+    {
+     "t": "20:47",
+     "text": "대만 언론 \"'중국산' 반복, 단순 말실수 아니다\""
+    }
+   ],
+   "metrics": [
+    {
+     "label": "TSMC",
+     "value": "−0.56%",
+     "note": "18일(금) 종가",
+     "dir": "down"
+    },
+    {
+     "label": "엔비디아",
+     "value": "+2.50%",
+     "note": "18일(금) 종가",
+     "dir": "up"
+    },
+    {
+     "label": "미국 정책",
+     "value": "변화 없음",
+     "note": "미 관리, 대만 중앙통신에",
+     "dir": ""
+    },
+    {
+     "label": "블랙웰",
+     "value": "중국 불허",
+     "note": "트럼프 \"아무도 갖지 못한 칩\"",
+     "dir": ""
+    }
+   ],
+   "cause": [
+    "기자가 \"대만\"이라고 바로잡았는데도 '중국산'을 다시 말해 해석 논란",
+    "트럼프 \"블랙웰은 다른 누구도 갖고 있지 않아 중국에 주고 싶지 않다\"",
+    "미중 칩 협력·대중 수출 확대 기대 속에 대만 지위 논란이 겹침"
+   ],
+   "chips": [
+    {
+     "name": "TSMC(금)",
+     "chg": "-0.56%"
+    },
+    {
+     "name": "엔비디아(금)",
+     "chg": "+2.50%"
+    }
+   ],
+   "checks": [
+    "백악관의 공식 해명 여부",
+    "22일 트럼프·아이젠코트 회담 등 다음 주 대외 일정",
+    "대만 증시 월요일 반응"
+   ],
+   "source": "뉴스트레이츠타임스, 타이완뉴스, 포커스타이완, ANI, 시나"
+  },
+  {
+   "title": "앤트로픽, 사전학습 연구 차단",
+   "subtitle": "[배경] 차세대 오퍼스부터 LLM 사전학습 연구 요청 기본 차단 · 머스크 비판 · 금요일 12.78% 급등, 21일 나스닥 100 편입",
+   "timeline": [
+    {
+     "t": "18일",
+     "text": "[배경] 'AI 연구 안전장치 확대' 발표… 다음 대형 사전학습도 최소 6주 연기"
+    },
+    {
+     "t": "18일",
+     "text": "[배경] 종가 155.07달러(+12.78%), 시총 약 2.07조 달러로 첫 2조 달러 돌파"
+    },
+    {
+     "t": "20:36",
+     "text": "중국 매체, 앤트로픽 조치와 머스크의 \"피해 범위가 너무 넓다\" 비판 전해"
+    },
+    {
+     "t": "21일",
+     "text": "나스닥 100 편입(패스트 엔트리), 코어위브는 제외"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "앤트로픽",
+     "value": "+12.78%",
+     "note": "18일(금) 종가 155.07달러",
+     "dir": "up"
+    },
+    {
+     "label": "시가총액",
+     "value": "약 2.07조 달러",
+     "note": "첫 2조 달러 돌파",
+     "dir": "up"
+    },
+    {
+     "label": "다음 사전학습",
+     "value": "최소 6주 연기",
+     "note": "업계 공통 규칙 선호",
+     "dir": ""
+    },
+    {
+     "label": "차단 범위",
+     "value": "사전학습 전 분야",
+     "note": "데이터·토크나이저·구조·최적화·스케일링",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "목표: 공개 모델이 이 분야에서 오퍼스 5.5를 크게 넘지 않게 함, 내부 연구 모델은 예외",
+    "강화학습·커널 작업은 당분간 허용, 앱에서는 차단 시 이전 클로드 모델로 전환",
+    "머스크 \"거의 모든 소프트웨어가 AI를 쓰는 만큼 기술 개발 전반에 피해 줄 수 있다\""
+   ],
+   "chips": [
+    {
+     "name": "앤트로픽(금)",
+     "chg": "+12.78%"
+    }
+   ],
+   "checks": [
+    "개발자·기업 고객 반발 정도",
+    "오픈AI·구글의 대응",
+    "편입 첫날 수급"
+   ],
+   "source": "앤트로픽, CNBC, FinanceFeeds, 더뉴스, 시나"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아 · MSFT",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "엔비디아, 네오클라우드에 수출통제 위반 의심 사례 신고 요청(CNBC)"
+     },
+     {
+      "label": "배경",
+      "text": "MSFT, 주요 제품 양자내성 암호 전환 목표 2029년 말 → 2027년 말"
+     },
+     {
+      "label": "영향",
+      "text": "18일(금) 빅테크 일제히 상승"
+     }
+    ],
+    "chips": [
+     {
+      "name": "MSFT(금)",
+      "chg": "+2.95%"
+     },
+     {
+      "name": "애플(금)",
+      "chg": "+2.75%"
+     },
+     {
+      "name": "엔비디아(금)",
+      "chg": "+2.50%"
+     },
+     {
+      "name": "아마존(금)",
+      "chg": "+1.91%"
+     },
+     {
+      "name": "메타(금)",
+      "chg": "+1.23%"
+     },
+     {
+      "name": "알파벳(금)",
+      "chg": "+0.92%"
+     }
+    ],
+    "source": "더넥스트웹, 구루포커스"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라 · 항공",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "NYT: 미 연방항공청, AI가 고고도 항공기 관제 일부 맡는 방안 내부 추진… FAA는 관제사 대체 부인"
+     },
+     {
+      "label": "사실",
+      "text": "머스크 \"중국을 크게 존경… 가장 크고 치열한 자동차 시장\""
+     },
+     {
+      "label": "배경",
+      "text": "텍사스주, 테슬라 증설에 4,000만 달러 지원(80억 달러 투자·500개 일자리)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라(금)",
+      "chg": "+4.60%"
+     }
+    ],
+    "source": "시애틀타임스(NYT), 구루포커스, 월스트리트견문"
+   },
+   {
+    "company": "우주",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "국무부, 우주 관련 품목 수출통제 완화 임시 최종 규칙"
+     },
+     {
+      "label": "영향",
+      "text": "18일(금) 우주주 일제히 급등"
+     }
+    ],
+    "chips": [
+     {
+      "name": "인튜이티브머신스(금)",
+      "chg": "+15.47%"
+     },
+     {
+      "name": "로켓랩(금)",
+      "chg": "+5.60%"
+     },
+     {
+      "name": "스페이스X(금)",
+      "chg": "+1.04%"
+     }
+    ],
+    "source": "미 국무부"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "AI 규제 · 정책",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "앤트로픽, 차세대 오퍼스서 LLM 사전학습 연구 기본 차단… 머스크 비판"
+     },
+     {
+      "label": "배경",
+      "text": "민주당, 새 의회에서 AI 규제 입법 최우선 추진(샌더스 법안 등)"
+     },
+     {
+      "label": "체크",
+      "text": "21일 앤트로픽 나스닥 100 편입"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽(금)",
+      "chg": "+12.78%"
+     }
+    ],
+    "source": "앤트로픽, NPR, 월스트리트견문"
+   }
+  ],
+  "ai_infra": [],
+  "semis": [
+   {
+    "company": "메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "디인포메이션: 알리바바·바이트댄스·텐센트, 삼성·SK하이닉스와 다년 메모리 계약 물량 축소 추진"
+     },
+     {
+      "label": "배경",
+      "text": "마이크론, 사상 최대 실적에도 스마트폰·PC 출하 감소 전망에 18일(금) 6.22% 급락"
+     },
+     {
+      "label": "체크",
+      "text": "월요일 삼성전자·SK하이닉스 주가 반응"
+     }
+    ],
+    "chips": [
+     {
+      "name": "마이크론(금)",
+      "chg": "-6.22%"
+     },
+     {
+      "name": "샌디스크(금)",
+      "chg": "-4.38%"
+     },
+     {
+      "name": "SK하이닉스 ADR(금)",
+      "chg": "-3.33%"
+     }
+    ],
+    "source": "서울경제, 모틀리풀"
+   }
+  ],
+  "others": [
+   {
+    "company": "사이버 · 크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "말레이시아 국가안보회의 사이버 위협 경보 상향, 은행 디지털 결제 건당 1만 링깃 제한"
+     },
+     {
+      "label": "사실",
+      "text": "비트코인 주말 3% 올라 4만 7천 달러대, 이더리움도 3% 상승"
+     },
+     {
+      "label": "사실",
+      "text": "이란 측 \"호르무즈 인근 유조선 2척 기뢰 피격·화재\" 주장"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "+3.05%"
+     },
+     {
+      "name": "이더리움",
+      "chg": "+3.08%"
+     }
+    ],
+    "source": "프리말레이시아투데이, 더스타, 야후 파이낸스, 시나"
+   }
+  ]
+ },
+ "empty_notes": {
+  "ai_infra": "18일(금) 코어위브 +7.56%로 주간 36% 급등, 소형 원전주 급등(뉴스케일 +15.49%, 나노뉴클리어 +14.20%)"
+ },
+ "greeting": "2026년 12월 19일 토요일 주요 소식입니다.\n한국 시간 15:30부터 21:22까지 나온 소식을 모았습니다.\n미국 증시는 주말 휴장이며, 미국 종목 등락률은 18일(금) 종가 기준입니다.",
+ "commentary": {
+  "summary": "미국 증시가 쉬는 주말, 트럼프 대통령의 '대만산 칩은 중국산' 발언과 대만 정부의 반박이 가장 큰 화제였습니다. 앤트로픽은 차세대 모델에서 AI 사전학습 연구를 막겠다고 밝혀 머스크의 비판을 받았지만, 주가는 금요일 13% 가까이 오르며 시가총액 2조 달러를 처음 넘겼습니다. 월요일에는 앤트로픽이 나스닥 100에 편입되고, 성탄절 주간이라 거래는 얇을 전망입니다.",
+  "issue1#1": "트럼프 대통령은 18일(현지) 마러라고에서 러트닉 장관의 청문회와 엔비디아 칩 밀수 문제를 묻는 질문에 '칩은 중국에서 만든다'고 했다가 '정확히는 대만'이라고 고쳤지만, 이후 다시 '중국산'이라고 말했습니다. 대만 외교부는 19일 '사실이 아니다'라며 대만산 반도체는 오랜 기술 축적과 품질, 보안 신뢰의 결과라고 반박했습니다.",
+  "issue1#2": "미국 관리는 대만 중앙통신에 칩 수출과 대만 정책에 변화가 없다고 밝혔습니다. 트럼프 대통령은 최신 칩인 블랙웰은 중국에 주고 싶지 않다고 했고, 시진핑 주석과의 만찬에서는 대만 문제를 거의 다루지 않았다고 말했습니다. 미중 칩 협력 기대가 커진 시점이라 TSMC와 대만 증시가 월요일 어떻게 반응할지 지켜볼 대목입니다.",
+  "issue2#1": "앤트로픽은 다음 오퍼스 모델부터 사전학습 데이터, 토크나이저, 모델 구조, 최적화, 스케일링 등 LLM 사전학습 연구 요청을 기본적으로 막겠다고 밝혔습니다. 공개 모델이 이 분야에서 오퍼스 5.5를 크게 넘지 않게 하려는 것이며, 다음 대형 사전학습 일정도 최소 6주 늦추고 업계 공통 규칙을 원한다고 했습니다.",
+  "issue2#2": "머스크는 앤트로픽의 안전장치가 경쟁과 무관한 작업까지 막아 왔다며 '피해 범위가 너무 넓다'고 비판했습니다. 그래도 주가는 나스닥 100 편입을 앞두고 금요일 12.78% 올라 시가총액이 처음 2조 달러를 넘었습니다. 월요일 편입 첫날의 수급과 개발자들의 반응이 관심사입니다.",
+  "megatech": "엔비디아는 네오클라우드에 고객의 고객까지 확인하고 수출통제 위반 의심 사례를 신고하라고 요청했습니다. MSFT는 주요 제품의 양자내성 암호 전환 목표를 2년 앞당겼습니다. 금요일 빅테크는 일제히 올랐고, MSFT와 애플이 3% 가까이 상승했습니다.",
+  "mobility": "뉴욕타임스는 미 연방항공청이 고고도 항공기 관제 일부를 AI에 맡기는 방안을 내부적으로 추진하고 있다고 보도했고, FAA는 관제사를 대체할 계획은 없다고 밝혔습니다. 머스크는 중국을 크게 존경한다며 가장 크고 치열한 자동차 시장이라고 말했습니다. 테슬라는 금요일 텍사스주 지원 소식 속에 4.60% 올랐습니다.",
+  "ai_software": "앤트로픽의 사전학습 연구 차단은 AI 기업 스스로 모델 능력의 확산 속도를 조절하겠다는 첫 사례라는 점에서 업계 반응이 주목됩니다. 민주당은 새 의회에서 AI 규제 입법을 최우선 과제로 삼겠다고 밝혀 왔습니다.",
+  "ai_infra": "주말 사이 AI 인프라 관련 새 소식은 없었습니다. 금요일에는 코어위브가 나스닥 100 편출을 앞두고도 7.56% 올라 주간 36% 급등했고, 소형 원전주가 두 자릿수로 뛰었습니다.",
+  "semis": "디인포메이션은 알리바바·바이트댄스·텐센트가 삼성전자·SK하이닉스와 맺은 다년 메모리 계약의 물량을 줄이려 한다고 보도했습니다. 회사들은 확인하지 않았지만, 마이크론의 실적 경고와 맞물려 메모리 가격 정점 논쟁을 키울 수 있습니다.",
+  "others": "말레이시아는 국가 사이버 위협 경보를 높였고, 은행들은 디지털 결제를 건당 1만 링깃으로 임시 제한했습니다. 비트코인은 주말 동안 3% 올라 4만 7천 달러대를 회복했습니다. 이란 측은 호르무즈 인근에서 유조선 2척이 기뢰에 부딪혀 불이 났다고 주장했지만, 다른 출처로는 확인되지 않았습니다."
+ },
+ "sources": [
+  {
+   "title": "Trump labels Taiwan-made chips 'made in China'",
+   "outlet": "뉴스트레이츠타임스",
+   "url": "https://www.nst.com.my/world/world/2026/12/1602172/trump-labels-taiwan-made-chips-made-china"
+  },
+  {
+   "title": "Taiwan rejects Trump's remarks on 'made in China' AI chips",
+   "outlet": "뉴스트레이츠타임스",
+   "url": "https://www.nst.com.my/world/world/2026/12/1602427/taiwan-rejects-trumps-remarks-made-china-ai-chips"
+  },
+  {
+   "title": "Taiwan News: Trump chips remark",
+   "outlet": "타이완뉴스",
+   "url": "https://www.taiwannews.com.tw/news/6490707"
+  },
+  {
+   "title": "Taiwan MOFA responds to Trump chip remarks",
+   "outlet": "포커스타이완",
+   "url": "https://focustaiwan.tw/politics/202612190008"
+  },
+  {
+   "title": "Trump: didn't really talk about Taiwan with Xi",
+   "outlet": "ANI",
+   "url": "https://www.aninews.in/news/world/us/didnt-really-talk-about-taiwan-trump-downplays-beijings-readout-of-xi-dinner20261219090357/"
+  },
+  {
+   "title": "台舆论称特朗普提中国台湾并非口误",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9524666.d.html"
+  },
+  {
+   "title": "Expanding our safeguards on AI research",
+   "outlet": "앤트로픽",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "title": "Anthropic expands Claude safeguards on AI research",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html"
+  },
+  {
+   "title": "Elon Musk spots a bigger risk in Anthropic's latest Claude AI policy",
+   "outlet": "더뉴스",
+   "url": "https://www.thenews.com.pk/latest/1428268-elon-musk-spots-a-bigger-risk-in-anthropics-latest-claude-ai-policy"
+  },
+  {
+   "title": "Anthropic将禁止在下一代Opus模型中进行大模型预训练研究",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3217976"
+  },
+  {
+   "title": "Anthropic stock $155 ahead of Nasdaq-100 entry",
+   "outlet": "FinanceFeeds",
+   "url": "https://financefeeds.com/anthropic-ant-stock-155-saturday-week-ahead-nasdaq-100-entry-monday-bull-175-bear-137/"
+  },
+  {
+   "title": "Anthropic closes at record $155.07 before Nasdaq-100 debut",
+   "outlet": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-anthropic-closes-at-record-155-07-before-nasdaq-100-debut/"
+  },
+  {
+   "title": "Nasdaq announces annual reconstitution of the Nasdaq-100",
+   "outlet": "모닝스타(GlobeNewswire)",
+   "url": "https://www.morningstar.com/news/globe-newswire/9894784/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index"
+  },
+  {
+   "title": "美股将迎重要调整，Anthropic等五家公司纳入纳指100",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshtn0159177.d.html"
+  },
+  {
+   "title": "Nvidia asks neoclouds to vet downstream customers",
+   "outlet": "더넥스트웹",
+   "url": "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc"
+  },
+  {
+   "title": "Microsoft moves post-quantum encryption deadline to 2027",
+   "outlet": "구루포커스",
+   "url": "https://gurufocus.com/news/9264626/msft-microsoft-moves-postquantum-encryption-deadline-to-2027"
+  },
+  {
+   "title": "FAA officials privately push for AI to take over some air traffic duties",
+   "outlet": "시애틀타임스(NYT)",
+   "url": "https://www.seattletimes.com/nation-world/nation-politics/faa-officials-privately-push-for-ai-to-take-over-some-air-traffic-duties/"
+  },
+  {
+   "title": "美航管局据悉推动让AI接管部分空管职责",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshur8807470.d.html"
+  },
+  {
+   "title": "Musk calls China world's biggest, toughest market",
+   "outlet": "구루포커스",
+   "url": "https://www.gurufocus.com/news/9265324/tsla-musk-calls-china-worlds-biggest-toughest-market"
+  },
+  {
+   "title": "马斯克：我对中国怀有极大敬意",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkesamq0242620.d.html"
+  },
+  {
+   "title": "Texas grant for Tesla expansion",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3217820"
+  },
+  {
+   "title": "Modernizing U.S. space-related export controls",
+   "outlet": "미 국무부",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/modernizing-u-s-space-related-export-controls-updates-to-categories-iv-and-xv-of-the-u-s-munitions-list-usml"
+  },
+  {
+   "title": "Regulating AI will be a top priority for congressional Democrats",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/11/16/nx-s1-6037801/regulating-ai-will-being-a-top-priority-for-congressional-democrats-in-the-new-year"
+  },
+  {
+   "title": "美民主党拟在新一届国会优先推动AI监管立法",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3217969"
+  },
+  {
+   "title": "Chinese big tech seeks to cut memory orders from Samsung, SK",
+   "outlet": "서울경제",
+   "url": "https://en.sedaily.com/world/2026/12/19/chinese-big-tech-seeks-to-cut-memory-orders-from-samsung-sk"
+  },
+  {
+   "title": "Why Micron stock is down today",
+   "outlet": "모틀리풀",
+   "url": "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
+  },
+  {
+   "title": "Banks impose temporary RM10,000 limit on digital payments",
+   "outlet": "프리말레이시아투데이",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/19/banks-impose-temporary-rm10-000-limit-on-digital-payments"
+  },
+  {
+   "title": "Banks to impose temporary transaction limit amid rising cyber threats",
+   "outlet": "더스타",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/19/banks-to-impose-temporary-transaction-limit-amid-rising-cyber-threats"
+  },
+  {
+   "title": "Bitcoin USD",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/quote/BTC-USD/"
+  },
+  {
+   "title": "伊朗称霍尔木兹海峡附近海域两艘油轮起火",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3217951"
+  },
+  {
+   "title": "IRGC: two tankers hit mines in Hormuz",
+   "outlet": "샤파크",
+   "url": "https://shafaq.com/en/Middle-East/IRGC-Two-tankers-hit-mines-in-Hormuz"
+  },
+  {
+   "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday",
+   "outlet": "타임스오브이스라엘",
+   "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+  },
+  {
+   "title": "BEA release schedule",
+   "outlet": "미 경제분석국",
+   "url": "https://www.bea.gov/news/schedule/full"
+  },
+  {
+   "title": "NYSE holidays and trading hours",
+   "outlet": "NYSE",
+   "url": "https://www.nyse.com/markets/hours-calendars"
+  }
+ ]
+}

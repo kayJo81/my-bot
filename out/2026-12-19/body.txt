@@ -1,0 +1,87 @@
+2026년 12월 19일 개장 전 섹터별 이슈체크
+
+2026년 12월 19일 토요일 주요 소식입니다.
+한국 시간 15:30부터 21:22까지 나온 소식을 모았습니다.
+미국 증시는 주말 휴장이며, 미국 종목 등락률은 18일(금) 종가 기준입니다.
+
+[그림1]
+
+미국 증시가 쉬는 주말, 트럼프 대통령의 '대만산 칩은 중국산' 발언과 대만 정부의 반박이 가장 큰 화제였습니다. 앤트로픽은 차세대 모델에서 AI 사전학습 연구를 막겠다고 밝혀 머스크의 비판을 받았지만, 주가는 금요일 13% 가까이 오르며 시가총액 2조 달러를 처음 넘겼습니다. 월요일에는 앤트로픽이 나스닥 100에 편입되고, 성탄절 주간이라 거래는 얇을 전망입니다.
+
+[그림2]
+
+트럼프 대통령은 18일(현지) 마러라고에서 러트닉 장관의 청문회와 엔비디아 칩 밀수 문제를 묻는 질문에 '칩은 중국에서 만든다'고 했다가 '정확히는 대만'이라고 고쳤지만, 이후 다시 '중국산'이라고 말했습니다. 대만 외교부는 19일 '사실이 아니다'라며 대만산 반도체는 오랜 기술 축적과 품질, 보안 신뢰의 결과라고 반박했습니다.
+
+[그림3]
+
+미국 관리는 대만 중앙통신에 칩 수출과 대만 정책에 변화가 없다고 밝혔습니다. 트럼프 대통령은 최신 칩인 블랙웰은 중국에 주고 싶지 않다고 했고, 시진핑 주석과의 만찬에서는 대만 문제를 거의 다루지 않았다고 말했습니다. 미중 칩 협력 기대가 커진 시점이라 TSMC와 대만 증시가 월요일 어떻게 반응할지 지켜볼 대목입니다.
+
+[그림4]
+
+앤트로픽은 다음 오퍼스 모델부터 사전학습 데이터, 토크나이저, 모델 구조, 최적화, 스케일링 등 LLM 사전학습 연구 요청을 기본적으로 막겠다고 밝혔습니다. 공개 모델이 이 분야에서 오퍼스 5.5를 크게 넘지 않게 하려는 것이며, 다음 대형 사전학습 일정도 최소 6주 늦추고 업계 공통 규칙을 원한다고 했습니다.
+
+[그림5]
+
+머스크는 앤트로픽의 안전장치가 경쟁과 무관한 작업까지 막아 왔다며 '피해 범위가 너무 넓다'고 비판했습니다. 그래도 주가는 나스닥 100 편입을 앞두고 금요일 12.78% 올라 시가총액이 처음 2조 달러를 넘었습니다. 월요일 편입 첫날의 수급과 개발자들의 반응이 관심사입니다.
+
+[그림6]
+
+엔비디아는 네오클라우드에 고객의 고객까지 확인하고 수출통제 위반 의심 사례를 신고하라고 요청했습니다. MSFT는 주요 제품의 양자내성 암호 전환 목표를 2년 앞당겼습니다. 금요일 빅테크는 일제히 올랐고, MSFT와 애플이 3% 가까이 상승했습니다.
+
+[그림7]
+
+뉴욕타임스는 미 연방항공청이 고고도 항공기 관제 일부를 AI에 맡기는 방안을 내부적으로 추진하고 있다고 보도했고, FAA는 관제사를 대체할 계획은 없다고 밝혔습니다. 머스크는 중국을 크게 존경한다며 가장 크고 치열한 자동차 시장이라고 말했습니다. 테슬라는 금요일 텍사스주 지원 소식 속에 4.60% 올랐습니다.
+
+[그림8]
+
+앤트로픽의 사전학습 연구 차단은 AI 기업 스스로 모델 능력의 확산 속도를 조절하겠다는 첫 사례라는 점에서 업계 반응이 주목됩니다. 민주당은 새 의회에서 AI 규제 입법을 최우선 과제로 삼겠다고 밝혀 왔습니다.
+
+[그림9]
+
+주말 사이 AI 인프라 관련 새 소식은 없었습니다. 금요일에는 코어위브가 나스닥 100 편출을 앞두고도 7.56% 올라 주간 36% 급등했고, 소형 원전주가 두 자릿수로 뛰었습니다.
+
+[그림10]
+
+디인포메이션은 알리바바·바이트댄스·텐센트가 삼성전자·SK하이닉스와 맺은 다년 메모리 계약의 물량을 줄이려 한다고 보도했습니다. 회사들은 확인하지 않았지만, 마이크론의 실적 경고와 맞물려 메모리 가격 정점 논쟁을 키울 수 있습니다.
+
+[그림11]
+
+말레이시아는 국가 사이버 위협 경보를 높였고, 은행들은 디지털 결제를 건당 1만 링깃으로 임시 제한했습니다. 비트코인은 주말 동안 3% 올라 4만 7천 달러대를 회복했습니다. 이란 측은 호르무즈 인근에서 유조선 2척이 기뢰에 부딪혀 불이 났다고 주장했지만, 다른 출처로는 확인되지 않았습니다.
+
+출처 링크 (2026-12-19 KST)
+· Trump labels Taiwan-made chips 'made in China' (뉴스트레이츠타임스): https://www.nst.com.my/world/world/2026/12/1602172/trump-labels-taiwan-made-chips-made-china
+· Taiwan rejects Trump's remarks on 'made in China' AI chips (뉴스트레이츠타임스): https://www.nst.com.my/world/world/2026/12/1602427/taiwan-rejects-trumps-remarks-made-china-ai-chips
+· Taiwan News: Trump chips remark (타이완뉴스): https://www.taiwannews.com.tw/news/6490707
+· Taiwan MOFA responds to Trump chip remarks (포커스타이완): https://focustaiwan.tw/politics/202612190008
+· Trump: didn't really talk about Taiwan with Xi (ANI): https://www.aninews.in/news/world/us/didnt-really-talk-about-taiwan-trump-downplays-beijings-readout-of-xi-dinner20261219090357/
+· 台舆论称特朗普提中国台湾并非口误 (시나): https://finance.sina.cn/7x24/2026-12-19/detail-inkespas9524666.d.html
+· Expanding our safeguards on AI research (앤트로픽): https://www.anthropic.com/news/expanding-safeguards-ai-research
+· Anthropic expands Claude safeguards on AI research (CNBC): https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html
+· Elon Musk spots a bigger risk in Anthropic's latest Claude AI policy (더뉴스): https://www.thenews.com.pk/latest/1428268-elon-musk-spots-a-bigger-risk-in-anthropics-latest-claude-ai-policy
+· Anthropic将禁止在下一代Opus模型中进行大模型预训练研究 (월스트리트견문): https://wallstreetcn.com/livenews/3217976
+· Anthropic stock $155 ahead of Nasdaq-100 entry (FinanceFeeds): https://financefeeds.com/anthropic-ant-stock-155-saturday-week-ahead-nasdaq-100-entry-monday-bull-175-bear-137/
+· Anthropic closes at record $155.07 before Nasdaq-100 debut (FourWeekMBA): https://fourweekmba.com/ai-anthropic-closes-at-record-155-07-before-nasdaq-100-debut/
+· Nasdaq announces annual reconstitution of the Nasdaq-100 (모닝스타(GlobeNewswire)): https://www.morningstar.com/news/globe-newswire/9894784/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index
+· 美股将迎重要调整，Anthropic等五家公司纳入纳指100 (시나): https://finance.sina.cn/7x24/2026-12-19/detail-inkeshtn0159177.d.html
+· Nvidia asks neoclouds to vet downstream customers (더넥스트웹): https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc
+· Microsoft moves post-quantum encryption deadline to 2027 (구루포커스): https://gurufocus.com/news/9264626/msft-microsoft-moves-postquantum-encryption-deadline-to-2027
+· FAA officials privately push for AI to take over some air traffic duties (시애틀타임스(NYT)): https://www.seattletimes.com/nation-world/nation-politics/faa-officials-privately-push-for-ai-to-take-over-some-air-traffic-duties/
+· 美航管局据悉推动让AI接管部分空管职责 (시나): https://finance.sina.cn/7x24/2026-12-19/detail-inkeshur8807470.d.html
+· Musk calls China world's biggest, toughest market (구루포커스): https://www.gurufocus.com/news/9265324/tsla-musk-calls-china-worlds-biggest-toughest-market
+· 马斯克：我对中国怀有极大敬意 (시나): https://finance.sina.cn/7x24/2026-12-19/detail-inkesamq0242620.d.html
+· Texas grant for Tesla expansion (월스트리트견문): https://wallstreetcn.com/livenews/3217820
+· Modernizing U.S. space-related export controls (미 국무부): https://www.state.gov/releases/office-of-the-spokesman/2026/12/modernizing-u-s-space-related-export-controls-updates-to-categories-iv-and-xv-of-the-u-s-munitions-list-usml
+· Regulating AI will be a top priority for congressional Democrats (NPR): https://www.npr.org/2026/11/16/nx-s1-6037801/regulating-ai-will-being-a-top-priority-for-congressional-democrats-in-the-new-year
+· 美民主党拟在新一届国会优先推动AI监管立法 (월스트리트견문): https://wallstreetcn.com/livenews/3217969
+· Chinese big tech seeks to cut memory orders from Samsung, SK (서울경제): https://en.sedaily.com/world/2026/12/19/chinese-big-tech-seeks-to-cut-memory-orders-from-samsung-sk
+· Why Micron stock is down today (모틀리풀): https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/
+· Banks impose temporary RM10,000 limit on digital payments (프리말레이시아투데이): https://www.freemalaysiatoday.com/category/nation/2026/12/19/banks-impose-temporary-rm10-000-limit-on-digital-payments
+· Banks to impose temporary transaction limit amid rising cyber threats (더스타): https://www.thestar.com.my/news/nation/2026/12/19/banks-to-impose-temporary-transaction-limit-amid-rising-cyber-threats
+· Bitcoin USD (야후 파이낸스): https://finance.yahoo.com/quote/BTC-USD/
+· 伊朗称霍尔木兹海峡附近海域两艘油轮起火 (월스트리트견문): https://wallstreetcn.com/livenews/3217951
+· IRGC: two tankers hit mines in Hormuz (샤파크): https://shafaq.com/en/Middle-East/IRGC-Two-tankers-hit-mines-in-Hormuz
+· Eisenkot to meet Trump at Mar-a-Lago on Tuesday (타임스오브이스라엘): https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/
+· BEA release schedule (미 경제분석국): https://www.bea.gov/news/schedule/full
+· NYSE holidays and trading hours (NYSE): https://www.nyse.com/markets/hours-calendars
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체, 그림11=크립토
