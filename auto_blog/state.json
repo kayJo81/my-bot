@@ -1,5 +1,5 @@
 {
- "last_ts": 1797642459,
+ "last_ts": 1797645963,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1428,6 +1428,12 @@
    "ticker": "ORCL",
    "topic": "[업데이트] 그린 칠레 가스관 가동 목표 2027년 2월 1일→5월 17일 연기",
    "url": "https://blog.naver.com/yidiar/224521027553"
+  },
+  {
+   "date": "2026-12-19",
+   "ticker": "ANT",
+   "topic": "앤트로픽 AI 연구 안전장치 확대: 다음 Opus LLM 사전훈련 연구 차단, 공개 모델 훈련 조정, 사전훈련 6주 이상 연기",
+   "url": "https://blog.naver.com/yidiar/224522616542"
   }
  ]
 }
