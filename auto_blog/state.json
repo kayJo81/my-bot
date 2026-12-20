@@ -1,5 +1,5 @@
 {
- "last_ts": 1797760620,
+ "last_ts": 1797764848,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1446,6 +1446,12 @@
    "ticker": "OPENAI",
    "topic": "오픈AI BSD 추측 랭크 부분 증명 주장(약 900쪽 원고, 검증 전)",
    "url": "https://blog.naver.com/yidiar/224523701150"
+  },
+  {
+   "date": "2026-12-20",
+   "ticker": "OPENAI",
+   "topic": "FT: 오픈AI 대출 조건 강화, 일부 AI 칩 담보 대출 만기 5년→3년(보도)",
+   "url": "https://blog.naver.com/yidiar/224524183888"
   }
  ]
 }
