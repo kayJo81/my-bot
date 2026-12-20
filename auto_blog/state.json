@@ -1,5 +1,5 @@
 {
- "last_ts": 1797779325,
+ "last_ts": 1797782695,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1452,6 +1452,12 @@
    "ticker": "OPENAI",
    "topic": "FT: 오픈AI 대출 조건 강화, 일부 AI 칩 담보 대출 만기 5년→3년(보도)",
    "url": "https://blog.naver.com/yidiar/224524183888"
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "NVDA",
+   "topic": "[업데이트] 스콧 위원장 '루트닉 증언 진실 여부 판단 어려워'(NBC 미트 더 프레스)",
+   "url": "https://blog.naver.com/yidiar/224520950731"
   }
  ]
 }
