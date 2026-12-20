@@ -1,0 +1,82 @@
+2026년 12월 20일 개장 전 섹터별 이슈체크
+
+2026년 12월 20일 일요일 주요 소식입니다.
+한국 시간 15:30부터 21:22까지 나온 소식을 모았습니다.
+미국 증시는 주말 휴장이며, 미국 종목 등락률은 18일(금) 종가 기준입니다.
+
+[그림1]
+
+주말 사이 AI 산업의 돈줄과 규제를 둘러싼 소식이 이어졌습니다. FT는 오픈AI 관련 칩 담보 대출에 대출 기관들이 더 짧은 만기를 요구하고 있다고 보도했고, 미 상원에서는 국방수권법 처리가 무산되며 함께 실린 칩 수출통제 법안 3건이 표류하게 됐습니다. 앤트로픽의 사전학습 연구 차단에는 개발자들의 반발이 커지고 있습니다. 내일은 앤트로픽이 나스닥 100에 편입되는 첫날입니다.
+
+[그림2]
+
+FT에 따르면 일부 대출 기관은 오픈AI가 최종 사용자인 칩 담보 대출의 만기를 통상 5년에서 최대 3년으로 줄이라고 요구하고 있고, 사모신용 업체들은 장비 리스가 끝나기 전 전액 상환을 요구하고 있습니다. 대출 조건을 칩을 실제로 쓰는 고객의 신용도에 맞추는 구조여서, 오픈AI에 대한 시장의 의구심이 금리와 만기로 바로 옮겨 붙는 셈입니다.
+
+[그림3]
+
+지난주 오픈AI가 은행에 신용한도 확대를 요청했다가 일부 은행이 난색을 보였고, 최대 200억 달러 규모의 투자 라운드도 마무리가 늦어지고 있다는 보도가 이어졌습니다. 오픈AI는 FT 보도에 답하지 않았습니다. 오픈AI와 대형 계약을 맺은 오라클과 코어위브 등 인프라 기업의 주가가 월요일 어떻게 반응할지 지켜볼 대목입니다.
+
+[그림4]
+
+미 상원은 1.15조 달러 규모의 2027 회계연도 국방수권법 절차 표결에서 찬성 56표에 그쳐 필요한 60표를 얻지 못했습니다. 트럼프 대통령의 이란 공격 권한을 제한하는 수정안을 놓고 양당이 합의하지 못한 탓으로, 1961년 이후 이어진 연례 처리 기록이 끊길 위기입니다.
+
+[그림5]
+
+이 법안에는 수출 칩의 위치를 확인하는 칩 보안법, 반도체 장비 대중 수출을 막는 MATCH법, AI 칩 수출통제를 법률로 고정하는 AI 오버워치법이 함께 실려 있었습니다. 의원들이 세 법안을 따로 처리하려 했지만 반대 의견이 나왔고, 1월 3일 민주당이 의회를 장악하기 전에 처리될지는 불투명합니다. 엔비디아와 장비주에는 단기 규제 부담이 줄어드는 재료일 수 있습니다.
+
+[그림6]
+
+엔비디아 AI 공식 계정은 '연구를 제한하려는 시도는 이해하기 어렵다'는 글을 올려, 이름은 밝히지 않았지만 앤트로픽의 조치를 겨냥한 것으로 받아들여졌습니다. 국방수권법이 막히면서 엔비디아 칩의 위치 확인을 의무화하는 법안도 함께 멈춰 섰습니다.
+
+[그림7]
+
+니오의 리빈 회장은 '칩 가격이 몇 배 올랐는데 공급해 주는 것만도 고맙다'며, 메모리 가격 상승이 수십억 위안의 부담이 됐다고 말했습니다. AI 서버발 메모리 가격 급등의 부담이 전기차 업계까지 번지고 있다는 뜻입니다. 테슬라는 금요일 텍사스주 지원 소식 속에 4.60% 올랐습니다.
+
+[그림8]
+
+한 웹 개발사는 앤트로픽만 사용을 금지하는 'MIT+노 클로드' 라이선스를 공개했고, AI 연구자 네이선 램버트는 앤트로픽의 조치를 '근시안적'이라고 비판했습니다. 앤트로픽은 아직 반발에 대한 입장을 내지 않았습니다. 주가는 금요일 12.78% 급등했고, 월요일 나스닥 100에 편입됩니다.
+
+[그림9]
+
+칩 담보 대출의 조건이 칩을 쓰는 최종 고객의 신용도에 따라 정해지면서, 오픈AI처럼 적자를 내는 AI 연구소에 의존하는 인프라 기업의 조달 비용이 오를 수 있습니다. 금요일 네오클라우드는 일제히 올라 코어위브가 7.56% 상승했습니다.
+
+[그림10]
+
+니오의 발언은 메모리 가격 상승이 스마트폰·PC를 넘어 자동차 원가까지 압박하고 있음을 보여 줍니다. 국방수권법 무산으로 반도체 장비 대중 수출을 막는 MATCH법의 처리도 불투명해졌습니다. 메모리주는 금요일 마이크론의 실적 경고에 일제히 밀렸습니다.
+
+[그림11]
+
+사우디 주도 연합군은 후티 반군의 드론이 제다의 가스 업체를 타격했고, 리야드로 향하던 드론도 격추했다고 밝혔습니다. 루비오 국무장관은 호르무즈 원유 흐름이 80% 회복됐고 막힌 것은 이란산뿐이라고 말했습니다. 비트코인은 주말 4만 6천 달러대에서 약보합입니다.
+
+출처 링크 (2026-12-20 KST)
+· OpenAI faces harsher demands from lenders, FT reports (더스탠더드): https://www.thestandard.com.hk/finance/article/351893/OpenAI-faces-harsher-demands-from-lenders-FT-reports
+· OpenAI encounters tougher lender demands - FT (FinancialJuice): https://www.financialjuice.com/News/9902219/OpenAI-encounters-tougher-lender-demands-as-concerns-about-its-future-rise---FT.aspx?xy=rss
+· 报道：OpenAI面临更严苛的融资条件 (시나): https://finance.sina.cn/7x24/2026-12-20/detail-inkeurzp8138752.d.html
+· OpenAI lender demands (FT) (롱브리지): https://longbridge.com/en/news/309292547
+· OpenAI faces resistance from banks in bid for additional credit (로이터(자메이카글리너)): https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say
+· Senate blocks defense policy bill, approves FISA renewal (CNBC): https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html
+· Senate NDAA defense bill vote fails (더힐): https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/
+· Fate of export control bills unclear after NDAA failure (세마포): https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure
+· NDAA China AI chip curbs (VLSI): https://www.vlsi.kr/en/ndaa-china-ai-chip-curbs-en/
+· 美国参议院未能推进国防授权法投票 (월스트리트견문): https://wallstreetcn.com/livenews/3218065
+· Techmeme: reactions to Anthropic research safeguards (테크밈): https://www.techmeme.com/261219/p12
+· Developers publish MIT No Claude license after Anthropic research block (MLQ): https://mlq.ai/news/developers-publish-mit-no-claude-license-after-anthropic-research-block/
+· Anthropic adds unpopular new safeguard (기즈모도): https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556
+· 开源社区推出MIT+禁止Claude许可证 (시나): https://finance.sina.cn/7x24/2026-12-20/detail-inkeufkp9751628.d.html
+· 蔚来李斌：芯片价格涨了好几倍 (21세기경제보도): https://www.21jingji.com/article/20261220/herald/f675993685aa3f2591efc8d9e66e280e.html
+· 蔚来李斌：芯片价格涨了好几倍，还得感谢人家愿意供货 (월스트리트견문): https://wallstreetcn.com/livenews/3218062
+· Texas grant for Tesla expansion (월스트리트견문): https://wallstreetcn.com/livenews/3217820
+· Chinese big tech seeks to cut memory orders from Samsung, SK (서울경제): https://en.sedaily.com/world/2026/12/19/chinese-big-tech-seeks-to-cut-memory-orders-from-samsung-sk
+· Why Micron stock is down today (모틀리풀): https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/
+· Saudi-led coalition says Houthi drone struck gas company in Jeddah (로이터(US News)): https://www.usnews.com/news/world/articles/2026-12-20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah
+· Houthis launched drone attack on Khazeen Gas Company in Jeddah (ANI): https://www.aninews.in/news/world/middle-east/houthis-launched-drone-attack-on-khazeen-gas-company-in-jeddah-says-saudi-amid-rising-tensions16020261220154818/
+· Gas firm in Jeddah hit by drone from Yemen's Houthi (FinancialJuice): https://www.financialjuice.com/News/9902166/Gas-firm-in-Jeddah-hit-by-drone-from-Yemens-Houthi-Saudi-led-coalition.aspx?xy=rss
+· Rubio says Strait of Hormuz oil flows are 80% back (비즈니스투데이): https://www.businesstoday.in/world/story/rubio-says-strait-of-hormuz-oil-flows-are-80-back-leaving-only-iranian-crude-blocked-574567-2026-12-20
+· Bitcoin price drops on AI security fears (크립토뉴스): https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/
+· Bitcoin USD (야후 파이낸스): https://finance.yahoo.com/quote/BTC-USD/
+· Nasdaq announces annual reconstitution of the Nasdaq-100 (모닝스타(GlobeNewswire)): https://www.morningstar.com/news/globe-newswire/9894784/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index
+· Trump–Eisenkot meeting at Mar-a-Lago (이스라엘하욤): https://www.israelhayom.com/2026/12/20/trump-eisenkot-meeting-mar-a-lago-iran-saudi-gaza/
+· BEA release schedule (미 경제분석국): https://www.bea.gov/news/schedule/full
+· NYSE holidays and trading hours (NYSE): https://www.nyse.com/markets/hours-calendars
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체, 그림11=크립토

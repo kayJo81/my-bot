@@ -1,0 +1,533 @@
+{
+ "date": "2026-12-20",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "FT: 오픈AI 대출 조건 강화… 칩 담보 대출 만기 5년 → 최대 3년 요구",
+  "미 상원 국방수권법 절차 표결 무산(56대 42), 칩 수출통제 법안 3건 표류",
+  "앤트로픽 사전학습 연구 차단 반발… '앤트로픽 사용 금지' MIT 라이선스 등장",
+  "니오 리빈 \"칩 가격 몇 배 올라… 공급해 주는 것만도 고마워\"",
+  "후티 드론 사우디 제다 가스시설 타격, 비트코인 4만 6천 달러대 약세"
+ ],
+ "checklist": [
+  "21일 나스닥 100 변경(앤트로픽·GM 편입, 코어위브 제외)",
+  "21일 하원, 칩 수출통제 법안 신속 처리 표결 여부",
+  "22일 트럼프·아이젠코트 회담(현지 오후 4시)",
+  "23일 11월 PCE·3분기 GDP 확정치",
+  "24일 조기 폐장 · 25일 성탄절 휴장"
+ ],
+ "issues": [
+  {
+   "title": "오픈AI, 대출 문턱 높아졌다",
+   "subtitle": "[신규] FT: 칩 담보 대출 만기 5년 → 최대 3년 요구 · 사모신용은 장비 리스 만료 전 전액 상환 요구 · 투자 유치·신용한도 확대도 난항",
+   "timeline": [
+    {
+     "t": "16일",
+     "text": "[배경] 로이터: 오픈AI 신용한도 확대 요청에 일부 은행 난색"
+    },
+    {
+     "t": "16일",
+     "text": "[배경] FT: 기업가치 1.25조 달러, 최대 200억 달러 투자 라운드 마무리 어려움"
+    },
+    {
+     "t": "20:02",
+     "text": "FT: 대출 기관들, 오픈AI 관련 칩 담보 대출에 더 엄격한 조건 요구"
+    },
+    {
+     "t": "20:04",
+     "text": "중국 매체 \"대출 만기 5년 → 3년으로 단축\" 보도"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "칩 담보 대출 만기",
+     "value": "5년 → 최대 3년",
+     "note": "일부 대출 기관 요구",
+     "dir": "down"
+    },
+    {
+     "label": "기존 신용한도",
+     "value": "약 52억 달러",
+     "note": "7월 기준, 미사용",
+     "dir": ""
+    },
+    {
+     "label": "투자 라운드",
+     "value": "최대 200억 달러",
+     "note": "기업가치 1.25조 달러, 마무리 난항",
+     "dir": "down"
+    },
+    {
+     "label": "오라클",
+     "value": "+0.45%",
+     "note": "18일(금) 종가",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "대출 조건을 칩 최종 사용자의 신용도에 맞춰 정하면서 오픈AI 리스크가 직접 반영",
+    "사모신용은 관련 장비 리스가 끝나기 전 전액 상환을 요구",
+    "로이터는 독자 확인 못 함, 오픈AI는 논평 요청에 응답 안 해"
+   ],
+   "chips": [
+    {
+     "name": "오라클(금)",
+     "chg": "+0.45%"
+    },
+    {
+     "name": "코어위브(금)",
+     "chg": "+7.56%"
+    },
+    {
+     "name": "엔비디아(금)",
+     "chg": "+2.50%"
+    }
+   ],
+   "checks": [
+    "오픈AI 공식 해명 여부",
+    "오라클·코어위브 등 오픈AI 의존 인프라주 월요일 반응",
+    "상장 준비 일정"
+   ],
+   "source": "FT(더스탠더드), 로이터(자메이카글리너), FinancialJuice, 시나"
+  },
+  {
+   "title": "미 상원, 국방수권법 표결 무산",
+   "subtitle": "[신규] 절차 표결 56대 42로 60표 미달 · 1961년 이후 65년 연속 처리 기록 중단 · 함께 실린 칩 수출통제 법안 3건 표류",
+   "timeline": [
+    {
+     "t": "15~16일",
+     "text": "[배경] 하원도 국방수권법 처리에 잇따라 실패"
+    },
+    {
+     "t": "20일",
+     "text": "상원 절차 표결 56대 42, 이란 공격 권한 제한 수정안 놓고 여야 합의 실패"
+    },
+    {
+     "t": "20일",
+     "text": "칩 법안 3건 만장일치 처리 시도에 틸리스 의원 우려 제기"
+    },
+    {
+     "t": "17:46",
+     "text": "중국 매체 \"올해 안 통과 사실상 불가능\""
+    }
+   ],
+   "metrics": [
+    {
+     "label": "절차 표결",
+     "value": "찬성 56 · 반대 42",
+     "note": "필요 60표",
+     "dir": "down"
+    },
+    {
+     "label": "법안 규모",
+     "value": "1.15조 달러",
+     "note": "2027 회계연도 국방수권법",
+     "dir": ""
+    },
+    {
+     "label": "칩 법안",
+     "value": "3건 표류",
+     "note": "AI 오버워치·칩 보안·MATCH 법",
+     "dir": "down"
+    },
+    {
+     "label": "새 의회",
+     "value": "1월 3일",
+     "note": "민주당이 의회 장악",
+     "dir": ""
+    }
+   ],
+   "cause": [
+    "칩 보안법: 수출 칩의 위치 확인으로 중국 우회 반출 차단",
+    "MATCH법: 반도체 장비 대중 수출 규제, AI 오버워치법은 AI 칩 수출통제를 법률로 고정",
+    "트럼프 대통령은 이란 공격 권한 제한에 거부권 경고"
+   ],
+   "chips": [
+    {
+     "name": "ASML(금)",
+     "chg": "+2.74%"
+    },
+    {
+     "name": "AMAT(금)",
+     "chg": "+0.52%"
+    },
+    {
+     "name": "램리서치(금)",
+     "chg": "-1.24%"
+    }
+   ],
+   "checks": [
+    "축소판 국방수권법 추진 여부",
+    "칩 법안 3건 별도 처리 여부",
+    "12월 31일 기존 국방 권한 만료"
+   ],
+   "source": "CNBC, 더힐, 세마포, VLSI, 월스트리트견문"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아 · 빅테크",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "엔비디아 AI 공식 계정 \"연구를 제한하려는 시도는 이해하기 어렵다\"… 앤트로픽 조치 겨냥한 듯"
+     },
+     {
+      "label": "배경",
+      "text": "국방수권법 무산으로 칩 위치 확인법 등 엔비디아 관련 규제 법안 표류"
+     },
+     {
+      "label": "영향",
+      "text": "18일(금) 빅테크 일제히 상승"
+     }
+    ],
+    "chips": [
+     {
+      "name": "MSFT(금)",
+      "chg": "+2.95%"
+     },
+     {
+      "name": "애플(금)",
+      "chg": "+2.75%"
+     },
+     {
+      "name": "엔비디아(금)",
+      "chg": "+2.50%"
+     },
+     {
+      "name": "아마존(금)",
+      "chg": "+1.91%"
+     }
+    ],
+    "source": "테크밈, 세마포"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "니오 · 테슬라",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "니오 리빈 \"칩 가격이 몇 배 올랐다… 공급해 주는 것만도 고맙다\""
+     },
+     {
+      "label": "사실",
+      "text": "메모리 가격 상승 영향 수십억 위안, 공급사 대금 지급 조건은 개선"
+     },
+     {
+      "label": "배경",
+      "text": "테슬라, 텍사스주 지원 소식에 18일(금) 4.60% 상승"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라(금)",
+      "chg": "+4.60%"
+     }
+    ],
+    "source": "21세기경제보도, 월스트리트견문"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽 · 오픈AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "웹 개발사 더샵, 앤트로픽만 사용 금지하는 'MIT+노 클로드' 라이선스 공개"
+     },
+     {
+      "label": "배경",
+      "text": "네이선 램버트 \"근시안적\", 허깅페이스 들랑그 \"권력 집중 우려\""
+     },
+     {
+      "label": "사실",
+      "text": "FT: 오픈AI, 대출 기관들의 조건 강화에 직면"
+     },
+     {
+      "label": "체크",
+      "text": "21일 앤트로픽 나스닥 100 편입"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽(금)",
+      "chg": "+12.78%"
+     }
+    ],
+    "source": "MLQ, 기즈모도, FT(더스탠더드), 시나"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "AI 인프라 금융",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "FT: 칩 담보 대출 조건을 최종 사용자 신용도로 정하는 관행 확산"
+     },
+     {
+      "label": "배경",
+      "text": "디인포메이션: 알리바바·바이트댄스·텐센트, 삼성·SK하이닉스 메모리 계약 물량 축소 추진"
+     },
+     {
+      "label": "영향",
+      "text": "18일(금) 네오클라우드 강세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "코어위브(금)",
+      "chg": "+7.56%"
+     },
+     {
+      "name": "네비우스(금)",
+      "chg": "+3.74%"
+     },
+     {
+      "name": "오라클(금)",
+      "chg": "+0.45%"
+     }
+    ],
+    "source": "FT(롱브리지), 서울경제"
+   }
+  ],
+  "semis": [
+   {
+    "company": "메모리 · 장비",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "니오 \"칩 가격 몇 배 상승\"… 완성차까지 메모리 가격 부담 확산"
+     },
+     {
+      "label": "사실",
+      "text": "국방수권법 무산, 반도체 장비 대중 수출 규제(MATCH법) 처리 불투명"
+     },
+     {
+      "label": "배경",
+      "text": "마이크론, 스마트폰·PC 출하 감소 전망에 18일(금) 6.22% 급락"
+     }
+    ],
+    "chips": [
+     {
+      "name": "마이크론(금)",
+      "chg": "-6.22%"
+     },
+     {
+      "name": "샌디스크(금)",
+      "chg": "-4.38%"
+     },
+     {
+      "name": "SK하이닉스 ADR(금)",
+      "chg": "-3.33%"
+     },
+     {
+      "name": "TSMC(금)",
+      "chg": "-0.56%"
+     }
+    ],
+    "source": "월스트리트견문, 세마포, 모틀리풀"
+   }
+  ],
+  "others": [
+   {
+    "company": "중동 · 크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "사우디 연합군 \"후티 드론, 제다 가스업체 카짐가스 타격\"… 리야드행 드론도 격추"
+     },
+     {
+      "label": "배경",
+      "text": "루비오 국무장관 \"호르무즈 원유 흐름 80% 회복, 막힌 건 이란산뿐\""
+     },
+     {
+      "label": "사실",
+      "text": "비트코인 4만 6천 달러대로 약보합, 공포·탐욕지수 12~13"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "-1.16%"
+     },
+     {
+      "name": "이더리움",
+      "chg": "-0.71%"
+     }
+    ],
+    "source": "로이터(US News), ANI, 비즈니스투데이, 크립토뉴스"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 20일 일요일 주요 소식입니다.\n한국 시간 15:30부터 21:22까지 나온 소식을 모았습니다.\n미국 증시는 주말 휴장이며, 미국 종목 등락률은 18일(금) 종가 기준입니다.",
+ "commentary": {
+  "summary": "주말 사이 AI 산업의 돈줄과 규제를 둘러싼 소식이 이어졌습니다. FT는 오픈AI 관련 칩 담보 대출에 대출 기관들이 더 짧은 만기를 요구하고 있다고 보도했고, 미 상원에서는 국방수권법 처리가 무산되며 함께 실린 칩 수출통제 법안 3건이 표류하게 됐습니다. 앤트로픽의 사전학습 연구 차단에는 개발자들의 반발이 커지고 있습니다. 내일은 앤트로픽이 나스닥 100에 편입되는 첫날입니다.",
+  "issue1#1": "FT에 따르면 일부 대출 기관은 오픈AI가 최종 사용자인 칩 담보 대출의 만기를 통상 5년에서 최대 3년으로 줄이라고 요구하고 있고, 사모신용 업체들은 장비 리스가 끝나기 전 전액 상환을 요구하고 있습니다. 대출 조건을 칩을 실제로 쓰는 고객의 신용도에 맞추는 구조여서, 오픈AI에 대한 시장의 의구심이 금리와 만기로 바로 옮겨 붙는 셈입니다.",
+  "issue1#2": "지난주 오픈AI가 은행에 신용한도 확대를 요청했다가 일부 은행이 난색을 보였고, 최대 200억 달러 규모의 투자 라운드도 마무리가 늦어지고 있다는 보도가 이어졌습니다. 오픈AI는 FT 보도에 답하지 않았습니다. 오픈AI와 대형 계약을 맺은 오라클과 코어위브 등 인프라 기업의 주가가 월요일 어떻게 반응할지 지켜볼 대목입니다.",
+  "issue2#1": "미 상원은 1.15조 달러 규모의 2027 회계연도 국방수권법 절차 표결에서 찬성 56표에 그쳐 필요한 60표를 얻지 못했습니다. 트럼프 대통령의 이란 공격 권한을 제한하는 수정안을 놓고 양당이 합의하지 못한 탓으로, 1961년 이후 이어진 연례 처리 기록이 끊길 위기입니다.",
+  "issue2#2": "이 법안에는 수출 칩의 위치를 확인하는 칩 보안법, 반도체 장비 대중 수출을 막는 MATCH법, AI 칩 수출통제를 법률로 고정하는 AI 오버워치법이 함께 실려 있었습니다. 의원들이 세 법안을 따로 처리하려 했지만 반대 의견이 나왔고, 1월 3일 민주당이 의회를 장악하기 전에 처리될지는 불투명합니다. 엔비디아와 장비주에는 단기 규제 부담이 줄어드는 재료일 수 있습니다.",
+  "megatech": "엔비디아 AI 공식 계정은 '연구를 제한하려는 시도는 이해하기 어렵다'는 글을 올려, 이름은 밝히지 않았지만 앤트로픽의 조치를 겨냥한 것으로 받아들여졌습니다. 국방수권법이 막히면서 엔비디아 칩의 위치 확인을 의무화하는 법안도 함께 멈춰 섰습니다.",
+  "mobility": "니오의 리빈 회장은 '칩 가격이 몇 배 올랐는데 공급해 주는 것만도 고맙다'며, 메모리 가격 상승이 수십억 위안의 부담이 됐다고 말했습니다. AI 서버발 메모리 가격 급등의 부담이 전기차 업계까지 번지고 있다는 뜻입니다. 테슬라는 금요일 텍사스주 지원 소식 속에 4.60% 올랐습니다.",
+  "ai_software": "한 웹 개발사는 앤트로픽만 사용을 금지하는 'MIT+노 클로드' 라이선스를 공개했고, AI 연구자 네이선 램버트는 앤트로픽의 조치를 '근시안적'이라고 비판했습니다. 앤트로픽은 아직 반발에 대한 입장을 내지 않았습니다. 주가는 금요일 12.78% 급등했고, 월요일 나스닥 100에 편입됩니다.",
+  "ai_infra": "칩 담보 대출의 조건이 칩을 쓰는 최종 고객의 신용도에 따라 정해지면서, 오픈AI처럼 적자를 내는 AI 연구소에 의존하는 인프라 기업의 조달 비용이 오를 수 있습니다. 금요일 네오클라우드는 일제히 올라 코어위브가 7.56% 상승했습니다.",
+  "semis": "니오의 발언은 메모리 가격 상승이 스마트폰·PC를 넘어 자동차 원가까지 압박하고 있음을 보여 줍니다. 국방수권법 무산으로 반도체 장비 대중 수출을 막는 MATCH법의 처리도 불투명해졌습니다. 메모리주는 금요일 마이크론의 실적 경고에 일제히 밀렸습니다.",
+  "others": "사우디 주도 연합군은 후티 반군의 드론이 제다의 가스 업체를 타격했고, 리야드로 향하던 드론도 격추했다고 밝혔습니다. 루비오 국무장관은 호르무즈 원유 흐름이 80% 회복됐고 막힌 것은 이란산뿐이라고 말했습니다. 비트코인은 주말 4만 6천 달러대에서 약보합입니다."
+ },
+ "sources": [
+  {
+   "title": "OpenAI faces harsher demands from lenders, FT reports",
+   "outlet": "더스탠더드",
+   "url": "https://www.thestandard.com.hk/finance/article/351893/OpenAI-faces-harsher-demands-from-lenders-FT-reports"
+  },
+  {
+   "title": "OpenAI encounters tougher lender demands - FT",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9902219/OpenAI-encounters-tougher-lender-demands-as-concerns-about-its-future-rise---FT.aspx?xy=rss"
+  },
+  {
+   "title": "报道：OpenAI面临更严苛的融资条件",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeurzp8138752.d.html"
+  },
+  {
+   "title": "OpenAI lender demands (FT)",
+   "outlet": "롱브리지",
+   "url": "https://longbridge.com/en/news/309292547"
+  },
+  {
+   "title": "OpenAI faces resistance from banks in bid for additional credit",
+   "outlet": "로이터(자메이카글리너)",
+   "url": "https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say"
+  },
+  {
+   "title": "Senate blocks defense policy bill, approves FISA renewal",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html"
+  },
+  {
+   "title": "Senate NDAA defense bill vote fails",
+   "outlet": "더힐",
+   "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
+  },
+  {
+   "title": "Fate of export control bills unclear after NDAA failure",
+   "outlet": "세마포",
+   "url": "https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure"
+  },
+  {
+   "title": "NDAA China AI chip curbs",
+   "outlet": "VLSI",
+   "url": "https://www.vlsi.kr/en/ndaa-china-ai-chip-curbs-en/"
+  },
+  {
+   "title": "美国参议院未能推进国防授权法投票",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3218065"
+  },
+  {
+   "title": "Techmeme: reactions to Anthropic research safeguards",
+   "outlet": "테크밈",
+   "url": "https://www.techmeme.com/261219/p12"
+  },
+  {
+   "title": "Developers publish MIT No Claude license after Anthropic research block",
+   "outlet": "MLQ",
+   "url": "https://mlq.ai/news/developers-publish-mit-no-claude-license-after-anthropic-research-block/"
+  },
+  {
+   "title": "Anthropic adds unpopular new safeguard",
+   "outlet": "기즈모도",
+   "url": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556"
+  },
+  {
+   "title": "开源社区推出MIT+禁止Claude许可证",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeufkp9751628.d.html"
+  },
+  {
+   "title": "蔚来李斌：芯片价格涨了好几倍",
+   "outlet": "21세기경제보도",
+   "url": "https://www.21jingji.com/article/20261220/herald/f675993685aa3f2591efc8d9e66e280e.html"
+  },
+  {
+   "title": "蔚来李斌：芯片价格涨了好几倍，还得感谢人家愿意供货",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3218062"
+  },
+  {
+   "title": "Texas grant for Tesla expansion",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3217820"
+  },
+  {
+   "title": "Chinese big tech seeks to cut memory orders from Samsung, SK",
+   "outlet": "서울경제",
+   "url": "https://en.sedaily.com/world/2026/12/19/chinese-big-tech-seeks-to-cut-memory-orders-from-samsung-sk"
+  },
+  {
+   "title": "Why Micron stock is down today",
+   "outlet": "모틀리풀",
+   "url": "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
+  },
+  {
+   "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+   "outlet": "로이터(US News)",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah"
+  },
+  {
+   "title": "Houthis launched drone attack on Khazeen Gas Company in Jeddah",
+   "outlet": "ANI",
+   "url": "https://www.aninews.in/news/world/middle-east/houthis-launched-drone-attack-on-khazeen-gas-company-in-jeddah-says-saudi-amid-rising-tensions16020261220154818/"
+  },
+  {
+   "title": "Gas firm in Jeddah hit by drone from Yemen's Houthi",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9902166/Gas-firm-in-Jeddah-hit-by-drone-from-Yemens-Houthi-Saudi-led-coalition.aspx?xy=rss"
+  },
+  {
+   "title": "Rubio says Strait of Hormuz oil flows are 80% back",
+   "outlet": "비즈니스투데이",
+   "url": "https://www.businesstoday.in/world/story/rubio-says-strait-of-hormuz-oil-flows-are-80-back-leaving-only-iranian-crude-blocked-574567-2026-12-20"
+  },
+  {
+   "title": "Bitcoin price drops on AI security fears",
+   "outlet": "크립토뉴스",
+   "url": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
+  },
+  {
+   "title": "Bitcoin USD",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/quote/BTC-USD/"
+  },
+  {
+   "title": "Nasdaq announces annual reconstitution of the Nasdaq-100",
+   "outlet": "모닝스타(GlobeNewswire)",
+   "url": "https://www.morningstar.com/news/globe-newswire/9894784/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index"
+  },
+  {
+   "title": "Trump–Eisenkot meeting at Mar-a-Lago",
+   "outlet": "이스라엘하욤",
+   "url": "https://www.israelhayom.com/2026/12/20/trump-eisenkot-meeting-mar-a-lago-iran-saudi-gaza/"
+  },
+  {
+   "title": "BEA release schedule",
+   "outlet": "미 경제분석국",
+   "url": "https://www.bea.gov/news/schedule/full"
+  },
+  {
+   "title": "NYSE holidays and trading hours",
+   "outlet": "NYSE",
+   "url": "https://www.nyse.com/markets/hours-calendars"
+  }
+ ]
+}
