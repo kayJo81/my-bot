@@ -1,5 +1,5 @@
 {
- "last_ts": 1797728852,
+ "last_ts": 1797732210,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1440,6 +1440,12 @@
    "ticker": "NVDA",
    "topic": "미국 상무부 엔티티 리스트 47곳 추가(43곳 AI 칩 우회), 메가스피드 인도네시아·일본 유비투스 등",
    "url": "https://blog.naver.com/yidiar/224522736355"
+  },
+  {
+   "date": "2026-12-20",
+   "ticker": "OPENAI",
+   "topic": "오픈AI BSD 추측 랭크 부분 증명 주장(약 900쪽 원고, 검증 전)",
+   "url": "https://blog.naver.com/yidiar/224523701150"
   }
  ]
 }
