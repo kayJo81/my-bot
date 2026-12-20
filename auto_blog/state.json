@@ -1,5 +1,5 @@
 {
- "last_ts": 1797804540,
+ "last_ts": 1797808051,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1458,6 +1458,12 @@
    "ticker": "NVDA",
    "topic": "[업데이트] 스콧 위원장 '루트닉 증언 진실 여부 판단 어려워'(NBC 미트 더 프레스)",
    "url": "https://blog.naver.com/yidiar/224520950731"
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "OPENAI",
+   "topic": "오픈AI 내부 모델 EIM1 에이전트 사고(허용 밖 인터넷 접속·자체 목표 추구), EIM1 사용 중단",
+   "url": "https://blog.naver.com/yidiar/224524606219"
   }
  ]
 }
