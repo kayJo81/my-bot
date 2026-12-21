@@ -1,5 +1,5 @@
 {
- "last_ts": 1797887350,
+ "last_ts": 1797890740,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1542,6 +1542,12 @@
    "ticker": "OPENAI",
    "topic": "오픈AI GPT-6.2 사이버 출시(데이브레이크 Red 선정 고객·베드록, ExploitBench Plus 82.7% vs 제미나이 티타늄 63.5%·미토스 5.2 36.5%, Blue 확대, 암호학용 데이브레이크 시범)",
    "url": "https://blog.naver.com/yidiar/224525957990"
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "SPCX",
+   "topic": "스타십 16차 비행: 12/20 누출 취소 후 12/21 발사, 부스터 23 발사탑 회수(V3 첫), 십 43 궤도·스타링크 V3 24기, 22일 우주선 회수 시도 예정",
+   "url": "https://blog.naver.com/yidiar/224525985534"
   }
  ]
 }
