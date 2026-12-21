@@ -1,5 +1,5 @@
 {
- "last_ts": 1797836889,
+ "last_ts": 1797840548,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1470,6 +1470,12 @@
    "ticker": "COIN",
    "topic": "카카오페이·코인베이스 원화 스테이블코인 검토(해외 결제·송금)",
    "url": "https://blog.naver.com/yidiar/224525082967"
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "META",
+   "topic": "LG전자, 메타 인스타그램 동영상 변환 ASIC 개발(한국경제 보도)",
+   "url": "https://blog.naver.com/yidiar/224525343156"
   }
  ]
 }
