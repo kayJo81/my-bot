@@ -1,5 +1,5 @@
 {
- "last_ts": 1797879948,
+ "last_ts": 1797883518,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1518,6 +1518,12 @@
    "ticker": "SPCX",
    "topic": "[업데이트] 스페이스X, 12/17까지 신청된 트럼프 계좌 920만 개에 A주 1주씩·머스크 1주씩 추가",
    "url": "https://blog.naver.com/yidiar/224494052197"
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "ANT",
+   "topic": "앤트로픽 클로드 Opus 5.6·Sonnet 5.6 출시: API 가격 동결, 무료 기본 Sonnet 5.6, 1/3까지 사용량 최대 2배, 3D 빌드, 벤치마크, 안전장치(사전훈련 연구 차단 Opus만)",
+   "url": "https://blog.naver.com/yidiar/224525936294"
   }
  ]
 }
