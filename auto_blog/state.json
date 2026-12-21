@@ -1,5 +1,5 @@
 {
- "last_ts": 1797883518,
+ "last_ts": 1797887350,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1524,6 +1524,24 @@
    "ticker": "ANT",
    "topic": "앤트로픽 클로드 Opus 5.6·Sonnet 5.6 출시: API 가격 동결, 무료 기본 Sonnet 5.6, 1/3까지 사용량 최대 2배, 3D 빌드, 벤치마크, 안전장치(사전훈련 연구 차단 Opus만)",
    "url": "https://blog.naver.com/yidiar/224525936294"
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "META",
+   "topic": "메타 뮤즈 네트워크·공유 공간 출시(뮤즈끼리 일정 조율, 양쪽 승인, 페북 친구·인스타 맞팔, 왓츠앱 계획·시점 미정, CMA 조사)",
+   "url": "https://blog.naver.com/yidiar/224525956114"
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "ANT",
+   "topic": "[업데이트] 앤트로픽 21일 종가 148.50달러 −4.2%, 장중 저가 136.66달러(약 −12%), 같은 날 Opus 5.6 출시",
+   "url": "https://blog.naver.com/yidiar/224522616542"
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "OPENAI",
+   "topic": "오픈AI GPT-6.2 사이버 출시(데이브레이크 Red 선정 고객·베드록, ExploitBench Plus 82.7% vs 제미나이 티타늄 63.5%·미토스 5.2 36.5%, Blue 확대, 암호학용 데이브레이크 시범)",
+   "url": "https://blog.naver.com/yidiar/224525957990"
   }
  ]
 }
