@@ -1,5 +1,5 @@
 {
- "last_ts": 1797865759,
+ "last_ts": 1797869356,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1506,6 +1506,12 @@
    "ticker": "ASTS",
    "topic": "AT&T·T-모바일·버라이즌 JV, AST스페이스모바일 첫 D2D 위성 파트너 선정(원칙 합의)",
    "url": "https://blog.naver.com/yidiar/224525758106"
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "ANT",
+   "topic": "[업데이트] 앤트로픽 연구 제한에 엔비디아·머스크·오픈소스 반발(블룸버그), 주가 장중 한때 11% 하락",
+   "url": "https://blog.naver.com/yidiar/224522616542"
   }
  ]
 }
