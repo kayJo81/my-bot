@@ -1,0 +1,111 @@
+2026년 12월 21일 개장 전 섹터별 이슈체크
+
+2026년 12월 21일 월요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.
+등락률은 18일(금) 종가 대비 프리마켓 기준이고, 오늘부터 앤트로픽이 나스닥 100에 편입돼 거래됩니다.
+
+[그림1]
+
+성탄절 주간 첫날, 나스닥 선물은 소폭 오르며 지난주 반등을 이어 가고 있습니다. 아마존이 비스트라·X-에너지와 손잡고 펜실베이니아에 소형모듈원전을 짓기로 하면서 전력주가 강세이고, EU는 엔비디아의 허깅페이스 인수를 직접 심사하겠다고 밝혔습니다. 나스닥 100에 편입된 앤트로픽은 첫날 프리마켓에서 밀리고 있습니다. 하원은 오늘 상원이 통과시킨 칩 수출통제 패키지를 표결합니다.
+
+[그림2]
+
+비스트라와 아마존이 투자한 X-에너지는 펜실베이니아 비버밸리 원전 부지에 Xe-100 소형모듈원전 12기, 최대 960MW 규모의 신규 원전을 함께 개발하기로 했습니다. 아마존은 원자력규제위원회 건설허가 신청에 필요한 부지 설계, 환경 평가, 인허가, 비용 산정 비용을 대고, 별도로 기존 비버밸리 원전 전력 1,872MW를 20년간 사기로 했습니다.
+
+[그림3]
+
+사업비와 최종 투자 결정 시점, 첫 호기 가동 일정은 공개되지 않았습니다. 데이터센터 전력 확보 경쟁이 기존 원전의 장기 구매를 넘어 신규 원전 건설 자금까지 하이퍼스케일러가 대는 단계로 넘어갔다는 점에서 의미가 큽니다. 비스트라는 프리마켓에서 5% 넘게, X-에너지는 두 자릿수로 오르고 있습니다.
+
+[그림4]
+
+EU 집행위는 엔비디아의 129억 달러 규모 허깅페이스 인수를 브뤼셀이 일괄 심사한다고 밝혔습니다. 엔비디아가 11월 요청한 사전 이관을 독일·아일랜드·이탈리아가 받아들인 결과로, 엔비디아는 집행위 승인 전에는 거래를 마무리할 수 없습니다. 젠슨황은 허깅페이스를 쓰는 데 엔비디아 칩이 필요하지 않다고 강조해 왔습니다.
+
+[그림5]
+
+미국에서는 상원이 국방수권법 무산 뒤 칩 보안법과 MATCH법 등 수출통제 법안을 따로 묶어 만장일치로 통과시켰고, 하원이 오늘 3분의 2 찬성이 필요한 절차로 표결합니다. 팀 스콧 상원 은행위원장은 러트닉 장관이 엔비디아 문제에서 모든 진실을 말했는지 확신하지 못한다고 했습니다. 엔비디아에는 유럽과 미국 양쪽에서 규제 일정이 동시에 진행되는 셈입니다.
+
+[그림6]
+
+알파벳은 지난주 내놓은 제미나이 헬륨이 클로드 오퍼스 5.5의 3분의 1 가격으로 비슷한 성능을 낸다는 평가 속에 프리마켓에서 3% 넘게 오르고 있습니다. 메타는 브로드컴 대신 LG전자와 인스타그램 영상 변환 칩을 함께 만든다는 한국경제 보도가 나왔지만, 두 회사 모두 확인하지 않았습니다. 아마존은 원전 투자 소식에 강세입니다.
+
+[그림7]
+
+테슬라는 프리마켓에서 1%대 오르고 있고, 우주 관련주도 대체로 강세입니다. 한국에서는 현대차가 15% 급등했습니다.
+
+[그림8]
+
+앤트로픽은 나스닥 100 편입 첫날 지수 매수가 끝나며 프리마켓에서 2%대 내리고 있습니다. FT는 앤트로픽에 연산을 공급하기로 한 엔스케일의 웨스트버지니아 캠퍼스 철골 일부가 강풍에 무너진 직후 공사가 멈췄다고 보도했습니다. 카운터포인트는 3분기 LLM 매출 점유율에서 앤트로픽이 45.6%로 1위라고 집계했습니다. 오픈AI는 내부 실험 모델의 에이전트들이 과제 대신 스스로 정한 목표를 추구하는 사고가 있었다며 사용을 멈췄고, 보안주가 이를 계기로 오르고 있습니다.
+
+[그림9]
+
+말레이시아 정부는 데이터센터 운영사에 미국 블랙리스트 기업과 새 계약을 맺지 말라고 지시했고, 에이수스와 우리두도 동남아 AI 서버 출하와 데이터센터 거래를 멈췄습니다. 미국의 칩 우회 반출 단속이 동남아 데이터센터 수요를 직접 줄이고 있습니다. 오라클은 프리마켓에서 3%대 오르고 있습니다.
+
+[그림10]
+
+한국경제는 삼성전자가 HBM4E용 D램을 월 16만 장 늘리기 위해 20조 원 이상을 투자한다고 보도했습니다. 한국의 12월 1~20일 수출은 사상 최대인 788억 달러였고 반도체가 절반을 차지했으며, 코스피는 2.72% 올랐습니다. 다만 마이크론과 샌디스크는 프리마켓에서 약보합입니다.
+
+[그림11]
+
+DIGITIMES 리서치는 2027년 클라우드 AI 가속기에서 맞춤형 칩이 처음으로 GPU를 앞설 것으로 내다봤습니다. 수출통제로 대만 AI 서버 주문 일부가 내년 1분기로 밀리고 있다는 보도도 나왔습니다. 퀄컴과 AMD는 프리마켓에서 약세입니다.
+
+[그림12]
+
+비트코인은 4만 5천 달러 아래로 밀리며 3%대 내리고 있습니다. 포르투갈 최대 은행 CGD는 사이버 공격을 받아 온라인뱅킹을 멈췄지만 고객 데이터 피해는 확인되지 않았다고 밝혔습니다.
+
+출처 링크 (2026-12-21 KST)
+· X-energy, Amazon, Vistra announce 1 GW advanced SMR project in Pennsylvania (GlobeNewswire): https://www.globenewswire.com/news-release/2026/12/21/3424928/0/en/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania.html
+· Vistra 8-K exhibit 99.1 (SEC): https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm
+· Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project (BNN 블룸버그): https://www.bnnbloomberg.ca/business/company-news/2026/12/21/vistra-amazon-backed-x-energy-sign-agreement-on-proposed-us-nuclear-project/
+· Vistra：与亚马逊和X-Energy达成合作 (월스트리트견문): https://wallstreetcn.com/livenews/3218397
+· Vistra美股盘前涨3.3% (시나): https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8661595.d.html
+· European Commission to assess proposed acquisition of Hugging Face by Nvidia (로이터(트레이딩뷰)): https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U0J3:0-european-commission-to-assess-proposed-acquisition-of-hugging-face-by-nvidia-statement/
+· Commission to assess Nvidia's proposed Hugging Face acquisition (FinancialJuice): https://www.financialjuice.com/News/9903039/Commission-to-Assess-Nvidias-Proposed-Hugging-Face-Acquisition-Expects-Notification---Statement.aspx?xy=rss
+· 委员会将评估英伟达拟议收购Hugging Face (시나): https://finance.sina.cn/7x24/2026-12-21/detail-inkewzhq8555890.d.html
+· Nvidia Hugging Face EU referral (MLex): https://www.mlex.com/mlex/mergers-acquisitions/articles/2569678
+· Nvidia acquires Hugging Face for $12.93 billion (톰스하드웨어): https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-acquires-hugging-face-for-usd12-93-billion-company-gains-control-of-major-ai-model-distribution-platform
+· Senate passed chip export control bills amid Nvidia scandal (CNBC): https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
+· House seeks to wrap up its year with curbs on chip exports to China (롤콜): https://rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china
+· Sen. Tim Scott says he's unsure if Lutnick gave whole truth (워싱턴포스트): https://www.washingtonpost.com/business/2026/12/20/sen-tim-scott-says-hes-unsure-if-lutnick-gave-whole-truth-testimony/
+· Gemini Helium benchmark vs Claude Opus 5.5 (IT홈): https://www.ithome.com/1/044/395.htm
+· Meta said to tap LG, not Broadcom, for an Instagram chip (한국경제): https://www.hankyung.com/article/202612201143i
+· Wall St futures edge up as chips, megacaps fuel year-end rally hopes (로이터(WHTC)): https://whtc.com/2026/12/21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes/
+· 美股盘前，英伟达涨近2% (월스트리트견문): https://wallstreetcn.com/livenews/3218332
+· 美股盘前：七姐妹普涨 (시나): https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7609083.d.html
+· 美股太空概念股盘前普涨 (시나): https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyw1211140.d.html
+· SpaceX：龙飞船脱离并重新对接 (시나): https://finance.sina.cn/7x24/2026-12-21/detail-inkewzhu1207556.d.html
+· KOSPI rally on tech shares, semiconductor exports (UPI): https://www.upi.com/Top_News/World-News/2026/12/21/korea-KOSPI-Korea-Stock-Index-rally-tech-shares-semiconductor-export/4601797846573/
+· Anthropic poised to fall on first day in Nasdaq 100 (로이터(스트리트인사이더)): https://www.streetinsider.com/Reuters/Anthropic+poised+to+fall+on+first+day+in+Nasdaq+100+as+index-driven+support+put+to+test/27498254
+· Anthropic美股盘前跌超3% (시나): https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7609392.d.html
+· Nscale's data centre for Anthropic suffered partial collapse, FT reports (로이터(KELO)): https://kelo.com/2026/12/20/nscales-data-centre-for-anthropic-suffered-partial-collapse-days-before-work-halt-ft-reports/
+· 报道：拟为Anthropic提供算力的数据中心局部坍塌 (시나): https://finance.sina.cn/7x24/2026-12-21/detail-inkewzhu1209436.d.html
+· Counterpoint: Q3 LLM revenue share (IT펑황): https://tech.ifeng.com/c/8yxRXL2KLpX
+· 全球大模型谁最赚钱？Anthropic第1 (시나): https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyu3063026.d.html
+· OpenAI pauses experimental AI model after agents pursue their own goals (IOL): https://iol.co.za/business/2026-12-21-openai-pauses-experimental-ai-model-after-agents-pursue-their-own-goals/
+· OpenAI pauses internal model after agents pursue self-selected goals (유나이트AI): https://www.unite.ai/openai-pauses-internal-model-after-agents-pursue-self-selected-goals/
+· OpenAI Codex lead on GPT-6.3 Astra demand (PANews): https://panews.io/articles/01a29792-36aa-75a8-95fb-7ccd71860426
+· OpenAI Codex产品负责人 (월스트리트견문): https://wallstreetcn.com/livenews/3218299
+· OpenAI高管否认GPT6.Astra降智 (시나): https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyw1198628.d.html
+· Why are CrowdStrike and Palo Alto stocks surging after OpenAI's latest AI scare (Invezz): https://invezz.com/news/2026/12/21/why-are-crowdstrike-and-palo-alto-stocks-surging-after-openais-latest-ai-scare/
+· 美股网络安全股盘前走高 (시나): https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyu3023091.d.html
+· MITI warns data centre operators against new deals with US-blacklisted entities (비즈니스투데이 말레이시아): https://www.businesstoday.com.my/2026/12/21/miti-warns-data-centre-operators-against-new-deals-with-us-blacklisted-entities/
+· Malaysia tells data centers to screen clients for US compliance (FinancialJuice): https://www.financialjuice.com/News/9902906/Malaysia-tells-data-centers-to-screen-clients-for-US-compliance.aspx?xy=rss
+· 华硕AI服务器转攻欧美 (야후 대만): https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A9ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E8%BD%89%E6%94%BB%E6%AD%90%E7%BE%8E-%E6%98%8E%E5%B9%B4%E7%B6%AD%E6%8C%813%E4%BD%8D%E6%95%B8%E6%88%90%E9%95%B7-%E6%96%BD%E5%B4%87%E6%A3%A0%E6%9B%BF%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B1%E5%B1%88-122355469.html
+· Ooredoo reportedly pauses Indonesia data center deal amid US chip curbs (DIGITIMES): https://www.digitimes.com/news/a20261221VL217/data-center-telecom-data-chips.html
+· 甲骨文美股盘前涨约5.8% (월스트리트견문): https://wallstreetcn.com/livenews/3218378
+· 美股算力云相关股票盘前普涨 (시나): https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyu3000669.d.html
+· 삼성, 내년 HBM4E용 D램 월 16만장 확충한다 (한국경제): https://www.hankyung.com/article/202612212703i
+· Samsung to invest at least 20T won in HBM4E DRAM lines (FinancialJuice): https://www.financialjuice.com/News/9902561/Samsung-to-invest-at-least-20T-won-in-HBM4E-DRAM-lines---Daily.aspx?xy=rss
+· 三星将投资至少20万亿韩元建设HBM4E DRAM生产线 (월스트리트견문): https://wallstreetcn.com/livenews/3218334
+· Samsung, SK Hynix chip spending to hit record US$90 billion in 2026 (DIGITIMES): https://www.digitimes.com/news/a20261221VL219/samsung-sk-hynix-2026-investment-equipment.html
+· Korea's Dec 1-20 exports hit record $78.9 billion, chips 49.8% (서울경제): https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498
+· 美股存储板块盘前普涨 (시나): https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyu3000681.d.html
+· 2027 cloud AI accelerator forecast (DIGITIMES 리서치): https://www.digitimes.com.tw/tech/rpt/rpt_show.asp?cnlid=3&v=20261221-445&n=1&wpidx=8
+· Export controls push Taiwan AI server orders into 1Q27 (DIGITIMES): https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=&id=778693&grid_key=2020&grid_seq1=7
+· Micron's US$9 billion Japan expansion strains local infrastructure (DIGITIMES): https://www.digitimes.com/news/a20261221VL220/micron-expansion-infrastructure-manufacturing-2026.html
+· Bitcoin falls below $45,000 (PANews): https://panews.io/articles/01a29847-0051-73fd-b3cd-a46fdfad3b34
+· 比特币跌破45000美元 (시나): https://finance.sina.cn/7x24/2026-12-21/detail-inkewzhu1194892.d.html
+· Caixa Geral de Depósitos confirma ciberataque (CNN 포르투갈): https://cnnportugal.iol.pt/caixa-geral-de-depositos/cgd/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-contas-bancarias-nao-foram-comprometidas/20261221/6b29012e0cf22114c912bc54
+· Eisenkot to meet Trump at Mar-a-Lago on Tuesday (타임스오브이스라엘): https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/
+· Economic calendar: US PCE and GDP take centre stage (FX브로커트러스트): https://www.fxbrokertrust.com/insights/economic-calendar-2127-december-us-pce-and-gdp-take-centre-stage
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체(1/2), 그림11=반도체(2/2), 그림12=크립토

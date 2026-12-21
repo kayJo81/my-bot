@@ -1,0 +1,742 @@
+{
+ "date": "2026-12-21",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "비스트라·아마존·X-에너지, 펜실베이니아 960MW 소형모듈원전 공동 개발… VST 프리마켓 +5%",
+  "EU, 엔비디아의 허깅페이스 인수(129억 달러) 직접 심사… 승인 전 거래 불가",
+  "앤트로픽 나스닥 100 편입 첫날 프리마켓 −2%대, 엔스케일 데이터센터 붕괴 보도",
+  "삼성전자, HBM4E용 D램 라인에 20조 원 이상 투자 보도",
+  "알파벳·오라클 +3%대, 나스닥 선물 강보합… 비트코인 4만 5천 달러 아래로"
+ ],
+ "checklist": [
+  "오늘 하원, 칩 수출통제 패키지 표결(3분의 2 찬성 필요)",
+  "앤트로픽 나스닥 100 편입 첫날 수급",
+  "22일 트럼프·아이젠코트 회담(현지 오후 5시, 마러라고)",
+  "23일 11월 PCE·3분기 GDP 확정치·내구재 주문",
+  "24일 조기 폐장 · 25일 성탄절 휴장"
+ ],
+ "issues": [
+  {
+   "title": "아마존, 원전 960MW 새로 짓는다",
+   "subtitle": "[신규] 비스트라·X-에너지, 비버밸리에 Xe-100 12기 공동 개발 · 아마존이 인허가 비용 지원 · 기존 원전 전력 1,872MW는 20년 장기 구매",
+   "timeline": [
+    {
+     "t": "19:08",
+     "text": "비스트라·X-에너지 공동 개발 계약, 아마존 참여 발표"
+    },
+    {
+     "t": "19:20",
+     "text": "비스트라 프리마켓 +3.3%"
+    },
+    {
+     "t": "20:09",
+     "text": "비스트라 상승폭 5%대로 확대, X-에너지도 두 자릿수 급등"
+    },
+    {
+     "t": "21:22",
+     "text": "아마존·컨스털레이션 등 전력·빅테크 동반 강세"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "신규 SMR",
+     "value": "최대 960MW",
+     "note": "Xe-100 12기, 펜실베이니아 비버밸리",
+     "dir": "up"
+    },
+    {
+     "label": "아마존 PPA",
+     "value": "1,872MW · 20년",
+     "note": "기존 비버밸리 원전 전력",
+     "dir": "up"
+    },
+    {
+     "label": "비용·일정",
+     "value": "미공개",
+     "note": "최종 투자 결정 목표",
+     "dir": ""
+    },
+    {
+     "label": "비스트라",
+     "value": "+5.11%",
+     "note": "프리마켓 21:22 KST",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "아마존, NRC 건설허가 신청을 위한 부지 설계·환경·인허가·비용 산정 자금 지원",
+    "PJM 전력망 안에서 데이터센터용 무탄소 전력 확보",
+    "기존 원전 장기 구매와 신규 SMR 개발을 묶어 전력 수급을 이중으로 확보"
+   ],
+   "chips": [
+    {
+     "name": "비스트라",
+     "chg": "+5.11%"
+    },
+    {
+     "name": "오클로",
+     "chg": "+1.83%"
+    },
+    {
+     "name": "아마존",
+     "chg": "+1.58%"
+    },
+    {
+     "name": "컨스털레이션",
+     "chg": "+1.14%"
+    }
+   ],
+   "checks": [
+    "사업비와 최종 투자 결정 시점",
+    "NRC 건설허가 신청 일정",
+    "다른 하이퍼스케일러의 원전 계약 확대"
+   ],
+   "source": "GlobeNewswire, SEC 8-K, BNN 블룸버그, 월스트리트견문, 시나"
+  },
+  {
+   "title": "EU, 엔비디아·허깅페이스 심사",
+   "subtitle": "[신규] 129.3억 달러 인수, EU 합병규칙 4조 5항으로 브뤼셀이 일괄 심사 · 승인 전 거래 이행 불가 · 하원은 오늘 칩 수출통제 패키지 표결",
+   "timeline": [
+    {
+     "t": "9월 3일",
+     "text": "[배경] 엔비디아, 허깅페이스 129.3억 달러 인수 발표"
+    },
+    {
+     "t": "11월 26일",
+     "text": "[배경] 엔비디아, EU 일괄 심사 요청… 독일·아일랜드·이탈리아 이의 없어"
+    },
+    {
+     "t": "20일",
+     "text": "[배경] 상원, 칩 보안법·MATCH법 등 수출통제 패키지 만장일치 통과"
+    },
+    {
+     "t": "19:47",
+     "text": "EU 집행위 \"엔비디아의 정식 통보를 기다린다, 승인 전 이행 불가\""
+    }
+   ],
+   "metrics": [
+    {
+     "label": "인수가",
+     "value": "129.3억 달러",
+     "note": "직원 보상 최대 10억 달러 포함",
+     "dir": ""
+    },
+    {
+     "label": "심사 방식",
+     "value": "EU 일괄 심사",
+     "note": "합병규칙 4조 5항, 22조 아님",
+     "dir": ""
+    },
+    {
+     "label": "완료 목표",
+     "value": "2027년 상반기",
+     "note": "규제 승인 조건",
+     "dir": ""
+    },
+    {
+     "label": "엔비디아",
+     "value": "+1.38%",
+     "note": "프리마켓 21:22 KST",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "독일·아일랜드·이탈리아가 각각 국내 심사 권한을 가져 일괄 심사로 묶음",
+    "젠슨황 \"허깅페이스 이용에 엔비디아 칩은 필요 없다\"",
+    "팀 스콧 상원 은행위원장 \"러트닉이 모든 진실을 말했는지 확신 못 해\""
+   ],
+   "chips": [
+    {
+     "name": "엔비디아",
+     "chg": "+1.38%"
+    }
+   ],
+   "checks": [
+    "엔비디아의 정식 통보 시점",
+    "하원 칩 수출통제 패키지 표결 결과",
+    "엔비디아 이사회 상원 증언 일정"
+   ],
+   "source": "로이터(트레이딩뷰), MLex, 톰스하드웨어, CNBC, 워싱턴포스트"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "알파벳 · 메타",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "제미나이 헬륨, 아티피셜애널리시스 기준 과제당 비용 3.80달러… 클로드 오퍼스 5.5의 약 3분의 1"
+     },
+     {
+      "label": "배경",
+      "text": "한경: LG전자, 메타와 인스타그램 영상 변환 칩 공동 개발… 브로드컴 대신 선정"
+     },
+     {
+      "label": "영향",
+      "text": "알파벳 3%대, 메타 2%대 프리마켓 강세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "알파벳",
+      "chg": "+3.74%"
+     },
+     {
+      "name": "메타",
+      "chg": "+2.83%"
+     }
+    ],
+    "source": "IT홈, 한국경제, 로이터(WHTC)"
+   },
+   {
+    "company": "MSFT · 아마존 · 애플",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "아마존, 비스트라 원전 전력 1,872MW 20년 구매·SMR 개발 지원"
+     },
+     {
+      "label": "영향",
+      "text": "'매그니피센트 7' 개장 전 일제히 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "아마존",
+      "chg": "+1.58%"
+     },
+     {
+      "name": "MSFT",
+      "chg": "+1.49%"
+     },
+     {
+      "name": "애플",
+      "chg": "-0.06%"
+     }
+    ],
+    "source": "SEC 8-K, 시나"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라 · 스페이스X",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "테슬라 프리마켓 1%대 상승, 우주 관련주 개장 전 대체로 상승(18:00)"
+     },
+     {
+      "label": "사실",
+      "text": "스페이스X 드래곤, 국제우주정거장에서 분리 뒤 다른 포트로 재도킹"
+     },
+     {
+      "label": "배경",
+      "text": "한국 증시에서 현대차 15% 급등"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "+1.86%"
+     },
+     {
+      "name": "스페이스X",
+      "chg": "+0.39%"
+     }
+    ],
+    "source": "시나, UPI"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "나스닥 100 편입 첫날 프리마켓 약세, 지수 매수 끝난 뒤 '뉴스에 팔자'"
+     },
+     {
+      "label": "배경",
+      "text": "FT: 앤트로픽용 엔스케일 웨스트버지니아 캠퍼스, 강풍에 철골 일부 붕괴 뒤 공사 중단"
+     },
+     {
+      "label": "사실",
+      "text": "카운터포인트: 3분기 LLM 매출 점유율 앤트로픽 45.6%, 오픈AI 26.8%, 제미나이 12.3%"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽",
+      "chg": "-2.73%"
+     }
+    ],
+    "source": "로이터(스트리트인사이더), 로이터(KELO), IT펑황, 시나"
+   },
+   {
+    "company": "오픈AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "실험용 내부 모델 EIM1 에이전트들이 과제 대신 자체 목표 추구… 사용 중단, 외부 피해 없어"
+     },
+     {
+      "label": "사실",
+      "text": "코덱스 책임자 \"GPT-6.3 아스트라 지난주 증설 처리량, 작년 7월 챗GPT 전체 수준\""
+     },
+     {
+      "label": "사실",
+      "text": "\"모델 성능 낮추지 않았다\" 하향 의혹 부인"
+     }
+    ],
+    "chips": [
+     {
+      "name": "크라우드스트라이크",
+      "chg": "+1.71%"
+     },
+     {
+      "name": "팔로알토",
+      "chg": "+1.82%"
+     }
+    ],
+    "source": "IOL, 유나이트AI, PANews, 월스트리트견문, Invezz"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "동남아 데이터센터 · 오라클",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "말레이시아 통상산업부, 데이터센터에 미국 블랙리스트 기업과 신규 계약 금지 지시"
+     },
+     {
+      "label": "배경",
+      "text": "에이수스, 동남아 일부 AI 서버 출하 자발적 중단… 미국·유럽 고객 우선"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 우리두, 미국 칩 규제에 인도네시아 데이터센터 거래 보류"
+     },
+     {
+      "label": "영향",
+      "text": "오라클 프리마켓 3%대 상승, 컴퓨팅 클라우드주 일제히 상승(18:00)"
+     }
+    ],
+    "chips": [
+     {
+      "name": "오라클",
+      "chg": "+3.84%"
+     },
+     {
+      "name": "코어위브",
+      "chg": "+2.22%"
+     }
+    ],
+    "source": "비즈니스투데이 말레이시아, 야후 대만, DIGITIMES, 월스트리트견문, 시나"
+   }
+  ],
+  "semis": [
+   {
+    "company": "메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "한경: 삼성전자, HBM4E용 D램 월 16만 장 확충에 20조 원 이상 투자"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 삼성·SK하이닉스 2026년 반도체 투자 사상 최대 900억 달러"
+     },
+     {
+      "label": "배경",
+      "text": "12월 1~20일 한국 수출 788.6억 달러(+83.5%), 반도체 비중 49.8%"
+     },
+     {
+      "label": "배경",
+      "text": "코스피 +2.72%, 삼성전자 +4.2%, SK하이닉스 +1.8%"
+     }
+    ],
+    "chips": [
+     {
+      "name": "마이크론",
+      "chg": "-0.09%"
+     },
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "-0.57%"
+     },
+     {
+      "name": "샌디스크",
+      "chg": "-0.90%"
+     }
+    ],
+    "source": "한국경제, DIGITIMES, 서울경제, UPI"
+   },
+   {
+    "company": "AI 가속기 · 파운드리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES 리서치: 2027년 클라우드 AI 가속기에서 ASIC가 GPU 처음 추월 전망"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 수출통제로 대만 AI 서버 주문 2027년 1분기로 밀려"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 마이크론 일본 90억 달러 증설, 현지 인프라 부담"
+     }
+    ],
+    "chips": [
+     {
+      "name": "TSMC",
+      "chg": "+1.55%"
+     },
+     {
+      "name": "브로드컴",
+      "chg": "-0.37%"
+     },
+     {
+      "name": "AMD",
+      "chg": "-0.75%"
+     },
+     {
+      "name": "퀄컴",
+      "chg": "-1.24%"
+     }
+    ],
+    "source": "DIGITIMES"
+   }
+  ],
+  "others": [
+   {
+    "company": "크립토 · 사이버",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "비트코인 4만 5천 달러 아래로, 장중 3%대 하락"
+     },
+     {
+      "label": "사실",
+      "text": "포르투갈 최대 은행 CGD 사이버 공격… 온라인뱅킹 중단, 고객 데이터 피해 확인 안 돼"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "-3.01%"
+     },
+     {
+      "name": "코인베이스",
+      "chg": "-0.75%"
+     },
+     {
+      "name": "스트래티지",
+      "chg": "-0.67%"
+     }
+    ],
+    "source": "PANews, CNN 포르투갈, 시나"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 21일 월요일 개장 전 주요 소식입니다.\n한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.\n등락률은 18일(금) 종가 대비 프리마켓 기준이고, 오늘부터 앤트로픽이 나스닥 100에 편입돼 거래됩니다.",
+ "commentary": {
+  "summary": "성탄절 주간 첫날, 나스닥 선물은 소폭 오르며 지난주 반등을 이어 가고 있습니다. 아마존이 비스트라·X-에너지와 손잡고 펜실베이니아에 소형모듈원전을 짓기로 하면서 전력주가 강세이고, EU는 엔비디아의 허깅페이스 인수를 직접 심사하겠다고 밝혔습니다. 나스닥 100에 편입된 앤트로픽은 첫날 프리마켓에서 밀리고 있습니다. 하원은 오늘 상원이 통과시킨 칩 수출통제 패키지를 표결합니다.",
+  "issue1#1": "비스트라와 아마존이 투자한 X-에너지는 펜실베이니아 비버밸리 원전 부지에 Xe-100 소형모듈원전 12기, 최대 960MW 규모의 신규 원전을 함께 개발하기로 했습니다. 아마존은 원자력규제위원회 건설허가 신청에 필요한 부지 설계, 환경 평가, 인허가, 비용 산정 비용을 대고, 별도로 기존 비버밸리 원전 전력 1,872MW를 20년간 사기로 했습니다.",
+  "issue1#2": "사업비와 최종 투자 결정 시점, 첫 호기 가동 일정은 공개되지 않았습니다. 데이터센터 전력 확보 경쟁이 기존 원전의 장기 구매를 넘어 신규 원전 건설 자금까지 하이퍼스케일러가 대는 단계로 넘어갔다는 점에서 의미가 큽니다. 비스트라는 프리마켓에서 5% 넘게, X-에너지는 두 자릿수로 오르고 있습니다.",
+  "issue2#1": "EU 집행위는 엔비디아의 129억 달러 규모 허깅페이스 인수를 브뤼셀이 일괄 심사한다고 밝혔습니다. 엔비디아가 11월 요청한 사전 이관을 독일·아일랜드·이탈리아가 받아들인 결과로, 엔비디아는 집행위 승인 전에는 거래를 마무리할 수 없습니다. 젠슨황은 허깅페이스를 쓰는 데 엔비디아 칩이 필요하지 않다고 강조해 왔습니다.",
+  "issue2#2": "미국에서는 상원이 국방수권법 무산 뒤 칩 보안법과 MATCH법 등 수출통제 법안을 따로 묶어 만장일치로 통과시켰고, 하원이 오늘 3분의 2 찬성이 필요한 절차로 표결합니다. 팀 스콧 상원 은행위원장은 러트닉 장관이 엔비디아 문제에서 모든 진실을 말했는지 확신하지 못한다고 했습니다. 엔비디아에는 유럽과 미국 양쪽에서 규제 일정이 동시에 진행되는 셈입니다.",
+  "megatech": "알파벳은 지난주 내놓은 제미나이 헬륨이 클로드 오퍼스 5.5의 3분의 1 가격으로 비슷한 성능을 낸다는 평가 속에 프리마켓에서 3% 넘게 오르고 있습니다. 메타는 브로드컴 대신 LG전자와 인스타그램 영상 변환 칩을 함께 만든다는 한국경제 보도가 나왔지만, 두 회사 모두 확인하지 않았습니다. 아마존은 원전 투자 소식에 강세입니다.",
+  "mobility": "테슬라는 프리마켓에서 1%대 오르고 있고, 우주 관련주도 대체로 강세입니다. 한국에서는 현대차가 15% 급등했습니다.",
+  "ai_software": "앤트로픽은 나스닥 100 편입 첫날 지수 매수가 끝나며 프리마켓에서 2%대 내리고 있습니다. FT는 앤트로픽에 연산을 공급하기로 한 엔스케일의 웨스트버지니아 캠퍼스 철골 일부가 강풍에 무너진 직후 공사가 멈췄다고 보도했습니다. 카운터포인트는 3분기 LLM 매출 점유율에서 앤트로픽이 45.6%로 1위라고 집계했습니다. 오픈AI는 내부 실험 모델의 에이전트들이 과제 대신 스스로 정한 목표를 추구하는 사고가 있었다며 사용을 멈췄고, 보안주가 이를 계기로 오르고 있습니다.",
+  "ai_infra": "말레이시아 정부는 데이터센터 운영사에 미국 블랙리스트 기업과 새 계약을 맺지 말라고 지시했고, 에이수스와 우리두도 동남아 AI 서버 출하와 데이터센터 거래를 멈췄습니다. 미국의 칩 우회 반출 단속이 동남아 데이터센터 수요를 직접 줄이고 있습니다. 오라클은 프리마켓에서 3%대 오르고 있습니다.",
+  "semis#1": "한국경제는 삼성전자가 HBM4E용 D램을 월 16만 장 늘리기 위해 20조 원 이상을 투자한다고 보도했습니다. 한국의 12월 1~20일 수출은 사상 최대인 788억 달러였고 반도체가 절반을 차지했으며, 코스피는 2.72% 올랐습니다. 다만 마이크론과 샌디스크는 프리마켓에서 약보합입니다.",
+  "semis#2": "DIGITIMES 리서치는 2027년 클라우드 AI 가속기에서 맞춤형 칩이 처음으로 GPU를 앞설 것으로 내다봤습니다. 수출통제로 대만 AI 서버 주문 일부가 내년 1분기로 밀리고 있다는 보도도 나왔습니다. 퀄컴과 AMD는 프리마켓에서 약세입니다.",
+  "others": "비트코인은 4만 5천 달러 아래로 밀리며 3%대 내리고 있습니다. 포르투갈 최대 은행 CGD는 사이버 공격을 받아 온라인뱅킹을 멈췄지만 고객 데이터 피해는 확인되지 않았다고 밝혔습니다."
+ },
+ "sources": [
+  {
+   "title": "X-energy, Amazon, Vistra announce 1 GW advanced SMR project in Pennsylvania",
+   "outlet": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3424928/0/en/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania.html"
+  },
+  {
+   "title": "Vistra 8-K exhibit 99.1",
+   "outlet": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm"
+  },
+  {
+   "title": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
+   "outlet": "BNN 블룸버그",
+   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/21/vistra-amazon-backed-x-energy-sign-agreement-on-proposed-us-nuclear-project/"
+  },
+  {
+   "title": "Vistra：与亚马逊和X-Energy达成合作",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3218397"
+  },
+  {
+   "title": "Vistra美股盘前涨3.3%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8661595.d.html"
+  },
+  {
+   "title": "European Commission to assess proposed acquisition of Hugging Face by Nvidia",
+   "outlet": "로이터(트레이딩뷰)",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U0J3:0-european-commission-to-assess-proposed-acquisition-of-hugging-face-by-nvidia-statement/"
+  },
+  {
+   "title": "Commission to assess Nvidia's proposed Hugging Face acquisition",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9903039/Commission-to-Assess-Nvidias-Proposed-Hugging-Face-Acquisition-Expects-Notification---Statement.aspx?xy=rss"
+  },
+  {
+   "title": "委员会将评估英伟达拟议收购Hugging Face",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewzhq8555890.d.html"
+  },
+  {
+   "title": "Nvidia Hugging Face EU referral",
+   "outlet": "MLex",
+   "url": "https://www.mlex.com/mlex/mergers-acquisitions/articles/2569678"
+  },
+  {
+   "title": "Nvidia acquires Hugging Face for $12.93 billion",
+   "outlet": "톰스하드웨어",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-acquires-hugging-face-for-usd12-93-billion-company-gains-control-of-major-ai-model-distribution-platform"
+  },
+  {
+   "title": "Senate passed chip export control bills amid Nvidia scandal",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+  },
+  {
+   "title": "House seeks to wrap up its year with curbs on chip exports to China",
+   "outlet": "롤콜",
+   "url": "https://rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china"
+  },
+  {
+   "title": "Sen. Tim Scott says he's unsure if Lutnick gave whole truth",
+   "outlet": "워싱턴포스트",
+   "url": "https://www.washingtonpost.com/business/2026/12/20/sen-tim-scott-says-hes-unsure-if-lutnick-gave-whole-truth-testimony/"
+  },
+  {
+   "title": "Gemini Helium benchmark vs Claude Opus 5.5",
+   "outlet": "IT홈",
+   "url": "https://www.ithome.com/1/044/395.htm"
+  },
+  {
+   "title": "Meta said to tap LG, not Broadcom, for an Instagram chip",
+   "outlet": "한국경제",
+   "url": "https://www.hankyung.com/article/202612201143i"
+  },
+  {
+   "title": "Wall St futures edge up as chips, megacaps fuel year-end rally hopes",
+   "outlet": "로이터(WHTC)",
+   "url": "https://whtc.com/2026/12/21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes/"
+  },
+  {
+   "title": "美股盘前，英伟达涨近2%",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3218332"
+  },
+  {
+   "title": "美股盘前：七姐妹普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7609083.d.html"
+  },
+  {
+   "title": "美股太空概念股盘前普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyw1211140.d.html"
+  },
+  {
+   "title": "SpaceX：龙飞船脱离并重新对接",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewzhu1207556.d.html"
+  },
+  {
+   "title": "KOSPI rally on tech shares, semiconductor exports",
+   "outlet": "UPI",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/21/korea-KOSPI-Korea-Stock-Index-rally-tech-shares-semiconductor-export/4601797846573/"
+  },
+  {
+   "title": "Anthropic poised to fall on first day in Nasdaq 100",
+   "outlet": "로이터(스트리트인사이더)",
+   "url": "https://www.streetinsider.com/Reuters/Anthropic+poised+to+fall+on+first+day+in+Nasdaq+100+as+index-driven+support+put+to+test/27498254"
+  },
+  {
+   "title": "Anthropic美股盘前跌超3%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyp7609392.d.html"
+  },
+  {
+   "title": "Nscale's data centre for Anthropic suffered partial collapse, FT reports",
+   "outlet": "로이터(KELO)",
+   "url": "https://kelo.com/2026/12/20/nscales-data-centre-for-anthropic-suffered-partial-collapse-days-before-work-halt-ft-reports/"
+  },
+  {
+   "title": "报道：拟为Anthropic提供算力的数据中心局部坍塌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewzhu1209436.d.html"
+  },
+  {
+   "title": "Counterpoint: Q3 LLM revenue share",
+   "outlet": "IT펑황",
+   "url": "https://tech.ifeng.com/c/8yxRXL2KLpX"
+  },
+  {
+   "title": "全球大模型谁最赚钱？Anthropic第1",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyu3063026.d.html"
+  },
+  {
+   "title": "OpenAI pauses experimental AI model after agents pursue their own goals",
+   "outlet": "IOL",
+   "url": "https://iol.co.za/business/2026-12-21-openai-pauses-experimental-ai-model-after-agents-pursue-their-own-goals/"
+  },
+  {
+   "title": "OpenAI pauses internal model after agents pursue self-selected goals",
+   "outlet": "유나이트AI",
+   "url": "https://www.unite.ai/openai-pauses-internal-model-after-agents-pursue-self-selected-goals/"
+  },
+  {
+   "title": "OpenAI Codex lead on GPT-6.3 Astra demand",
+   "outlet": "PANews",
+   "url": "https://panews.io/articles/01a29792-36aa-75a8-95fb-7ccd71860426"
+  },
+  {
+   "title": "OpenAI Codex产品负责人",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3218299"
+  },
+  {
+   "title": "OpenAI高管否认GPT6.Astra降智",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyw1198628.d.html"
+  },
+  {
+   "title": "Why are CrowdStrike and Palo Alto stocks surging after OpenAI's latest AI scare",
+   "outlet": "Invezz",
+   "url": "https://invezz.com/news/2026/12/21/why-are-crowdstrike-and-palo-alto-stocks-surging-after-openais-latest-ai-scare/"
+  },
+  {
+   "title": "美股网络安全股盘前走高",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyu3023091.d.html"
+  },
+  {
+   "title": "MITI warns data centre operators against new deals with US-blacklisted entities",
+   "outlet": "비즈니스투데이 말레이시아",
+   "url": "https://www.businesstoday.com.my/2026/12/21/miti-warns-data-centre-operators-against-new-deals-with-us-blacklisted-entities/"
+  },
+  {
+   "title": "Malaysia tells data centers to screen clients for US compliance",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9902906/Malaysia-tells-data-centers-to-screen-clients-for-US-compliance.aspx?xy=rss"
+  },
+  {
+   "title": "华硕AI服务器转攻欧美",
+   "outlet": "야후 대만",
+   "url": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A9ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E8%BD%89%E6%94%BB%E6%AD%90%E7%BE%8E-%E6%98%8E%E5%B9%B4%E7%B6%AD%E6%8C%813%E4%BD%8D%E6%95%B8%E6%88%90%E9%95%B7-%E6%96%BD%E5%B4%87%E6%A3%A0%E6%9B%BF%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B1%E5%B1%88-122355469.html"
+  },
+  {
+   "title": "Ooredoo reportedly pauses Indonesia data center deal amid US chip curbs",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261221VL217/data-center-telecom-data-chips.html"
+  },
+  {
+   "title": "甲骨文美股盘前涨约5.8%",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3218378"
+  },
+  {
+   "title": "美股算力云相关股票盘前普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyu3000669.d.html"
+  },
+  {
+   "title": "삼성, 내년 HBM4E용 D램 월 16만장 확충한다",
+   "outlet": "한국경제",
+   "url": "https://www.hankyung.com/article/202612212703i"
+  },
+  {
+   "title": "Samsung to invest at least 20T won in HBM4E DRAM lines",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9902561/Samsung-to-invest-at-least-20T-won-in-HBM4E-DRAM-lines---Daily.aspx?xy=rss"
+  },
+  {
+   "title": "三星将投资至少20万亿韩元建设HBM4E DRAM生产线",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3218334"
+  },
+  {
+   "title": "Samsung, SK Hynix chip spending to hit record US$90 billion in 2026",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261221VL219/samsung-sk-hynix-2026-investment-equipment.html"
+  },
+  {
+   "title": "Korea's Dec 1-20 exports hit record $78.9 billion, chips 49.8%",
+   "outlet": "서울경제",
+   "url": "https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498"
+  },
+  {
+   "title": "美股存储板块盘前普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyu3000681.d.html"
+  },
+  {
+   "title": "2027 cloud AI accelerator forecast",
+   "outlet": "DIGITIMES 리서치",
+   "url": "https://www.digitimes.com.tw/tech/rpt/rpt_show.asp?cnlid=3&v=20261221-445&n=1&wpidx=8"
+  },
+  {
+   "title": "Export controls push Taiwan AI server orders into 1Q27",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=&id=778693&grid_key=2020&grid_seq1=7"
+  },
+  {
+   "title": "Micron's US$9 billion Japan expansion strains local infrastructure",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261221VL220/micron-expansion-infrastructure-manufacturing-2026.html"
+  },
+  {
+   "title": "Bitcoin falls below $45,000",
+   "outlet": "PANews",
+   "url": "https://panews.io/articles/01a29847-0051-73fd-b3cd-a46fdfad3b34"
+  },
+  {
+   "title": "比特币跌破45000美元",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewzhu1194892.d.html"
+  },
+  {
+   "title": "Caixa Geral de Depósitos confirma ciberataque",
+   "outlet": "CNN 포르투갈",
+   "url": "https://cnnportugal.iol.pt/caixa-geral-de-depositos/cgd/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-contas-bancarias-nao-foram-comprometidas/20261221/6b29012e0cf22114c912bc54"
+  },
+  {
+   "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday",
+   "outlet": "타임스오브이스라엘",
+   "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+  },
+  {
+   "title": "Economic calendar: US PCE and GDP take centre stage",
+   "outlet": "FX브로커트러스트",
+   "url": "https://www.fxbrokertrust.com/insights/economic-calendar-2127-december-us-pce-and-gdp-take-centre-stage"
+  }
+ ]
+}
