@@ -1,5 +1,5 @@
 {
- "last_ts": 1797858515,
+ "last_ts": 1797862146,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1494,6 +1494,18 @@
    "ticker": "ANT",
    "topic": "FT: 앤트로픽용 엔스케일 웨스트버지니아 데이터센터 12월 초 부분 붕괴, 12/9 공사 일시 중단·2월 자금 시한",
    "url": "https://blog.naver.com/yidiar/224525625948"
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "OPENAI",
+   "topic": "오픈AI Voyager 출범, 미공개 GPT-Ada 일부 기업 제공(칩 설계 등), 액시오스: 오픈AI·앤트로픽 미공개 모델 거래 제안",
+   "url": "https://blog.naver.com/yidiar/224525756919"
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "ASTS",
+   "topic": "AT&T·T-모바일·버라이즌 JV, AST스페이스모바일 첫 D2D 위성 파트너 선정(원칙 합의)",
+   "url": "https://blog.naver.com/yidiar/224525758106"
   }
  ]
 }
