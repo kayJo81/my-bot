@@ -1,5 +1,5 @@
 {
- "last_ts": 1797847740,
+ "last_ts": 1797851363,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1482,6 +1482,12 @@
    "ticker": "AMZN",
    "topic": "아마존, 비스트라 비버밸리 원전 전력 20년 구매·X-에너지 SMR 12기(960MW) 타당성 조사",
    "url": "https://blog.naver.com/yidiar/224525488128"
+  },
+  {
+   "date": "2026-12-21",
+   "ticker": "NVDA",
+   "topic": "EU 집행위, 엔비디아 허깅페이스 인수(약 129억 달러) 심사 예정·신고 예상",
+   "url": "https://blog.naver.com/yidiar/224525553532"
   }
  ]
 }
