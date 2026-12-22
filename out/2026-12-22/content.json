@@ -1,0 +1,1007 @@
+{
+ "date": "2026-12-22",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "미 하원, 칩 수출통제 패키지 331대 0 통과… 백악관은 서명 여부 미정",
+  "반도체 프리마켓 급락: 엔비디아 −5%대, 램리서치 −6%대, ASML·TSMC −4%대",
+  "로이터: 인텔, 中 빅테크서 AI 칩 200만 개 이상 구매 약정",
+  "EU \"이익 보호 조치 준비\", 중국 \"강행하면 단호히 반격\"",
+  "나스닥 100 선물 −1.2%, S&P 500 선물 −0.4%… 4거래일 연속 상승 시험대"
+ ],
+ "checklist": [
+  "트럼프 대통령의 서명·거부 판단(백악관 입장 미정)",
+  "반도체 장비·메모리 낙폭이 정규장에서 이어지는지",
+  "트럼프·아이젠코트 회담(현지 오후 5시, 23일 07:00 KST)",
+  "23일 22:30 11월 PCE·3분기 GDP 확정치·내구재 주문",
+  "24일 조기 폐장(현지 오후 1시) · 25일 성탄절 휴장"
+ ],
+ "issues": [
+  {
+   "title": "칩 수출통제법, 의회 통과",
+   "subtitle": "[배경] 하원 331대 0 통과(06:33) · [신규] ASML·EU·중국 반발, 반도체주 프리마켓 일제히 급락 · 백악관은 서명 여부 미정",
+   "timeline": [
+    {
+     "t": "20일",
+     "text": "[배경] 상원, AI 오버워치법·칩 보안법·MATCH법 묶은 패키지 만장일치 통과"
+    },
+    {
+     "t": "06:33",
+     "text": "[배경] 하원, 3분의 2 찬성이 필요한 절차로 331대 0 통과"
+    },
+    {
+     "t": "16:04",
+     "text": "ASML \"표결 자체로 운영에 즉각적 변화는 없다\""
+    },
+    {
+     "t": "18:08",
+     "text": "미 반도체주 프리마켓 일제히 하락, 엔비디아·AMD·ARM 4~5%대"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "하원 표결",
+     "value": "331 대 0",
+     "note": "상원은 만장일치 통과",
+     "dir": ""
+    },
+    {
+     "label": "민사 벌금 상한",
+     "value": "120만 달러",
+     "note": "또는 거래액 4배 중 큰 쪽",
+     "dir": "up"
+    },
+    {
+     "label": "동맹국 인증",
+     "value": "150일",
+     "note": "네덜란드·일본 등 장비 통제 동조 여부",
+     "dir": ""
+    },
+    {
+     "label": "엔비디아",
+     "value": "−5.35%",
+     "note": "프리마켓 21:22 KST",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "최고 사양 AI 칩은 중국 판매 허가 불가, 클라우드 원격 접근에도 규칙 적용",
+    "MATCH법: DUV 액침 노광기 통제 목록 편입, 중국 지정 시설 수리·서비스는 허가제",
+    "엔비디아 칩 밀수 수사와 러트닉 청문회 뒤 초당적 압박이 커진 결과"
+   ],
+   "chips": [
+    {
+     "name": "엔비디아",
+     "chg": "-5.35%"
+    },
+    {
+     "name": "램리서치",
+     "chg": "-6.57%"
+    },
+    {
+     "name": "AMAT",
+     "chg": "-5.60%"
+    },
+    {
+     "name": "ASML",
+     "chg": "-4.84%"
+    },
+    {
+     "name": "TSMC",
+     "chg": "-4.58%"
+    }
+   ],
+   "checks": [
+    "트럼프 대통령 서명 여부(송부 뒤 10일 안 결정)",
+    "EU·네덜란드·일본의 대응 수위",
+    "삼성·SK하이닉스 중국 공장 장비 라이선스(12월 31일 만료) 연장"
+   ],
+   "source": "ABC 뉴스, NPR, 세마포, 로이터, 신화망, 시나"
+  },
+  {
+   "title": "인텔, 중국서 AI 칩 200만 개",
+   "subtitle": "[신규] 로이터 단독: 바이트댄스·알리바바·텐센트, 크레센트 아일랜드 구매 약정 · 확정 주문은 아님 · 수출통제법 영향은 불분명",
+   "timeline": [
+    {
+     "t": "15:31",
+     "text": "로이터 \"인텔, 中 AI 칩 200만 개 이상 구매 약정 확보\""
+    },
+    {
+     "t": "15:56",
+     "text": "바이트댄스·알리바바·텐센트가 약정 기업으로 거론"
+    },
+    {
+     "t": "16:39",
+     "text": "인텔 야간 거래 한때 −4%, 이후 −2%대로 축소"
+    },
+    {
+     "t": "21:22",
+     "text": "수출통제법 여파 속 인텔 프리마켓 −3.83%"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "구매 약정",
+     "value": "200만 개 이상",
+     "note": "소식통 3명, 확정 주문 여부는 엇갈림",
+     "dir": "up"
+    },
+    {
+     "label": "공급 능력",
+     "value": "연 50만 개 이상",
+     "note": "목표는 연 100만 개",
+     "dir": ""
+    },
+    {
+     "label": "양산 시점",
+     "value": "2027년 2분기",
+     "note": "가격·출시일은 미발표",
+     "dir": ""
+    },
+    {
+     "label": "인텔",
+     "value": "−3.83%",
+     "note": "프리마켓 21:22 KST",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "엔비디아의 수출 규정 맞춤형 제품(RTX Pro 5500) 중국 출하가 멈춘 공백",
+    "중국 클라우드 3사가 대체 공급원을 확보하려는 움직임",
+    "로이터: 이번 법안이 크레센트 아일랜드 수출에 줄 영향은 불분명"
+   ],
+   "chips": [
+    {
+     "name": "인텔",
+     "chg": "-3.83%"
+    },
+    {
+     "name": "엔비디아",
+     "chg": "-5.35%"
+    },
+    {
+     "name": "AMD",
+     "chg": "-5.63%"
+    }
+   ],
+   "checks": [
+    "상무부 수출 허가 필요 여부",
+    "인텔의 공식 확인과 가격 발표",
+    "약정이 확정 주문으로 바뀌는지"
+   ],
+   "source": "로이터(인베스팅닷컴, SCMP), FinancialJuice, 월스트리트견문"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "칩 수출통제법 의회 통과 뒤 프리마켓 5%대 하락"
+     },
+     {
+      "label": "배경",
+      "text": "최고 사양 AI 칩은 중국 판매 허가 자체가 막히고, 다른 첨단 칩도 승인 시 의회 통보"
+     },
+     {
+      "label": "의미",
+      "text": "중국 대안 수요는 인텔 쪽으로 이동 조짐(로이터)"
+     },
+     {
+      "label": "체크",
+      "text": "정규장에서 낙폭이 줄어드는지, 백악관 입장"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아",
+      "chg": "-5.35%"
+     }
+    ],
+    "source": "NPR, 로이터, 월스트리트견문, 시나"
+   },
+   {
+    "company": "메타",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "로이터: 인도 경쟁위원회, 왓츠앱의 경쟁 AI 에이전트 차단 의혹 검토"
+     },
+     {
+      "label": "배경",
+      "text": "차단 이틀 뒤 메타 AI '뮤즈' 인도 출시, 메타는 혐의 부인"
+     },
+     {
+      "label": "사실",
+      "text": "저작권 소송 원고 측 \"메타가 토렌트로 약 82TiB 업로드\" 주장"
+     },
+     {
+      "label": "영향",
+      "text": "메타 프리마켓 소폭 상승"
+     }
+    ],
+    "chips": [
+     {
+      "name": "메타",
+      "chg": "+0.62%"
+     }
+    ],
+    "source": "로이터, 토렌트프릭, 톰스하드웨어"
+   },
+   {
+    "company": "애플 · MSFT · 알파벳 · 아마존",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "로이터: 이탈리아, 구글·스포티파이·틱톡의 미납 부가세 조사"
+     },
+     {
+      "label": "배경",
+      "text": "아마존, 외부 AI 쇼핑 에이전트 '인스팅트'와 첫 제휴… 결제는 아마존에서"
+     },
+     {
+      "label": "영향",
+      "text": "반도체 급락 속 애플·MSFT는 강보합, 알파벳은 약세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "애플",
+      "chg": "+0.62%"
+     },
+     {
+      "name": "MSFT",
+      "chg": "+0.54%"
+     },
+     {
+      "name": "아마존",
+      "chg": "-0.03%"
+     },
+     {
+      "name": "알파벳",
+      "chg": "-0.83%"
+     }
+    ],
+    "source": "로이터(마켓스크리너), 긱와이어"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "혼다 · GM",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "닛케이: 양사, EV 개발 방침·배터리 조달 이견으로 모든 합작 종료"
+     },
+     {
+      "label": "배경",
+      "text": "혼다, 7월 GM 생산 EV '프롤로그' 2026년형으로 생산 종료 발표"
+     },
+     {
+      "label": "체크",
+      "text": "양사 공식 확인과 비용 처리"
+     }
+    ],
+    "chips": [
+     {
+      "name": "GM",
+      "chg": "+0.19%"
+     },
+     {
+      "name": "포드",
+      "chg": "-0.15%"
+     },
+     {
+      "name": "리비안",
+      "chg": "-1.05%"
+     }
+    ],
+    "source": "닛케이(뉴스퀵), 일렉트라이브, 시나"
+   },
+   {
+    "company": "테슬라 · 우주",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "미국 우주 관련주 개장 전 일제히 하락"
+     },
+     {
+      "label": "배경",
+      "text": "AST스페이스모바일, 전날 미 통신 3사 합작사 파트너 선정에 16.75% 급등"
+     },
+     {
+      "label": "영향",
+      "text": "테슬라·스페이스X 약보합"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "-0.90%"
+     },
+     {
+      "name": "스페이스X",
+      "chg": "-0.08%"
+     },
+     {
+      "name": "AST스페이스모바일",
+      "chg": "-2.48%"
+     }
+    ],
+    "source": "시나, 야후 파이낸스"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "악시오스: '최전선 속도 조절' 약속이 실제 연구 속도를 늦추지 않았다는 비판(익명 소식통)"
+     },
+     {
+      "label": "배경",
+      "text": "나스닥 100 편입 첫날 4.24% 하락, 장중 한때 12% 가까이 밀려"
+     },
+     {
+      "label": "배경",
+      "text": "클로드 오퍼스 5.6·소넷 5.6, 3D 설계 기능 출시(04:30)"
+     },
+     {
+      "label": "영향",
+      "text": "프리마켓 2%대 하락"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽",
+      "chg": "-2.89%"
+     }
+    ],
+    "source": "악시오스, 야후 파이낸스, FinancialJuice, 시나"
+   },
+   {
+    "company": "오픈AI · 미 정부",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "글로브앤메일: 오픈AI, 토론토 사무소 개설… 100명 이상 수용"
+     },
+     {
+      "label": "사실",
+      "text": "AP: 백악관 '초지능 TF', 기존 법으로 AI 규칙 엄정 집행 지시 메모(19쪽)"
+     },
+     {
+      "label": "배경",
+      "text": "오픈AI, 칩 설계 모델 'GPT-에이다'는 초청제로만 제공"
+     }
+    ],
+    "chips": [],
+    "source": "글로브앤메일(뉴스퀵), AP, DIGITIMES"
+   },
+   {
+    "company": "SAP · 로블록스",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "SAP, AI 기업계획 업체 피그먼트 인수 독점 협상… 2027년 상반기 완료 목표"
+     },
+     {
+      "label": "사실",
+      "text": "FTC·2개 주, 아동 안전 기만 혐의로 로블록스와 CEO 제소"
+     },
+     {
+      "label": "영향",
+      "text": "로블록스 프리마켓 1.2% 하락(18:10)"
+     }
+    ],
+    "chips": [],
+    "source": "SAP, 로이터(인베스팅닷컴), 시나"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "네오클라우드 · 서버",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "네비우스, 이스라엘 정부와 6년 AI 컴퓨팅 계약(25.9억 셰켈)… 2027년 11월 개시 예정"
+     },
+     {
+      "label": "배경",
+      "text": "전날 칸터, 네비우스 투자의견 중립 하향"
+     },
+     {
+      "label": "영향",
+      "text": "컴퓨팅 클라우드주 개장 전 일제히 하락, 델·슈퍼마이크로 5% 안팎 하락"
+     }
+    ],
+    "chips": [
+     {
+      "name": "네비우스",
+      "chg": "-3.64%"
+     },
+     {
+      "name": "코어위브",
+      "chg": "-3.85%"
+     },
+     {
+      "name": "델",
+      "chg": "-5.16%"
+     },
+     {
+      "name": "슈퍼마이크로",
+      "chg": "-4.80%"
+     }
+    ],
+    "source": "글로브스, 시나"
+   },
+   {
+    "company": "광통신 · 마벨",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "마벨, 루멘텀 인수에 FTC 추가 자료 요청 가능성 공시… 중국 승인도 필요"
+     },
+     {
+      "label": "영향",
+      "text": "광통신주 개장 전 일제히 하락, 마벨·루멘텀 6%대"
+     }
+    ],
+    "chips": [
+     {
+      "name": "마벨",
+      "chg": "-6.40%"
+     },
+     {
+      "name": "코히런트",
+      "chg": "-7.57%"
+     },
+     {
+      "name": "루멘텀",
+      "chg": "-6.65%"
+     }
+    ],
+    "source": "MLex, 시나"
+   },
+   {
+    "company": "전력 · 원전",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "EU, 체코 두코바니 원전 2기(각 976MW) 국가 지원 승인"
+     },
+     {
+      "label": "사실",
+      "text": "이스라엘 에너직스, 미국 PJM에서 17년 약 11억 달러 전력 판매 계약(구매자 비공개)"
+     },
+     {
+      "label": "영향",
+      "text": "전날 급등한 비스트라·컨스털레이션 약세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비스트라",
+      "chg": "-2.42%"
+     },
+     {
+      "name": "컨스털레이션",
+      "chg": "-1.76%"
+     }
+    ],
+    "source": "라디오 프라하, 글로브스, 시나"
+   }
+  ],
+  "semis": [
+   {
+    "company": "장비 · ASML",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "ASML \"표결 자체로 즉각 변화 없다, 2027년 DUV 액침 생산능력 30% 확대 유지\""
+     },
+     {
+      "label": "사실",
+      "text": "EU 집행위 \"미국과 협의가 우선, 이익 보호 조치 준비\""
+     },
+     {
+      "label": "사실",
+      "text": "네덜란드 정부 \"불필요하고 잘못된 법안\"… ASM·BESI 등 유럽 장비주 2~3.7% 하락"
+     },
+     {
+      "label": "체크",
+      "text": "동맹국 동조 시한 150일과 FDPR 확대 여부"
+     }
+    ],
+    "chips": [
+     {
+      "name": "ASML",
+      "chg": "-4.84%"
+     },
+     {
+      "name": "램리서치",
+      "chg": "-6.57%"
+     },
+     {
+      "name": "AMAT",
+      "chg": "-5.60%"
+     },
+     {
+      "name": "KLA",
+      "chg": "-5.47%"
+     }
+    ],
+    "source": "로이터, EU 집행위, 월스트리트견문"
+   },
+   {
+    "company": "메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "삼성·SK하이닉스 중국 공장용 미국 장비 라이선스 12월 31일 만료, 2027년분 협상 중"
+     },
+     {
+      "label": "사실",
+      "text": "SK하이닉스, 산호세에 AI 맞춤형 메모리 검증 테스트베드 구축(이데일리)"
+     },
+     {
+      "label": "영향",
+      "text": "미국 메모리·저장장치주 개장 전 일제히 하락"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "-5.84%"
+     },
+     {
+      "name": "샌디스크",
+      "chg": "-5.61%"
+     },
+     {
+      "name": "웨스턴디지털",
+      "chg": "-5.44%"
+     },
+     {
+      "name": "마이크론",
+      "chg": "-4.32%"
+     }
+    ],
+    "source": "DIGITIMES, 코리아타임스, 이데일리, 시나"
+   },
+   {
+    "company": "팹리스 · 파운드리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "중국 상무부 \"미국이 강행하면 단호히 반격\""
+     },
+     {
+      "label": "사실",
+      "text": "대만 경제부 \"대만 파운드리는 고객과 함께 규정 준수\""
+     },
+     {
+      "label": "영향",
+      "text": "ARM·AMD 5%대, TSMC·브로드컴 4%대 하락"
+     }
+    ],
+    "chips": [
+     {
+      "name": "ARM",
+      "chg": "-5.93%"
+     },
+     {
+      "name": "AMD",
+      "chg": "-5.63%"
+     },
+     {
+      "name": "TSMC",
+      "chg": "-4.58%"
+     },
+     {
+      "name": "브로드컴",
+      "chg": "-4.09%"
+     },
+     {
+      "name": "퀄컴",
+      "chg": "-3.06%"
+     }
+    ],
+    "source": "신화망, DIGITIMES, 시나"
+   }
+  ],
+  "others": [
+   {
+    "company": "크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "블룸버그: 비트코인, 2022년 2분기 이후 최악의 분기 향해… 분기 약 46% 하락"
+     },
+     {
+      "label": "배경",
+      "text": "양자컴퓨팅 우려와 현물 ETF 자금 유출이 부담"
+     },
+     {
+      "label": "영향",
+      "text": "비트코인 4만 5천 달러대 소폭 반등"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "+0.84%"
+     },
+     {
+      "name": "코인베이스",
+      "chg": "-0.14%"
+     },
+     {
+      "name": "스트래티지",
+      "chg": "+0.72%"
+     }
+    ],
+    "source": "블룸버그(엣지 싱가포르), 시나"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 22일 화요일 개장 전 주요 소식입니다.\n한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.\n등락률은 21일(월) 종가 대비 프리마켓 기준이고, 오늘은 의회를 통과한 칩 수출통제법이 반도체 전반을 누르고 있습니다.",
+ "commentary": {
+  "summary": "오늘 장은 미국 의회가 통과시킨 칩 수출통제 패키지가 지배하고 있습니다. 하원은 한국 시간 새벽 331대 0으로 법안을 처리했고, 유럽과 아시아를 거치며 장비·메모리·팹리스가 가리지 않고 밀린 끝에 나스닥 100 선물이 1% 넘게 내려 있습니다. 백악관이 서명 여부를 정하지 않은 가운데, 인텔은 중국 빅테크로부터 대규모 AI 칩 구매 약정을 받았다는 로이터 보도가 나왔습니다.",
+  "issue1#1": "이번 패키지는 상원이 20일 만장일치로 통과시킨 AI 오버워치법, 칩 보안법, MATCH법을 하나로 묶은 것입니다. 하원은 3분의 2 찬성이 필요한 신속 절차로 처리했고, 반대표 없이 331표로 통과했습니다. 엔비디아 칩 밀수 수사와 러트닉 장관 청문회 이후 커진 초당적 압박이 그대로 표로 나타났습니다.",
+  "issue1#2": "시장이 특히 민감하게 보는 부분은 MATCH법입니다. DUV 액침 노광기를 통제 목록에 넣고 중국 지정 시설의 수리·서비스를 허가제로 바꾸며, 네덜란드·일본 등 동맹국이 150일 안에 같은 수준으로 맞추지 않으면 미국의 관할권을 넓히는 구조입니다. 다만 세마포에 따르면 백악관은 아직 서명 여부를 정하지 않았고, 행정부 안에서는 묶음 처리 방식에 대한 불만도 나옵니다.",
+  "issue2#1": "로이터는 소식통 3명을 인용해 바이트댄스·알리바바·텐센트 등이 인텔의 데이터센터용 AI 칩 '크레센트 아일랜드'를 200만 개 이상 사겠다고 약정했다고 전했습니다. 인텔은 2027년 2분기 양산을 계획하고 있고, 연 50만 개 이상을 공급할 수 있다는 설명입니다. 다만 확정 주문인지를 두고는 소식통 사이에서도 말이 엇갈립니다.",
+  "issue2#2": "엔비디아가 중국용으로 만든 제품의 출하가 막힌 사이 인텔이 그 빈자리를 노리는 모양새입니다. 하지만 같은 날 의회를 통과한 법안이 이 칩의 수출에 어떤 영향을 줄지는 로이터도 불분명하다고 썼습니다. 인텔 주가도 이 소식보다는 반도체 전반의 약세에 묶여 프리마켓에서 3%대 하락하고 있습니다.",
+  "megatech#1": "엔비디아는 최고 사양 칩의 중국 판매 허가가 법으로 막히는 데다 다른 첨단 칩도 승인 때마다 의회에 알려야 해, 오늘 가장 직접적인 영향을 받는 종목입니다. 메타는 인도 경쟁당국이 왓츠앱에서 경쟁 AI 에이전트를 막은 의혹을 들여다보기로 했다는 로이터 단독 보도가 나왔습니다. 저작권 소송에서는 원고 측이 메타가 토렌트로 대량의 도서 데이터를 업로드했다고 주장하는 문서를 냈습니다.",
+  "megatech#2": "반도체가 급락하는 와중에 애플과 MSFT는 소폭 오르고 있어, 대형 기술주 안에서도 칩 노출도에 따라 흐름이 갈리고 있습니다. 이탈리아는 구글·스포티파이·틱톡을 상대로 미납 부가세 조사를 진행하고 있다고 로이터가 보도했습니다.",
+  "mobility": "닛케이는 혼다와 GM이 전기차 개발 방침과 배터리 조달에서 이견을 좁히지 못해 모든 합작을 끝내기로 했다고 보도했습니다. 혼다는 이미 7월에 GM이 만드는 전기차 프롤로그의 생산 종료를 발표한 바 있어, 협력 축소가 이어져 온 흐름의 연장선입니다. 우주 관련주는 전날 AST스페이스모바일 급등 뒤 개장 전 일제히 밀리고 있습니다.",
+  "ai_software#1": "악시오스는 앤트로픽이 내건 '최전선 속도 조절' 약속이 실제 연구 속도에는 영향을 주지 않았다는 익명 소식통들의 주장을 보도했습니다. 앤트로픽은 나스닥 100 편입 첫날 장중 12% 가까이 밀렸다가 4.24% 하락으로 마감했고, 장중에 클로드 오퍼스 5.6과 소넷 5.6을 내놓았습니다. 오늘 프리마켓에서도 2%대 약세입니다.",
+  "ai_software#2": "오픈AI는 토론토에 100명 이상이 일할 수 있는 사무소를 열기로 했습니다. 백악관 '초지능 TF'는 새 법을 만들기보다 기존 법으로 AI 관련 위반을 엄정하게 집행하라는 메모를 냈다고 AP가 전했습니다. SAP는 AI 기업계획 업체 피그먼트 인수를 위한 독점 협상에 들어갔고, 로블록스는 FTC 제소 소식에 프리마켓에서 밀리고 있습니다.",
+  "ai_infra#1": "네비우스는 이스라엘 정부와 6년간 25.9억 셰켈 규모의 AI 컴퓨팅 공급 계약을 맺었지만, 반도체 급락에 휩쓸려 주가는 하락하고 있습니다. 델과 슈퍼마이크로 등 AI 서버주와 컴퓨팅 클라우드주도 개장 전 일제히 밀리고 있습니다.",
+  "ai_infra#2": "마벨은 루멘텀 인수와 관련해 FTC의 추가 자료 요청 가능성을 공시한 상태라, 광통신 약세와 겹치며 6%대 하락하고 있습니다. 전력 쪽에서는 EU가 체코 두코바니 신규 원전 2기에 대한 국가 지원을 승인했고, 이스라엘 에너직스는 미국 PJM에서 17년짜리 전력 판매 계약을 따냈습니다. 전날 급등한 비스트라와 컨스털레이션은 오늘 약세입니다.",
+  "semis#1": "ASML은 표결 자체로 운영이 곧바로 바뀌지는 않는다며 2027년 DUV 액침 생산능력을 30% 늘리는 계획을 유지한다고 밝혔습니다. EU 집행위는 미국과의 협의가 우선이지만 이익을 지키기 위한 조치도 준비하고 있다고 했고, 네덜란드 정부는 법안을 '불필요하고 잘못된 것'이라고 평가했습니다. 미국 장비 3사는 5~6%대로 하락하고 있습니다.",
+  "semis#2": "메모리 쪽에서는 삼성전자·SK하이닉스 중국 공장에 대한 미국 장비 반입 허가가 12월 31일 만료되는 점이 다시 부각되고 있습니다. 중국 상무부는 미국이 강행하면 단호히 반격하겠다고 밝혔고, 대만 경제부는 대만 파운드리가 고객과 함께 규정을 지킬 것이라고 했습니다. ARM·AMD·TSMC·브로드컴 등 대부분의 반도체가 4~6% 하락하고 있습니다.",
+  "others": "블룸버그는 비트코인이 이번 분기에 약 46% 내리며 2022년 2분기 이후 최악의 분기를 보내고 있다고 전했습니다. 양자컴퓨팅 우려와 현물 ETF 자금 유출이 부담으로 꼽히는 가운데, 비트코인은 4만 5천 달러대에서 소폭 반등하고 있습니다."
+ },
+ "sources": [
+  {
+   "title": "House vote on Senate-passed chip export control package",
+   "outlet": "ABC 뉴스",
+   "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+  },
+  {
+   "title": "Congress passes Nvidia China export control bill",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+  },
+  {
+   "title": "House passes AI chip export limits",
+   "outlet": "NBC 뉴스",
+   "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+  },
+  {
+   "title": "White House undecided on chip legislation",
+   "outlet": "세마포",
+   "url": "https://www.semafor.com/article/12/21/2026/white-house-undecided-on-chip-legislation"
+  },
+  {
+   "title": "Export Controls Modernization Act (S.6088) text",
+   "outlet": "GovInfo",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm"
+  },
+  {
+   "title": "US chip bill quadruples export fines to $1.2M",
+   "outlet": "틸트",
+   "url": "https://tilt.now/news/story/2026-12-21-us-chip-bill-quadruples-export-fines-to-1-2m-and-sets-150-4yllypvg9afaea0qmu3np10wl"
+  },
+  {
+   "title": "ASML to continue expansion plans despite US MATCH Act",
+   "outlet": "로이터(WKZO)",
+   "url": "https://wkzo.com/2026/12/22/asml-to-continue-expansion-plans-despite-us-match-act/"
+  },
+  {
+   "title": "ASML: Congressional vote on MATCH Act does not in itself introduce immediate changes",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9904290/ASML-Congressional-vote-on-MATCH-Act-does-not-in-itself-introduce-immediate-changes-to-ASMLs-operations.aspx?xy=rss"
+  },
+  {
+   "title": "EU ready to act in response to US chip bill",
+   "outlet": "로이터(야후 UK)",
+   "url": "https://uk.news.yahoo.com/eu-ready-act-response-us-114348098.html"
+  },
+  {
+   "title": "Commission statement on the US MATCH Act",
+   "outlet": "EU 집행위",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902"
+  },
+  {
+   "title": "EU spokesperson: ready to take necessary steps on MATCH Act",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9904521/EU-Spokesperson-The-EU-is-ready-to-take-necessary-steps-to-protect-its-interest-in-light-of-us-match-act.aspx?xy=rss"
+  },
+  {
+   "title": "商务部新闻发言人就美国2026年出口管制现代化法答记者问",
+   "outlet": "신화망",
+   "url": "https://www.news.cn/world/20261222/b680acf26cfa4d6f8c48fb1ac6d04445/c.html"
+  },
+  {
+   "title": "商务部回应美国出口管制现代化法",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxw1840106.d.html"
+  },
+  {
+   "title": "美国国会通过MATCH法案后ASML等股价下跌",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3218963"
+  },
+  {
+   "title": "美国众议院通过芯片出口管制法案后美芯片股盘前下跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxw1935242.d.html"
+  },
+  {
+   "title": "美国会通过芯片管制法案，芯片概念股盘前普跌",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3219008"
+  },
+  {
+   "title": "纳斯达克100指数期货跌0.8%",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3218939"
+  },
+  {
+   "title": "S&P 500, Nasdaq futures slip as chip stocks fall",
+   "outlet": "로이터(야후)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
+  },
+  {
+   "title": "Exclusive: Intel wins major China AI chip commitments as Nvidia falters",
+   "outlet": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561"
+  },
+  {
+   "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips",
+   "outlet": "SCMP",
+   "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters"
+  },
+  {
+   "title": "Intel plans Q2 2027 mass production of Crescent Island AI chip",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9904242/Intel-plans-Q2-2027-mass-production-of-Crescent-Island-AI-chip-wins-China-commitments-for-over-2-million-chips-can-supply-500000-annually---Sources.aspx?xy=rss"
+  },
+  {
+   "title": "Bytedance, Alibaba, Tencent committed to buy Intel chips",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9904270/Bytedance-Alibaba-Tencent-committed-to-buy-Intel-chips.aspx?xy=rss"
+  },
+  {
+   "title": "英伟达美股夜盘跌幅扩大至5%，英特尔跌幅收窄",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3218948"
+  },
+  {
+   "title": "NVIDIA美股盘前跌超5%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezefm7172658.d.html"
+  },
+  {
+   "title": "WhatsApp hit by India antitrust scrutiny over AI agent ban",
+   "outlet": "로이터(글로벌뱅킹앤파이낸스)",
+   "url": "https://www.globalbankingandfinance.com/exclusive-whatsapp-hit-india-antitrust-scrutiny-over/"
+  },
+  {
+   "title": "Meta answered Anna's Archive's call for seeders, rightsholders say",
+   "outlet": "토렌트프릭",
+   "url": "https://torrentfreak.com/meta-answered-annas-archives-call-for-seeders-rightsholders-say/"
+  },
+  {
+   "title": "Spotify, Google, TikTok under investigation in Italy over unpaid VAT",
+   "outlet": "로이터(마켓스크리너)",
+   "url": "https://marketscreener.com/news/spotify-google-tiktok-under-investigation-in-italy-over-unpaid-vat-ce7850d3d189f326"
+  },
+  {
+   "title": "Amazon strikes AI shopping deal with Instinct, keeps the checkout",
+   "outlet": "긱와이어",
+   "url": "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/"
+  },
+  {
+   "title": "Honda and GM conclude all JVs - Nikkei",
+   "outlet": "뉴스퀵",
+   "url": "https://www.newsquawk.com/headlines/honda-7267-jt-and-general-motors-gm-conclude-all-jvs-nikkei-reports-companies-could-not-agree-on-the-ev-development-policy-and-battery-procurement"
+  },
+  {
+   "title": "本田和通用汽车将终止所有合资企业",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxw1933166.d.html"
+  },
+  {
+   "title": "Honda to end Prologue sales in the US",
+   "outlet": "일렉트라이브",
+   "url": "https://www.electrive.com/2026/07/17/honda-to-end-prologue-sales-in-the-us/"
+  },
+  {
+   "title": "美股太空概念股盘前普跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxw1012230.d.html"
+  },
+  {
+   "title": "AST SpaceMobile shares leap as AT&T, T-Mobile, Verizon JV picks it",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-shares-leap-t-144340455.html"
+  },
+  {
+   "title": "Anthropic's AI pause pledge hasn't slowed research, sources say",
+   "outlet": "악시오스",
+   "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research"
+  },
+  {
+   "title": "Anthropic stock sinks 4% on its first day in the Nasdaq 100",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+  },
+  {
+   "title": "Anthropic推出Opus与Sonnet新版本",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3218659"
+  },
+  {
+   "title": "Anthropic美股盘前跌超3%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezefx5012787.d.html"
+  },
+  {
+   "title": "OpenAI creating an office in Toronto - Globe & Mail",
+   "outlet": "뉴스퀵",
+   "url": "https://www.newsquawk.com/headlines/openai-is-said-to-be-creatig-an-office-in-toronto-planning-hiring-push-globe--mail-reports"
+  },
+  {
+   "title": "Under pressure on AI, Trump task force says in new memo it already has tools to protect Americans",
+   "outlet": "AP(WSLS)",
+   "url": "https://www.wsls.com/news/politics/2026/12/22/under-pressure-on-ai-trump-task-force-says-in-new-memo-it-already-has-tools-to-protect-americans/"
+  },
+  {
+   "title": "OpenAI GPT-Ada Voyager",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261222VL207/"
+  },
+  {
+   "title": "SAP to acquire Pigment",
+   "outlet": "SAP",
+   "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+  },
+  {
+   "title": "FTC sues Roblox, CEO over claims parents were misled about child safety",
+   "outlet": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/technology-news/ftc-sues-roblox-ceo-over-claims-parents-were-misled-about-child-safety-5099310"
+  },
+  {
+   "title": "Israel to buy NIS 2.6b of AI computing power from Nebius",
+   "outlet": "글로브스",
+   "url": "https://en.globes.co.il/en/article-Israel-to-buy-NIS-26b-of-AI-computing-power-from-Nebius-1001568461"
+  },
+  {
+   "title": "以色列与Nebius签署六年AI算力协议",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxw0946731.d.html"
+  },
+  {
+   "title": "戴尔科技美股盘前跌超5%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezefu0911355.d.html"
+  },
+  {
+   "title": "美股算力云相关股票盘前普跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxp7234718.d.html"
+  },
+  {
+   "title": "Marvell expects FTC second request on Lumentum deal",
+   "outlet": "MLex",
+   "url": "https://www.mlex.com/mlex/mergers-acquisitions/articles/2568878"
+  },
+  {
+   "title": "迈威尔科技美股盘前跌超6%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezefu0923076.d.html"
+  },
+  {
+   "title": "European Commission approves Czech state funding for new Dukovany units",
+   "outlet": "라디오 프라하",
+   "url": "https://english.radio.cz/european-commission-approves-czech-state-funding-new-dukovany-nuclear-units-8905947"
+  },
+  {
+   "title": "Energix签署价值11亿美元的美国电力销售协议",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezefu0933940.d.html"
+  },
+  {
+   "title": "MOEA: Taiwan foundries to comply with US chip law",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261222PD235/moea-taiwan-chips-design-ai-chip.html"
+  },
+  {
+   "title": "Samsung, SK Hynix China fabs face equipment license expiry",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html"
+  },
+  {
+   "title": "Samsung, SK hynix face tougher fight to sustain China operations",
+   "outlet": "코리아타임스",
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20261222/samsung-sk-hynix-face-tougher-fight-to-sustain-china-operations"
+  },
+  {
+   "title": "SK hynix to build AI memory testbed in Silicon Valley",
+   "outlet": "이데일리",
+   "url": "https://en.edaily.co.kr/news/eda202612225414/"
+  },
+  {
+   "title": "闪迪美股盘前跌超5%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxp7234718.d.html"
+  },
+  {
+   "title": "美光科技美股盘前跌超4%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezefu1862509.d.html"
+  },
+  {
+   "title": "西部数据美股盘前跌超5%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezefu0960005.d.html"
+  },
+  {
+   "title": "台积电美股盘前跌超4%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezefv8243947.d.html"
+  },
+  {
+   "title": "应用材料美股盘前跌超5%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezefx5044683.d.html"
+  },
+  {
+   "title": "阿斯麦美股盘前跌超5%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezkps0873350.d.html"
+  },
+  {
+   "title": "Bitcoin heads for worst quarter since 2022 crypto winter",
+   "outlet": "블룸버그(엣지 싱가포르)",
+   "url": "https://www.theedgesingapore.com/news/cryptocurrency/bitcoin-heads-worst-quarter-2022-crypto-winter"
+  },
+  {
+   "title": "比特币录得2022年加密寒冬以来最差季度表现",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezefu0886258.d.html"
+  },
+  {
+   "title": "Eisenkot to meet Trump, seeks to rebuild US-Israeli relationship",
+   "outlet": "워싱턴포스트",
+   "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
+  },
+  {
+   "title": "Iran condemns US attack in Iraq that killed three Iranians",
+   "outlet": "로이터(US뉴스)",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-22/iran-condemns-us-attack-in-iraq-that-killed-three-iranians"
+  }
+ ]
+}

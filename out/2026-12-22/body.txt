@@ -1,0 +1,132 @@
+2026년 12월 22일 개장 전 섹터별 이슈체크
+
+2026년 12월 22일 화요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.
+등락률은 21일(월) 종가 대비 프리마켓 기준이고, 오늘은 의회를 통과한 칩 수출통제법이 반도체 전반을 누르고 있습니다.
+
+[그림1]
+
+오늘 장은 미국 의회가 통과시킨 칩 수출통제 패키지가 지배하고 있습니다. 하원은 한국 시간 새벽 331대 0으로 법안을 처리했고, 유럽과 아시아를 거치며 장비·메모리·팹리스가 가리지 않고 밀린 끝에 나스닥 100 선물이 1% 넘게 내려 있습니다. 백악관이 서명 여부를 정하지 않은 가운데, 인텔은 중국 빅테크로부터 대규모 AI 칩 구매 약정을 받았다는 로이터 보도가 나왔습니다.
+
+[그림2]
+
+이번 패키지는 상원이 20일 만장일치로 통과시킨 AI 오버워치법, 칩 보안법, MATCH법을 하나로 묶은 것입니다. 하원은 3분의 2 찬성이 필요한 신속 절차로 처리했고, 반대표 없이 331표로 통과했습니다. 엔비디아 칩 밀수 수사와 러트닉 장관 청문회 이후 커진 초당적 압박이 그대로 표로 나타났습니다.
+
+[그림3]
+
+시장이 특히 민감하게 보는 부분은 MATCH법입니다. DUV 액침 노광기를 통제 목록에 넣고 중국 지정 시설의 수리·서비스를 허가제로 바꾸며, 네덜란드·일본 등 동맹국이 150일 안에 같은 수준으로 맞추지 않으면 미국의 관할권을 넓히는 구조입니다. 다만 세마포에 따르면 백악관은 아직 서명 여부를 정하지 않았고, 행정부 안에서는 묶음 처리 방식에 대한 불만도 나옵니다.
+
+[그림4]
+
+로이터는 소식통 3명을 인용해 바이트댄스·알리바바·텐센트 등이 인텔의 데이터센터용 AI 칩 '크레센트 아일랜드'를 200만 개 이상 사겠다고 약정했다고 전했습니다. 인텔은 2027년 2분기 양산을 계획하고 있고, 연 50만 개 이상을 공급할 수 있다는 설명입니다. 다만 확정 주문인지를 두고는 소식통 사이에서도 말이 엇갈립니다.
+
+[그림5]
+
+엔비디아가 중국용으로 만든 제품의 출하가 막힌 사이 인텔이 그 빈자리를 노리는 모양새입니다. 하지만 같은 날 의회를 통과한 법안이 이 칩의 수출에 어떤 영향을 줄지는 로이터도 불분명하다고 썼습니다. 인텔 주가도 이 소식보다는 반도체 전반의 약세에 묶여 프리마켓에서 3%대 하락하고 있습니다.
+
+[그림6]
+
+엔비디아는 최고 사양 칩의 중국 판매 허가가 법으로 막히는 데다 다른 첨단 칩도 승인 때마다 의회에 알려야 해, 오늘 가장 직접적인 영향을 받는 종목입니다. 메타는 인도 경쟁당국이 왓츠앱에서 경쟁 AI 에이전트를 막은 의혹을 들여다보기로 했다는 로이터 단독 보도가 나왔습니다. 저작권 소송에서는 원고 측이 메타가 토렌트로 대량의 도서 데이터를 업로드했다고 주장하는 문서를 냈습니다.
+
+[그림7]
+
+반도체가 급락하는 와중에 애플과 MSFT는 소폭 오르고 있어, 대형 기술주 안에서도 칩 노출도에 따라 흐름이 갈리고 있습니다. 이탈리아는 구글·스포티파이·틱톡을 상대로 미납 부가세 조사를 진행하고 있다고 로이터가 보도했습니다.
+
+[그림8]
+
+닛케이는 혼다와 GM이 전기차 개발 방침과 배터리 조달에서 이견을 좁히지 못해 모든 합작을 끝내기로 했다고 보도했습니다. 혼다는 이미 7월에 GM이 만드는 전기차 프롤로그의 생산 종료를 발표한 바 있어, 협력 축소가 이어져 온 흐름의 연장선입니다. 우주 관련주는 전날 AST스페이스모바일 급등 뒤 개장 전 일제히 밀리고 있습니다.
+
+[그림9]
+
+악시오스는 앤트로픽이 내건 '최전선 속도 조절' 약속이 실제 연구 속도에는 영향을 주지 않았다는 익명 소식통들의 주장을 보도했습니다. 앤트로픽은 나스닥 100 편입 첫날 장중 12% 가까이 밀렸다가 4.24% 하락으로 마감했고, 장중에 클로드 오퍼스 5.6과 소넷 5.6을 내놓았습니다. 오늘 프리마켓에서도 2%대 약세입니다.
+
+[그림10]
+
+오픈AI는 토론토에 100명 이상이 일할 수 있는 사무소를 열기로 했습니다. 백악관 '초지능 TF'는 새 법을 만들기보다 기존 법으로 AI 관련 위반을 엄정하게 집행하라는 메모를 냈다고 AP가 전했습니다. SAP는 AI 기업계획 업체 피그먼트 인수를 위한 독점 협상에 들어갔고, 로블록스는 FTC 제소 소식에 프리마켓에서 밀리고 있습니다.
+
+[그림11]
+
+네비우스는 이스라엘 정부와 6년간 25.9억 셰켈 규모의 AI 컴퓨팅 공급 계약을 맺었지만, 반도체 급락에 휩쓸려 주가는 하락하고 있습니다. 델과 슈퍼마이크로 등 AI 서버주와 컴퓨팅 클라우드주도 개장 전 일제히 밀리고 있습니다.
+
+[그림12]
+
+마벨은 루멘텀 인수와 관련해 FTC의 추가 자료 요청 가능성을 공시한 상태라, 광통신 약세와 겹치며 6%대 하락하고 있습니다. 전력 쪽에서는 EU가 체코 두코바니 신규 원전 2기에 대한 국가 지원을 승인했고, 이스라엘 에너직스는 미국 PJM에서 17년짜리 전력 판매 계약을 따냈습니다. 전날 급등한 비스트라와 컨스털레이션은 오늘 약세입니다.
+
+[그림13]
+
+ASML은 표결 자체로 운영이 곧바로 바뀌지는 않는다며 2027년 DUV 액침 생산능력을 30% 늘리는 계획을 유지한다고 밝혔습니다. EU 집행위는 미국과의 협의가 우선이지만 이익을 지키기 위한 조치도 준비하고 있다고 했고, 네덜란드 정부는 법안을 '불필요하고 잘못된 것'이라고 평가했습니다. 미국 장비 3사는 5~6%대로 하락하고 있습니다.
+
+[그림14]
+
+메모리 쪽에서는 삼성전자·SK하이닉스 중국 공장에 대한 미국 장비 반입 허가가 12월 31일 만료되는 점이 다시 부각되고 있습니다. 중국 상무부는 미국이 강행하면 단호히 반격하겠다고 밝혔고, 대만 경제부는 대만 파운드리가 고객과 함께 규정을 지킬 것이라고 했습니다. ARM·AMD·TSMC·브로드컴 등 대부분의 반도체가 4~6% 하락하고 있습니다.
+
+[그림15]
+
+블룸버그는 비트코인이 이번 분기에 약 46% 내리며 2022년 2분기 이후 최악의 분기를 보내고 있다고 전했습니다. 양자컴퓨팅 우려와 현물 ETF 자금 유출이 부담으로 꼽히는 가운데, 비트코인은 4만 5천 달러대에서 소폭 반등하고 있습니다.
+
+출처 링크 (2026-12-22 KST)
+· House vote on Senate-passed chip export control package (ABC 뉴스): https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252
+· Congress passes Nvidia China export control bill (NPR): https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill
+· House passes AI chip export limits (NBC 뉴스): https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847
+· White House undecided on chip legislation (세마포): https://www.semafor.com/article/12/21/2026/white-house-undecided-on-chip-legislation
+· Export Controls Modernization Act (S.6088) text (GovInfo): https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm
+· US chip bill quadruples export fines to $1.2M (틸트): https://tilt.now/news/story/2026-12-21-us-chip-bill-quadruples-export-fines-to-1-2m-and-sets-150-4yllypvg9afaea0qmu3np10wl
+· ASML to continue expansion plans despite US MATCH Act (로이터(WKZO)): https://wkzo.com/2026/12/22/asml-to-continue-expansion-plans-despite-us-match-act/
+· ASML: Congressional vote on MATCH Act does not in itself introduce immediate changes (FinancialJuice): https://www.financialjuice.com/News/9904290/ASML-Congressional-vote-on-MATCH-Act-does-not-in-itself-introduce-immediate-changes-to-ASMLs-operations.aspx?xy=rss
+· EU ready to act in response to US chip bill (로이터(야후 UK)): https://uk.news.yahoo.com/eu-ready-act-response-us-114348098.html
+· Commission statement on the US MATCH Act (EU 집행위): https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902
+· EU spokesperson: ready to take necessary steps on MATCH Act (FinancialJuice): https://www.financialjuice.com/News/9904521/EU-Spokesperson-The-EU-is-ready-to-take-necessary-steps-to-protect-its-interest-in-light-of-us-match-act.aspx?xy=rss
+· 商务部新闻发言人就美国2026年出口管制现代化法答记者问 (신화망): https://www.news.cn/world/20261222/b680acf26cfa4d6f8c48fb1ac6d04445/c.html
+· 商务部回应美国出口管制现代化法 (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxw1840106.d.html
+· 美国国会通过MATCH法案后ASML等股价下跌 (월스트리트견문): https://wallstreetcn.com/livenews/3218963
+· 美国众议院通过芯片出口管制法案后美芯片股盘前下跌 (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxw1935242.d.html
+· 美国会通过芯片管制法案，芯片概念股盘前普跌 (월스트리트견문): https://wallstreetcn.com/livenews/3219008
+· 纳斯达克100指数期货跌0.8% (월스트리트견문): https://wallstreetcn.com/livenews/3218939
+· S&P 500, Nasdaq futures slip as chip stocks fall (로이터(야후)): https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html
+· Exclusive: Intel wins major China AI chip commitments as Nvidia falters (로이터(인베스팅닷컴)): https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561
+· ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips (SCMP): https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters
+· Intel plans Q2 2027 mass production of Crescent Island AI chip (FinancialJuice): https://www.financialjuice.com/News/9904242/Intel-plans-Q2-2027-mass-production-of-Crescent-Island-AI-chip-wins-China-commitments-for-over-2-million-chips-can-supply-500000-annually---Sources.aspx?xy=rss
+· Bytedance, Alibaba, Tencent committed to buy Intel chips (FinancialJuice): https://www.financialjuice.com/News/9904270/Bytedance-Alibaba-Tencent-committed-to-buy-Intel-chips.aspx?xy=rss
+· 英伟达美股夜盘跌幅扩大至5%，英特尔跌幅收窄 (월스트리트견문): https://wallstreetcn.com/livenews/3218948
+· NVIDIA美股盘前跌超5% (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkezefm7172658.d.html
+· WhatsApp hit by India antitrust scrutiny over AI agent ban (로이터(글로벌뱅킹앤파이낸스)): https://www.globalbankingandfinance.com/exclusive-whatsapp-hit-india-antitrust-scrutiny-over/
+· Meta answered Anna's Archive's call for seeders, rightsholders say (토렌트프릭): https://torrentfreak.com/meta-answered-annas-archives-call-for-seeders-rightsholders-say/
+· Spotify, Google, TikTok under investigation in Italy over unpaid VAT (로이터(마켓스크리너)): https://marketscreener.com/news/spotify-google-tiktok-under-investigation-in-italy-over-unpaid-vat-ce7850d3d189f326
+· Amazon strikes AI shopping deal with Instinct, keeps the checkout (긱와이어): https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/
+· Honda and GM conclude all JVs - Nikkei (뉴스퀵): https://www.newsquawk.com/headlines/honda-7267-jt-and-general-motors-gm-conclude-all-jvs-nikkei-reports-companies-could-not-agree-on-the-ev-development-policy-and-battery-procurement
+· 本田和通用汽车将终止所有合资企业 (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxw1933166.d.html
+· Honda to end Prologue sales in the US (일렉트라이브): https://www.electrive.com/2026/07/17/honda-to-end-prologue-sales-in-the-us/
+· 美股太空概念股盘前普跌 (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxw1012230.d.html
+· AST SpaceMobile shares leap as AT&T, T-Mobile, Verizon JV picks it (야후 파이낸스): https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-shares-leap-t-144340455.html
+· Anthropic's AI pause pledge hasn't slowed research, sources say (악시오스): https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research
+· Anthropic stock sinks 4% on its first day in the Nasdaq 100 (야후 파이낸스): https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html
+· Anthropic推出Opus与Sonnet新版本 (월스트리트견문): https://wallstreetcn.com/livenews/3218659
+· Anthropic美股盘前跌超3% (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkezefx5012787.d.html
+· OpenAI creating an office in Toronto - Globe & Mail (뉴스퀵): https://www.newsquawk.com/headlines/openai-is-said-to-be-creatig-an-office-in-toronto-planning-hiring-push-globe--mail-reports
+· Under pressure on AI, Trump task force says in new memo it already has tools to protect Americans (AP(WSLS)): https://www.wsls.com/news/politics/2026/12/22/under-pressure-on-ai-trump-task-force-says-in-new-memo-it-already-has-tools-to-protect-americans/
+· OpenAI GPT-Ada Voyager (DIGITIMES): https://www.digitimes.com/news/a20261222VL207/
+· SAP to acquire Pigment (SAP): https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/
+· FTC sues Roblox, CEO over claims parents were misled about child safety (로이터(인베스팅닷컴)): https://www.investing.com/news/technology-news/ftc-sues-roblox-ceo-over-claims-parents-were-misled-about-child-safety-5099310
+· Israel to buy NIS 2.6b of AI computing power from Nebius (글로브스): https://en.globes.co.il/en/article-Israel-to-buy-NIS-26b-of-AI-computing-power-from-Nebius-1001568461
+· 以色列与Nebius签署六年AI算力协议 (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxw0946731.d.html
+· 戴尔科技美股盘前跌超5% (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkezefu0911355.d.html
+· 美股算力云相关股票盘前普跌 (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkeyxxp7234718.d.html
+· Marvell expects FTC second request on Lumentum deal (MLex): https://www.mlex.com/mlex/mergers-acquisitions/articles/2568878
+· 迈威尔科技美股盘前跌超6% (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkezefu0923076.d.html
+· European Commission approves Czech state funding for new Dukovany units (라디오 프라하): https://english.radio.cz/european-commission-approves-czech-state-funding-new-dukovany-nuclear-units-8905947
+· Energix签署价值11亿美元的美国电力销售协议 (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkezefu0933940.d.html
+· MOEA: Taiwan foundries to comply with US chip law (DIGITIMES): https://www.digitimes.com/news/a20261222PD235/moea-taiwan-chips-design-ai-chip.html
+· Samsung, SK Hynix China fabs face equipment license expiry (DIGITIMES): https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html
+· Samsung, SK hynix face tougher fight to sustain China operations (코리아타임스): https://www.koreatimes.co.kr/business/tech-science/20261222/samsung-sk-hynix-face-tougher-fight-to-sustain-china-operations
+· SK hynix to build AI memory testbed in Silicon Valley (이데일리): https://en.edaily.co.kr/news/eda202612225414/
+· 美光科技美股盘前跌超4% (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkezefu1862509.d.html
+· 西部数据美股盘前跌超5% (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkezefu0960005.d.html
+· 台积电美股盘前跌超4% (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkezefv8243947.d.html
+· 应用材料美股盘前跌超5% (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkezefx5044683.d.html
+· 阿斯麦美股盘前跌超5% (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkezkps0873350.d.html
+· Bitcoin heads for worst quarter since 2022 crypto winter (블룸버그(엣지 싱가포르)): https://www.theedgesingapore.com/news/cryptocurrency/bitcoin-heads-worst-quarter-2022-crypto-winter
+· 比特币录得2022年加密寒冬以来最差季度表现 (시나): https://finance.sina.cn/7x24/2026-12-22/detail-inkezefu0886258.d.html
+· Eisenkot to meet Trump, seeks to rebuild US-Israeli relationship (워싱턴포스트): https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/
+· Iran condemns US attack in Iraq that killed three Iranians (로이터(US뉴스)): https://www.usnews.com/news/world/articles/2026-12-22/iran-condemns-us-attack-in-iraq-that-killed-three-iranians
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크(1/2), 그림7=메가테크(2/2), 그림8=모빌리티, 그림9=AI 소프트웨어(1/2), 그림10=AI 소프트웨어(2/2), 그림11=AI 인프라(1/2), 그림12=AI 인프라(2/2), 그림13=반도체(1/2), 그림14=반도체(2/2), 그림15=크립토
