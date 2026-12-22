@@ -1,5 +1,5 @@
 {
- "last_ts": 1797916143,
+ "last_ts": 1797919771,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1560,6 +1560,12 @@
    "ticker": "OPENAI",
    "topic": "[업데이트] GPT-Ada 커널 재작성: Kimi K3.1-Pro, MI355X 코드가 GB300 공개 최고 구현 대비 달러당 최대 2.09배, GB300 코드가 300tok/s/user 이상서 베라 루빈 공개 구현 앞서(세미애널리시스 검증, 회사 측)",
    "url": "https://blog.naver.com/yidiar/224525756919"
+  },
+  {
+   "date": "2026-12-22",
+   "ticker": "OPENAI",
+   "topic": "뉴스위크 오픈AI 저작권 집단소송(12/17 SDNY 1:26-cv-11125, 라이선스 없는 정기간행물 출판사 대표, 고의 침해 저작물당 최대 15만 달러, 오픈AI 법인 10곳, 코언 밀스타인)",
+   "url": "https://blog.naver.com/yidiar/224526596717"
   }
  ]
 }
