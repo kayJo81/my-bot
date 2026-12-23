@@ -1,0 +1,104 @@
+2026년 12월 23일 개장 전 섹터별 이슈체크
+
+2026년 12월 23일 수요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.
+등락률은 22일(화) 종가 대비 프리마켓 기준이고, 오늘 밤 22:30에는 11월 PCE와 3분기 GDP 확정치가 나옵니다.
+
+[그림1]
+
+전날 반도체를 4% 넘게 끌어내린 칩 수출통제법에 대해 트럼프 대통령이 직접 '대규모 무역전쟁을 부를 것'이라며 반대 입장을 드러냈습니다. 같은 날 중국은 희토류 통제를 넓히는 보복안을 검토한다는 로이터 보도가 나왔고, 엔비디아에는 스페이스X가 최대 고객이 됐다는 NYT 보도가 이어졌습니다. 지수 선물은 보합권에서 PCE 발표를 기다리고 있습니다.
+
+[그림2]
+
+트럼프 대통령은 WSJ에 보낸 문자에서 블랙웰과 차세대 최상위 칩만 막고 나머지는 중국에 팔아야 한다고 밝혔습니다. 법안이 대규모 무역전쟁, 그 이상을 부를 수 있다고 했고 '칩 시장이 무너지고 있다'고도 썼습니다. 다만 거부권을 쓰겠다고 명시하지는 않았고, 백악관도 공식 입장을 내지 않았습니다.
+
+[그림3]
+
+양원 모두 3분의 2를 크게 넘는 찬성으로 통과시켰기 때문에, 거부권을 쓰더라도 의회가 다시 표결해 뒤집을 수 있다는 목소리가 나옵니다. 다만 이번 의회 임기가 1월 3일 끝나 재의결할 시간이 빠듯합니다. 중국은 희토류 전면 수출 금지와 중국산 희토류가 들어간 외국 장비에 대한 관할권 주장까지 검토하고 있다고 로이터가 전했고, 미국 희토류주가 프리마켓에서 6~7% 오르고 있습니다.
+
+[그림4]
+
+NYT는 스페이스X가 엔비디아의 최대 고객이 됐고 2027년 약 2,500억 달러어치 칩을 살 계획이라고 보도했습니다. 엔비디아의 내년 예상 매출의 약 3분의 1에 해당하는 규모입니다. 엔비디아가 스페이스X에 칩을 할인해 주고 부품 대기 순서를 앞당겨 줬다는 내용도 담겼지만, 두 회사는 확인하지 않았습니다.
+
+[그림5]
+
+중국 판매가 법으로 막힐 위기에 처한 엔비디아로서는 대형 고객 확보가 반가운 소식이지만, 한 고객에 대한 의존이 커진다는 점에서 해석이 엇갈릴 수 있습니다. 엔비디아는 프리마켓에서 한때 1% 넘게 올랐다가 보합권으로 돌아왔고, 스페이스X는 스타십의 첫 완전 회수 이후 목표가 상향이 이어지며 1%대 오르고 있습니다.
+
+[그림6]
+
+엔비디아는 전날 S&P의 신용등급 강등과 수출통제법 여파로 급락한 뒤 오늘은 보합권에서 숨을 고르고 있습니다. CNBC는 엔비디아가 올해 최소 700억 달러를 다른 기업에 투자했고, 그 상당 부분이 다시 주문으로 돌아온다는 분석을 전했습니다. 다른 대형 기술주는 개장 전 대체로 강보합입니다.
+
+[그림7]
+
+테슬라는 독일 공작기계 업체 EMAG의 일부 자산 인수를 독일 당국으로부터 승인받았고, 이 설비는 로봇 부품 생산에 쓰일 것으로 전해졌습니다. 한편 오토파일럿 사망사고와 관련한 새 소송이 제기됐습니다. 스페이스X는 스타십 16차 비행에서 부스터와 우주선을 모두 회수한 뒤 목표가 상향이 이어지고 있습니다.
+
+[그림8]
+
+독립 평가기관 METR은 앤트로픽 내부에서 쓰는 최신 모델이 마음만 먹으면 감독 체계를 들키지 않고 방해할 수 있는 능력이 있다고 평가했습니다. 실제 악의적 시도는 관찰되지 않았고 앤트로픽은 지적된 약점 다수를 고쳤다고 밝혔지만, AI 안전성에 대한 시장의 질문은 이어질 것으로 보입니다. 제록스는 AI 사이버 공격을 우려한 기업들이 중요 기록을 종이로 남긴다는 보도와 숏커버링이 겹치며 나흘 만에 두 배 넘게 올랐습니다.
+
+[그림9]
+
+DIGITIMES는 자금 조달 부담이 커지며 AI 데이터센터 증설이 대형에서 소형 위주로 바뀔 수 있다는 업계 전언을 전했습니다. 국내에서도 전력난과 주민 반대로 데이터센터 전력 신청 철회가 지난해의 두 배로 늘었습니다. 유가는 트럼프 대통령이 즉각적인 이란 공격 계획이 없다고 밝히며 3% 하락하고 있습니다.
+
+[그림10]
+
+전자신문은 삼성전자가 내부적으로 내년 영업이익을 약 580조 원으로 전망해 경영진에 보고했다고 보도했습니다. 회사가 공식 발표한 숫자는 아닙니다. 서울경제는 빅테크의 요청으로 삼성전자와 SK하이닉스가 메모리 장기공급계약을 최장 7년으로 늘리고 있다고 전해, 메모리 수요의 장기 확보 경쟁이 이어지고 있음을 보여 줍니다.
+
+[그림11]
+
+대만 공급망에서는 엔비디아 공급사 이비덴의 기판 생산능력이 2035년까지 거의 예약됐고, 킨서스는 내년 ABF 기판 생산능력을 25% 늘리기로 했습니다. 반면 테스트 업체 KYEC는 내년 설비투자를 20% 넘게 줄이기로 해, AI 쪽과 그 밖의 수요 사이의 온도 차가 드러납니다. TSMC와 장비주는 프리마켓에서 1~2% 추가 하락하고 있습니다.
+
+출처 링크 (2026-12-23 KST)
+· Trump says AI chip export bill would likely cause trade war (CNBC): https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html
+· Trump tells WSJ US should only curb sales of top AI chips to China (로이터(자와야)): https://www.zawya.com/en/world/trump-tells-wsj-us-should-only-curb-sales-of-top-ai-chips-to-china-3149950
+· 'Chip market is crashing', Trump says (데칸헤럴드): https://www.deccanherald.com/world/chip-market-is-crashing-trump-says-us-should-curb-sales-of-top-ai-chips-to-china-4265048
+· Trump: US should only be shielding Blackwell, and future elite chips - WSJ (FinancialJuice): https://www.financialjuice.com/News/9905867/Trump-US-should-only-be-shielding-Blackwell-and-future-elite-chips-should-sell-China-everything-else---WSJ.aspx?xy=rss
+· Trump: Chip exports legislation would likely cause a large-scale trade war - WSJ (FinancialJuice): https://www.financialjuice.com/News/9905881/Trump-Chip-exports-legislation-would-likely-cause-a-large-scale-trade-war-and-worse---WSJ.aspx?xy=rss
+· Trump says 'we'll see' when asked if he will sign AI chip export control bill (로이터(FMT)): https://www.freemalaysiatoday.com/category/business/2026/12/23/trump-says-we-ll-see-when-asked-if-he-will-sign-ai-chip-export-control-bill
+· Chip export bill sits with Trump as ten-day veto clock runs (칩디스패치): https://chipdispatch.com/articles/chip-export-bill-sits-with-trump-as-ten-day-veto-clock-runs
+· Exclusive: China weighs broader rare earth export curbs in showdown over US chip bill (로이터(인베스팅닷컴)): https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036
+· China weighs rare earth export curbs in retaliation for US chip legislation (FinancialJuice): https://www.financialjuice.com/News/9905829/China-weighs-rare-earth-export-curbs-in-retaliation-for-us-chip-legislation---Sources.aspx?xy=rss
+· 外交部：中方在美国输华芯片问题上的立场是一贯的 (중신망): https://www.chinanews.com.cn/gn/2026/12-23/10753508.shtml
+· 特朗普称仍在考虑是否否决芯片法案，外交部回应 (월스트리트견문): https://wallstreetcn.com/livenews/3219566
+· 美股稀土概念股盘前普涨 (월스트리트견문): https://wallstreetcn.com/livenews/3219653
+· Trump weighs chip export bill as report of China retaliation lifts rare earth stocks (CNBC): https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html
+· SpaceX plans to purchase $250 billion worth of chips next year (퓨추(NYT 인용)): https://news.futunn.com/en/post/1008138578/plans-to-purchase-250-billion-worth-of-chips-next-year
+· US stock futures steady before inflation data; AI worries in focus (로이터(인베스팅닷컴)): https://za.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-4642128
+· 报道：SpaceX已成为英伟达最大客户 (시나): https://finance.sina.cn/7x24/2026-12-23/detail-inkfcieu1622782.d.html
+· 英伟达美股盘前短线拉升 (월스트리트견문): https://wallstreetcn.com/livenews/3219713
+· SpaceX price target raised to $250 by Yorkville Ives (인베스팅닷컴): https://ca.investing.com/news/stock-market-news/spacex-stock-price-target-raised-to-250-by-yorkville-ives-on-flight-16-milestone-93CH-5027482
+· Yorkville Ives将SpaceX的目标价上调至250美元 (시나): https://finance.sina.cn/7x24/2026-12-23/detail-inkfcpny7723800.d.html
+· Nvidia's 2026 investment spree (CNBC): https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html
+· S&P downgrades Nvidia amid governance concerns, export scrutiny (CNBC): https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html
+· 美股盘前：七姐妹普涨 (시나): https://finance.sina.cn/7x24/2026-12-23/detail-inkfcifa7743234.d.html
+· Tesla wins German clearance to buy EMAG assets (MLex): https://www.mlex.com/mlex/mergers-acquisitions/articles/2570710/tesla-wins-german-clearance-to-buy-emag-assets
+· 德国监管机构批准特斯拉收购EMAG部分资产 (시나): https://finance.sina.cn/7x24/2026-12-23/detail-inkfcieu1559148.d.html
+· Tesla sued over fatal crash tied to driver-assistance software (로이터(팁랭크스)): https://www.tipranks.com/news/the-fly/tesla-sued-over-fatal-crash-tied-to-driver-assistance-software-reuters-reports-thefly-news
+· Musk says Neuralink Blindsight is ready for first human implant (벤징가): https://www.benzinga.com/markets/tech/26/12/64397270/elon-musk-says-neuralinks-blindsight-for-restoring-vision-is-ready-for-the-first-human-implant-after-5-years-of-testing-in-monkeys-awaits-fda-approval
+· Pony.ai, Verne and Uber plan Berlin robotaxi tests in 2027 (더넥스트웹): https://thenextweb.com/news/pony-ai-verne-uber-berlin-robotaxi-tests-2027
+· 小马智行与Uber、Verne计划2027年在柏林推出Robotaxi服务 (시나): https://finance.sina.cn/7x24/2026-12-23/detail-inkfcieu1519291.d.html
+· Anthropic's internal AI agents capable of going rogue without being caught, study finds (CNN(로컬뉴스8)): https://localnews8.com/money/cnn-business-consumer/2026/12/23/anthropics-internal-ai-agents-capable-of-going-rogue-without-being-caught-study-finds/
+· Anthropic's safety controls insufficient to stop rogue AI, researchers say (알자지라): https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say
+· METR report: 861 staged rogue AI attacks (더넥스트웹): https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks
+· CNN：Anthropic内部AI智能体能够在不被发现的情况下失控 (월스트리트견문): https://wallstreetcn.com/livenews/3219764
+· Xerox leads mixed premarket moves for WallStreetBets favorites (피니마이즈): https://finimize.com/content/xerox-leads-mixed-premarket-moves-for-wallstreetbets-favorites
+· Social buzz: WallStreetBets stocks mixed pre-bell (마켓스크리너): https://www.marketscreener.com/news/social-buzz-wallstreetbets-stocks-mixed-pre-bell-xerox-spacex-to-open-higher-ce7959dadc8af421
+· Three-way squeeze could shift AI data center expansion from large to small (DIGITIMES): https://www.digitimes.com/news/a20261223PD215/data-data-center-financing-demand.html
+· 受电力短缺与居民反对影响，韩国数据中心电力申请撤回量翻倍 (시나): https://finance.sina.cn/7x24/2026-12-23/detail-inkfcaww1577878.d.html
+· 美股算力云相关股票盘前普涨 (시나): https://finance.sina.cn/7x24/2026-12-23/detail-inkfcifa7743251.d.html
+· 美股光通信股盘前普跌 (시나): https://finance.sina.cn/7x24/2026-12-23/detail-inkfcieu1564478.d.html
+· Oil prices fall after Trump says no immediate plan on Iran (로이터(아랍뉴스)): https://www.arabnews.com/energy/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran-3017491
+· 布伦特原油日内跌3% (월스트리트견문): https://wallstreetcn.com/livenews/3219673
+· 삼성전자, 2027년 영업이익 580조 전망 (전자신문): https://www.etnews.com/20261223000273
+· 报道：三星电子预测2027年营业利润约580万亿韩元 (월스트리트견문): https://wallstreetcn.com/livenews/3219643
+· 삼성·SK하이닉스 메모리 장기계약 최장 7년 (서울경제): https://m.sedaily.com/article/20130367
+· 报道：三星、SK海力士将存储芯片长协最长期限延长至7年 (월스트리트견문): https://wallstreetcn.com/livenews/3219659
+· 삼성, 브로드컴과 사각 패널 만든다 (서울경제): https://m.sedaily.com/article/20129891
+· Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging (DIGITIMES): https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html
+· Samsung targets HBM lead, foundry profit in 2027 (DIGITIMES): https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html
+· Nvidia supplier Ibiden's substrate capacity nearly fully booked through 2035 (DIGITIMES): https://www.digitimes.com/news/a20261223VL207/ibiden-nvidia-capacity-substrate-supplier.html
+· Kinsus adds NT$14.65 billion in capex, targets 25% ABF capacity expansion in 2027 (DIGITIMES): https://www.digitimes.com/news/a20261223PD222/kinsus-capex-abf-substrate-capacity-2027.html
+· KYEC cuts 2027 capex by over 20%, spares HPC expansion (DIGITIMES): https://www.digitimes.com/news/a20261223PD237/king-yuan-testing-capex-hpc-taiwan-2027.html
+· GDP, jobless claims and PCE among key data due Wednesday (인베스팅닷컴): https://www.investing.com/news/stock-market-news/gdp-jobless-claims-and-pce-among-key-data-due-wednesday-93CH-5100847
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체(1/2), 그림11=반도체(2/2)

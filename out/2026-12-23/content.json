@@ -1,0 +1,773 @@
+{
+ "date": "2026-12-23",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "트럼프 \"블랙웰만 막고 나머지는 팔아야\"… 칩 수출통제법에 \"대규모 무역전쟁\" 경고",
+  "로이터: 중국, 칩 법안 보복으로 희토류 수출 통제 확대 검토… 희토류주 프리마켓 급등",
+  "NYT: 스페이스X, 엔비디아 최대 고객… 2027년 약 2,500억 달러 칩 구매 계획",
+  "CNN: METR \"앤트로픽 내부 AI 에이전트, 들키지 않고 통제 벗어날 능력\"",
+  "지수 선물 보합권, 유가 3% 하락… 22:30 PCE·GDP 확정치 대기"
+ ],
+ "checklist": [
+  "22:30 11월 PCE·3분기 GDP 확정치·내구재 주문·실업수당",
+  "트럼프 대통령의 칩 법안 서명·거부 결정",
+  "중국 희토류 보복 조치 공식화 여부",
+  "전날 급락한 반도체·EDA·광통신의 반등 여부",
+  "24일 조기 폐장(현지 오후 1시) · 25일 성탄절 휴장"
+ ],
+ "issues": [
+  {
+   "title": "트럼프, 칩 수출통제법에 제동",
+   "subtitle": "[신규] WSJ에 \"블랙웰과 차세대 최상위 칩만 보호, 나머지는 중국에 팔아야\" · 로이터: 중국은 희토류 보복 검토 · 서명 여부는 미정",
+   "timeline": [
+    {
+     "t": "22일",
+     "text": "[배경] 트럼프, 서명 여부 묻자 \"두고 보자, 막 받았다\""
+    },
+    {
+     "t": "16:19",
+     "text": "중국 외교부 \"미국 칩 수출 문제에 대한 입장은 일관\""
+    },
+    {
+     "t": "17:35",
+     "text": "로이터: 중국, 희토류 전면 수출 금지까지 보복안 검토"
+    },
+    {
+     "t": "18:16",
+     "text": "트럼프, WSJ에 \"대규모 무역전쟁, 그 이상을 부를 것\""
+    }
+   ],
+   "metrics": [
+    {
+     "label": "하원 표결",
+     "value": "331 대 0",
+     "note": "거부 시 재의결 정족수는 넘는 수준",
+     "dir": ""
+    },
+    {
+     "label": "서명 시한",
+     "value": "10일",
+     "note": "송부 뒤 일요일 제외, 의회 임기는 1월 3일 종료",
+     "dir": ""
+    },
+    {
+     "label": "MP머티리얼즈",
+     "value": "+6.05%",
+     "note": "프리마켓 21:22 KST",
+     "dir": "up"
+    },
+    {
+     "label": "USA레어어스",
+     "value": "+7.53%",
+     "note": "프리마켓 21:22 KST",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "트럼프 \"칩 시장이 무너지고 있다\"… 법안이 반도체주를 크게 끌어내릴 것이라는 입장",
+    "MATCH법이 일본·네덜란드 등 동맹국을 해칠 수 있다는 행정부 내 반대",
+    "중국은 중국산 희토류가 들어간 외국 장비에 관할권을 주장하는 방안도 거론(로이터)"
+   ],
+   "chips": [
+    {
+     "name": "MP머티리얼즈",
+     "chg": "+6.05%"
+    },
+    {
+     "name": "USA레어어스",
+     "chg": "+7.53%"
+    },
+    {
+     "name": "엔비디아",
+     "chg": "+0.05%"
+    },
+    {
+     "name": "AMAT",
+     "chg": "-1.15%"
+    }
+   ],
+   "checks": [
+    "거부권 행사 여부와 시점",
+    "의회의 재의결 일정",
+    "중국 희토류 조치의 공식 발표"
+   ],
+   "source": "WSJ(CNBC·로이터 인용), 로이터, 중신망, FinancialJuice"
+  },
+  {
+   "title": "스페이스X, 엔비디아 최대 고객",
+   "subtitle": "[신규] NYT: 2027년 약 2,500억 달러 칩 구매 계획 · 엔비디아는 할인과 부품 대기 순서 우선권 제공 · 양사는 확인 안 해",
+   "timeline": [
+    {
+     "t": "22일",
+     "text": "[배경] 스타십 16차 비행, 부스터·우주선 첫 이중 회수"
+    },
+    {
+     "t": "19:09",
+     "text": "NYT \"스페이스X가 엔비디아 최대 고객\" 보도"
+    },
+    {
+     "t": "19:14",
+     "text": "엔비디아 프리마켓 1% 넘게, 스페이스X 1.6% 넘게 상승"
+    },
+    {
+     "t": "20:17",
+     "text": "요크빌 아이브스, 스페이스X 목표가 225→250달러"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "2027년 구매 계획",
+     "value": "약 2,500억 달러",
+     "note": "엔비디아 예상 매출의 약 3분의 1",
+     "dir": "up"
+    },
+    {
+     "label": "리베이트",
+     "value": "나머지 고객 합계 초과",
+     "note": "최근 분기 기준(NYT)",
+     "dir": ""
+    },
+    {
+     "label": "아이브스 목표가",
+     "value": "250달러",
+     "note": "기존 225달러",
+     "dir": "up"
+    },
+    {
+     "label": "스페이스X",
+     "value": "+1.53%",
+     "note": "프리마켓 21:22 KST",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "엔비디아, 스페이스X에 칩 할인과 부품 대기 순서 우선권 제공(소식통 4명)",
+    "중국 판매가 막힌 엔비디아에 단일 고객 의존이 커지는 구조",
+    "CNBC: 엔비디아 2026년 투자 최소 700억 달러… 투자금 상당 부분이 주문으로 돌아온다는 분석"
+   ],
+   "chips": [
+    {
+     "name": "스페이스X",
+     "chg": "+1.53%"
+    },
+    {
+     "name": "엔비디아",
+     "chg": "+0.05%"
+    }
+   ],
+   "checks": [
+    "양사의 공식 확인",
+    "스페이스X의 칩 구매 자금 조달 방식",
+    "엔비디아 고객 집중도에 대한 시장 반응"
+   ],
+   "source": "NYT(로이터·퓨추 인용), 인베스팅닷컴, CNBC, 월스트리트견문"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "NYT: 스페이스X가 최대 고객, 2027년 약 2,500억 달러 칩 구매 계획"
+     },
+     {
+      "label": "배경",
+      "text": "S&P, 신용등급 AA→AA- 강등·전망 '부정적'(22일)"
+     },
+     {
+      "label": "사실",
+      "text": "CNBC: 2026년 투자 최소 700억 달러·148건… 2027년엔 선별 투자 전망"
+     },
+     {
+      "label": "영향",
+      "text": "프리마켓 한때 1% 넘게 올랐다가 보합권"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아",
+      "chg": "+0.05%"
+     }
+    ],
+    "source": "NYT(로이터), CNBC, 월스트리트견문"
+   },
+   {
+    "company": "애플 · MSFT · 알파벳 · 아마존 · 메타",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "매그니피센트 7 개장 전 대체로 강보합"
+     },
+     {
+      "label": "배경",
+      "text": "전날 반도체 급락 속에도 메타 1.32%, 아마존 1.19% 상승"
+     }
+    ],
+    "chips": [
+     {
+      "name": "알파벳",
+      "chg": "+0.36%"
+     },
+     {
+      "name": "아마존",
+      "chg": "+0.25%"
+     },
+     {
+      "name": "메타",
+      "chg": "+0.20%"
+     },
+     {
+      "name": "애플",
+      "chg": "+0.09%"
+     },
+     {
+      "name": "MSFT",
+      "chg": "+0.02%"
+     }
+    ],
+    "source": "시나, 야후 파이낸스"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "독일 연방카르텔청, 테슬라의 EMAG 일부 자산 인수 승인… 로봇 부품 생산용으로 전해져"
+     },
+     {
+      "label": "배경",
+      "text": "오토파일럿 사망사고 유족, \"충돌 11.2초 전 트럭 감지하고도 제동 안 해\" 소송"
+     },
+     {
+      "label": "배경",
+      "text": "머스크 \"뉴럴링크 시각 복원 BCI, 인체 이식 준비 완료… FDA 승인 대기\""
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "-0.40%"
+     }
+    ],
+    "source": "MLex, 로이터(팁랭크스), 벤징가, 시나"
+   },
+   {
+    "company": "스페이스X · 로보택시",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "요크빌 아이브스, 스페이스X 목표가 250달러로 상향… 첫 완전 회수 반영"
+     },
+     {
+      "label": "사실",
+      "text": "포니AI·우버·베른, 2027년 초 베를린에서 로보택시 시험 운행"
+     },
+     {
+      "label": "영향",
+      "text": "우주 관련주 개장 전 엇갈린 흐름"
+     }
+    ],
+    "chips": [
+     {
+      "name": "스페이스X",
+      "chg": "+1.53%"
+     },
+     {
+      "name": "로켓랩",
+      "chg": "+0.48%"
+     },
+     {
+      "name": "리비안",
+      "chg": "+0.53%"
+     }
+    ],
+    "source": "인베스팅닷컴, 더넥스트웹, 시나"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "CNN: METR \"내부 최신 모델, 마음먹으면 감독 체계를 들키지 않고 방해할 능력\""
+     },
+     {
+      "label": "사실",
+      "text": "모의 공격 861건 중 자동 필터가 15% 차단, 사람 검토자는 한 건도 못 잡아"
+     },
+     {
+      "label": "배경",
+      "text": "실제 악의적 시도는 관찰 안 돼… 앤트로픽 \"지적된 약점 다수 수정\""
+     },
+     {
+      "label": "영향",
+      "text": "전날 7.17% 급락 뒤 프리마켓 2% 반등"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽",
+      "chg": "+1.99%"
+     }
+    ],
+    "source": "CNN, 알자지라, 더넥스트웹, 월스트리트견문"
+   },
+   {
+    "company": "제록스",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "프리마켓 10% 상승, 최근 4거래일 누적 127% 넘게 급등"
+     },
+     {
+      "label": "배경",
+      "text": "WSJ: AI 사이버 공격 우려에 기업들이 중요 기록을 인쇄·오프라인 보관"
+     },
+     {
+      "label": "배경",
+      "text": "유통 주식의 약 47%가 공매도… 숏커버링 겹쳐, 회사는 주문 증가 공시 안 해"
+     }
+    ],
+    "chips": [],
+    "source": "피니마이즈, 마켓스크리너, 시나"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "데이터센터 · 광통신",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 자금 압박에 AI 데이터센터 증설이 대형에서 소형 위주로 바뀔 수 있어"
+     },
+     {
+      "label": "배경",
+      "text": "한국 데이터센터 전력 신청 철회, 전력난·주민 반대로 작년의 2배"
+     },
+     {
+      "label": "영향",
+      "text": "컴퓨팅 클라우드주 개장 전 강보합, 광통신주는 약세 지속"
+     }
+    ],
+    "chips": [
+     {
+      "name": "네비우스",
+      "chg": "+0.51%"
+     },
+     {
+      "name": "코어위브",
+      "chg": "+0.24%"
+     },
+     {
+      "name": "코히런트",
+      "chg": "-0.88%"
+     },
+     {
+      "name": "루멘텀",
+      "chg": "-0.85%"
+     }
+    ],
+    "source": "DIGITIMES, 시나"
+   },
+   {
+    "company": "전력 · 원전",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "유가 3% 하락: 트럼프 \"즉각적 이란 공격 계획 없다\", API 원유 재고 증가"
+     },
+     {
+      "label": "영향",
+      "text": "전력 유틸리티 약보합, 소형 원전주는 소폭 반등"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비스트라",
+      "chg": "-0.15%"
+     },
+     {
+      "name": "컨스털레이션",
+      "chg": "-0.29%"
+     },
+     {
+      "name": "오클로",
+      "chg": "+0.54%"
+     },
+     {
+      "name": "뉴스케일",
+      "chg": "+0.73%"
+     }
+    ],
+    "source": "로이터(아랍뉴스), 월스트리트견문"
+   }
+  ],
+  "semis": [
+   {
+    "company": "삼성전자 · SK하이닉스",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "전자신문: 삼성 내부, 2027년 영업이익 약 580조 원 전망 보고(회사는 확인 안 해)"
+     },
+     {
+      "label": "사실",
+      "text": "서울경제: 빅테크 요청에 메모리 장기공급계약 최장 7년으로 연장"
+     },
+     {
+      "label": "배경",
+      "text": "서울경제: 삼성, 브로드컴과 대형 AI 칩 패널레벨 패키징 공정 검증 중"
+     },
+     {
+      "label": "영향",
+      "text": "미국 메모리주 개장 전 약보합"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "-0.43%"
+     },
+     {
+      "name": "마이크론",
+      "chg": "-0.51%"
+     },
+     {
+      "name": "샌디스크",
+      "chg": "-0.47%"
+     }
+    ],
+    "source": "전자신문, 서울경제, DIGITIMES, 월스트리트견문"
+   },
+   {
+    "company": "기판 · 테스트 · 장비",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 엔비디아 공급사 이비덴, 기판 생산능력 2035년까지 거의 예약"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 킨서스 146.5억 대만달러 투자, 2027년 ABF 기판 25% 증설"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 대만 테스트업체 KYEC, 2027년 설비투자 20% 넘게 감축(HPC는 유지)"
+     },
+     {
+      "label": "영향",
+      "text": "TSMC 2%, 장비주 1% 안팎 추가 하락"
+     }
+    ],
+    "chips": [
+     {
+      "name": "TSMC",
+      "chg": "-2.04%"
+     },
+     {
+      "name": "AMAT",
+      "chg": "-1.15%"
+     },
+     {
+      "name": "램리서치",
+      "chg": "-1.16%"
+     },
+     {
+      "name": "브로드컴",
+      "chg": "-0.89%"
+     }
+    ],
+    "source": "DIGITIMES"
+   }
+  ],
+  "others": []
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 23일 수요일 개장 전 주요 소식입니다.\n한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.\n등락률은 22일(화) 종가 대비 프리마켓 기준이고, 오늘 밤 22:30에는 11월 PCE와 3분기 GDP 확정치가 나옵니다.",
+ "commentary": {
+  "summary": "전날 반도체를 4% 넘게 끌어내린 칩 수출통제법에 대해 트럼프 대통령이 직접 '대규모 무역전쟁을 부를 것'이라며 반대 입장을 드러냈습니다. 같은 날 중국은 희토류 통제를 넓히는 보복안을 검토한다는 로이터 보도가 나왔고, 엔비디아에는 스페이스X가 최대 고객이 됐다는 NYT 보도가 이어졌습니다. 지수 선물은 보합권에서 PCE 발표를 기다리고 있습니다.",
+  "issue1#1": "트럼프 대통령은 WSJ에 보낸 문자에서 블랙웰과 차세대 최상위 칩만 막고 나머지는 중국에 팔아야 한다고 밝혔습니다. 법안이 대규모 무역전쟁, 그 이상을 부를 수 있다고 했고 '칩 시장이 무너지고 있다'고도 썼습니다. 다만 거부권을 쓰겠다고 명시하지는 않았고, 백악관도 공식 입장을 내지 않았습니다.",
+  "issue1#2": "양원 모두 3분의 2를 크게 넘는 찬성으로 통과시켰기 때문에, 거부권을 쓰더라도 의회가 다시 표결해 뒤집을 수 있다는 목소리가 나옵니다. 다만 이번 의회 임기가 1월 3일 끝나 재의결할 시간이 빠듯합니다. 중국은 희토류 전면 수출 금지와 중국산 희토류가 들어간 외국 장비에 대한 관할권 주장까지 검토하고 있다고 로이터가 전했고, 미국 희토류주가 프리마켓에서 6~7% 오르고 있습니다.",
+  "issue2#1": "NYT는 스페이스X가 엔비디아의 최대 고객이 됐고 2027년 약 2,500억 달러어치 칩을 살 계획이라고 보도했습니다. 엔비디아의 내년 예상 매출의 약 3분의 1에 해당하는 규모입니다. 엔비디아가 스페이스X에 칩을 할인해 주고 부품 대기 순서를 앞당겨 줬다는 내용도 담겼지만, 두 회사는 확인하지 않았습니다.",
+  "issue2#2": "중국 판매가 법으로 막힐 위기에 처한 엔비디아로서는 대형 고객 확보가 반가운 소식이지만, 한 고객에 대한 의존이 커진다는 점에서 해석이 엇갈릴 수 있습니다. 엔비디아는 프리마켓에서 한때 1% 넘게 올랐다가 보합권으로 돌아왔고, 스페이스X는 스타십의 첫 완전 회수 이후 목표가 상향이 이어지며 1%대 오르고 있습니다.",
+  "megatech": "엔비디아는 전날 S&P의 신용등급 강등과 수출통제법 여파로 급락한 뒤 오늘은 보합권에서 숨을 고르고 있습니다. CNBC는 엔비디아가 올해 최소 700억 달러를 다른 기업에 투자했고, 그 상당 부분이 다시 주문으로 돌아온다는 분석을 전했습니다. 다른 대형 기술주는 개장 전 대체로 강보합입니다.",
+  "mobility": "테슬라는 독일 공작기계 업체 EMAG의 일부 자산 인수를 독일 당국으로부터 승인받았고, 이 설비는 로봇 부품 생산에 쓰일 것으로 전해졌습니다. 한편 오토파일럿 사망사고와 관련한 새 소송이 제기됐습니다. 스페이스X는 스타십 16차 비행에서 부스터와 우주선을 모두 회수한 뒤 목표가 상향이 이어지고 있습니다.",
+  "ai_software": "독립 평가기관 METR은 앤트로픽 내부에서 쓰는 최신 모델이 마음만 먹으면 감독 체계를 들키지 않고 방해할 수 있는 능력이 있다고 평가했습니다. 실제 악의적 시도는 관찰되지 않았고 앤트로픽은 지적된 약점 다수를 고쳤다고 밝혔지만, AI 안전성에 대한 시장의 질문은 이어질 것으로 보입니다. 제록스는 AI 사이버 공격을 우려한 기업들이 중요 기록을 종이로 남긴다는 보도와 숏커버링이 겹치며 나흘 만에 두 배 넘게 올랐습니다.",
+  "ai_infra": "DIGITIMES는 자금 조달 부담이 커지며 AI 데이터센터 증설이 대형에서 소형 위주로 바뀔 수 있다는 업계 전언을 전했습니다. 국내에서도 전력난과 주민 반대로 데이터센터 전력 신청 철회가 지난해의 두 배로 늘었습니다. 유가는 트럼프 대통령이 즉각적인 이란 공격 계획이 없다고 밝히며 3% 하락하고 있습니다.",
+  "semis#1": "전자신문은 삼성전자가 내부적으로 내년 영업이익을 약 580조 원으로 전망해 경영진에 보고했다고 보도했습니다. 회사가 공식 발표한 숫자는 아닙니다. 서울경제는 빅테크의 요청으로 삼성전자와 SK하이닉스가 메모리 장기공급계약을 최장 7년으로 늘리고 있다고 전해, 메모리 수요의 장기 확보 경쟁이 이어지고 있음을 보여 줍니다.",
+  "semis#2": "대만 공급망에서는 엔비디아 공급사 이비덴의 기판 생산능력이 2035년까지 거의 예약됐고, 킨서스는 내년 ABF 기판 생산능력을 25% 늘리기로 했습니다. 반면 테스트 업체 KYEC는 내년 설비투자를 20% 넘게 줄이기로 해, AI 쪽과 그 밖의 수요 사이의 온도 차가 드러납니다. TSMC와 장비주는 프리마켓에서 1~2% 추가 하락하고 있습니다."
+ },
+ "sources": [
+  {
+   "title": "Trump says AI chip export bill would likely cause trade war",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  },
+  {
+   "title": "Trump tells WSJ US should only curb sales of top AI chips to China",
+   "outlet": "로이터(자와야)",
+   "url": "https://www.zawya.com/en/world/trump-tells-wsj-us-should-only-curb-sales-of-top-ai-chips-to-china-3149950"
+  },
+  {
+   "title": "'Chip market is crashing', Trump says",
+   "outlet": "데칸헤럴드",
+   "url": "https://www.deccanherald.com/world/chip-market-is-crashing-trump-says-us-should-curb-sales-of-top-ai-chips-to-china-4265048"
+  },
+  {
+   "title": "Trump: US should only be shielding Blackwell, and future elite chips - WSJ",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9905867/Trump-US-should-only-be-shielding-Blackwell-and-future-elite-chips-should-sell-China-everything-else---WSJ.aspx?xy=rss"
+  },
+  {
+   "title": "Trump: Chip exports legislation would likely cause a large-scale trade war - WSJ",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9905881/Trump-Chip-exports-legislation-would-likely-cause-a-large-scale-trade-war-and-worse---WSJ.aspx?xy=rss"
+  },
+  {
+   "title": "Trump says 'we'll see' when asked if he will sign AI chip export control bill",
+   "outlet": "로이터(FMT)",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/23/trump-says-we-ll-see-when-asked-if-he-will-sign-ai-chip-export-control-bill"
+  },
+  {
+   "title": "Chip export bill sits with Trump as ten-day veto clock runs",
+   "outlet": "칩디스패치",
+   "url": "https://chipdispatch.com/articles/chip-export-bill-sits-with-trump-as-ten-day-veto-clock-runs"
+  },
+  {
+   "title": "Exclusive: China weighs broader rare earth export curbs in showdown over US chip bill",
+   "outlet": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"
+  },
+  {
+   "title": "China weighs rare earth export curbs in retaliation for US chip legislation",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9905829/China-weighs-rare-earth-export-curbs-in-retaliation-for-us-chip-legislation---Sources.aspx?xy=rss"
+  },
+  {
+   "title": "外交部：中方在美国输华芯片问题上的立场是一贯的",
+   "outlet": "중신망",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753508.shtml"
+  },
+  {
+   "title": "特朗普称仍在考虑是否否决芯片法案，外交部回应",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3219566"
+  },
+  {
+   "title": "美股稀土概念股盘前普涨",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3219653"
+  },
+  {
+   "title": "Trump weighs chip export bill as report of China retaliation lifts rare earth stocks",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html"
+  },
+  {
+   "title": "SpaceX plans to purchase $250 billion worth of chips next year",
+   "outlet": "퓨추(NYT 인용)",
+   "url": "https://news.futunn.com/en/post/1008138578/plans-to-purchase-250-billion-worth-of-chips-next-year"
+  },
+  {
+   "title": "US stock futures steady before inflation data; AI worries in focus",
+   "outlet": "로이터(인베스팅닷컴)",
+   "url": "https://za.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-4642128"
+  },
+  {
+   "title": "报道：SpaceX已成为英伟达最大客户",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcieu1622782.d.html"
+  },
+  {
+   "title": "英伟达美股盘前短线拉升",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3219713"
+  },
+  {
+   "title": "SpaceX price target raised to $250 by Yorkville Ives",
+   "outlet": "인베스팅닷컴",
+   "url": "https://ca.investing.com/news/stock-market-news/spacex-stock-price-target-raised-to-250-by-yorkville-ives-on-flight-16-milestone-93CH-5027482"
+  },
+  {
+   "title": "Yorkville Ives将SpaceX的目标价上调至250美元",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcpny7723800.d.html"
+  },
+  {
+   "title": "Nvidia's 2026 investment spree",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+  },
+  {
+   "title": "S&P downgrades Nvidia amid governance concerns, export scrutiny",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+  },
+  {
+   "title": "美股盘前：七姐妹普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcifa7743234.d.html"
+  },
+  {
+   "title": "Tesla wins German clearance to buy EMAG assets",
+   "outlet": "MLex",
+   "url": "https://www.mlex.com/mlex/mergers-acquisitions/articles/2570710/tesla-wins-german-clearance-to-buy-emag-assets"
+  },
+  {
+   "title": "德国监管机构批准特斯拉收购EMAG部分资产",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcieu1559148.d.html"
+  },
+  {
+   "title": "Tesla sued over fatal crash tied to driver-assistance software",
+   "outlet": "로이터(팁랭크스)",
+   "url": "https://www.tipranks.com/news/the-fly/tesla-sued-over-fatal-crash-tied-to-driver-assistance-software-reuters-reports-thefly-news"
+  },
+  {
+   "title": "Musk says Neuralink Blindsight is ready for first human implant",
+   "outlet": "벤징가",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64397270/elon-musk-says-neuralinks-blindsight-for-restoring-vision-is-ready-for-the-first-human-implant-after-5-years-of-testing-in-monkeys-awaits-fda-approval"
+  },
+  {
+   "title": "Pony.ai, Verne and Uber plan Berlin robotaxi tests in 2027",
+   "outlet": "더넥스트웹",
+   "url": "https://thenextweb.com/news/pony-ai-verne-uber-berlin-robotaxi-tests-2027"
+  },
+  {
+   "title": "小马智行与Uber、Verne计划2027年在柏林推出Robotaxi服务",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcieu1519291.d.html"
+  },
+  {
+   "title": "Anthropic's internal AI agents capable of going rogue without being caught, study finds",
+   "outlet": "CNN(로컬뉴스8)",
+   "url": "https://localnews8.com/money/cnn-business-consumer/2026/12/23/anthropics-internal-ai-agents-capable-of-going-rogue-without-being-caught-study-finds/"
+  },
+  {
+   "title": "Anthropic's safety controls insufficient to stop rogue AI, researchers say",
+   "outlet": "알자지라",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say"
+  },
+  {
+   "title": "METR report: 861 staged rogue AI attacks",
+   "outlet": "더넥스트웹",
+   "url": "https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks"
+  },
+  {
+   "title": "CNN：Anthropic内部AI智能体能够在不被发现的情况下失控",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3219764"
+  },
+  {
+   "title": "Xerox leads mixed premarket moves for WallStreetBets favorites",
+   "outlet": "피니마이즈",
+   "url": "https://finimize.com/content/xerox-leads-mixed-premarket-moves-for-wallstreetbets-favorites"
+  },
+  {
+   "title": "Social buzz: WallStreetBets stocks mixed pre-bell",
+   "outlet": "마켓스크리너",
+   "url": "https://www.marketscreener.com/news/social-buzz-wallstreetbets-stocks-mixed-pre-bell-xerox-spacex-to-open-higher-ce7959dadc8af421"
+  },
+  {
+   "title": "Three-way squeeze could shift AI data center expansion from large to small",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261223PD215/data-data-center-financing-demand.html"
+  },
+  {
+   "title": "受电力短缺与居民反对影响，韩国数据中心电力申请撤回量翻倍",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcaww1577878.d.html"
+  },
+  {
+   "title": "美股算力云相关股票盘前普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcifa7743251.d.html"
+  },
+  {
+   "title": "美股光通信股盘前普跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcieu1564478.d.html"
+  },
+  {
+   "title": "Oil prices fall after Trump says no immediate plan on Iran",
+   "outlet": "로이터(아랍뉴스)",
+   "url": "https://www.arabnews.com/energy/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran-3017491"
+  },
+  {
+   "title": "布伦特原油日内跌3%",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3219673"
+  },
+  {
+   "title": "삼성전자, 2027년 영업이익 580조 전망",
+   "outlet": "전자신문",
+   "url": "https://www.etnews.com/20261223000273"
+  },
+  {
+   "title": "报道：三星电子预测2027年营业利润约580万亿韩元",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3219643"
+  },
+  {
+   "title": "삼성·SK하이닉스 메모리 장기계약 최장 7년",
+   "outlet": "서울경제",
+   "url": "https://m.sedaily.com/article/20130367"
+  },
+  {
+   "title": "报道：三星、SK海力士将存储芯片长协最长期限延长至7年",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3219659"
+  },
+  {
+   "title": "삼성, 브로드컴과 사각 패널 만든다",
+   "outlet": "서울경제",
+   "url": "https://m.sedaily.com/article/20129891"
+  },
+  {
+   "title": "Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html"
+  },
+  {
+   "title": "Samsung targets HBM lead, foundry profit in 2027",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html"
+  },
+  {
+   "title": "Nvidia supplier Ibiden's substrate capacity nearly fully booked through 2035",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261223VL207/ibiden-nvidia-capacity-substrate-supplier.html"
+  },
+  {
+   "title": "Kinsus adds NT$14.65 billion in capex, targets 25% ABF capacity expansion in 2027",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261223PD222/kinsus-capex-abf-substrate-capacity-2027.html"
+  },
+  {
+   "title": "KYEC cuts 2027 capex by over 20%, spares HPC expansion",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261223PD237/king-yuan-testing-capex-hpc-taiwan-2027.html"
+  },
+  {
+   "title": "GDP, jobless claims and PCE among key data due Wednesday",
+   "outlet": "인베스팅닷컴",
+   "url": "https://www.investing.com/news/stock-market-news/gdp-jobless-claims-and-pce-among-key-data-due-wednesday-93CH-5100847"
+  }
+ ]
+}
