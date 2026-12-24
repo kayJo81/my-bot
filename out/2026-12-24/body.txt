@@ -1,0 +1,105 @@
+2026년 12월 24일 개장 전 섹터별 이슈체크
+
+2026년 12월 24일 목요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.
+오늘 미국 증시는 성탄 전야로 한국 시간 새벽 3시에 일찍 문을 닫고, 25일은 휴장합니다. 등락률은 23일(수) 종가 대비 프리마켓 기준이며, 기사로 확인된 수치만 적었습니다.
+
+[그림1]
+
+성탄 전야라 거래는 얇지만, 미·중 관계를 둘러싼 소식이 이어졌습니다. 미국과 중국은 무역 휴전을 내년 7월까지 연장했지만, 중국은 의회를 통과한 칩 수출통제법을 시행하지 말라고 다시 경고했습니다. 유럽에서는 네덜란드 법원이 메타 스마트안경 판매를 막았고, 앤트로픽은 프리마켓에서 상장 후 최고가를 넘어섰습니다.
+
+[그림2]
+
+한국 시간 새벽 미국은 중국과의 부산 합의를 6개월 연장해 2027년 7월 10일까지 관세 인상을 유예하기로 했습니다. 이 기간 미국은 새 기술 통제를 자제하고, 중국은 희토류 수출을 막지 않기로 했습니다. 그런데 의회가 통과시킨 칩 수출통제법은 행정부 합의와 별개로 칩과 장비 통제를 법으로 강화하는 내용이라, 휴전과 법안이 서로 부딪히는 구조입니다.
+
+[그림3]
+
+중국 외교부는 법안이 양국 정상의 합의에서 크게 벗어난다며 미국이 추진과 시행을 멈추지 않으면 단호히 반격하겠다고 밝혔습니다. 중국국제무역촉진위원회도 다른 나라에 장비 통제를 강요하는 역외 관할을 즉시 멈추라고 요구했습니다. 휴전 연장으로 희토류 공급 우려가 줄면서 전날 급등했던 미국 희토류주는 프리마켓에서 4~8% 내리고 있습니다.
+
+[그림4]
+
+암스테르담 지방법원은 소비자단체 등 3곳이 낸 가처분 신청을 받아들여 메타 스마트안경의 네덜란드 판매를 즉시 멈추라고 명령했습니다. 네덜란드에서 찍힌 녹화물을 처리하거나 AI 학습에 쓰는 것도 금지했고, 이행하지 않으면 1월 18일부터 하루 10만 유로의 강제이행금을 물립니다.
+
+[그림5]
+
+법원은 눈에 띄지 않는 디자인과 약한 표시등 때문에 몰래 촬영에 쓰일 수 있고, 올린 영상을 AI 학습에 쓰는 것이 유럽 개인정보보호법(GDPR) 위반이라고 봤습니다. 메타는 판결에 근본적으로 동의하지 않는다며 항소하겠다고 밝혔습니다. 효력은 네덜란드 안으로 한정되지만, 다른 유럽 나라로 비슷한 소송이 번질지가 관건입니다.
+
+[그림6]
+
+엔비디아는 전날 4% 넘게 반등한 뒤 프리마켓에서는 소폭 내리며 숨을 고르고 있습니다. 아마존은 2011년 이후 미국 데이터센터 인프라에 2,760억 달러 넘게 투자했다고 밝혔지만, 이는 새 투자 발표가 아니라 누적액을 정리한 것입니다. 다른 대형 기술주는 개장 전 대체로 강보합입니다.
+
+[그림7]
+
+대만 교통부가 테슬라의 감독형 주행보조 기능 도로 시험을 승인해, 28일부터 타이베이와 가오슝에서 약 5,600km를 시험합니다. 일반 고객에게 언제 열릴지는 아직 정해지지 않았습니다. 국내에서는 골드만삭스가 티맵모빌리티 경영권을 약 6,000억 원에 사들이기로 했고, 레인보우로보틱스의 휴머노이드가 미국 판매 승인을 받았습니다.
+
+[그림8]
+
+앤트로픽은 프리마켓에서 157달러까지 오르며 상장 후 장중 최고가를 넘어섰습니다. 나스닥 100 편입 직후 이틀간 급락했다가 사흘 만에 전부 되찾은 셈이지만, 1월 5일 최대 3억 주의 보호예수 해제가 남아 있습니다. 오픈AI는 내년 컴퓨팅 비용이 최소 900억 달러에 이를 것이라는 디인포메이션 분석이 나오며 상장 압박이 커지고 있다는 평가를 받고 있습니다.
+
+[그림9]
+
+DIGITIMES는 대만 네트워크 장비업체 액톤이 미국 상무부 목록에 오른 뒤에도 AWS 자체 칩 트레이니엄3 서버의 출하가 정상이라는 공급망 전언을 전했습니다. 수출통제 우려 속에서도 하이퍼스케일러 자체 칩 공급망은 흔들리지 않고 있다는 신호입니다. 컴퓨팅 클라우드주는 개장 전 일제히 오르고 있습니다.
+
+[그림10]
+
+트럼프 대통령은 TSMC가 텍사스에 4,000억~4,500억 달러를 투자한다고 들었다고 말했지만, TSMC가 공식 발표한 텍사스 투자는 226억 달러입니다. DIGITIMES는 대만 파운드리 가동률이 90%를 넘어 TSMC와 UMC가 가격을 올리고 있다고 전했습니다. 메모리 쪽에서는 SK하이닉스가 HBM 수요 급증에 대응해 검사 장비 공급사를 찾고 있고, 미국 메모리주는 개장 전 약세입니다.
+
+[그림11]
+
+비트코인은 미·중 휴전 연장과 현물 ETF 자금이 순유입으로 돌아섰다는 소식 속에 4만 8천 달러를 넘어섰습니다. FT는 트럼프 일가의 크립토 관련 자산 시가총액이 올해 85억 달러 줄었다고 분석했습니다.
+
+출처 링크 (2026-12-24 KST)
+· 外交部：敦促美方不得推动法案落地实施 (시나): https://finance.sina.cn/7x24/2026-12-24/detail-inkffnem7571187.d.html
+· 芯片法案后续会影响中美贸易吗？外交部回应 (월스트리트견문): https://wallstreetcn.com/livenews/3220238
+· 外交部例行记者会 (펑파이): https://www.thepaper.cn/newsDetail_forward_34777214
+· 中国贸促会新闻发言人就美国国会审议通过《2026年出口管制现代化法案》发表谈话 (중신망): https://www.chinanews.com.cn/gn/2026/12-24/10754149.shtml
+· 坚决反对！中国贸促会回应美国国会审议通过出口管制现代化法案 (월스트리트견문): https://wallstreetcn.com/livenews/3220282
+· 商务部新闻发言人答记者问 (중국 상무부): https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html
+· Trump administration extends China trade truce (CNBC): https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html
+· US and China extend trade truce by 6 months (알자지라): https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says
+· 美国上市稀土矿商盘前下跌 (시나): https://finance.sina.cn/7x24/2026-12-24/detail-inkffsmy7359361.d.html
+· Why is MP Materials stock sliding today (인베스팅닷컴): https://uk.investing.com/news/stock-market-news/why-is-mp-materials-stock-sliding-today-93CH-5051987
+· Trump noncommittal on signing chip export control bill (ABC 뉴스): https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170
+· Dutch court orders Meta to halt sales of smart glasses in the Netherlands (로이터(인베스팅닷컴)): https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755
+· Verkoop Meta-bril in Nederland verboden (암스테르담 지방법원): https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden
+· Dutch court bans sales of Meta glasses in the Netherlands (시애틀타임스): https://www.seattletimes.com/business/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns/
+· 荷兰法院下令叫停Meta智能眼镜在荷兰的销售 (월스트리트견문): https://wallstreetcn.com/livenews/3220418
+· Meta：从根本上不同意荷兰法院的裁定，将提起上诉 (월스트리트견문): https://wallstreetcn.com/livenews/3220433
+· What's going on with Nvidia stock Thursday (벤징가): https://www.benzinga.com/trading-ideas/movers/26/12/64427199/whats-going-on-with-nvidia-stock-thursday-8
+· Amazon data center investment and the US economy (아마존): https://www.aboutamazon.com/news/company-news/amazon-data-center-investment-us-economy
+· 美股盘前：七姐妹普涨 (시나): https://finance.sina.cn/7x24/2026-12-24/detail-inkffnei7065796.d.html
+· Tesla TAD road test approved in Taiwan (인사이드): https://www.inside.com.tw/article/43254-tesla-tw-tad-fsd
+· 特斯拉獲准在台道路測試 (UDN): https://udn.com/news/story/7241/9961007
+· 据报道，特斯拉获准在中国台湾开展智能辅助驾驶系统道路测试 (월스트리트견문): https://wallstreetcn.com/livenews/3220398
+· Tesla delivers first Cybercab to private customer amid US scrutiny (로이터(인베스팅닷컴)): https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny-5102723
+· 美股盘前速递 (21세기경제보도): https://www.21jingji.com/article/20261224/herald/8ab08f8b9d9ed671d044cad2cba6d153.html
+· Goldman Sachs to become largest shareholder of Tmap Mobility (코리아타임스): https://www.koreatimes.co.kr/business/20261224/goldman-sachs-to-become-largest-shareholder-of-s-korean-navigation-service-provider-tmap-mobility
+· Goldman Sachs to buy Tmap Mobility for 600 billion won (서울경제): https://en.sedaily.com/business/2026/12/24/goldman-sachs-to-buy-tmap-mobility-for-600-billion-won
+· 레인보우로보틱스 RB-Y1 미국 진출 승인 (서울경제): https://m.sedaily.com/article/20130872
+· 美股太空概念股盘前普涨 (시나): https://finance.sina.cn/7x24/2026-12-24/detail-inkffnei7065785.d.html
+· Anthropic美股盘前涨超2.7%，现报157美元 (월스트리트견문): https://wallstreetcn.com/livenews/3220310
+· Anthropic pre-market (롱브리지): https://longbridge.com/en/news/309683737
+· Anthropic stockholders circle January 5 (24/7 월스트리트): https://247wallst.com/investing/2026/12/21/anthropic-stockholders-circle-january-5-if-you-own-ant-stock/
+· OpenAI faces reported $90 billion compute bill next year (레츠데이터사이언스(디인포메이션 인용)): https://letsdatascience.com/news/openai-faces-reported-90-billion-compute-bill-next-year-6e1b1bfb
+· OpenAI 2027 compute costs could hit US$90 billion, raising IPO pressure (DIGITIMES): https://www.digitimes.com/news/a20261224VL219/openai-2027-revenue-ipo-capacity.html
+· OpenAI halts experiment after AI agents pursue goals, group wedding (NBC 뉴스): https://www.nbcnews.com/tech/tech-news/openai-halts-experiment-ai-agents-pursue-goals-group-wedding-rcna615774
+· AWS Trainium 3 supply chain says shipments normal after Accton BIS listing (DIGITIMES): https://www.digitimes.com/news/a20261224PD221/accton-supply-chain-shipments-aws-taiwan.html
+· Networking chip firms see two growth drivers (DIGITIMES): https://www.digitimes.com/news/a20261224PD224/2026-demand-growth-market-revenue.html
+· 美股光通信股盘前涨跌不一 (시나): https://finance.sina.cn/7x24/2026-12-24/detail-inkffncu1304797.d.html
+· Trump floats $450 billion for TSMC's Texas fab (포커스타이완): https://focustaiwan.tw/politics/202612240005
+· TSMC says Arizona investment remains at $265 billion (로이터(인베스팅닷컴)): https://www.investing.com/news/company-news/tsmc-says-arizona-investment-remains-at-265-billion-contradicting-trump-5068483
+· 特朗普称台积电得州投资扩大20倍 (시나): https://finance.sina.cn/7x24/2026-12-24/detail-inkffsmy7374352.d.html
+· Taiwan foundry utilization tops 90%; TSMC, UMC raise prices (DIGITIMES): https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html
+· 台股收盤 (CNA): https://www.cna.com.tw/news/afe/202612240146.aspx
+· SK Hynix seeks Korean probe card suppliers amid HBM demand surge (DIGITIMES): https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html
+· 서울대, 반도체 계약학과 추진 (한국경제): https://www.hankyung.com/article/2026122413721
+· SK하이닉스, AI·반도체 펀드에 100억 달러 출자 (지디넷코리아): https://zdnet.co.kr/view/?no=20261224094010
+· 美股存储板块盘前普跌 (시나): https://finance.sina.cn/7x24/2026-12-24/detail-inkffnea7483593.d.html
+· 比特币升破48000美元 (시나): https://finance.sina.cn/7x24/2026-12-24/detail-inkffnem7605524.d.html
+· Bitcoin climbs past $48K on US-China trade truce (토큰포스트): https://www.tokenpost.com/news/investing/81831
+· Bitcoin advances above $48K as ETFs snap two-day outflow streak (코인코덱스): https://coincodex.com/article/97458/bitcoin-price-update-btc-advances-above-48k-as-etfs-snap-two-day-outflow-streak
+· Trump family empire hit by multibillion crypto wipeout (데일리비스트): https://www.thedailybeast.com/trump-family-empire-hit-by-staggering-multibillion-wipeout
+· US stock futures edge higher (로이터(야후)): https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html
+· 纳指期货涨幅扩大至0.5% (월스트리트견문): https://wallstreetcn.com/livenews/3220437
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체, 그림11=크립토

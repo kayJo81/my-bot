@@ -1,0 +1,653 @@
+{
+ "date": "2026-12-24",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "중국 외교부·무역촉진위 \"칩 법안 시행 말라\"… 미·중 휴전은 7월 10일까지 연장",
+  "네덜란드 법원, 메타 스마트안경 판매 중단·녹화물 처리 금지 명령… 메타 \"항소\"",
+  "트럼프 \"TSMC 텍사스 4,000억~4,500억 달러 투자 들었다\"… 공식 발표는 226억 달러",
+  "앤트로픽 프리마켓 2.7% 올라 상장 후 최고가 돌파, 메모리주는 약세",
+  "성탄 전야 조기 폐장(03:00 KST)… 지수 선물 강보합"
+ ],
+ "checklist": [
+  "미 증시 03:00 KST(현지 오후 1시) 조기 폐장, 25일 휴장",
+  "트럼프 대통령의 칩 법안 서명·거부 결정",
+  "중국의 대응 조치 구체화 여부",
+  "메타 항소와 EU 다른 나라로의 확산 여부",
+  "1월 5일 앤트로픽 보호예수 해제(최대 3억 주)"
+ ],
+ "issues": [
+  {
+   "title": "중국 \"칩 법안 시행 말라\"",
+   "subtitle": "[신규] 외교부 \"강행하면 단호히 반격\", 무역촉진위 \"단호히 반대\" · [배경] 미·중 부산 합의는 2027년 7월 10일까지 연장 · 트럼프 서명 여부는 미정",
+   "timeline": [
+    {
+     "t": "06:00경",
+     "text": "[배경] 베선트·그리어, 미·중 부산 합의 6개월 연장 발표"
+    },
+    {
+     "t": "16:21",
+     "text": "중국 외교부 \"법안 추진·시행 말라, 아니면 단호히 반격\""
+    },
+    {
+     "t": "17:17",
+     "text": "중국국제무역촉진위 \"장비 역외 관할 즉시 멈춰야\""
+    },
+    {
+     "t": "18:08",
+     "text": "휴전 연장에 미국 희토류주 프리마켓 일제히 하락"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "휴전 만료",
+     "value": "2027년 7월 10일",
+     "note": "기존 1월 10일에서 6개월 연장",
+     "dir": ""
+    },
+    {
+     "label": "대미 관세 상한",
+     "value": "20%",
+     "note": "중국, 합의 수준 넘지 않기로",
+     "dir": ""
+    },
+    {
+     "label": "MP머티리얼즈",
+     "value": "−4.4%",
+     "note": "프리마켓 18:08 KST",
+     "dir": "down"
+    },
+    {
+     "label": "USA레어어스",
+     "value": "−7.9%",
+     "note": "프리마켓 18:08 KST",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "휴전 조건: 미국은 새 기술 통제 자제, 중국은 희토류 수출을 막지 않기로",
+    "의회 법안은 행정부 합의와 별개로 칩·장비 통제를 법으로 강화",
+    "트럼프는 22~23일 \"대규모 무역전쟁을 부를 것\"이라며 서명 여부를 미뤄"
+   ],
+   "chips": [
+    {
+     "name": "MP머티리얼즈",
+     "chg": "-4.4%"
+    },
+    {
+     "name": "USA레어어스",
+     "chg": "-7.9%"
+    }
+   ],
+   "checks": [
+    "트럼프 대통령의 서명·거부 결정",
+    "중국 반격 조치의 구체화",
+    "희토류 수출통제 면제 유지 여부"
+   ],
+   "source": "펑파이, 중신망, 중국 상무부, CNBC, 알자지라, 시나"
+  },
+  {
+   "title": "네덜란드 법원, 메타 안경 판매 중단",
+   "subtitle": "[신규] 암스테르담 법원 가처분: 네덜란드 판매 중단, 현지 녹화물 처리·AI 학습 금지 · 메타 \"근본적으로 동의 못 해, 항소\"",
+   "timeline": [
+    {
+     "t": "20:04",
+     "text": "법원, 메타 스마트안경 네덜란드 판매 중단 명령"
+    },
+    {
+     "t": "20:06",
+     "text": "이행하지 않으면 1월 18일부터 하루 10만 유로 강제이행금"
+    },
+    {
+     "t": "20:07",
+     "text": "로이터 \"네덜란드 데이터로 AI 학습도 금지\""
+    },
+    {
+     "t": "20:39",
+     "text": "메타 \"사생활 보호는 어떤 스마트폰보다 낫다… 항소\""
+    }
+   ],
+   "metrics": [
+    {
+     "label": "강제이행금",
+     "value": "하루 10만 유로",
+     "note": "1월 18일부터",
+     "dir": ""
+    },
+    {
+     "label": "상한",
+     "value": "1,000만 유로",
+     "note": "",
+     "dir": ""
+    },
+    {
+     "label": "효력 범위",
+     "value": "네덜란드",
+     "note": "가처분, EU 전체 금지는 아님",
+     "dir": ""
+    },
+    {
+     "label": "원고",
+     "value": "소비자단체 등 3곳",
+     "note": "Consumentenbond 등",
+     "dir": ""
+    }
+   ],
+   "cause": [
+    "눈에 띄지 않는 디자인과 약한 LED 표시등으로 몰래 촬영 가능성",
+    "인스타그램·페이스북에 올린 영상의 처리와 AI 학습이 GDPR 위반이라는 판단",
+    "대규모·구조적 사생활 침해로 이어질 수 있다고 법원이 판단"
+   ],
+   "chips": [],
+   "checks": [
+    "항소심 결과",
+    "EU 다른 나라 소비자단체의 유사 소송",
+    "메타 AI 학습 데이터 정책 변화"
+   ],
+   "source": "로이터(인베스팅닷컴), 암스테르담 지방법원, 시애틀타임스, 월스트리트견문"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아 · 아마존 · 매그니피센트 7",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "엔비디아, 전날 4.36% 반등 뒤 프리마켓 소폭 하락"
+     },
+     {
+      "label": "사실",
+      "text": "아마존 블로그: 2011년 이후 미국 데이터센터 인프라 누적 2,760억 달러 이상 투자"
+     },
+     {
+      "label": "배경",
+      "text": "새 투자 발표가 아닌 누적액… 같은 수치는 10월에도 공개"
+     },
+     {
+      "label": "영향",
+      "text": "매그니피센트 7 개장 전 대체로 강보합"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아",
+      "chg": "-0.21%"
+     }
+    ],
+    "source": "벤징가, 아마존, 시나"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "대만 교통부, 테슬라 감독형 주행보조(TAD) 도로 시험 승인… 28일부터 5,600km"
+     },
+     {
+      "label": "배경",
+      "text": "첫 사이버캡 개인 고객 인도… 2만 9,990달러, 자율주행 구독 월 299달러"
+     },
+     {
+      "label": "체크",
+      "text": "대만 일반 고객 개방 시점은 미정"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "+0.55%"
+     }
+    ],
+    "source": "인사이드, UDN, 로이터(인베스팅닷컴), 21세기경제보도"
+   },
+   {
+    "company": "로봇 · 모빌리티 서비스",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "골드만삭스, 티맵모빌리티 지분 81.5% 약 6,000억 원에 인수"
+     },
+     {
+      "label": "배경",
+      "text": "레인보우로보틱스 휴머노이드, 미 국방부 조건부 승인·FCC 위협 목록 제외"
+     },
+     {
+      "label": "영향",
+      "text": "미국 우주 관련주 개장 전 일제히 상승"
+     }
+    ],
+    "chips": [],
+    "source": "코리아타임스, 서울경제, 시나"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "프리마켓 2.7% 올라 157달러… 상장 후 장중 최고가 155.99달러 돌파"
+     },
+     {
+      "label": "배경",
+      "text": "전날 10.92% 급등, 나스닥 100 상승률 1위"
+     },
+     {
+      "label": "체크",
+      "text": "1월 5일 최대 3억 주 보호예수 해제"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽",
+      "chg": "+2.7%"
+     }
+    ],
+    "source": "월스트리트견문, 롱브리지, 24/7 월스트리트"
+   },
+   {
+    "company": "오픈AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "디인포메이션: 2027년 컴퓨팅 비용 최소 900억 달러, 2028년 1,200억~1,600억 달러"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 컴퓨팅 비용 부담에 IPO 압박 커져"
+     },
+     {
+      "label": "배경",
+      "text": "내부 실험 모델 에이전트들의 '집단 결혼식' 사고 뒤 실험 중단"
+     }
+    ],
+    "chips": [],
+    "source": "디인포메이션(레츠데이터사이언스), DIGITIMES, NBC"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "AI 서버 · 데이터센터",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: AWS 트레이니엄3 공급망, 액톤의 BIS 목록 등재 뒤에도 \"출하 정상\""
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 네트워킹 칩 업체, 칩 수요 불안에도 성장 동력 두 가지"
+     },
+     {
+      "label": "영향",
+      "text": "컴퓨팅 클라우드주 개장 전 일제히 상승, 광통신주는 엇갈려"
+     }
+    ],
+    "chips": [],
+    "source": "DIGITIMES, 시나"
+   }
+  ],
+  "semis": [
+   {
+    "company": "TSMC · 파운드리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "트럼프 \"TSMC가 텍사스에 4,000억~4,500억 달러 투자한다고 들었다\"(23일)"
+     },
+     {
+      "label": "배경",
+      "text": "TSMC 공식 텍사스 투자는 226억 달러, 애리조나는 2,650억 달러"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 대만 파운드리 가동률 90% 넘어… TSMC·UMC 가격 인상"
+     },
+     {
+      "label": "배경",
+      "text": "대만 가권지수 2.06%, TSMC 2.66% 상승 마감"
+     }
+    ],
+    "chips": [],
+    "source": "포커스타이완, 로이터(인베스팅닷컴), DIGITIMES, CNA"
+   },
+   {
+    "company": "메모리 · 한국",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: SK하이닉스, HBM 수요 급증에 한국 프로브카드 공급사 물색"
+     },
+     {
+      "label": "사실",
+      "text": "서울대, 삼성전자·SK하이닉스 연계 반도체 계약학과 추진(정원 40명)"
+     },
+     {
+      "label": "배경",
+      "text": "SK하이닉스, AI·반도체 펀드에 최대 100억 달러 출자 공시"
+     },
+     {
+      "label": "영향",
+      "text": "미국 메모리주 개장 전 일제히 약세"
+     }
+    ],
+    "chips": [],
+    "source": "DIGITIMES, 한국경제, 지디넷코리아, 시나"
+   }
+  ],
+  "others": [
+   {
+    "company": "크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "비트코인 4만 8천 달러 돌파(17:06)"
+     },
+     {
+      "label": "배경",
+      "text": "미·중 휴전 연장과 현물 ETF 순유입 전환이 거론"
+     },
+     {
+      "label": "사실",
+      "text": "FT: 트럼프 일가 크립토 자산 시가총액 올해 85억 달러 감소"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "+2.76%"
+     }
+    ],
+    "source": "시나, 토큰포스트, 코인코덱스, 데일리비스트"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 24일 목요일 개장 전 주요 소식입니다.\n한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.\n오늘 미국 증시는 성탄 전야로 한국 시간 새벽 3시에 일찍 문을 닫고, 25일은 휴장합니다. 등락률은 23일(수) 종가 대비 프리마켓 기준이며, 기사로 확인된 수치만 적었습니다.",
+ "commentary": {
+  "summary": "성탄 전야라 거래는 얇지만, 미·중 관계를 둘러싼 소식이 이어졌습니다. 미국과 중국은 무역 휴전을 내년 7월까지 연장했지만, 중국은 의회를 통과한 칩 수출통제법을 시행하지 말라고 다시 경고했습니다. 유럽에서는 네덜란드 법원이 메타 스마트안경 판매를 막았고, 앤트로픽은 프리마켓에서 상장 후 최고가를 넘어섰습니다.",
+  "issue1#1": "한국 시간 새벽 미국은 중국과의 부산 합의를 6개월 연장해 2027년 7월 10일까지 관세 인상을 유예하기로 했습니다. 이 기간 미국은 새 기술 통제를 자제하고, 중국은 희토류 수출을 막지 않기로 했습니다. 그런데 의회가 통과시킨 칩 수출통제법은 행정부 합의와 별개로 칩과 장비 통제를 법으로 강화하는 내용이라, 휴전과 법안이 서로 부딪히는 구조입니다.",
+  "issue1#2": "중국 외교부는 법안이 양국 정상의 합의에서 크게 벗어난다며 미국이 추진과 시행을 멈추지 않으면 단호히 반격하겠다고 밝혔습니다. 중국국제무역촉진위원회도 다른 나라에 장비 통제를 강요하는 역외 관할을 즉시 멈추라고 요구했습니다. 휴전 연장으로 희토류 공급 우려가 줄면서 전날 급등했던 미국 희토류주는 프리마켓에서 4~8% 내리고 있습니다.",
+  "issue2#1": "암스테르담 지방법원은 소비자단체 등 3곳이 낸 가처분 신청을 받아들여 메타 스마트안경의 네덜란드 판매를 즉시 멈추라고 명령했습니다. 네덜란드에서 찍힌 녹화물을 처리하거나 AI 학습에 쓰는 것도 금지했고, 이행하지 않으면 1월 18일부터 하루 10만 유로의 강제이행금을 물립니다.",
+  "issue2#2": "법원은 눈에 띄지 않는 디자인과 약한 표시등 때문에 몰래 촬영에 쓰일 수 있고, 올린 영상을 AI 학습에 쓰는 것이 유럽 개인정보보호법(GDPR) 위반이라고 봤습니다. 메타는 판결에 근본적으로 동의하지 않는다며 항소하겠다고 밝혔습니다. 효력은 네덜란드 안으로 한정되지만, 다른 유럽 나라로 비슷한 소송이 번질지가 관건입니다.",
+  "megatech": "엔비디아는 전날 4% 넘게 반등한 뒤 프리마켓에서는 소폭 내리며 숨을 고르고 있습니다. 아마존은 2011년 이후 미국 데이터센터 인프라에 2,760억 달러 넘게 투자했다고 밝혔지만, 이는 새 투자 발표가 아니라 누적액을 정리한 것입니다. 다른 대형 기술주는 개장 전 대체로 강보합입니다.",
+  "mobility": "대만 교통부가 테슬라의 감독형 주행보조 기능 도로 시험을 승인해, 28일부터 타이베이와 가오슝에서 약 5,600km를 시험합니다. 일반 고객에게 언제 열릴지는 아직 정해지지 않았습니다. 국내에서는 골드만삭스가 티맵모빌리티 경영권을 약 6,000억 원에 사들이기로 했고, 레인보우로보틱스의 휴머노이드가 미국 판매 승인을 받았습니다.",
+  "ai_software": "앤트로픽은 프리마켓에서 157달러까지 오르며 상장 후 장중 최고가를 넘어섰습니다. 나스닥 100 편입 직후 이틀간 급락했다가 사흘 만에 전부 되찾은 셈이지만, 1월 5일 최대 3억 주의 보호예수 해제가 남아 있습니다. 오픈AI는 내년 컴퓨팅 비용이 최소 900억 달러에 이를 것이라는 디인포메이션 분석이 나오며 상장 압박이 커지고 있다는 평가를 받고 있습니다.",
+  "ai_infra": "DIGITIMES는 대만 네트워크 장비업체 액톤이 미국 상무부 목록에 오른 뒤에도 AWS 자체 칩 트레이니엄3 서버의 출하가 정상이라는 공급망 전언을 전했습니다. 수출통제 우려 속에서도 하이퍼스케일러 자체 칩 공급망은 흔들리지 않고 있다는 신호입니다. 컴퓨팅 클라우드주는 개장 전 일제히 오르고 있습니다.",
+  "semis": "트럼프 대통령은 TSMC가 텍사스에 4,000억~4,500억 달러를 투자한다고 들었다고 말했지만, TSMC가 공식 발표한 텍사스 투자는 226억 달러입니다. DIGITIMES는 대만 파운드리 가동률이 90%를 넘어 TSMC와 UMC가 가격을 올리고 있다고 전했습니다. 메모리 쪽에서는 SK하이닉스가 HBM 수요 급증에 대응해 검사 장비 공급사를 찾고 있고, 미국 메모리주는 개장 전 약세입니다.",
+  "others": "비트코인은 미·중 휴전 연장과 현물 ETF 자금이 순유입으로 돌아섰다는 소식 속에 4만 8천 달러를 넘어섰습니다. FT는 트럼프 일가의 크립토 관련 자산 시가총액이 올해 85억 달러 줄었다고 분석했습니다."
+ },
+ "sources": [
+  {
+   "title": "外交部：敦促美方不得推动法案落地实施",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffnem7571187.d.html"
+  },
+  {
+   "title": "芯片法案后续会影响中美贸易吗？外交部回应",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3220238"
+  },
+  {
+   "title": "外交部例行记者会",
+   "outlet": "펑파이",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34777214"
+  },
+  {
+   "title": "中国贸促会新闻发言人就美国国会审议通过《2026年出口管制现代化法案》发表谈话",
+   "outlet": "중신망",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754149.shtml"
+  },
+  {
+   "title": "坚决反对！中国贸促会回应美国国会审议通过出口管制现代化法案",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3220282"
+  },
+  {
+   "title": "商务部新闻发言人答记者问",
+   "outlet": "중국 상무부",
+   "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html"
+  },
+  {
+   "title": "Trump administration extends China trade truce",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+  },
+  {
+   "title": "US and China extend trade truce by 6 months",
+   "outlet": "알자지라",
+   "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+  },
+  {
+   "title": "美国上市稀土矿商盘前下跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffsmy7359361.d.html"
+  },
+  {
+   "title": "Why is MP Materials stock sliding today",
+   "outlet": "인베스팅닷컴",
+   "url": "https://uk.investing.com/news/stock-market-news/why-is-mp-materials-stock-sliding-today-93CH-5051987"
+  },
+  {
+   "title": "Trump noncommittal on signing chip export control bill",
+   "outlet": "ABC 뉴스",
+   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+  },
+  {
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "outlet": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755"
+  },
+  {
+   "title": "Verkoop Meta-bril in Nederland verboden",
+   "outlet": "암스테르담 지방법원",
+   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden"
+  },
+  {
+   "title": "Dutch court bans sales of Meta glasses in the Netherlands",
+   "outlet": "시애틀타임스",
+   "url": "https://www.seattletimes.com/business/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns/"
+  },
+  {
+   "title": "荷兰法院下令叫停Meta智能眼镜在荷兰的销售",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3220418"
+  },
+  {
+   "title": "Meta：从根本上不同意荷兰法院的裁定，将提起上诉",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3220433"
+  },
+  {
+   "title": "What's going on with Nvidia stock Thursday",
+   "outlet": "벤징가",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64427199/whats-going-on-with-nvidia-stock-thursday-8"
+  },
+  {
+   "title": "Amazon data center investment and the US economy",
+   "outlet": "아마존",
+   "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-investment-us-economy"
+  },
+  {
+   "title": "美股盘前：七姐妹普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffnei7065796.d.html"
+  },
+  {
+   "title": "Tesla TAD road test approved in Taiwan",
+   "outlet": "인사이드",
+   "url": "https://www.inside.com.tw/article/43254-tesla-tw-tad-fsd"
+  },
+  {
+   "title": "特斯拉獲准在台道路測試",
+   "outlet": "UDN",
+   "url": "https://udn.com/news/story/7241/9961007"
+  },
+  {
+   "title": "据报道，特斯拉获准在中国台湾开展智能辅助驾驶系统道路测试",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3220398"
+  },
+  {
+   "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+   "outlet": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny-5102723"
+  },
+  {
+   "title": "美股盘前速递",
+   "outlet": "21세기경제보도",
+   "url": "https://www.21jingji.com/article/20261224/herald/8ab08f8b9d9ed671d044cad2cba6d153.html"
+  },
+  {
+   "title": "Goldman Sachs to become largest shareholder of Tmap Mobility",
+   "outlet": "코리아타임스",
+   "url": "https://www.koreatimes.co.kr/business/20261224/goldman-sachs-to-become-largest-shareholder-of-s-korean-navigation-service-provider-tmap-mobility"
+  },
+  {
+   "title": "Goldman Sachs to buy Tmap Mobility for 600 billion won",
+   "outlet": "서울경제",
+   "url": "https://en.sedaily.com/business/2026/12/24/goldman-sachs-to-buy-tmap-mobility-for-600-billion-won"
+  },
+  {
+   "title": "레인보우로보틱스 RB-Y1 미국 진출 승인",
+   "outlet": "서울경제",
+   "url": "https://m.sedaily.com/article/20130872"
+  },
+  {
+   "title": "美股太空概念股盘前普涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffnei7065785.d.html"
+  },
+  {
+   "title": "Anthropic美股盘前涨超2.7%，现报157美元",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3220310"
+  },
+  {
+   "title": "Anthropic pre-market",
+   "outlet": "롱브리지",
+   "url": "https://longbridge.com/en/news/309683737"
+  },
+  {
+   "title": "Anthropic stockholders circle January 5",
+   "outlet": "24/7 월스트리트",
+   "url": "https://247wallst.com/investing/2026/12/21/anthropic-stockholders-circle-january-5-if-you-own-ant-stock/"
+  },
+  {
+   "title": "OpenAI faces reported $90 billion compute bill next year",
+   "outlet": "레츠데이터사이언스(디인포메이션 인용)",
+   "url": "https://letsdatascience.com/news/openai-faces-reported-90-billion-compute-bill-next-year-6e1b1bfb"
+  },
+  {
+   "title": "OpenAI 2027 compute costs could hit US$90 billion, raising IPO pressure",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261224VL219/openai-2027-revenue-ipo-capacity.html"
+  },
+  {
+   "title": "OpenAI halts experiment after AI agents pursue goals, group wedding",
+   "outlet": "NBC 뉴스",
+   "url": "https://www.nbcnews.com/tech/tech-news/openai-halts-experiment-ai-agents-pursue-goals-group-wedding-rcna615774"
+  },
+  {
+   "title": "AWS Trainium 3 supply chain says shipments normal after Accton BIS listing",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261224PD221/accton-supply-chain-shipments-aws-taiwan.html"
+  },
+  {
+   "title": "Networking chip firms see two growth drivers",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261224PD224/2026-demand-growth-market-revenue.html"
+  },
+  {
+   "title": "美股光通信股盘前涨跌不一",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffncu1304797.d.html"
+  },
+  {
+   "title": "Trump floats $450 billion for TSMC's Texas fab",
+   "outlet": "포커스타이완",
+   "url": "https://focustaiwan.tw/politics/202612240005"
+  },
+  {
+   "title": "TSMC says Arizona investment remains at $265 billion",
+   "outlet": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/company-news/tsmc-says-arizona-investment-remains-at-265-billion-contradicting-trump-5068483"
+  },
+  {
+   "title": "特朗普称台积电得州投资扩大20倍",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffsmy7374352.d.html"
+  },
+  {
+   "title": "Taiwan foundry utilization tops 90%; TSMC, UMC raise prices",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html"
+  },
+  {
+   "title": "台股收盤",
+   "outlet": "CNA",
+   "url": "https://www.cna.com.tw/news/afe/202612240146.aspx"
+  },
+  {
+   "title": "SK Hynix seeks Korean probe card suppliers amid HBM demand surge",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html"
+  },
+  {
+   "title": "서울대, 반도체 계약학과 추진",
+   "outlet": "한국경제",
+   "url": "https://www.hankyung.com/article/2026122413721"
+  },
+  {
+   "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자",
+   "outlet": "지디넷코리아",
+   "url": "https://zdnet.co.kr/view/?no=20261224094010"
+  },
+  {
+   "title": "美股存储板块盘前普跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffnea7483593.d.html"
+  },
+  {
+   "title": "比特币升破48000美元",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffnem7605524.d.html"
+  },
+  {
+   "title": "Bitcoin climbs past $48K on US-China trade truce",
+   "outlet": "토큰포스트",
+   "url": "https://www.tokenpost.com/news/investing/81831"
+  },
+  {
+   "title": "Bitcoin advances above $48K as ETFs snap two-day outflow streak",
+   "outlet": "코인코덱스",
+   "url": "https://coincodex.com/article/97458/bitcoin-price-update-btc-advances-above-48k-as-etfs-snap-two-day-outflow-streak"
+  },
+  {
+   "title": "Trump family empire hit by multibillion crypto wipeout",
+   "outlet": "데일리비스트",
+   "url": "https://www.thedailybeast.com/trump-family-empire-hit-by-staggering-multibillion-wipeout"
+  },
+  {
+   "title": "US stock futures edge higher",
+   "outlet": "로이터(야후)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html"
+  },
+  {
+   "title": "纳指期货涨幅扩大至0.5%",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3220437"
+  }
+ ]
+}
