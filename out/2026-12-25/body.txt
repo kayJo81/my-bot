@@ -1,0 +1,92 @@
+2026년 12월 25일 개장 전 섹터별 이슈체크
+
+2026년 12월 25일 금요일 개장 전 주요 소식입니다.
+한국 장 마감(15:30)부터 21:22까지 나온 소식을 모았습니다.
+오늘 미국 증시는 성탄절로 휴장하며, 종목 등락률은 24일(목) 종가 기준입니다. 거래는 28일(월) 재개됩니다.
+
+[그림1]
+
+미국 증시가 쉬는 성탄절이지만, 칩 수출통제법을 둘러싼 미·중 공방은 이어졌습니다. 트럼프 대통령이 법안에 서명하겠다고 밝히자 중국 외교부와 상무부가 잇따라 단호한 반격을 예고했습니다. 슈퍼마이크로의 고객 집중도와 아마존의 외부 AI 에이전트 개방 논의도 눈에 띄는 소식입니다.
+
+[그림2]
+
+트럼프 대통령은 24일 NBC 전화 인터뷰에서 칩 수출통제법이 많은 문제를 일으킬 수 있다면서도 서명하겠다고 밝혔습니다. 화요일 '두고 보자', 수요일 '대규모 무역전쟁을 부를 것'에 이어 세 번째로 바뀐 입장입니다. 다만 아직 실제 서명은 확인되지 않았습니다.
+
+[그림3]
+
+중국 상무부는 법안이 다른 나라의 주권에 간섭하고 글로벌 공급망에 큰 혼란을 줄 것이라며, 시행되면 미국이 모든 책임을 져야 한다고 밝혔습니다. 구체적인 반격 수단은 언급하지 않았지만, 시장에서는 희토류 수출 통제 가능성이 거론됩니다. 23일 연장한 휴전에서 미국이 새 기술 통제를 자제하기로 한 만큼, 의회 법안과 휴전이 정면으로 부딪히는 구조입니다.
+
+[그림4]
+
+슈퍼마이크로의 9월 분기 공시에 따르면 한 고객이 전체 매출의 44%를 차지했습니다. 1년 전에는 가장 큰 고객의 비중이 17.3%였습니다. 중국 매체는 이 고객을 스페이스X로 보고 슈퍼마이크로를 스페이스X 수요의 최대 수혜주로 평가했지만, 회사는 고객 이름을 밝히지 않았습니다.
+
+[그림5]
+
+스페이스X가 내년 엔비디아 칩을 약 2,500억 달러어치 산다는 NYT 보도에 대해 머스크는 '사실이 아니다'라고 반응했고, 엔비디아도 우대 가격 제공을 부인했습니다. 제프리스는 스페이스X의 컴퓨팅 용량이 2027년 말 10.5GW에 이를 것으로 봤지만, 회의적인 시각도 있습니다. 한 고객에 매출이 몰릴수록 주문 변화에 따른 실적 변동도 커질 수 있습니다.
+
+[그림6]
+
+FT는 아마존이 메타와 오픈AI의 AI 쇼핑 에이전트를 자사 쇼핑몰과 연동하는 방안을 논의하고 있다고 보도했습니다. 아마존은 그동안 외부 에이전트를 대부분 막아 왔기 때문에, 성사되면 광고 수익 구조에 큰 변화가 생길 수 있습니다. 아직은 논의 단계이고 조건은 정해지지 않았습니다.
+
+[그림7]
+
+머스크는 디지털 초지능이 2027년에 거의 모든 분야에서 인간을 넘어설 것이라고 X에 썼습니다. 한편 스페이스X가 우크라이나의 스타링크 속도를 제한했다고 인정한 뒤 민주당 의원들이 조사를 요구하자, 머스크는 해당 의원을 반역자라고 부르며 반발했습니다.
+
+[그림8]
+
+성탄절 휴장으로 AI 소프트웨어 쪽 새 발표는 없었습니다. 앤트로픽은 24일 157.05달러로 마감해 상장 후 최고 종가를 기록했고, 1월 5일 보호예수 해제를 앞두고 있습니다.
+
+[그림9]
+
+미즈호의 클라인은 AI 투자 자금 조달 우려로 내년 초에도 증시 변동성이 이어질 것으로 보면서, 최선호 종목으로 블룸에너지를 꼽았습니다. 이란 혁명수비대는 공격을 받으면 역내 미국 AI 데이터센터 투자가 위험해질 수 있다고 주장했습니다.
+
+[그림10]
+
+미즈호는 반도체 가운데 브로드컴을 가장 안전한 종목으로 보고, 1분기에는 엔비디아·인텔·마이크론·마벨을 피하라고 했습니다. 씨티는 컴퓨터·전자장비 수주 증가율이 둔화한 것을 AI 투자 둔화의 초기 신호로 해석하고, 연준이 1월 인상 뒤 내년 중반부터 금리를 내릴 것으로 내다봤습니다. 삼성전자의 남은 주주환원 재원은 회사가 제시한 55조~75조 원이며, 1월 말 이사회에서 확정됩니다.
+
+[그림11]
+
+비트코인은 한국 시간 오후 5시 무렵 5만 달러를 넘어서며 12월 9일 이후 최고치를 기록했습니다. 미·중 휴전 연장과 숏 포지션 청산이 배경으로 꼽히지만, 공포·탐욕 지수는 여전히 극단적 공포 구간에 머물러 있습니다.
+
+출처 링크 (2026-12-25 KST)
+· 外交部：中方已敦促美方不得推动芯片法案落地生效 (시나): https://finance.sina.cn/7x24/2026-12-25/detail-inkfirci6557939.d.html
+· 外交部：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制 (월스트리트견문): https://wallstreetcn.com/livenews/3220773
+· China foreign ministry on Trump planning to sign chip bill (FinancialJuice): https://www.financialjuice.com/News/9907910/China-foreign-ministry-on-Trump-planning-to-sign-chip-bill-into-law-urges-US-not-to-enact-legislation-or-China-will-firmly-respond.aspx?xy=rss
+· 外交部回应美芯片法案 (21세기경제보도): https://www.21jingji.com/article/20261225/herald/7fd0a87206f4c4a02bcbb6c1761e4a14.html
+· 外交部例行记者会 (펑파이): https://www.thepaper.cn/newsDetail_forward_34786744
+· 商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问 (시나): https://finance.sina.cn/7x24/2026-12-25/detail-inkfiztf7074888.d.html
+· 商务部就美拟签署出口管制现代化法案答记者问 (월스트리트견문): https://wallstreetcn.com/livenews/3220971
+· China commerce ministry strongly opposes U.S. 2026 export control modernization act (FinancialJuice): https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss
+· 商务部答记者问 (21세기경제보도): https://m.21jingji.com/article/20261225/herald/8d66cc56ed73eebeb6a2982b92a6b6d0.html
+· Trump will sign export control bill (UPI): https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013
+· Trump will sign export control bill; China truce extension leaves curbs outside deal (테크타임스): https://www.techtimes.com/articles/332988/20261225/trump-will-sign-export-control-bill-china-truce-extension-leaves-curbs-outside-deal.htm
+· Super Micro Computer 10-Q (Sept. 30, 2026) (SEC): https://www.sec.gov/Archives/edgar/data/0001375365/000137536526000027/smci-20260930.htm
+· 单一客户已占季度净销售额44%，超微电脑成SpaceX芯片订单最大受益者 (즈퉁차이징(인베스팅닷컴)): https://cn.investing.com/news/stock-market-news/article-3728073
+· 单一客户已占季度净销售额44% (시나): https://finance.sina.cn/7x24/2026-12-25/detail-inkfizsw7077230.d.html
+· SpaceX's reported $250 billion Nvidia chip buying plan (야후 파이낸스): https://finance.yahoo.com/technology/ai/articles/spacexs-reported-250-billion-nvidia-153632335.html
+· Jefferies: SpaceX's 10-gigawatt target accounts for nearly 40% (퓨추): https://news.futunn.com/en/post/1008290938/jefferies-spacex-s-10-gigawatt-target-accounts-for-nearly-40
+· 杰富瑞：看好SpaceX达成2027新增10GW算力的目标 (시나): https://finance.sina.cn/7x24/2026-12-25/detail-inkfirci6571878.d.html
+· Amazon said to consider AI cooperation with Meta, OpenAI (브레이킹더뉴스(FT 인용)): https://breakingthenews.net/Article/Amazon-said-to-consider-AI-cooperation-with-Meta-OpenAI/67838752
+· 亚马逊正讨论与Meta和OpenAI的智能体进行整合（FT） (월스트리트견문): https://wallstreetcn.com/livenews/3220930
+· Exclusive: Amazon, Meta in talks over Muse AI shopping agent (포춘): https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/
+· Next-gen Nvidia GeForce Rubin GPUs leak (노트북체크): https://www.notebookcheck.net/Next-gen-Nvidia-GeForce-Rubin-GPUs-leak-RTX-6090-RTX-6080-and-more-are-coming.1464206.0.html
+· Musk predicts digital superintelligence will surpass nearly all humans (NST): https://www.nst.com.my/world/world/2026/12/1606100/musk-predicts-digital-superintelligence-will-surpass-nearly-all-humans
+· 马斯克：数字超级智能将于2027年超越人类 (월스트리트견문): https://wallstreetcn.com/livenews/3220787
+· Elon Musk calls Jimmy Panetta a traitor over Starlink (더힐): https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/
+· 美国议员要求调查SpaceX限制乌军方使用星链一事 (월스트리트견문): https://wallstreetcn.com/livenews/3220754
+· Mizuho expects volatility to persist at the start of 2027 (무무): https://www.moomoo.com/news/post/1008552307/mizuho-expects-volatility-to-persist-at-the-start-of-2027
+· Mizuho's Klein sees AI financing concerns extending volatility into early 2027 (이코노타임스): https://econotimes.com/Mizuho-s-Klein-Sees-AI-Financing-Concerns-Extending-Volatility-Into-Early-2027-1789784
+· 瑞穗预计2027年开局延续震荡 首选Bloom Energy并看好博通 (시나): https://finance.sina.cn/7x24/2026-12-25/detail-inkfizsw7062291.d.html
+· 伊朗革命卫队：美国在该地区人工智能中心的投资将面临风险 (FX168): https://www.fx168news.com/express/fastnews/1491453
+· IRGC warns US against new attack on Iran in Christmas message (사마TV): https://www.samaa.tv/2087362867-irgc-warns-us-against-new-attack-on-iran-in-christmas-message
+· 花旗最新预测：AI投资放缓，美联储或在2027年下半年降息 (21세기경제보도): https://www.21jingji.com/article/20261225/herald/c28504e6a2b187a62c0606a930bc35c9.html
+· 花旗预测AI投资放缓 (둥팡차이푸): https://finance.eastmoney.com/a/202612253964221737.html
+· 삼성전자 주주환원 재원 (아이뉴스24): https://m.inews24.com/v/2020287
+· 삼성전자 3분기 실적 발표, 주주환원 (파이낸셜뉴스): https://www.fnnews.com/news/202610291843381677
+· 券商估计三星电子剩余股东回报资金 (시나): https://finance.sina.cn/7x24/2026-12-25/detail-inkfivks0825386.d.html
+· Bitcoin reclaims $50,000 (FX스트리트): https://www.fxstreet.com/cryptocurrencies/news/breaking-bitcoin-reclaims-50-000-as-selling-pressure-wanes-202612251007
+· Bitcoin climbs past $50,000 (토큰포스트): https://www.tokenpost.com/news/investing/82213
+· 比特币升破50000美元 (시나): https://finance.sina.cn/7x24/2026-12-25/detail-inkfivks0826894.d.html
+· How major US stock indexes fared Thursday 12/24/2026 (AP(스탬퍼드애드버킷)): https://www.stamfordadvocate.com/business/article/how-major-us-stock-indexes-fared-thursday-22596909.php
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체, 그림11=크립토
