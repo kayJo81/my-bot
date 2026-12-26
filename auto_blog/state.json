@@ -1,5 +1,5 @@
 {
- "last_ts": 1798276120,
+ "last_ts": 1798279739,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1734,6 +1734,12 @@
    "ticker": "COIN",
    "topic": "코인베이스 12/25 입금 처리 버그로 회사 현금 \"소액\" 탈취(고객 자금 무관·수정·회수 착수, 금액 미공개), 온체인 MLM 약 8천만$·룩온체인 8,600만$+ 추정(연관 미확인), USDC·cbBTC→ETH·DAI",
    "url": "https://blog.naver.com/yidiar/224530981662"
+  },
+  {
+   "date": "2026-12-26",
+   "ticker": "ANT",
+   "topic": "중국 기업들 클로드 차단: 성파이(WavPub) 12/22 크롤러 차단(1년 1만1,857건 vs 사용자 96건), MITNC-1.0(MIT+노 클로드) 12/19, 원점성휘 Prism 12/24 적용, 앤트 inclusionAI RefineICL-2 변경(보도), 계기 앤트로픽 12/18 사전학습 연구 차단",
+   "url": "https://blog.naver.com/yidiar/224531733267"
   }
  ]
 }
