@@ -1,0 +1,81 @@
+2026년 12월 27일 개장 전 섹터별 이슈체크
+
+2026년 12월 27일 일요일 개장 전 주요 소식입니다.
+한국 장 마감 시각(15:30)부터 21:22까지 나온 소식을 모았습니다.
+미국 증시는 28일(월) 다시 열리며, 종목 등락률은 마지막 거래일인 24일(목) 종가 기준입니다.
+
+[그림1]
+
+일요일이라 시장 소식은 적었지만, 내일 미국 증시 재개를 앞두고 챙길 재료가 몇 가지 나왔습니다. 중국 상무부가 미국을 상대로 한 무역장벽 조사 두 건을 마쳤다고 밝혔고, SK하이닉스는 HBM4E 양산을 시작했다고 발표했습니다. 칩 수출통제법 서명은 아직 확인되지 않았습니다.
+
+[그림2]
+
+중국 상무부는 미국을 상대로 벌인 무역장벽 조사 두 건을 예정대로 마쳤고 최종 결론은 적절한 때 공개하겠다고 밝혔습니다. 두 조사는 3월 미국의 301조 조사에 맞서 시작한 것으로, 9월에 기한을 오늘로 연장한 바 있습니다.
+
+[그림3]
+
+조사 가운데 하나는 첨단기술 제품의 대중 수출 제한을 포함한 미국의 '공급망 훼손' 조치를 다룹니다. 트럼프 대통령이 칩 수출통제법에 서명하겠다고 밝힌 상황이라, 중국이 이 결론을 반격 카드로 쓸지 주목됩니다. 다만 결론 내용과 구체적 조치는 아직 나오지 않았습니다.
+
+[그림4]
+
+SK하이닉스는 업계 처음으로 HBM4E 8단 제품 개발을 마치고 양산에 들어갔다고 발표했습니다. 32Gb D램 8개를 쌓은 32GB 제품으로, 전력효율이 HBM4보다 20% 이상 좋아졌다고 밝혔습니다.
+
+[그림5]
+
+시장조사업체 옴디아는 이번 발표가 대량 출하보다는 여러 고객에게 상용 샘플을 공급하려는 성격이라고 봤습니다. 메모리 가격이 2028년부터 꺾일 수 있다는 전망이 나오는 가운데, 차세대 제품 경쟁에서 먼저 자리를 잡으려는 움직임으로 볼 수 있습니다.
+
+[그림6]
+
+대형 기술주 쪽에는 주말 새 소식이 거의 없었습니다. DIGITIMES는 연말 리뷰에서 올해 젠슨황을 둘러싼 위기가 AI 산업이 한 기업에 기대는 위험을 드러냈다고 평가했습니다. 내일 장에서는 칩 법안 서명 여부에 대한 반응이 관건입니다.
+
+[그림7]
+
+중국 자율주행 칩 업체 호라이즌로보틱스는 BYD와 5년 전략협력 협약을 맺고, BYD 자회사에 신주를 발행해 자금을 조달하기로 했습니다. 중국 로봇 업체 지위안은 29일 새 휴머노이드 NORA를 공개한다고 예고했습니다.
+
+[그림8]
+
+앤트로픽이 차기 오퍼스 모델부터 사전학습 연구에 클로드를 쓰지 못하게 한 정책을 두고 중국 기업들의 반발이 이어지고 있습니다. 디인포메이션은 오픈AI와 앤트로픽 등이 트럼프 행정부와 함께 AI 위험 사고 보고 틀을 만들고 있다고 전했습니다.
+
+[그림9]
+
+주말이라 AI 인프라 쪽 새 발표는 없었습니다. 사우디 앞바다에서 유조선이 미상 발사체에 맞는 등 걸프 해역의 선박 피격이 이어졌고, 미 공군 급유기 19대가 플로리다로 옮겨지며 쿠바를 둘러싼 긴장도 커지고 있습니다.
+
+[그림10]
+
+삼성전자는 협력사의 소스코드 저장소가 해킹당하면서 사내 시스템 인증서가 탈취돼 임직원 개인정보 1,625건이 유출됐습니다. 금융 정보 유출은 보도되지 않았고, 개인정보보호위원회가 조사에 착수했습니다. 이재용 회장은 1월 2일 전 계열사 사장단과 신년 만찬을 갖습니다.
+
+[그림11]
+
+비트코인은 4만 9천 달러대에서 강보합입니다. 중국 본토에서는 나스닥 ETF 가격이 실제 가치보다 20% 안팎 높게 거래되면서 여러 상품이 28일 오전 임시로 거래가 정지됩니다.
+
+출처 링크 (2026-12-27 KST)
+· 商务部：对美两起贸易壁垒调查已如期完成 (월스트리트견문): https://wallstreetcn.com/livenews/3221319
+· 商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问 (시나): https://finance.sina.cn/7x24/2026-12-27/detail-inkfqirf5795066.d.html
+· China to reveal findings of probe into two trade barriers against US (FinancialJuice): https://www.financialjuice.com/News/9908482/China-to-reveal-findings-of-probe-into-two-trade-barriers-against-US-Chinese-commerce-ministry.aspx?xy=rss
+· 商务部公告2026年第17号 (신화사): https://www.news.cn/fortune/20260327/f502575791d9481296f74850bf73f213/c.html
+· 商务部公告2026年第18号 (신화사): https://www.news.cn/fortune/20260327/612743c5bd294403a3f1d430d88b844a/c.html
+· 商务部延长对美贸易壁垒调查期限 (광명망): https://m.gmw.cn/2026-09/30/content_1304570424.htm
+· Trump says he'll sign chip export bill, suggests he'll limit it (워싱턴포스트): https://www.washingtonpost.com/politics/2026/12/24/trump-says-hell-sign-chip-export-bill-suggests-hell-limit-it/
+· Congress passes sweeping Export Controls Modernization Act of 2026 (GT로): https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters
+· SK하이닉스 HBM4E 개발 완료·양산 (파이낸셜뉴스): https://www.fnnews.com/news/202612270847156633
+· SK하이닉스 HBM4E (한국경제): https://www.hankyung.com/article/202612273664i
+· Samsung chip staff data leaked after supplier hacking (서울경제): https://en.sedaily.com/politics/2026/12/27/samsung-chip-staff-data-leaked-after-supplier-hacking
+· 삼성전자 임직원 정보 유출 (경향신문): https://www.khan.co.kr/en/article/202612271759017/
+· 三星发生数据泄露，员工信息外泄 (시나): https://finance.sina.cn/7x24/2026-12-27/detail-inkfqirc5179284.d.html
+· 이재용 신년 사장단 만찬 (아주경제): https://www.ajunews.com/view/20261227093521244
+· 2026 review: Jensen Huang's crisis exposes AI industry's single-point-of-failure risk (DIGITIMES): https://www.digitimes.com/news/a20261209VL235/jensen-huang-nvidia-2026-2027-governance.html
+· Amazon negocia con Meta y OpenAI (인포배): https://infobae.com/tecno/2026/12/25/amazon-negocia-con-meta-y-openai-para-que-sus-asistentes-de-ia-compren-por-los-usuarios
+· Horizon Robotics to raise up to $780m from BYD unit in wider AI tie-up (더스탠다드): https://www.thestandard.com.hk/finance/article/352409/Horizon-Robotics-to-raise-up-to-780m-from-BYD-unit-in-wider-AI-tie-up
+· BYD to increase stake in Horizon Robotics (CnEVPost): https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/
+· 智元超拟人高阶智能机器人NORA将于12月29日全球首发 (월스트리트견문): https://wallstreetcn.com/livenews/3221324
+· Tesla renames FSD as TAD in Taiwan, road tests to begin December 28 (DIGITIMES): https://www.digitimes.com/news/a20261224PD230/tesla-taiwan-2026-testing-europe.html
+· 앤트로픽, 차기 오퍼스부터 사전학습 연구 차단 (뉴시스): https://www.newsis.com/view/NISX20261226_0003924176
+· Coinbase exploited for $80 million (코인데스크): https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million
+· 纳指ETF溢价临停 (관점망): https://www.guandian.hk/article/20261227/10107910.html
+· 纳指ETF广发：因交易价格溢价 12月28日起临时停牌 (시나): https://finance.sina.cn/7x24/2026-12-27/detail-inkfqiri0749416.d.html
+· Vessel hit by unidentified projectile in engine room (FinancialJuice): https://www.financialjuice.com/News/9908468/Vessel-hit-by-unidentified-projectile-in-engine-room-causing-fire-on-upper-deck.aspx?xy=rss
+· Tanker struck by unknown projectile off Saudi Arabia (뉴아랍): https://www.newarab.com/news/tanker-struck-unknown-projectile-saudi-arabia
+· US repositions 19 tanker planes to Florida as Cuba tensions escalate (걸프뉴스(AFP)): https://gulfnews.com/world/americas/us-repositions-19-tanker-planes-to-florida-as-cuba-tensions-escalate-1.500797008
+· How major US stock indexes fared Thursday 12/24/2026 (AP(스탬퍼드애드버킷)): https://www.stamfordadvocate.com/business/article/how-major-us-stock-indexes-fared-thursday-22596909.php
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체, 그림11=크립토
