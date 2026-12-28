@@ -1,0 +1,789 @@
+{
+ "date": "2026-12-28",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "트럼프 \"미군, 쿠바 정밀 타격\"… 아바나항 군사시설·조선소 파괴 주장",
+  "칩 수출통제법, 트럼프 서명 없이 1월 초 발효 수순",
+  "중국 외교부 \"법 시행하면 단호히 반격\"… 유럽 반도체주 약세 출발",
+  "나스닥100 선물 약 1% 하락, 반도체·AI 인프라 프리마켓 동반 약세",
+  "FT \"오픈AI, 4분기 내부 목표 미달\"… 코어위브·오라클 약세"
+ ],
+ "checklist": [
+  "23:30 트럼프 행정부 쿠바 관련 브리핑",
+  "쿠바의 대응과 미국의 추가 조치 여부",
+  "중국의 반격 조치 수위(희토류 등)",
+  "메모리·광통신·네오클라우드 낙폭 확대 여부",
+  "호르무즈 해협 유조선 피격과 유가"
+ ],
+ "issues": [
+  {
+   "title": "미국, 쿠바 정밀 타격",
+   "subtitle": "[신규] 트럼프 \"아바나항 군사시설·해군 조선소 파괴\" · \"추가 타격 생각 없다\" · 쿠바 \"공격 무기 없다\" 반박",
+   "timeline": [
+    {
+     "t": "16:08",
+     "text": "트럼프 \"쿠바 드론·미사일 프로그램 겨냥 정밀 타격\""
+    },
+    {
+     "t": "17:38",
+     "text": "WSJ 인터뷰 \"다시 타격할 생각 없어, 보복하면 달라질 것\""
+    },
+    {
+     "t": "18:10",
+     "text": "폴리티코 인터뷰 \"쿠바는 대화를 원한다\""
+    },
+    {
+     "t": "23:30",
+     "text": "마러라고에서 쿠바 관련 브리핑 예정"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "나스닥100 선물",
+     "value": "약 −1%",
+     "note": "S&P500 선물 약 −0.5%",
+     "dir": "down"
+    },
+    {
+     "label": "비트코인",
+     "value": "4.8만 달러대",
+     "note": "16:12 4.8만 달러 하회",
+     "dir": "down"
+    },
+    {
+     "label": "WTI",
+     "value": "81달러대",
+     "note": "장중 82달러 돌파 후 반납",
+     "dir": ""
+    },
+    {
+     "label": "투하 폭탄",
+     "value": "32발",
+     "note": "트럼프 주장",
+     "dir": ""
+    }
+   ],
+   "cause": [
+    "트럼프 \"쿠바가 미국을 위협할 공격용 드론을 만들고 시험\"",
+    "CBS: 미 당국자 \"수중·공중 드론 보관 창고 4곳 타격\"",
+    "쿠바 디아스카넬 \"공격 무기 개발한 적 없어… 1명 부상\", 확전은 피하겠다"
+   ],
+   "chips": [
+    {
+     "name": "코인베이스",
+     "chg": "-4.54%"
+    },
+    {
+     "name": "스트래티지",
+     "chg": "-4.73%"
+    },
+    {
+     "name": "테슬라",
+     "chg": "-2.10%"
+    }
+   ],
+   "checks": [
+    "브리핑에서 나올 추가 조치",
+    "쿠바 보복 여부",
+    "달러·유가·크립토 반응"
+   ],
+   "source": "NPR, CNBC, CBS, WSJ·폴리티코(재인용), 로이터(인베스팅닷컴), 시나"
+  },
+  {
+   "title": "칩 수출통제법, 서명 없이 시행",
+   "subtitle": "[배경] 트럼프 \"서명 않겠지만 진행은 허용\" · [신규] 중국 \"시행하면 반격\" · 반도체주 프리마켓 일제 약세",
+   "timeline": [
+    {
+     "t": "20~21일",
+     "text": "[배경] 상원 만장일치, 하원 331대0 통과(미국 시각)"
+    },
+    {
+     "t": "24일",
+     "text": "[배경] 트럼프, NBC에 \"서명하겠다\""
+    },
+    {
+     "t": "27일",
+     "text": "[배경] 트루스소셜 \"서명 않겠지만 진행은 허용\"(미국 시각)"
+    },
+    {
+     "t": "16:00",
+     "text": "중국 외교부 \"정상 합의에서 벗어나, 시행하면 반격\""
+    },
+    {
+     "t": "17:05",
+     "text": "유럽 개장, ASML 약 2%·ST마이크로 2.4% 하락"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "하원 표결",
+     "value": "331대0",
+     "note": "상원은 만장일치",
+     "dir": ""
+    },
+    {
+     "label": "발효",
+     "value": "1월 초",
+     "note": "1일 또는 2일, 보도별 상이",
+     "dir": ""
+    },
+    {
+     "label": "엔비디아",
+     "value": "−2.62%",
+     "note": "프리마켓 21:22",
+     "dir": "down"
+    },
+    {
+     "label": "마이크론",
+     "value": "−3.98%",
+     "note": "프리마켓 21:22",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "규제 대상 첨단 AI 칩의 대중 수출 허가 금지",
+    "1년 안에 수출 칩에 위치 확인 장치 의무화",
+    "네덜란드·일본 등 동맹에 장비 통제 동조 압박"
+   ],
+   "chips": [
+    {
+     "name": "AMD",
+     "chg": "-3.30%"
+    },
+    {
+     "name": "인텔",
+     "chg": "-3.12%"
+    },
+    {
+     "name": "SK하이닉스 ADR",
+     "chg": "-4.30%"
+    }
+   ],
+   "checks": [
+    "중국 반격 조치(희토류 등)",
+    "상무부 산업안보국 시행 규칙",
+    "엔비디아 중국 사업 전망"
+   ],
+   "source": "CNBC, NBC, 중국 외교부, 그린버그트라우리그, mlq.ai, 야후 파이낸스"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "비즈니스인사이더: AI 칩 시스템 수준 테스트 조직 개편, 량쉐 이사로 승진"
+     },
+     {
+      "label": "의미",
+      "text": "GPU 설계가 복잡해지고 매년 신제품을 내면서 검증·양산 준비 속도 높이려는 것"
+     },
+     {
+      "label": "영향",
+      "text": "칩 법안 발효 수순에 프리마켓 약세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아",
+      "chg": "-2.62%"
+     }
+    ],
+    "source": "벤징가(비즈니스인사이더 인용), 시나"
+   },
+   {
+    "company": "빅테크 프리마켓",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "대형 기술주 대부분 약세, 애플만 소폭 상승"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 구글·아마존 AI ASIC, 2027년 GPU 출하량 넘어설 전망"
+     },
+     {
+      "label": "체크",
+      "text": "쿠바 브리핑 뒤 기술주 낙폭 변화"
+     }
+    ],
+    "chips": [
+     {
+      "name": "알파벳",
+      "chg": "-1.69%"
+     },
+     {
+      "name": "메타",
+      "chg": "-1.40%"
+     },
+     {
+      "name": "아마존",
+      "chg": "-0.86%"
+     },
+     {
+      "name": "애플",
+      "chg": "+0.28%"
+     }
+    ],
+    "source": "야후 파이낸스, DIGITIMES"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라 · 우주주",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "테슬라 프리마켓 2%대 하락, 우주 관련주도 동반 약세"
+     },
+     {
+      "label": "배경",
+      "text": "테슬라, 대만에서 FSD를 'TAD'로 바꿔 28일부터 도로 시험"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "-2.10%"
+     },
+     {
+      "name": "로켓랩",
+      "chg": "-3.15%"
+     },
+     {
+      "name": "AST스페이스모바일",
+      "chg": "-3.77%"
+     }
+    ],
+    "source": "야후 파이낸스, 시나, DIGITIMES"
+   },
+   {
+    "company": "중국 로봇",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "쯔볜량, '옌진' 플랫폼 업데이트… 처음으로 로봇 업체에 모델을 서비스(MaaS)로 개방"
+     },
+     {
+      "label": "사실",
+      "text": "즈쯔자동차, 모듈형 로봇 섀시 콘셉트 '야오링Ⅲ' 공개"
+     },
+     {
+      "label": "체크",
+      "text": "29일 지위안 휴머노이드 NORA 공개"
+     }
+    ],
+    "chips": [],
+    "source": "시나, 월스트리트견문"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "오픈AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "FT: 4분기 내부 목표 미달, 분기 현금 소진 약 135억 달러"
+     },
+     {
+      "label": "의미",
+      "text": "연환산 매출 500억 달러 도달 뒤 성장 둔화 신호"
+     },
+     {
+      "label": "영향",
+      "text": "오픈AI 공급망인 코어위브·오라클·네비우스 프리마켓 약세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "오라클",
+      "chg": "-3.39%"
+     },
+     {
+      "name": "코어위브",
+      "chg": "-5.33%"
+     }
+    ],
+    "source": "스톡트윗(FT 인용), 파이낸스피즈"
+   },
+   {
+    "company": "앤트로픽",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "클로드 데스크톱의 숨은 기기 확인 기능 끄기로(27일)"
+     },
+     {
+      "label": "배경",
+      "text": "앤트그룹 산하 등 중국 AI 기업들 '노 클로드' 라이선스 도입"
+     },
+     {
+      "label": "영향",
+      "text": "프리마켓 2%대 하락"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽",
+      "chg": "-2.16%"
+     }
+    ],
+    "source": "더넥스트웹, 서울경제, 시나"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "네오클라우드 · 서버",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "오픈AI 실적 부진 보도에 네오클라우드 약세"
+     },
+     {
+      "label": "사실",
+      "text": "슈퍼마이크로, 발행 가능 주식 10억→17.5억 주 확대안에 희석 우려"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 손정의 5천억 달러 AI 단지 자금 조달 차질, SB에너지 IPO 보류"
+     }
+    ],
+    "chips": [
+     {
+      "name": "네비우스",
+      "chg": "-4.94%"
+     },
+     {
+      "name": "슈퍼마이크로",
+      "chg": "-6.57%"
+     },
+     {
+      "name": "델",
+      "chg": "-4.03%"
+     }
+    ],
+    "source": "스톡트윗, DIGITIMES, 야후 파이낸스"
+   },
+   {
+    "company": "광통신",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "광통신주 프리마켓 일제 약세"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: AI 인프라가 2027년 대만 PCB 생산액 견인, 가격 인상 효과가 출하보다 클 전망"
+     }
+    ],
+    "chips": [
+     {
+      "name": "루멘텀",
+      "chg": "-4.37%"
+     },
+     {
+      "name": "코히런트",
+      "chg": "-5.12%"
+     }
+    ],
+    "source": "시나, DIGITIMES, 야후 파이낸스"
+   }
+  ],
+  "semis": [
+   {
+    "company": "TSMC",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "경제일보: 2027년 가격 인상안 확정, 첨단 공정 5~10%(업계 소식통)"
+     },
+     {
+      "label": "사실",
+      "text": "고객·공정·물량에 따라 차등, TSMC는 가격 논평 않는다는 입장"
+     },
+     {
+      "label": "배경",
+      "text": "앞서 DIGITIMES는 3~6%, 닛케이는 최대 10% 보도"
+     }
+    ],
+    "chips": [
+     {
+      "name": "TSMC ADR",
+      "chg": "-1.61%"
+     }
+    ],
+    "source": "월스트리트견문, 관점망, 체인캐처"
+   },
+   {
+    "company": "메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "칩 법안 발효 수순에 메모리주 프리마켓 4% 안팎 하락"
+     },
+     {
+      "label": "배경",
+      "text": "코스피 2.1% 하락, 반도체주 중심"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: SK하이닉스 HBM4E 조기 양산, 삼성 추격"
+     }
+    ],
+    "chips": [
+     {
+      "name": "마이크론",
+      "chg": "-3.98%"
+     },
+     {
+      "name": "샌디스크",
+      "chg": "-4.71%"
+     },
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "-4.30%"
+     }
+    ],
+    "source": "야후 파이낸스, AP, DIGITIMES"
+   },
+   {
+    "company": "칩 법안 여파",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "유럽 개장: ASML 약 2%, ST마이크로 2.4%, 인피니언 0.7% 하락"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES 리서치: 2027년 엔비디아 고급 클라우드 GPU 출하 전망 50만 개 낮춘 859.6만 개"
+     }
+    ],
+    "chips": [
+     {
+      "name": "ASML ADR",
+      "chg": "-0.38%"
+     }
+    ],
+    "source": "mlq.ai, DIGITIMES"
+   }
+  ],
+  "others": [
+   {
+    "company": "크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "비트코인, 쿠바 타격 발표 직후 4만 8천 달러 하회"
+     },
+     {
+      "label": "영향",
+      "text": "코인베이스, 성탄절 해킹 피해 뒤 첫 거래일 프리마켓 약세"
+     },
+     {
+      "label": "영향",
+      "text": "스트래티지도 동반 하락"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "-2.27%"
+     },
+     {
+      "name": "코인베이스",
+      "chg": "-4.54%"
+     },
+     {
+      "name": "스트래티지",
+      "chg": "-4.73%"
+     }
+    ],
+    "source": "시나, 야후 파이낸스, 애스크트레이더스"
+   },
+   {
+    "company": "희토류",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "중국의 맞대응 가능성이 거론되며 희토류주 프리마켓 강세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "USA 레어어스",
+      "chg": "+8.12%"
+     },
+     {
+      "name": "MP머티리얼즈",
+      "chg": "+3.61%"
+     }
+    ],
+    "source": "야후 파이낸스"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 28일 월요일 개장 전 주요 소식입니다.\n한국 장 마감 시각(15:30)부터 21:22까지 나온 소식을 모았습니다.\n종목 등락률은 21시 20분대 프리마켓 기준입니다.",
+ "commentary": {
+  "summary": "성탄 연휴 뒤 첫 거래일을 앞두고 지정학과 정책 변수가 한꺼번에 나왔습니다. 미국이 쿠바를 공습했고, 칩 수출통제법은 트럼프 대통령이 서명하지 않은 채 발효 수순에 들어갔습니다. 여기에 오픈AI 실적 부진 보도까지 더해져 기술주 선물이 약세입니다.",
+  "issue1#1": "트럼프 대통령은 미 동부시각 새벽 2시쯤 쿠바의 공격용 드론·미사일 프로그램을 없애기 위해 아바나항의 군사시설과 해군 조선소를 타격했다고 밝혔습니다. 이후 인터뷰에서는 추가 타격 계획이 없고 쿠바가 대화를 원한다고 말했습니다. 다만 쿠바가 보복하면 태도가 달라질 수 있다고 경고했습니다.",
+  "issue1#2": "쿠바의 디아스카넬 대통령은 공격 무기를 개발한 적이 없다며 미국의 명분을 반박했고, 1명이 다쳤다고 밝혔습니다. 확전은 피하겠다는 입장이어서 시장 충격은 아직 제한적입니다. 한국시간 23시 30분 브리핑에서 추가 조치가 나오는지가 오늘 밤 첫 관전 포인트입니다.",
+  "issue2#1": "칩 수출통제법은 상·하원을 사실상 만장일치로 통과했습니다. 트럼프 대통령은 24일 서명하겠다고 했다가, 27일에는 법이 불필요하고 중국과의 관계를 해친다며 서명하지 않겠지만 진행은 막지 않겠다고 밝혔습니다. 대통령이 기한 안에 서명도 거부권 행사도 하지 않으면 법은 그대로 발효됩니다.",
+  "issue2#2": "중국 외교부는 이 법이 두 정상의 합의에서 벗어났다며, 시행하면 반드시 반격하겠다고 경고했습니다. 규제 대상 첨단 AI 칩의 중국 수출이 막히고 수출 칩에 위치 확인 장치가 의무화되는 만큼, 엔비디아 등 미국 반도체 기업과 장비 업체가 영향권에 있습니다.",
+  "megatech": "엔비디아는 해마다 새 GPU를 내놓는 일정에 맞춰 칩 검증 조직을 재편했습니다. 다만 오늘 주가는 칩 법안과 쿠바 변수의 영향을 더 크게 받고 있습니다. 대형 기술주 대부분이 약세인 가운데 애플만 소폭 오름세입니다.",
+  "mobility": "테슬라와 우주 관련주도 위험 회피 흐름에 함께 밀리고 있습니다. 중국에서는 로봇용 AI 모델을 외부 업체에 서비스로 개방하는 움직임이 나왔고, 29일에는 지위안의 새 휴머노이드 공개가 예정돼 있습니다.",
+  "ai_software": "FT는 오픈AI가 4분기 내부 목표에 못 미쳤고 분기 현금 소진이 약 135억 달러에 이른다고 보도했습니다. 오픈AI에 연산 자원을 공급하는 기업들의 매출 기대에 직접 닿는 소식이라 관련주가 먼저 반응하고 있습니다. 앤트로픽은 주말 사이 나온 소식 외에 새 발표는 없었습니다.",
+  "ai_infra": "오픈AI 보도에 칩 법안 부담까지 겹치면서 네오클라우드와 서버, 광통신주가 4~6%대로 밀리고 있습니다. 슈퍼마이크로는 발행 가능 주식 수를 늘리는 안을 내놓으면서 지분 희석 우려도 함께 받고 있습니다.",
+  "semis#1": "대만 경제일보는 업계 소식통을 인용해 TSMC가 2027년 첨단 공정 가격을 5~10% 올리기로 확정했다고 전했습니다. TSMC는 가격에 대해 논평하지 않는다는 입장이고, 앞서 나온 보도들과 인상 폭이 달라 확정 수치로 보기는 이릅니다.",
+  "semis#2": "메모리주는 칩 법안 발효 소식에 4% 안팎 밀리고 있고, 앞서 한국 증시에서도 반도체주 중심으로 코스피가 2% 넘게 내렸습니다. 유럽에서도 ASML과 ST마이크로가 약세로 출발했습니다. DIGITIMES 리서치는 새 규제로 내년 엔비디아 고급 GPU 출하 전망을 50만 개 낮췄습니다.",
+  "others": "비트코인은 쿠바 타격 발표 직후 4만 8천 달러 아래로 내려갔다가 4만 8천 달러대에서 거래되고 있습니다. 코인베이스는 성탄절 해킹 피해 뒤 처음 열리는 장이라 부담이 더 큽니다. 반면 중국이 희토류로 맞대응할 수 있다는 관측에 미국 희토류주는 강세입니다."
+ },
+ "sources": [
+  {
+   "title": "Trump says US launched strike against Cuba",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+  },
+  {
+   "title": "Trump: US military has launched a precision strike against Cuba",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9908924/Trump-US-military-has-launched-a-precision-strike-against-Cuba.aspx?xy=rss"
+  },
+  {
+   "title": "Cuba precision strike: Trump",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+  },
+  {
+   "title": "US military strikes Cuba",
+   "outlet": "CBS",
+   "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+  },
+  {
+   "title": "Trump says not looking to strike Cuba again (WSJ)",
+   "outlet": "인사이더페이퍼",
+   "url": "https://insiderpaper.com/trump-says-not-looking-to-strike-cuba-again-wall-street-journal/"
+  },
+  {
+   "title": "Trump: Cuba is 'ready to talk' (Politico)",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9909052/Trump-Cuba-is-ready-to-talk-following-US-military-strikes---Politico.aspx?xy=rss"
+  },
+  {
+   "title": "Cuba's Diaz-Canel rejects US justification for strike",
+   "outlet": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/economy-news/cubas-diazcanel-rejects-us-justification-for-strike-says-military-ready-to-respond-5104414"
+  },
+  {
+   "title": "Live updates: US launches precision strike on Cuba",
+   "outlet": "NBC",
+   "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+  },
+  {
+   "title": "纳斯达克指数期货跌1.01%",
+   "outlet": "시나",
+   "url": "https://finance.sina.com.cn/7x24/"
+  },
+  {
+   "title": "比特币跌破48000美元",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5169221.d.html"
+  },
+  {
+   "title": "WTI原油突破82美元/桶",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0262313.d.html"
+  },
+  {
+   "title": "Stock market today: Dow futures fall as traders weigh US strike on Cuba",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+  },
+  {
+   "title": "Trump won't sign chip export control bill",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+  },
+  {
+   "title": "Trump won't sign AI chip export bill unanimously passed by Congress",
+   "outlet": "NBC",
+   "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+  },
+  {
+   "title": "Congress passes Export Controls Modernization Act of 2026",
+   "outlet": "그린버그트라우리그",
+   "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters"
+  },
+  {
+   "title": "外交部发言人毛宁主持例行记者会(12月28日)",
+   "outlet": "주미 중국대사관",
+   "url": "https://us.china-embassy.gov.cn/lcbt/wjbfyrbt/202612/t20261228_12087380.htm"
+  },
+  {
+   "title": "China's Mao: US chip bills contradict understanding of Xi and Trump",
+   "outlet": "FinancialJuice",
+   "url": "https://www.financialjuice.com/News/9908927/Chinas-Mao-US-chip-bills-contradict-understanding-of-Xi-and-Trump.aspx?xy=rss"
+  },
+  {
+   "title": "ASML and STMicro fall 2% at Europe's open",
+   "outlet": "mlq.ai",
+   "url": "https://mlq.ai/news/asml-and-stmicro-fall-2-at-europes-open-as-nasdaq-futures-slide-12/"
+  },
+  {
+   "title": "Chip stocks fall premarket as chip bill heads to law",
+   "outlet": "스톡애널리시스",
+   "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
+  },
+  {
+   "title": "Asian shares, US futures slip, oil prices rise",
+   "outlet": "AP(ABC)",
+   "url": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695"
+  },
+  {
+   "title": "Nvidia is reshuffling its AI chip testing team (Business Insider)",
+   "outlet": "벤징가",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64445628/nvidia-is-reshuffling-its-ai-chip-testing-team-and-expanding-liang-xues-role-as-gpu-designs-grow-more-complex-business-insider-reports"
+  },
+  {
+   "title": "英伟达重组AI芯片测试部门",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0248596.d.html"
+  },
+  {
+   "title": "美股盘前：七姐妹普跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4549864.d.html"
+  },
+  {
+   "title": "Google, Amazon put AI ASICs on course to outship GPUs in 2027",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261228PD203/google-2027-chips-amazon-hbm.html"
+  },
+  {
+   "title": "美股太空概念股盘前普跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6032595.d.html"
+  },
+  {
+   "title": "Tesla renames FSD as TAD in Taiwan, road tests to begin December 28",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261224PD230/tesla-taiwan-2026-testing-europe.html"
+  },
+  {
+   "title": "自变量更新衍进平台",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0281319.d.html"
+  },
+  {
+   "title": "质子汽车发布模块化机器人底盘概念平台曜灵Ⅲ",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3221546"
+  },
+  {
+   "title": "OpenAI suppliers plunge premarket as AI lab reportedly misses internal Q4 target",
+   "outlet": "스톡트윗",
+   "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91"
+  },
+  {
+   "title": "CoreWeave stock falls as OpenAI misses Q4 targets",
+   "outlet": "파이낸스피즈",
+   "url": "https://financefeeds.com/coreweave-stock-falls-openai-misses-q4-targets/"
+  },
+  {
+   "title": "Claude Desktop hidden device check",
+   "outlet": "더넥스트웹",
+   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+  },
+  {
+   "title": "Chinese AI firms bar Anthropic with 'No Claude' licenses",
+   "outlet": "서울경제",
+   "url": "https://en.sedaily.com/world/2026/12/28/chinese-ai-firms-bar-anthropic-with-no-claude-licenses"
+  },
+  {
+   "title": "Anthropic美股盘前跌超2%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0195725.d.html"
+  },
+  {
+   "title": "US strike on Cuba weighs on stocks; NVDA, SMCI, MSFT, SKHY in focus",
+   "outlet": "스톡트윗",
+   "url": "https://stocktwits.com/news-articles/markets/equity/us-strike-cuba-weighs-on-stocks-nvda-smci-msft-skhy-focus/cNdMk7bRa98"
+  },
+  {
+   "title": "孫正義5,000億美元AI園區融資生變 SB Energy暫緩IPO",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000779465_JDC5FSUG5MZ8MF6Z9PYXT"
+  },
+  {
+   "title": "美股光通信股盘前普跌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0185435.d.html"
+  },
+  {
+   "title": "AI基建續拱2027年台灣PCB產值",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000779533_D9D4BAQJ4A54MA2KYA7EW"
+  },
+  {
+   "title": "台积电2027年涨价方案确定 先进制程涨5-10%",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3221588"
+  },
+  {
+   "title": "台積電2027年漲價",
+   "outlet": "관점망",
+   "url": "https://guandian.hk/article/20261228/10108267.html"
+  },
+  {
+   "title": "TSMC 2027 price hike plan",
+   "outlet": "체인캐처",
+   "url": "https://www.chaincatcher.com/zh-tw/article/2315889"
+  },
+  {
+   "title": "SK Hynix starts HBM4E production early as Samsung gains ground",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261228VL208/sk-hynix-production-samsung-hbm-micron.html"
+  },
+  {
+   "title": "BIS新規衝擊 2027年NVIDIA高階雲端GPU出貨量將下修",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com.tw/tech/rpt/rpt_slideshow5.asp?cnlid=3&v=20261228-464&n=1"
+  },
+  {
+   "title": "Bitcoin falls below $48K after Trump strike",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-48k-trump-115216072.html"
+  },
+  {
+   "title": "Coinbase shares fall pre-market after theft",
+   "outlet": "애스크트레이더스",
+   "url": "https://www.asktraders.com/analysis/coinbase-shares-fall-pre-market-after-theft-as-bitcoin-slides/"
+  },
+  {
+   "title": "MP, USAR, CRML rise on China",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/mp-usar-crml-rise-china-112816405.html"
+  },
+  {
+   "title": "Yahoo Finance premarket quotes (21:22 KST)",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/stocks/pre-market/"
+  }
+ ]
+}

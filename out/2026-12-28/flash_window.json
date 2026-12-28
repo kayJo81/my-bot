@@ -1,0 +1,5735 @@
+{
+ "window_start": "2026-12-28 15:30 KST",
+ "fetched_at": "2026-12-28 21:22 KST",
+ "count": 716,
+ "items": [
+  {
+   "kst": "15:30",
+   "ts": 1798439408,
+   "h": "韩国公平交易委员会委员长驳回针对Coupang的歧视指控",
+   "ko": "공정거래위원장, 쿠팡 차별 혐의 부인",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0184307.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:31",
+   "ts": 1798439467,
+   "h": "日韩股市集体收跌",
+   "ko": "일본과 한국 증시는 일괄 폐쇄됐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6032140.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:32",
+   "ts": 1798439570,
+   "h": "日经225指数收盘下跌0.5%，报59,947.27点。 日本东证指数收盘上涨0.1%，报3,916.57点。 韩国首尔综指收跌2.05%，报5139.10点。",
+   "ko": "닛케이 225지수는 0.5% 하락한 59,947.27포인트로 마감했습니다. 일본 토픽스지수는 0.1% 오른 3,916.57포인트로 마감했다. 서울종합지수는 2.05% 하락한 5139.10으로 마감했다.",
+   "u": "https://wallstreetcn.com/livenews/3221538",
+   "s": "wscn"
+  },
+  {
+   "kst": "15:33",
+   "ts": 1798439602,
+   "h": "以色列国防军：昨晚通过观察发现，有人试图利用数个气球从西部边境走私进入以色列境内。 以色列国防军部队一直跟踪这些气球，它们最终降落在南部的一处空军基地。气球着陆后，部队立即赶到现场，将其解除。",
+   "ko": "이스라엘 방위군: 어젯밤 관측 결과 여러 개의 풍선을 서쪽 국경에서 이스라엘로 밀반입하려는 시도가 드러났습니다. IDF 부대는 풍선을 추적했고 결국 풍선은 남쪽의 공군 기지에 착륙했습니다. 풍선이 착륙한 후 군대가 현장으로 달려가 구호했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0186771.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:34",
+   "ts": 1798439644,
+   "h": "ETF两市成交额超4000亿元",
+   "ko": "두 도시 ETF 거래액 4000억 위안 돌파",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6034566.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:34",
+   "ts": 1798439691,
+   "h": "钢铁板块震荡走强 银龙股份涨停",
+   "ko": "철강 부문은 변동하고 강화되며 Yinlong 주가는 일일 한도에 도달했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4559724.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:36",
+   "ts": 1798439773,
+   "h": "部分亚洲炼油商正寻求在与中东产油国签订的2027年长期原油供应协议中获得更完善的保障。距离年底仅剩数日，相关谈判仍在持续进行。",
+   "ko": "일부 아시아 정유사는 2027년까지 중동 산유국과의 장기 원유 공급 계약에서 더 나은 보장을 모색하고 있습니다. 연말이 며칠 남지 않은 상황에서 관련 협상은 여전히 진행 중입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0189211.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:37",
+   "ts": 1798439847,
+   "h": "中国车打破日系混动“独大”格局",
+   "ko": "중국 자동차, 일본 하이브리드 지배력 무너뜨려",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5141918.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:37",
+   "ts": 1798439852,
+   "h": "欧洲议员说美侵略古巴找不到借口",
+   "ko": "유럽의회 의원들 \"미국의 쿠바 공격에는 변명의 여지가 없다\"",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0190331.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:37",
+   "ts": 1798439874,
+   "h": "太平洋：维持金河生物“买入”评级，出海业务增收明显，国内业务稳健发展",
+   "ko": "태평양: 해외 사업에서 상당한 매출 성장과 국내 사업의 꾸준한 발전으로 골드리버바이오텍에 대한 '매수' 투자의견을 유지합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5142181.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:38",
+   "ts": 1798439886,
+   "h": "印度外交部发布建议，要求印度在孟加拉国公民限制出行，避免前往人群密集场所。",
+   "ko": "인도 외무부는 방글라데시에 거주하는 인도 시민들에게 여행을 제한하고 사람이 많이 모이는 장소에 가지 말 것을 요구하는 권고안을 발표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0190755.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:38",
+   "ts": 1798439896,
+   "h": "12月28日：“农产品批发价格200指数”比上周五上升0.52个点",
+   "ko": "12월 28일 : '농산물 도매가격 200지수' 지난주 금요일보다 0.52포인트 상승",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6038038.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:38",
+   "ts": 1798439912,
+   "h": "OpenAI总裁：用 skydive 就是活在未来。",
+   "ko": "OpenAI 회장: 스카이다이빙을 사용한다는 것은 미래에 산다는 것을 의미합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6038171.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:39",
+   "ts": 1798439982,
+   "h": "研究发现人脑能快速适应外接机械拇指",
+   "ko": "인간의 뇌는 외부의 기계적 엄지손가락에 빠르게 적응할 수 있다는 연구 결과가 나왔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0191848.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:40",
+   "ts": 1798440020,
+   "h": "孟加拉国官员在谢赫·哈西娜抵达印度边境后表示，如果她回到孟加拉国，将执行对她的死刑判决。",
+   "ko": "방글라데시 관리들은 셰이크 하시나가 인도 국경에 도착한 후 그녀가 방글라데시로 돌아오면 사형이 집행될 것이라고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4562853.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:41",
+   "ts": 1798440080,
+   "h": "中国人民银行法修改拟明确宏观审慎管理目标",
+   "ko": "거시건전성 관리 목표를 명확히 하기 위해 중국인민은행법 개정",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0193006.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:41",
+   "ts": 1798440103,
+   "h": "两只宽基ETF持续放量，创业板ETF易方达（159915）目前成交100亿，已超昨日全天，中证500ETF嘉实(159922)成交超49亿，较昨日增近20倍。",
+   "ko": "두 개의 광범위한 기반 ETF가 계속해서 거래량을 늘리고 있습니다. GEM ETF E 펀드(159915)는 현재 거래액이 100억 달러로 어제 하루 전체를 넘어섰다. CSI 500 ETF Harvest(159922)의 거래액은 49억 이상으로 어제보다 20배 가까이 늘어났습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221541",
+   "s": "wscn"
+  },
+  {
+   "kst": "15:41",
+   "ts": 1798440109,
+   "h": "两只宽基ETF持续放量，创业板ETF易方达（159915）目前成交100亿，已超昨日全天，中证500ETF嘉实(159922)成交超49亿，较昨日增近20倍。",
+   "ko": "두 개의 광범위한 기반 ETF가 계속해서 거래량을 늘리고 있습니다. GEM ETF E 펀드(159915)는 현재 거래액이 100억 달러로 어제 하루 전체를 넘어섰다. CSI 500 ETF Harvest(159922)의 거래액은 49억 이상으로 어제보다 20배 가까이 늘어났습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5144584.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:44",
+   "ts": 1798440250,
+   "h": "中国人民银行法修改拟明确宏观审慎管理目标",
+   "ko": "거시건전성 관리 목표를 명확히 하기 위해 중국인민은행법 개정",
+   "u": "https://wallstreetcn.com/livenews/3221543",
+   "s": "wscn"
+  },
+  {
+   "kst": "15:44",
+   "ts": 1798440250,
+   "h": "创纪录！中证500ETF嘉实天量成交",
+   "ko": "기록! CSI 500 ETF 수확량 거래",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0195340.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:45",
+   "ts": 1798440313,
+   "h": "日本央行据称敦促地区性银行加强网络安全应对。",
+   "ko": "일본은행은 지역 은행들에 사이버보안 대응을 강화할 것을 촉구한 것으로 알려졌다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6043260.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:46",
+   "ts": 1798440368,
+   "h": "消息称日本央行敦促地方银行强化网络安全应对能力",
+   "ko": "소식통에 따르면 일본 은행은 지역 은행에 사이버 보안 대응 역량을 강화할 것을 촉구했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4566564.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:47",
+   "ts": 1798440430,
+   "h": "日本央行据悉敦促地区银行加强应对网络安全风险。（彭博）",
+   "ko": "일본은행은 지역 은행들에 사이버보안 위험에 대한 대응을 강화할 것을 촉구한 것으로 알려졌다. (블룸버그)",
+   "u": "https://wallstreetcn.com/livenews/3221544",
+   "s": "wscn"
+  },
+  {
+   "kst": "15:47",
+   "ts": 1798440456,
+   "h": "通用物理基础模型公司MirroS获超亿美元投资",
+   "ko": "일반물리 기초모형회사 미로스(MirroS), 1억 달러 이상의 투자 유치",
+   "u": "https://wallstreetcn.com/livenews/3221545",
+   "s": "wscn"
+  },
+  {
+   "kst": "15:50",
+   "ts": 1798440633,
+   "h": "韩国央行、存款保险公社等六家机构工会将于31日举行反对地方搬迁联合集会",
+   "ko": "한국은행과 예금보험공사 등 6개 기관노조가 31일 지방이전 반대 공동집회를 갖는다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6046836.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:50",
+   "ts": 1798440637,
+   "h": "质子汽车发布模块化机器人底盘概念平台曜灵Ⅲ",
+   "ko": "Proton Automobile, 모듈형 로봇 섀시 컨셉 플랫폼 Yaoling III 출시",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0199732.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:51",
+   "ts": 1798440684,
+   "h": "新国标充电宝追踪：普遍贵30-100元",
+   "ko": "새로운 국가 표준 보조 배터리 추적: 일반적으로 30-100위안 더 비쌉니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4569753.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:53",
+   "ts": 1798440792,
+   "h": "港珠澳大桥将推车上无感通关",
+   "ko": "홍콩-주하이-마카오 대교에는 비감각 통관용 트롤리가 설치될 예정이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5151670.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:53",
+   "ts": 1798440838,
+   "h": "质子汽车发布模块化机器人底盘概念平台曜灵Ⅲ",
+   "ko": "Proton Automobile, 모듈형 로봇 섀시 컨셉 플랫폼 Yaoling III 출시",
+   "u": "https://wallstreetcn.com/livenews/3221546",
+   "s": "wscn"
+  },
+  {
+   "kst": "15:56",
+   "ts": 1798440965,
+   "h": "美国空军被曝对伊朗战事准备不足",
+   "ko": "미 공군, 이란과의 전쟁 준비가 부족했다고 폭로",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4572903.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:56",
+   "ts": 1798441010,
+   "h": "企业涨价上瘾！“新美联储通讯社”圣诞发文：美联储恐迎残酷二选一",
+   "ko": "기업은 가격 인상에 중독되어 있습니다! \"새 연준 뉴스 서비스\" 크리스마스 기사: 연준은 잔인한 대안에 직면할 수도 있습니다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4573440.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:58",
+   "ts": 1798441109,
+   "h": "Amspec：马来西亚12月1日至25日棕榈油出口量预计为1342415吨，11月1日至25日为1342415吨。",
+   "ko": "Amspec: 말레이시아의 팜유 수출량은 12월 1일부터 25일까지 1,342,415톤, 11월 1일부터 25일까지 1,342,415톤으로 예상됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6052816.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:59",
+   "ts": 1798441159,
+   "h": "本周有25只新基金发行 权益类基金仍为主力",
+   "ko": "이번 주에 25개의 새로운 펀드가 출시되었으며, 여전히 주식형 펀드가 주력입니다.",
+   "u": "https://wallstreetcn.com/livenews/3221547",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:00",
+   "ts": 1798441203,
+   "h": "商品期货收盘",
+   "ko": "상품 선물 마감",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0206729.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:00",
+   "ts": 1798441204,
+   "h": "股指期货午盘收盘",
+   "ko": "주가지수 선물은 정오에 마감됩니다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4575401.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:00",
+   "ts": 1798441217,
+   "h": "涉非法经营犯罪、上市公司退市等 最高法发布指导性案例",
+   "ko": "최고인민법원은 불법경영범죄, 상장회사 상장폐지 등에 관한 지도사건을 발표했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0207434.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:00",
+   "ts": 1798441247,
+   "h": "商品期货收盘，多晶硅主力合约涨超5%，丙烯、沥青涨超4%，BR橡胶涨超3%。苹果跌超4%，棉花、沪锡、豆一跌超3%。",
+   "ko": "원자재 선물 마감 시 주요 폴리실리콘 계약은 5% 이상, 프로필렌과 아스팔트는 4% 이상, BR 고무는 3% 이상 상승했습니다. 사과는 4% 이상 하락했고 면화, 상하이 주석, 콩도 3% 이상 하락했다.",
+   "u": "https://wallstreetcn.com/livenews/3221549",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:01",
+   "ts": 1798441261,
+   "h": "上证指数收报3553.67点，跌0.11%。 深证成指收报10274.88点，跌0.34%。 创业板指收报2194.40点，涨0.23%。 沪深300收报3899.96点，跌0.07%。 科创50收报1212.07点，跌1.83%。 中证500收报6311.96点，跌0.09%。 中证1000收报5897.71点，跌0",
+   "ko": "상하이종합지수는 0.11% 하락한 3553.67포인트로 마감했다. 선전부품지수는 0.34% 하락한 10274.88포인트로 마감했다. GEM 지수는 0.23% 상승한 2194.40으로 마감했습니다. CSI 300지수는 0.07% 하락한 3899.96포인트로 마감했다. Kechuang 50은 1.83% 하락한 1212.07포인트로 마감했습니다. CSI 500은 0.09% 하락한 6311.96포인트로 마감했다. CSI 1000은 0포인트 하락한 5897.71포인트에 마감했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221552",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:01",
+   "ts": 1798441261,
+   "h": "涉非法经营犯罪、上市公司退市等 最高法发布指导性案例",
+   "ko": "최고인민법원은 불법경영범죄, 상장회사 상장폐지 등에 관한 지도사건을 발표했다.",
+   "u": "https://wallstreetcn.com/livenews/3221551",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:01",
+   "ts": 1798441263,
+   "h": "A股收盘，上证指数跌0.11%，深证成指跌0.34%，创业板指涨0.23%。",
+   "ko": "A주 거래 마감 시 상하이 종합 지수는 0.11% 하락했고, 선전 종합 지수는 0.34% 하락했으며, GEM 지수는 0.23% 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5157462.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:01",
+   "ts": 1798441264,
+   "h": "沪深两市今日成交额合计1.13万亿元，中际旭创成交额居首",
+   "ko": "오늘 상하이와 선전 주식시장의 총 거래량은 1조 1300억 위안으로, Zhongji InnoLight가 거래량 기준 1위를 차지했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6054847.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:01",
+   "ts": 1798441282,
+   "h": "A股收评：科创50指数低开低走收跌1.83%，转基因、光纤概念、元件板块涨幅居前",
+   "ko": "A주 마감 코멘트: 과학 기술 혁신 50 지수는 유전자 변형, 광섬유 개념 및 부품 부문이 상승세를 주도하면서 낮은 시가를 기록하고 1.83% 하락 마감했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6055213.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:01",
+   "ts": 1798441285,
+   "h": "ETF收评：电网设备ETF领涨2.18%，港股通100ETF领跌10.02%",
+   "ko": "ETF 마감 코멘트: 전력망 장비 ETF가 2.18% 상승을 주도했고, Hong Kong Stock Connect 100 ETF가 10.02% 하락을 주도했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0208233.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:01",
+   "ts": 1798441290,
+   "h": "欧洲斯托克50指数期货 上涨0.27%，德国DAX指数期货 上涨0.15%。",
+   "ko": "Euro Stoxx 50 선물은 0.27% 상승했고, 독일 DAX 선물은 0.15% 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6055496.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:02",
+   "ts": 1798441327,
+   "h": "科创50指数跌1.83%，全市场成交仅1.14万亿",
+   "ko": "과학기술혁신50지수는 1.83% 하락해 전체 시장 거래액은 1조1400억원에 그쳤다.",
+   "u": "https://wallstreetcn.com/livenews/3221554",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:02",
+   "ts": 1798441344,
+   "h": "ETF两市成交额报4512.17亿元，较上一交易日收盘放量291.51亿元",
+   "ko": "두 도시의 ETF 거래액은 4,512억 1,700만 위안으로 전 거래일 종가보다 291억 5,100만 위안 높았다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5159062.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:03",
+   "ts": 1798441392,
+   "h": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
+   "ko": "교육부와 재무부는 의무교육의 취약한 연계 개선과 역량 향상을 더욱 촉진하기로 했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0210401.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:05",
+   "ts": 1798441500,
+   "h": "沪深两市今日成交额合计11346.11亿元",
+   "ko": "오늘 상하이와 선전 주식시장의 총 거래량은 11억 3461만 위안입니다.",
+   "u": "https://wallstreetcn.com/livenews/3221555",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:05",
+   "ts": 1798441517,
+   "h": "蔚蓝锂芯：公司印尼生产基地项目正常推进中",
+   "ko": "Azure Lithium Core: 회사의 인도네시아 생산 기지 프로젝트가 정상적으로 진행되고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6060299.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:06",
+   "ts": 1798441576,
+   "h": "王传福要求比亚迪高管不评价同行或竞品",
+   "ko": "Wang Chuanfu는 BYD 경영진에게 동종 제품이나 경쟁 제품을 평가하지 말라고 요청했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221557",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:06",
+   "ts": 1798441578,
+   "h": "China's foreign ministry, on US export control legislation: China is firmly determined to safeguard its legitimate right to development",
+   "ko": "중국 외교부, 미국 수출 통제 법안에 대해 \"중국은 자국의 합법적인 발전권을 수호할 확고한 의지가 있다\"고 밝혔습니다.",
+   "u": "https://www.financialjuice.com/News/9908922/Chinas-foreign-ministry-on-US-export-control-legislation-China-is-firmly-determined-to-safeguard-its-legitimate-right-to-development.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:06",
+   "ts": 1798441594,
+   "h": "据上海航运交易所数据，截至2026年12月28日，上海出口集装箱结算运价指数（欧洲航线）报3196.04点，与上期相比涨10.2%。",
+   "ko": "상하이해운거래소 자료에 따르면 2026년 12월 28일 현재 상하이 수출 컨테이너 결산 화물지수(유럽 노선)는 3196.04포인트로 전분기 대비 10.2% 증가했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0214814.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:07",
+   "ts": 1798441643,
+   "h": "上期所：给予曹宏自收到违规处理决定书次日起暂停开仓交易12个月的处分",
+   "ko": "상하이 증권거래소: Cao Hong은 위반 결정서를 받은 날부터 12개월 동안 개장 및 거래가 정지됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4583840.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:07",
+   "ts": 1798441653,
+   "h": "中国台湾今日股市交易呈现外资净买超14.7亿元新台币。",
+   "ko": "오늘 중국 대만 증시 거래에서 외국인 순매수액이 NT$14억7천만 달러를 넘어섰다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0216024.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:07",
+   "ts": 1798441659,
+   "h": "今日特朗普要闻",
+   "ko": "오늘의 트럼프 뉴스",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4584155.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:07",
+   "ts": 1798441664,
+   "h": "China's foreign ministry, on US export control legislation: Urge the US to listen carefully to the demands of all parties",
+   "ko": "중국 외교부, 미국 수출통제법 관련: 미국이 모든 당사자의 요구를 주의 깊게 경청할 것을 촉구",
+   "u": "https://www.financialjuice.com/News/9908923/Chinas-foreign-ministry-on-US-export-control-legislation-Urge-the-US-to-listen-carefully-to-the-demands-of-all-parties.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:08",
+   "ts": 1798441687,
+   "h": "Trump: US military has launched a precision strike against Cuba",
+   "ko": "트럼프 “미군, 쿠바에 정밀타격 개시”",
+   "u": "https://www.financialjuice.com/News/9908924/Trump-US-military-has-launched-a-precision-strike-against-Cuba.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:08",
+   "ts": 1798441712,
+   "h": "Trump: Destroyed military facility and naval shipyard in Havana",
+   "ko": "트럼프: 아바나 군사시설과 해군 조선소 파괴",
+   "u": "https://www.financialjuice.com/News/9908925/Trump-Destroyed-military-facility-and-naval-shipyard-in-Havana.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:08",
+   "ts": 1798441717,
+   "h": "特朗普：美国军方已对古巴发动精确打击。",
+   "ko": "트럼프: 미군이 쿠바에 정밀 타격을 가했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6064547.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:08",
+   "ts": 1798441728,
+   "h": "美国总统特朗普：摧毁了哈瓦那的一处军事设施和一座海军造船厂。",
+   "ko": "트럼프 미국 대통령: 아바나의 군사 시설과 해군 조선소를 파괴했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0217627.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:08",
+   "ts": 1798441731,
+   "h": "Trump: If Cuba makes moves, a more severe attack will come",
+   "ko": "트럼프 “쿠바가 움직이면 더 강력한 공격 가할 것”",
+   "u": "https://www.financialjuice.com/News/9908926/Trump-If-Cuba-makes-moves-a-more-severe-attack-will-come.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:08",
+   "ts": 1798441736,
+   "h": "美国总统特朗普：如果古巴采取行动，将招致更严厉的打击。",
+   "ko": "트럼프 미국 대통령: 쿠바가 조치를 취하면 더욱 가혹한 공격을 하게 될 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4585488.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:09",
+   "ts": 1798441750,
+   "h": "英国海事贸易行动办公室收到关于12月26日霍尔木兹海峡发生事件的报告。",
+   "ko": "영국 해양무역행동사무소(UK Maritime Trade Action Office)는 12월 26일 호르무즈 해협에서 발생한 사건에 대한 보고를 받았습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6065204.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:09",
+   "ts": 1798441760,
+   "h": "马来西亚最高元首同意所有部长和副部长恢复职务",
+   "ko": "말레이시아의 Yang di-Pertuan Agong은 모든 장관과 차관의 복직에 동의합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5166607.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:09",
+   "ts": 1798441768,
+   "h": "特朗普：我们对古巴的打击完全成功，所有进攻性武器数量众多，已被清除并摧毁。",
+   "ko": "트럼프: 쿠바에 대한 우리의 공격은 완전히 성공적이었습니다. 모든 공격 무기가 대량으로 제거되고 파괴되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4586074.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:09",
+   "ts": 1798441779,
+   "h": "美国总统特朗普：古巴不能在不承担报复或后果的情况下建造和储存强大武器。",
+   "ko": "트럼프 미국 대통령: 쿠바는 보복이나 결과 없이 강력한 무기를 만들고 비축할 수 없습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0218634.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:09",
+   "ts": 1798441784,
+   "h": "美国总统特朗普：古巴不能一边制造和储存强大武器，一边不承担报复或后果。",
+   "ko": "트럼프 미국 대통령: 쿠바는 보복이나 결과에 직면하지 않고는 강력한 무기를 제조하고 비축할 수 없습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6065905.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:09",
+   "ts": 1798441789,
+   "h": "特朗普：应本人指示，美国军方与美国南方司令部已对古巴发动精准打击",
+   "ko": "트럼프: 내 지시에 따라 미군과 미 남부사령부가 쿠바에 정밀타격을 가했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6066019.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:09",
+   "ts": 1798441799,
+   "h": "英国海事贸易行动办公室：所有船员均安全，且已全部确认下落。",
+   "ko": "영국 해양 무역 조치 사무소(UK Maritime Trade Action Office): 모든 승무원은 안전하며 소재가 확인되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6066230.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:10",
+   "ts": 1798441815,
+   "h": "比利时沙勒罗瓦机场发生汽车冲撞警察事件。",
+   "ko": "벨기에 샤를루아 공항에서 승용차가 경찰을 들이받았습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0219319.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:10",
+   "ts": 1798441821,
+   "h": "上周公募机构调研近400次",
+   "ko": "공공 기금 모금 기관은 지난 주에 거의 400건의 설문 조사를 실시했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221558",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:10",
+   "ts": 1798441829,
+   "h": "孟加拉国前总理哈西娜之子：哈西娜将再次尝试回国。",
+   "ko": "하시나 전 방글라데시 총리의 아들: 하시나는 다시 방글라데시 귀국을 시도할 예정이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0219585.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:10",
+   "ts": 1798441857,
+   "h": "马来西亚最高元首同意所有部长和副部长恢复职务",
+   "ko": "말레이시아의 Yang di-Pertuan Agong은 모든 장관과 차관의 복직에 동의합니다.",
+   "u": "https://wallstreetcn.com/livenews/3221559",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:11",
+   "ts": 1798441874,
+   "h": "特朗普称美军袭击古巴",
+   "ko": "트럼프 \"미군이 쿠바 공격했다\"",
+   "u": "https://wallstreetcn.com/livenews/3221561",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:11",
+   "ts": 1798441876,
+   "h": "美股股指期货短线跳水，纳指期货跌幅扩大至1%，标普500指数期货跌约0.5%，美元涨势扩大。特朗普表示，美国军方已对古巴发动精确打击。",
+   "ko": "미국 주가지수 선물은 나스닥 선물이 1% 하락하고 S&P 500 선물이 약 0.5% 하락하며 달러 강세가 확대되는 등 단기적으로 급락했습니다. 트럼프 대통령은 미군이 쿠바에 정밀 공격을 가했다고 말했다.",
+   "u": "https://wallstreetcn.com/livenews/3221560",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:11",
+   "ts": 1798441886,
+   "h": "美股股指期货短线跳水，标普500指数期货跌约0.5%。特朗普表示，美国军方已对古巴发动精确打击。",
+   "ko": "미국 주가지수 선물은 S&P 500 선물이 약 0.5% 하락하는 등 단기적으로 급락했습니다. 트럼프 대통령은 미군이 쿠바에 정밀 공격을 가했다고 말했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4587783.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:11",
+   "ts": 1798441908,
+   "h": "China's foreign ministry, on US export control legislation: This act will deal a blow to relations",
+   "ko": "중국 외교부, 미국 수출통제 법안에 대해 \"이 법안은 관계에 타격을 줄 것\"",
+   "u": "https://www.financialjuice.com/News/9908921/Chinas-foreign-ministry-on-US-export-control-legislation-This-act-will-deal-a-blow-to-relations.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:12",
+   "ts": 1798441939,
+   "h": "丹麦将组建格陵兰游骑兵部队",
+   "ko": "덴마크, 그린란드 레인저스 결성",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5169159.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:12",
+   "ts": 1798441943,
+   "h": "比特币跌破48000美元，日内跌2.64%。",
+   "ko": "비트코인은 이날 2.64% 하락해 48,000달러 아래로 떨어졌다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5169221.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:12",
+   "ts": 1798441954,
+   "h": "纳斯达克指数期货跌1.01%，现报27987.490点；道琼斯指数期货跌0.28%，现报50738.340点；标普500指数期货跌0.53%，现报7454.750点。",
+   "ko": "나스닥 선물은 1.01% 하락해 현재 27987.490 포인트에 있습니다. 다우존스 선물은 0.28% 하락해 현재 50738.340 포인트에 있습니다. S&P 500 선물은 0.53% 하락해 현재 7454.750포인트에 있습니다.",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "16:13",
+   "ts": 1798441982,
+   "h": "美国对古巴发动袭击后，美元延续涨势。",
+   "ko": "미국이 쿠바를 공격한 이후 미국 달러는 계속 상승세를 이어갔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0222593.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:13",
+   "ts": 1798442016,
+   "h": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
+   "ko": "교육부와 재무부는 의무교육의 취약한 연계 개선과 역량 향상을 더욱 촉진하기로 했다.",
+   "u": "https://wallstreetcn.com/livenews/3221563",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:13",
+   "ts": 1798442023,
+   "h": "比特币跌破48000美元，日内跌2.64％。",
+   "ko": "비트코인은 이날 2.64% 하락해 48,000달러 아래로 떨어졌다.",
+   "u": "https://wallstreetcn.com/livenews/3221564",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:14",
+   "ts": 1798442087,
+   "h": "China's Mao: US chip bills contradict understanding of Xi and Trump",
+   "ko": "중국 마오쩌둥: 미국 칩 법안은 시진핑과 트럼프에 대한 이해와 모순된다",
+   "u": "https://www.financialjuice.com/News/9908927/Chinas-Mao-US-chip-bills-contradict-understanding-of-Xi-and-Trump.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:14",
+   "ts": 1798442094,
+   "h": "现货黄金跌破3600美元/盎司，日内跌近1%。",
+   "ko": "금 현물 가격은 이날 온스당 3,600달러 아래로 하락해 거의 1% 하락했다.",
+   "u": "https://wallstreetcn.com/livenews/3221566",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:15",
+   "ts": 1798442102,
+   "h": "国债期货收盘",
+   "ko": "국채선물 마감",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5171482.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:15",
+   "ts": 1798442124,
+   "h": "古巴首都响起爆炸声。（CCTV国际时讯）",
+   "ko": "쿠바 수도에서 폭발이 발생합니다. (CCTV국제뉴스)",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6072427.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:15",
+   "ts": 1798442153,
+   "h": "美国《科学》：超八成AI会放弃正确医疗建议",
+   "ko": "미국 '과학': AI의 80% 이상이 올바른 의학적 조언을 포기할 것",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5172378.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:17",
+   "ts": 1798442224,
+   "h": "工信部发布公开征求《中小企业划型标准规定（修订征求意见稿）》意见的通知",
+   "ko": "산업통상자원부는 '중소기업 분류기준에 관한 규정(의견개정안)'에 대한 의견수렴 공고를 냈다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5173253.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:17",
+   "ts": 1798442238,
+   "h": "特朗普称已摧毁哈瓦那港的军事设施和海军造船厂。（新华社）",
+   "ko": "트럼프 대통령은 아바나 항구의 군사시설과 해군 조선소를 파괴했다고 주장했다. (신화통신)",
+   "u": "https://wallstreetcn.com/livenews/3221568",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:18",
+   "ts": 1798442284,
+   "h": "越南VN指数下跌1%，至1557.01点。",
+   "ko": "베트남 VN 지수는 1% 하락한 1557.01포인트를 기록했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4593405.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:18",
+   "ts": 1798442338,
+   "h": "特朗普称古巴所有进攻性武器均被摧毁",
+   "ko": "트럼프 “쿠바 공격무기 모두 파괴됐다”",
+   "u": "https://wallstreetcn.com/livenews/3221569",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:19",
+   "ts": 1798442388,
+   "h": "孟加拉国前总理哈西娜表示，下月将再次尝试回国。",
+   "ko": "하시나 전 방글라데시 총리는 다음 달 다시 방글라데시 귀국을 시도할 것이라고 말했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4594512.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:20",
+   "ts": 1798442417,
+   "h": "牙买加宣布撤离在古巴留学生",
+   "ko": "자메이카, 쿠바에서 공부하는 학생들 대피 발표",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5175393.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:20",
+   "ts": 1798442436,
+   "h": "特朗普称不会签署相关芯片法案，外交部回应",
+   "ko": "트럼프는 관련 칩 법안에 서명하지 않겠다고 밝혔고, 외교부는 이에 응했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0229808.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:20",
+   "ts": 1798442446,
+   "h": "外交部：中方对萨伊契奇当选塞尔维亚总统表示祝贺",
+   "ko": "외교부: 중국, 사이치치 세르비아 대통령 당선을 축하",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0229930.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:20",
+   "ts": 1798442454,
+   "h": "荷兰、欧盟等领导人反对美出口管制法案，外交部：美方做法损人害己，不得人心",
+   "ko": "네덜란드, EU 및 기타 국가의 지도자들은 미국의 수출 통제 법안에 반대합니다. 외교부: 미국의 접근 방식은 다른 사람과 자신에게 해를 끼치고 인기가 없습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0230034.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:21",
+   "ts": 1798442491,
+   "h": "外交部：中俄在包括能源在内的各个领域都保持着良好的合作",
+   "ko": "외교부 \"중국과 러시아, 에너지 등 다양한 분야에서 좋은 협력 유지\"",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0230662.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:22",
+   "ts": 1798442531,
+   "h": "《中小企业划型标准规定（修订征求意见稿）》公开征求意见",
+   "ko": "\"중소기업 분류기준에 관한 규정(의견개정안)\" 의견공개",
+   "u": "https://wallstreetcn.com/livenews/3221570",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:22",
+   "ts": 1798442572,
+   "h": "欧洲理事会主席科斯塔：祝贺塞尔维亚当选总统Saicic，欧盟愿支持你在法治、媒体自由和民主制度方面的努力。",
+   "ko": "코스타 유럽평의회 의장: 사이치치 세르비아 대통령의 당선을 축하합니다. EU는 법치, 언론 자유, 민주주의 체제를 위한 여러분의 노력을 기꺼이 지지합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5177688.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:23",
+   "ts": 1798442608,
+   "h": "特朗普：对古巴的打击“完全成功”。（央视）",
+   "ko": "트럼프 \"쿠바 공격은 완전히 성공했다\" (CCTV)",
+   "u": "https://wallstreetcn.com/livenews/3221571",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:23",
+   "ts": 1798442639,
+   "h": "特朗普称不会签署相关芯片法案，外交部回应",
+   "ko": "트럼프는 관련 칩 법안에 서명하지 않겠다고 밝혔고, 외교부는 이에 응했다.",
+   "u": "https://wallstreetcn.com/livenews/3221573",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:24",
+   "ts": 1798442650,
+   "h": "特朗普重申台湾是中国的一部分，外交部回应",
+   "ko": "트럼프, 대만은 중국 일부라고 거듭 강조…외무부 반응",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6080680.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:24",
+   "ts": 1798442666,
+   "h": "外交部：敦促美方停止将经贸和科技问题政治化、武器化",
+   "ko": "외교부: 미국에 경제, 무역, 과학기술 문제를 정치화하고 무기화하는 것을 중단할 것을 촉구",
+   "u": "https://wallstreetcn.com/livenews/3221574",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:25",
+   "ts": 1798442730,
+   "h": "30-Day Correlation Matrix",
+   "ko": "30일 상관관계 매트릭스",
+   "u": "https://www.financialjuice.com/News/9908935/30-Day-Correlation-Matrix.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:26",
+   "ts": 1798442760,
+   "h": "60-Day Correlation Matrix",
+   "ko": "60일 상관관계 매트릭스",
+   "u": "https://www.financialjuice.com/News/9908936/%0960-Day-Correlation-Matrix.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:26",
+   "ts": 1798442764,
+   "h": "市场消息：美国对古巴发动空袭，以摧毁其进攻性导弹和无人机，空袭于凌晨2点（北京时间15:00）开始，袭击了哈瓦那的四个仓库单元。",
+   "ko": "시장 뉴스: 미국이 쿠바의 공격용 미사일과 드론을 파괴하기 위해 공습을 시작했습니다. 공습은 오전 2시(베이징 시간 15시)부터 시작돼 하바나에 있는 창고 4곳을 공격했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0235514.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:26",
+   "ts": 1798442774,
+   "h": "90-Day Correlation Matrix",
+   "ko": "90일 상관관계 매트릭스",
+   "u": "https://www.financialjuice.com/News/9908937/%0990-Day-Correlation-Matrix.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:26",
+   "ts": 1798442782,
+   "h": "伊朗外交部发言人巴加埃：我们谴责美国对古巴的军事侵犯。美国对古巴的军事行动，明显违反了联合国宪章和国际法的基本原则。",
+   "ko": "바가에이 이란 외무부 대변인: 우리는 쿠바에 대한 미국의 군사적 공격을 규탄합니다. 쿠바에 대한 미국의 군사행동은 유엔헌장과 국제법의 기본원칙을 명백히 위반한 것이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0235822.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:26",
+   "ts": 1798442791,
+   "h": "120-Day Correlation Matrix",
+   "ko": "120일 상관관계 매트릭스",
+   "u": "https://www.financialjuice.com/News/9908938/%09120-Day-Correlation-Matrix.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:26",
+   "ts": 1798442800,
+   "h": "外交部：中方对萨伊契奇当选塞尔维亚总统表示祝贺",
+   "ko": "외교부: 중국, 사이치치 세르비아 대통령 당선을 축하",
+   "u": "https://wallstreetcn.com/livenews/3221576",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:27",
+   "ts": 1798442829,
+   "h": "Top S&P 500 Stock Names Implied Volatiliy",
+   "ko": "S&P 500 상위 주식의 내재 변동성",
+   "u": "https://www.financialjuice.com/News/9908939/Top-SP-500-Stock-Names-Implied-Volatiliy.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:27",
+   "ts": 1798442846,
+   "h": "US Index Futures Implied Volatility",
+   "ko": "미국 지수선물 내재변동성",
+   "u": "https://www.financialjuice.com/News/9908940/%09US-Index-Futures-Implied-Volatility.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:27",
+   "ts": 1798442857,
+   "h": "FX Implied Volatility",
+   "ko": "FX 내재변동성",
+   "u": "https://www.financialjuice.com/News/9908941/FX-Implied-Volatility.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:27",
+   "ts": 1798442867,
+   "h": "latility",
+   "ko": "여유",
+   "u": "https://www.financialjuice.com/News/9908942/%09latility.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:27",
+   "ts": 1798442868,
+   "h": "美元指数上涨0.3%，至106.376。",
+   "ko": "달러지수는 0.3% 상승한 106.376을 기록했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0237137.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:28",
+   "ts": 1798442897,
+   "h": "两名美国官员称，本次针对古巴的行动规模有限，暂无进一步打击计划。",
+   "ko": "두 명의 미국 관리는 쿠바에 대한 작전 규모가 제한적이며 추가 공격 계획이 없다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5181998.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:28",
+   "ts": 1798442903,
+   "h": "Fed Interest Rate Probabilties",
+   "ko": "연준 금리 확률",
+   "u": "https://www.financialjuice.com/News/9908943/%09Fed-Interest-Rate-Probabilties.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:28",
+   "ts": 1798442916,
+   "h": "ECB Interest Rate Probabilities",
+   "ko": "ECB 금리 확률",
+   "u": "https://www.financialjuice.com/News/9908944/%09ECB-Interest-Rate-Probabilities.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:28",
+   "ts": 1798442922,
+   "h": "华西证券：维持口子窖“增持”评级，渠道改革进入验证期",
+   "ko": "서중국증권: 코우지자오 '비중확대' 등급 유지, 채널 개혁 검증기간 진입",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5182283.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:28",
+   "ts": 1798442928,
+   "h": "BoE Interest Rate Probabilities",
+   "ko": "BoE 금리 확률",
+   "u": "https://www.financialjuice.com/News/9908945/%09BoE-Interest-Rate-Probabilities.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:28",
+   "ts": 1798442939,
+   "h": "日元跌至7月以来最低水平 假日季交投清淡放大波动",
+   "ko": "연휴 기간의 거래 부족으로 변동성이 증폭되면서 엔화 가치가 7월 이후 최저 수준으로 하락",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5182477.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:29",
+   "ts": 1798442941,
+   "h": "BoC Interest Rate Probabilities",
+   "ko": "BoC 금리 확률",
+   "u": "https://www.financialjuice.com/News/9908946/%09BoC-Interest-Rate-Probabilities.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:29",
+   "ts": 1798442956,
+   "h": "BoJ Interest Rate Probabilities",
+   "ko": "BoJ 금리 확률",
+   "u": "https://www.financialjuice.com/News/9908947/%09BoJ-Interest-Rate-Probabilities.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:29",
+   "ts": 1798442971,
+   "h": "RBA Interest Rate Probabilities",
+   "ko": "RBA 금리 확률",
+   "u": "https://www.financialjuice.com/News/9908948/%09RBA-Interest-Rate-Probabilities.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:29",
+   "ts": 1798442987,
+   "h": "RBNZ Interest Rate Probabilities",
+   "ko": "RBNZ 이자율 확률",
+   "u": "https://www.financialjuice.com/News/9908949/%09RBNZ-Interest-Rate-Probabilities.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:29",
+   "ts": 1798442999,
+   "h": "SNB Interest Rate Probabilities",
+   "ko": "SNB 이자율 확률",
+   "u": "https://www.financialjuice.com/News/9908950/%09SNB-Interest-Rate-Probabilities.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:31",
+   "ts": 1798443065,
+   "h": "市场消息：鲁比奥在美国对古巴空袭期间与特朗普一同身在佛罗里达州海湖庄园。",
+   "ko": "시장 뉴스: 루비오는 미국이 쿠바를 공습하는 동안 플로리다 마라라고에서 트럼프와 함께 있었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6087278.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:31",
+   "ts": 1798443073,
+   "h": "牙买加宣布撤离在古巴留学生",
+   "ko": "자메이카, 쿠바에서 공부하는 학생들 대피 발표",
+   "u": "https://wallstreetcn.com/livenews/3221577",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:31",
+   "ts": 1798443089,
+   "h": "特朗普发布多张疑似哈瓦那港的照片",
+   "ko": "트럼프, 하바나 항구 의심 사진 여러 장 공개",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6087812.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:32",
+   "ts": 1798443163,
+   "h": "特朗普发布多张疑似哈瓦那港的照片",
+   "ko": "트럼프, 하바나 항구 의심 사진 여러 장 공개",
+   "u": "https://wallstreetcn.com/livenews/3221578",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:33",
+   "ts": 1798443192,
+   "h": "英伟达美股夜盘跌3.5%。",
+   "ko": "엔비디아의 미국 주식은 밤새 거래에서 3.5% 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5186724.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:33",
+   "ts": 1798443198,
+   "h": "美称打击古巴“规模有限” 无进一步行动计划",
+   "ko": "미국 \"쿠바 공격 규모 제한돼 있지만 추가 조치 계획 없어\"",
+   "u": "https://wallstreetcn.com/livenews/3221579",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:34",
+   "ts": 1798443264,
+   "h": "英伟达股价在隔夜交易中跌3.5%。",
+   "ko": "엔비디아 주가는 밤새 거래에서 3.5% 하락했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221580",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:34",
+   "ts": 1798443266,
+   "h": "南非主要股指下跌1%，至110,576.70点。",
+   "ko": "남아프리카공화국 주요 주가지수는 1% 하락한 110,576.70포인트를 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4607423.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:34",
+   "ts": 1798443299,
+   "h": "US operation in Cuba was limited, with no further strikes planned - CBS",
+   "ko": "쿠바에서의 미국 작전은 제한적이며 추가 공격 계획은 없습니다 - CBS",
+   "u": "https://www.financialjuice.com/News/9908962/US-operation-in-Cuba-was-limited-with-no-further-strikes-planned---CBS.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:35",
+   "ts": 1798443316,
+   "h": "鲁比奥：总统下令对古巴政权开发的无人机项目进行打击，该项目对美国国家安全构成威胁。",
+   "ko": "루비오: 대통령은 미국 국가 안보에 위협이 되는 쿠바 정권이 개발한 드론 프로그램에 대한 공격을 명령했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5188870.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:35",
+   "ts": 1798443334,
+   "h": "US Secretary of State Rubio: The President ordered a strike on a drone program developed by the regime in Cuba, which was a threat to the national security of the United States",
+   "ko": "루비오 미국 국무장관: 대통령은 미국의 국가 안보에 위협이 되는 쿠바 정권이 개발한 드론 프로그램에 대한 공격을 명령했습니다.",
+   "u": "https://www.financialjuice.com/News/9908963/US-Secretary-of-State-Rubio-The-President-ordered-a-strike-on-a-drone-program-developed-by-the-regime-in-Cuba-which-was-a-threat-to-the-national-security-of-the-United-States.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:36",
+   "ts": 1798443388,
+   "h": "美国防长谈打击古巴： 美军F‑35战斗机执行此次空袭任务",
+   "ko": "미국 국방장관, 쿠바 공격에 대해 언급: 미 F-35 전투기가 공습 임무 수행",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4609670.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:36",
+   "ts": 1798443392,
+   "h": "新华社记者28日凌晨在古巴首都哈瓦那听到爆炸声。",
+   "ko": "신화통신 기자는 28일 이른 아침 쿠바 수도 아바나에서 폭발음이 들리는 소식을 들었다.",
+   "u": "https://wallstreetcn.com/livenews/3221581",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:37",
+   "ts": 1798443420,
+   "h": "伊朗外长就与美国的谈判表示：我们的要求很明确，如果不满足这些要求，就不会有谈判。",
+   "ko": "이란 외무장관은 미국과의 협상에 대해 “우리의 요구는 분명하며 이러한 요구가 충족되지 않으면 협상은 없을 것”이라고 말했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6093656.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:37",
+   "ts": 1798443428,
+   "h": "US Sec. of Defense Hegseth: Know Cuba has been covertly procuring, assembling, storing, and testing attack drones",
+   "ko": "미국 초. 국방부 Hegseth: 쿠바가 은밀하게 공격용 드론을 조달, 조립, 보관 및 테스트해 왔다는 것을 알아두세요",
+   "u": "https://www.financialjuice.com/News/9908964/US-Sec-of-Defense-Hegseth-Know-Cuba-has-been-covertly-procuring-assembling-storing-and-testing-attack-drones.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:37",
+   "ts": 1798443442,
+   "h": "US Sec. of Defense Hegseth: Strike destroyed specifically air and sea attack drones",
+   "ko": "미국 초. 국방 헤그세스(Hegseth)의 공격: 특별히 공중 및 해상 공격 드론을 파괴했습니다.",
+   "u": "https://www.financialjuice.com/News/9908965/US-Sec-of-Defense-Hegseth-Strike-destroyed-specifically-air-and-sea-attack-drones.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:37",
+   "ts": 1798443454,
+   "h": "US Sec. of Defense Hegseth: The US will not tolerate such weapons in reach of our shores and homeland",
+   "ko": "미국 초. 헤그세스 국방장관: 미국은 그러한 무기가 우리 해안과 본토에 도달하는 것을 용납하지 않을 것입니다",
+   "u": "https://www.financialjuice.com/News/9908966/US-Sec-of-Defense-Hegseth-The-US-will-not-tolerate-such-weapons-in-reach-of-our-shores-and-homeland.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:37",
+   "ts": 1798443473,
+   "h": "US Sec. of Defense Hegseth: Strikes delivered by US F-35 fighter jets",
+   "ko": "미국 초. 헤그세스 국방장관: 미국 F-35 전투기의 공격",
+   "u": "https://www.financialjuice.com/News/9908967/US-Sec-of-Defense-Hegseth-Strikes-delivered-by-US-F-35-fighter-jets.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:38",
+   "ts": 1798443485,
+   "h": "Iran's foreign minister on talks with US: Our requests are clear, without meeting them, there will be no negotiations",
+   "ko": "이란 외무장관 \"미국과 대화 논의 중\"",
+   "u": "https://www.financialjuice.com/News/9908968/Irans-foreign-minister-on-talks-with-US-Our-requests-are-clear-without-meeting-them-there-will-be-no-negotiations.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:38",
+   "ts": 1798443501,
+   "h": "托育服务法草案二审稿有这些新看点",
+   "ko": "보육 서비스법의 두 번째 검토 초안에는 다음과 같은 새로운 내용이 포함되어 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4611738.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:38",
+   "ts": 1798443526,
+   "h": "土耳其向被清算基金的投资者偿还了1995亿里拉。",
+   "ko": "터키는 청산된 자금으로 투자자들에게 1,995억 리라를 상환했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0248225.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:38",
+   "ts": 1798443534,
+   "h": "孟加拉国前总理哈西娜计划回国，外交部：相信孟方能妥善处理有关事态",
+   "ko": "하시나 전 방글라데시 총리가 귀국할 예정이다. 외교부: 방글라데시는 관련 상황을 적절하게 처리할 수 있다고 봅니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0248390.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:39",
+   "ts": 1798443554,
+   "h": "特朗普在海湖庄园下令打击古巴",
+   "ko": "트럼프, 마라라고에서 쿠바 공격 지시",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0248768.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:39",
+   "ts": 1798443593,
+   "h": "中国特种化工集团最新公示：注册资本100亿元",
+   "ko": "중국 특수 화학 그룹의 최근 발표: 등록 자본금 100억 위안",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4613485.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:41",
+   "ts": 1798443670,
+   "h": "中国特种化工集团最新公示：注册资本100亿元",
+   "ko": "중국 특수 화학 그룹의 최근 발표: 등록 자본금 100억 위안",
+   "u": "https://wallstreetcn.com/livenews/3221585",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:42",
+   "ts": 1798443768,
+   "h": "凯莱英回应股价跌停：正在排查原因 研发生产正常",
+   "ko": "에일린 주가제한 대응 : 원인 조사 중, 연구개발 및 생산 정상",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0252668.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:43",
+   "ts": 1798443795,
+   "h": "特朗普在海湖庄园下令打击古巴。（央视新闻）",
+   "ko": "트럼프는 마라라고에서 쿠바에 대한 단속을 명령했다. (CCTV뉴스)",
+   "u": "https://wallstreetcn.com/livenews/3221586",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:44",
+   "ts": 1798443852,
+   "h": "小米手机掉电太快？客服回应：有低温保护机制，温度较低时可能出现电量波动/跳变，为正常现象",
+   "ko": "Xiaomi 전화가 너무 빨리 전원을 잃습니까? 고객 서비스 응답: 저온 보호 메커니즘이 있습니다. 온도가 낮을 ​​때 배터리 변동/점프가 발생할 수 있으며 이는 정상적인 현상입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6101353.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:44",
+   "ts": 1798443860,
+   "h": "国家药监局：全面实施网络提交药品注册申报资料",
+   "ko": "국가식품약품감독관리국: 약품 등록 신청 자료 온라인 제출 전면 실시",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6101475.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:44",
+   "ts": 1798443899,
+   "h": "美国对古巴发动空袭后，墨西哥比索跌势持续。",
+   "ko": "멕시코 페소화 가치는 미국이 쿠바에 공습을 가한 후에도 계속해서 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4619061.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:45",
+   "ts": 1798443902,
+   "h": "伊朗谴责美国侵略古巴",
+   "ko": "이란, 미국의 쿠바 공격 비난",
+   "u": "https://wallstreetcn.com/livenews/3221587",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:45",
+   "ts": 1798443945,
+   "h": "【报道：台积电2027年涨价方案确定 先进制程涨5-10%】据报道，台积电2027年涨价方案已确定，依据个别客户采用制程与用量涨价幅度不一，先进制程定案涨幅约5-10%。台积电此前已多次对外指出，不评论价格问题，并强调定价以策略导向为主。",
+   "ko": "[보고서: TSMC의 2027년 가격 인상 계획이 결정되었으며, 첨단 공정이 5~10% 증가했습니다.] 보도에 따르면 TSMC의 2027년 가격 인상 계획이 결정되었습니다. 가격 인상은 고객 개인의 공정 및 사용량에 따라 달라지며, 고급 공정의 경우 약 5~10% 정도 인상됩니다. TSMC는 가격 문제에 대해 언급하지 않고 가격 책정이 주로 전략적 지향적이라는 점을 거듭 강조했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221588",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:45",
+   "ts": 1798443954,
+   "h": "美元兑日元延续涨势，上涨0.5%至日内高点162.75。",
+   "ko": "USD/JPY는 0.5% 상승하여 장중 최고치인 162.75를 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6103166.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:46",
+   "ts": 1798443968,
+   "h": "美国对古巴经济的行动已持续数月",
+   "ko": "쿠바 경제에 대한 미국의 공격은 수개월째 지속되고 있다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4620309.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:46",
+   "ts": 1798444000,
+   "h": "三孚新科：旗下明毅电子积极推进高端PCB电镀设备生产及订单交付",
+   "ko": "Sanfu Xinke: 자회사 Mingyi Electronics는 고급 PCB 전기도금 장비의 생산 및 주문 납품을 적극적으로 홍보합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5201498.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:46",
+   "ts": 1798444014,
+   "h": "美元兑日元延续涨势，涨0.5%至日内高点162.75点。",
+   "ko": "달러화는 엔화대비 상승세를 이어가며 0.5% 상승해 장중 최고치인 162.75포인트를 기록했다.",
+   "u": "https://wallstreetcn.com/livenews/3221589",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:46",
+   "ts": 1798444017,
+   "h": "俄罗斯副总理诺瓦克表示，俄罗斯出现小幅汽油短缺，但已由进口弥补。",
+   "ko": "노박 러시아 부총리는 러시아가 약간의 휘발유 부족을 겪었지만 수입으로 충당하고 있다고 말했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5201782.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:47",
+   "ts": 1798444066,
+   "h": "据消息人士透露，今晚美国对古巴采取行动期间，与特朗普一同在佛罗里达州海湖庄园的人员包括国务卿马尔科·鲁比奥、国防部长皮特·赫格塞思以及参谋长联席会议主席丹·凯恩。",
+   "ko": "소식통에 따르면 오늘 밤 플로리다 마라라고에서 미국의 대쿠바 작전 동안 트럼프 대통령과 함께 마르코 루비오 국무장관, 피트 헤그세스 국방장관, 댄 케인 합참의장이 포함됐다고 한다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5202693.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:47",
+   "ts": 1798444068,
+   "h": "美防长称F-35战机对古巴实施打击",
+   "ko": "미국 국방장관은 F-35 전투기가 쿠바를 공격했다고 밝혔습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221590",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:48",
+   "ts": 1798444083,
+   "h": "伊朗外交部发言人表示，伊朗三周前收到了美国官员的信息，而不是一封信。",
+   "ko": "이란 외무부 대변인은 이란이 3주 전에 미국 관리들로부터 편지가 아닌 메시지를 받았다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4622409.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:49",
+   "ts": 1798444144,
+   "h": "Iran's foreign ministry Spokesperson: Iran received a message from US officials three weeks ago, not a letter",
+   "ko": "이란 외무부 대변인: 이란은 3주 전 미국 관리들로부터 편지가 아닌 메시지를 받았습니다.",
+   "u": "https://www.financialjuice.com/News/9908982/Irans-foreign-ministry-Spokesperson-Iran-received-a-message-from-US-officials-three-weeks-ago-not-a-letter.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:49",
+   "ts": 1798444158,
+   "h": "Russia’s Deputy PM Novak: Russian diesel production exceeds domestic demand",
+   "ko": "노박 러시아 부총리: 러시아 디젤 생산량이 국내 수요를 초과",
+   "u": "https://www.financialjuice.com/News/9908983/Russias-Deputy-PM-Novak-Russian-diesel-production-exceeds-domestic-demand.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:49",
+   "ts": 1798444163,
+   "h": "市场监管总局发布磷虾油类保健食品消费提示",
+   "ko": "국가 시장 규제 관리국은 크릴 오일 건강 식품에 대한 소비 팁을 발행합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4623773.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:49",
+   "ts": 1798444174,
+   "h": "外交部回应中俄在天然气领域合作",
+   "ko": "외교부, 천연가스 분야 중·러 협력에 화답",
+   "u": "https://wallstreetcn.com/livenews/3221591",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:49",
+   "ts": 1798444187,
+   "h": "Those with Trump in Florida during Cuba action included Marco Rubio, Pete Hegseth and chairman of Joint Chiefs of Staff, Dan Caine - CBS reporter on X",
+   "ko": "쿠바 작전 중 플로리다에서 트럼프와 함께 있던 사람들로는 마르코 루비오(Marco Rubio), 피트 헤그세스(Pete Hegseth), 합참의장 댄 케인(Dan Caine) 등이 있었습니다. - CBS X 기자",
+   "u": "https://www.financialjuice.com/News/9908984/Those-with-Trump-in-Florida-during-Cuba-action-included-Marco-Rubio-Pete-Hegseth-and-chairman-of-Joint-Chiefs-of-Staff-Dan-Caine---CBS-reporter-on-X.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:50",
+   "ts": 1798444206,
+   "h": "WTI原油日内涨1%，现报81.74美元/桶。",
+   "ko": "WTI 원유는 이날 1% 상승해 현재 배럴당 81.74달러에 거래되고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0260358.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:50",
+   "ts": 1798444220,
+   "h": "布伦特原油突破89美元/桶，日内涨0.90%。",
+   "ko": "브렌트유는 이날 0.90% 상승해 배럴당 89달러를 넘어섰다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6107775.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:50",
+   "ts": 1798444221,
+   "h": "钯金期货日内跌1%，现报920.00美元/盎司。",
+   "ko": "팔라듐 선물은 이날 1% 하락했으며 현재 온스당 $920.00에 거래되고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5205305.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:50",
+   "ts": 1798444257,
+   "h": "WTI原油日内涨幅达1.0%，报81.75美元/桶。",
+   "ko": "WTI 원유는 이날 배럴당 81.75달러로 1.0% 상승했다.",
+   "u": "https://wallstreetcn.com/livenews/3221592",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:51",
+   "ts": 1798444266,
+   "h": "布伦特原油日内涨1%，现报89.11美元/桶。",
+   "ko": "브렌트유는 이날 1% 상승해 현재 배럴당 89.11달러에 거래되고 있다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5205907.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:51",
+   "ts": 1798444302,
+   "h": "中国石化POE年产能达25万吨",
+   "ko": "Sinopec POE 연간 생산 능력은 250,000톤에 도달합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5206483.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:51",
+   "ts": 1798444319,
+   "h": "外交部：中国政府一直积极推进历史上流失文物的追索工作",
+   "ko": "외교부: 중국 정부는 역사적으로 잃어버린 문화재 복원을 적극적으로 추진해 왔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5206730.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:52",
+   "ts": 1798444338,
+   "h": "WTI原油突破82美元/桶，日内涨1.35%。",
+   "ko": "WTI 원유는 하루 동안 1.35% 상승하며 배럴당 82달러를 넘어섰습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0262313.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:52",
+   "ts": 1798444359,
+   "h": "警方通报杭州发生一起交通事故 造成多人受伤",
+   "ko": "항저우에서 교통사고가 발생해 많은 사람이 다쳤다고 경찰이 신고했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5207374.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:53",
+   "ts": 1798444392,
+   "h": "俄罗斯副总理诺瓦克：俄罗斯将向其他国家供应液化天然气；目前尚不清楚，一旦欧盟自1月1日起实施禁运，将如何替代俄罗斯液化天然气进口。",
+   "ko": "노박 러시아 부총리는 “러시아는 다른 나라에 LNG를 공급할 것”이라고 말했다. EU가 1월 1일부터 금수 조치를 시행하면 러시아 LNG 수입을 어떻게 대체할지는 불분명합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0263059.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:53",
+   "ts": 1798444401,
+   "h": "车牌自动识别我国有新标准",
+   "ko": "중국, 자동 번호판 인식에 대한 새로운 표준 마련",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4627318.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:54",
+   "ts": 1798444464,
+   "h": "美国空袭古巴后，货币波动率反弹延续",
+   "ko": "미국의 쿠바 공습 이후 환율 변동성 반등 지속",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4628059.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:55",
+   "ts": 1798444521,
+   "h": "Iran's foreign ministry spokesperson: Iraqi government and political factions possess \"necessary maturity to resolve their internal issues\"",
+   "ko": "이란 외무부 대변인 \"이라크 정부와 정치 세력은 내부 문제 해결에 필요한 성숙함\"",
+   "u": "https://www.financialjuice.com/News/9908986/Irans-foreign-ministry-spokesperson-Iraqi-government-and-political-factions-possess-necessary-maturity-to-resolve-their-internal-issues.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:55",
+   "ts": 1798444524,
+   "h": "伊朗外交部发言人表示，伊拉克政府和政治派别具备“解决内部问题的必要成熟度”。",
+   "ko": "이란 외무부 대변인은 이라크 정부와 정치 세력이 \"내부 문제를 해결하는 데 필요한 성숙함\"을 갖추고 있다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4628803.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:55",
+   "ts": 1798444531,
+   "h": "Iran's foreign ministry spokesperson: Iran is not interfering in Iraqi internal affairs",
+   "ko": "이란 외무부 대변인 \"이란은 이라크 내정에 간섭하지 않는다\"",
+   "u": "https://www.financialjuice.com/News/9908987/Irans-foreign-ministry-spokesperson-Iran-is-not-interfering-in-Iraqi-internal-affairs.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "16:55",
+   "ts": 1798444533,
+   "h": "伊朗外交部发言人表示，伊朗不干涉伊拉克内政。",
+   "ko": "이란 외무부 대변인은 이란이 이라크 내정에 간섭하지 않는다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6111932.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:56",
+   "ts": 1798444575,
+   "h": "市场消息：美国总统特朗普政府向古巴领导人施压，要求其流亡。",
+   "ko": "시장 뉴스: 트럼프 미국 행정부는 쿠바 지도자들에게 망명을 촉구하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5210016.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:57",
+   "ts": 1798444636,
+   "h": "市场消息：美国总统特朗普政府曾敦促古巴领导人逃往土耳其。",
+   "ko": "시장 뉴스: 트럼프 미국 행정부는 쿠바 지도자들에게 터키로 도피할 것을 촉구했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0265952.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:57",
+   "ts": 1798444645,
+   "h": "南向资金净卖出额达10亿港元。",
+   "ko": "사우스바운드 펀드의 순매출은 HK$10억에 달했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5210835.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:58",
+   "ts": 1798444685,
+   "h": "美防长称古巴任何报复行为都将招致压倒性武力回击",
+   "ko": "美국방장관 \"쿠바 보복하면 압도적인 군사력 투입될 것\"",
+   "u": "https://wallstreetcn.com/livenews/3221593",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:58",
+   "ts": 1798444737,
+   "h": "美媒称特朗普在海湖庄园指挥对古巴军事打击",
+   "ko": "미국 언론은 트럼프가 마라라고에서 쿠바에 대한 군사 공격을 지시했다고 보도했다.",
+   "u": "https://wallstreetcn.com/livenews/3221594",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:59",
+   "ts": 1798444742,
+   "h": "特朗普宣布对古巴军事设施实施打击前，有多架美军飞机在古巴附近活动",
+   "ko": "트럼프 대통령이 쿠바 군사시설에 대한 공격을 발표하기 전, 여러 대의 미군 항공기가 쿠바 근처에서 운용되고 있었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0267094.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:59",
+   "ts": 1798444748,
+   "h": "伊朗外交部发言人巴加埃28日说，伊朗“以最强烈的措辞”谴责美国对古巴采取军事行动，表示美方此举再次暴露其侵略性和违法行径，严重违反《联合国宪章》和国际法基本原则。（新华社）",
+   "ko": "바가에이 이란 외무부 대변인은 28일 이란은 미국의 쿠바에 대한 군사적 행동을 “가장 강력한 말로” 규탄했다며 “미국의 이번 조치는 미국의 공격적이고 불법적인 행위를 다시 한 번 드러냈으며 유엔헌장과 국제법 기본원칙을 심각하게 위반했다”고 밝혔다. (신화통신)",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6114333.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:59",
+   "ts": 1798444748,
+   "h": "报道：特朗普政府官员一直向古巴领导人施压，要求其流亡",
+   "ko": "보고서: 트럼프 행정부 관리들은 쿠바 지도자들에게 망명을 촉구해 왔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0267141.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:59",
+   "ts": 1798444764,
+   "h": "农业农村部：认真做好岁末年初农业农村重点工作，稳定“菜篮子”产品生产供给",
+   "ko": "농림축산부: 연말, 연초 농농중요사업을 성실히 수행하고 '야채바구니' 제품의 생산공급을 안정시킨다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0267309.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:59",
+   "ts": 1798444795,
+   "h": "Cuban leaders did not want to leave, believing that the American threat of military force was not credible - NYT",
+   "ko": "쿠바 지도자들은 미국의 군사력 위협이 믿을 만하지 않다고 믿고 떠나고 싶어하지 않았습니다-NYT",
+   "u": "https://www.financialjuice.com/News/9908989/Cuban-leaders-did-not-want-to-leave-believing-that-the-American-threat-of-military-force-was-not-credible---NYT.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:00",
+   "ts": 1798444808,
+   "h": "越南VN指数收盘下跌1%，至1556.94点。",
+   "ko": "베트남 VN 지수는 1% 하락한 1,556.94포인트로 마감했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5212572.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:00",
+   "ts": 1798444822,
+   "h": "市场监管总局部署开展元旦、春节期间食品安全“你点我检”活动",
+   "ko": "국가시장감독관리총국은 설날과 춘절 기간 동안 '클릭하면 확인하겠습니다' 식품 안전 캠페인을 전개합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0267923.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:00",
+   "ts": 1798444856,
+   "h": "市场消息：美国今晚对古巴的空袭标志着自1961年美国中央情报局支持的猪湾事件以来，美国首次对古巴发动军事打击。",
+   "ko": "시장 뉴스: 오늘 밤 미국의 쿠바 공습은 1961년 CIA가 지원한 피그스 만 사건 이후 미국이 쿠바에 대한 군사 공격을 시작한 것은 처음입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4632610.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:00",
+   "ts": 1798444858,
+   "h": "Currency Strength Chart: Strongest: USD, CAD, CHF, GBP, NZD, EUR, JPY, AUD - Weakest",
+   "ko": "통화 강도 차트: 가장 강함: USD, CAD, CHF, GBP, NZD, EUR, JPY, AUD - 가장 약함",
+   "u": "https://www.financialjuice.com/News/9908990/%09Currency-Strength-Chart-Strongest-USD-CAD-CHF-GBP-NZD-EUR-JPY-AUD---Weakest.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:01",
+   "ts": 1798444871,
+   "h": "湖南省应急管理厅原党委书记、厅长李大剑被双开",
+   "ko": "전 당서기 겸 후난성 비상관리국 국장 리다젠(Li Dajian)이 이중 해고됐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6115712.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:01",
+   "ts": 1798444882,
+   "h": "财政部：土地使用权出让的，契税计税依据不包括依法依规减免的城市基础设施配套费",
+   "ko": "재무부: 토지 사용권을 양도할 때 증서세 계산 기준에는 법률 및 규정에 따라 면제되거나 면제되는 도시 기반시설 지원 수수료가 포함되지 않습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5213532.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:01",
+   "ts": 1798444892,
+   "h": "《国务院部门涉企保证金目录清单（2026版）》发布",
+   "ko": "\"국무원 부서의 기업 관련 보증금 목록 목록(2026년판)\"이 발표되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5213676.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:02",
+   "ts": 1798444945,
+   "h": "财政部、税务总局发布关于明确契税有关事项的公告",
+   "ko": "재정부와 국가세무총국은 증서세 관련 사항을 명확히 하는 공고를 발표했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221597",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:02",
+   "ts": 1798444952,
+   "h": "美官员已与古巴沟通，称打击仅针对古巴局部目标",
+   "ko": "미국 관리들은 쿠바와 연락을 취해 이번 공격은 쿠바의 현지 목표만을 표적으로 삼을 것이라고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4633964.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:02",
+   "ts": 1798444958,
+   "h": "伊朗外交部发言人：美国在其信息中表示希望与伊朗直接对话，但不讨论海上封锁问题，这不是外交手段。",
+   "ko": "이란 외무부 대변인 : 미국은 서한에서 이란과 직접적인 대화를 희망한다고 밝혔지만 해상 봉쇄 문제는 논의하지 않습니다. 이것은 외교적 방법이 아니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5214629.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:03",
+   "ts": 1798445006,
+   "h": "白宫幕僚长：古巴领导人严重误判了形势",
+   "ko": "백악관 비서실장: 쿠바 지도자들은 상황을 심각하게 잘못 판단했다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6117660.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:03",
+   "ts": 1798445014,
+   "h": "机构：2026年第三季度晶圆代工2.0营收达1090亿美元",
+   "ko": "대행사: Foundry 2.0 매출은 2026년 3분기에 1,090억 달러에 달합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5215516.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:03",
+   "ts": 1798445018,
+   "h": "欧洲三大股指小幅高开，英国富时100指数开盘上涨0.28%，法国CAC40指数上涨0.02%，德国DAX指数上涨0.27%。",
+   "ko": "영국의 FTSE 100 지수는 0.28%, 프랑스의 CAC40 지수는 0.02%, 독일의 DAX 지수는 0.27% 상승하는 등 유럽 3대 주요 주식 지수는 소폭 상승세로 출발했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221598",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:03",
+   "ts": 1798445030,
+   "h": "欧洲三大股指小幅高开，英国富时100指数开盘上涨0.28%，法国CAC40指数上涨0.02%，德国DAX指数上涨0.27%。",
+   "ko": "영국의 FTSE 100 지수는 0.28%, 프랑스의 CAC40 지수는 0.02%, 독일의 DAX 지수는 0.27% 상승하는 등 유럽 3대 주요 주식 지수는 소폭 상승세로 출발했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0270908.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:04",
+   "ts": 1798445045,
+   "h": "意大利意法半导体和Technoprobe股价早盘下跌1.2%。",
+   "ko": "이탈리아 STMicroelectronics와 Technoprobe의 주가는 장 초반 1.2% 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6118338.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:04",
+   "ts": 1798445060,
+   "h": "特朗普将允许芯片限制法案通过，阿斯麦股价下跌2.5%。欧洲芯片股开盘普跌，跌幅0.1%至2.5%，英飞凌、意法半导体在列。",
+   "ko": "트럼프는 칩 제한 법안 통과를 허용할 예정이며, ASML 주가는 2.5% 하락했습니다. 유럽의 칩 주식은 일반적으로 개장 당시 0.1%에서 2.5%로 하락했으며, Infineon과 STMicroelectronics가 목록에 포함되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0271480.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:04",
+   "ts": 1798445097,
+   "h": "米兰上市的斯泰兰蒂斯股票早盘上涨2.2%。",
+   "ko": "밀라노 상장 Stellantis의 주가는 초반 거래에서 2.2% 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4636310.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:05",
+   "ts": 1798445143,
+   "h": "美国空军被曝对伊朗战事准备不足",
+   "ko": "미 공군, 이란과의 전쟁 준비가 부족했다고 폭로",
+   "u": "https://wallstreetcn.com/livenews/3221602",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:05",
+   "ts": 1798445144,
+   "h": "伊朗外交部发言人：如果他们想要外交，我们的书面提议仍然存在，这可以作为一个起点，从而达成合理的结果。",
+   "ko": "이란 외무부 대변인: 그들이 외교를 원한다면 우리의 서면 제안은 남아 있으며, 이는 합리적인 결과를 얻기 위한 출발점이 될 수 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4637067.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:06",
+   "ts": 1798445182,
+   "h": "2025年中国版权产业增加值占GDP7.48%",
+   "ko": "2025년 중국 저작권 산업의 부가가치는 GDP의 7.48%를 차지할 것이다.",
+   "u": "https://wallstreetcn.com/livenews/3221604",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:06",
+   "ts": 1798445190,
+   "h": "印尼总统：通过我们的效率、执法和转型措施，印尼盾将反弹。",
+   "ko": "인도네시아 대통령: 우리의 효율성, 집행 및 변화 조치를 통해 루피아는 반등할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4637629.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:08",
+   "ts": 1798445289,
+   "h": "Iran's foreign ministry spokesperson: If they want diplomacy, our written proposal is still existent, which can be a start that leads to a reasonable result",
+   "ko": "이란 외무부 대변인 \"그들이 외교를 원한다면 우리의 서면 제안은 여전히 존재하며, 이는 합리적인 결과로 이어지는 시작이 될 수 있다\"",
+   "u": "https://www.financialjuice.com/News/9908999/Irans-foreign-ministry-spokesperson-If-they-want-diplomacy-our-written-proposal-is-still-existent-which-can-be-a-start-that-leads-to-a-reasonable-result.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:08",
+   "ts": 1798445301,
+   "h": "市场监管总局部署开展元旦、春节期间食品安全“你点我检”活动",
+   "ko": "국가시장감독관리총국은 설날과 춘절 기간 동안 '클릭하면 확인하겠습니다' 식품 안전 캠페인을 전개합니다.",
+   "u": "https://wallstreetcn.com/livenews/3221606",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:08",
+   "ts": 1798445330,
+   "h": "顺络电子：目前公司部分产品中会使用到少量稀土元素",
+   "ko": "Sunlord Electronics: 현재 일부 회사 제품에는 소량의 희토류 원소가 사용됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6122081.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:09",
+   "ts": 1798445343,
+   "h": "港股收盘：恒生指数跌1.38%，恒生科技指数跌3.48%",
+   "ko": "홍콩 주식 마감: 항셍 지수 1.38% 하락, 항셍 기술 지수 3.48% 하락",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6122187.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:09",
+   "ts": 1798445360,
+   "h": "印度对华对叔丁基苯酚征收反倾销税",
+   "ko": "인도, 중국산 tert-부틸페놀에 반덤핑관세 부과",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4639612.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:09",
+   "ts": 1798445382,
+   "h": "印度对华五氟乙烷（HFC-125）征收反倾销税",
+   "ko": "인도, 중국산 펜타플루오로에탄(HFC-125)에 반덤핑 관세 부과",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5220433.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:09",
+   "ts": 1798445394,
+   "h": "印度继续对华HFC制冷剂产品征收反倾销税",
+   "ko": "인도는 중국 HFC 냉매 제품에 대해 반덤핑 관세를 계속 부과하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6122731.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:10",
+   "ts": 1798445400,
+   "h": "特拉维夫股指开盘下跌逾1%，此前以色列央行行长表示将于明年3月卸任；以色列新谢克尔兑美元小幅走低。",
+   "ko": "텔아비브 주가지수는 이스라엘 은행 총재가 내년 3월 사임하겠다고 발표한 이후 1% 이상 하락세를 보였습니다. 이스라엘 신셰켈은 미국 달러 대비 소폭 하락했습니다.",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "17:10",
+   "ts": 1798445416,
+   "h": "印度对华手机壳征收反倾销税",
+   "ko": "인도, 중국산 휴대전화 케이스에 반덤핑 관세 부과",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0275799.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:10",
+   "ts": 1798445442,
+   "h": "印度继续对华氢氟碳化物R-32征收反倾销税",
+   "ko": "인도는 중국산 불화탄소 R-32에 대해 계속해서 반덤핑 관세를 부과하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5221158.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:11",
+   "ts": 1798445464,
+   "h": "第十八届中国生物产业大会发布《中国生物经济发展报告2026》",
+   "ko": "제18차 중국 바이오산업 회의에서는 '2026년 중국 바이오경제 발전 보고서'를 발표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0276414.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:11",
+   "ts": 1798445469,
+   "h": "恒生指数收盘跌1.38%，恒生科技指数跌3.48%",
+   "ko": "항셍지수는 1.38% 하락했고, 항셍기술지수는 3.48% 하락했다.",
+   "u": "https://wallstreetcn.com/livenews/3221607",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:12",
+   "ts": 1798445563,
+   "h": "央行净投放380亿元护航跨年 红利低波ETF华泰柏瑞（512890）近20个交易日吸金超10亿",
+   "ko": "중앙은행은 섣달 그믐 날을 보호하기 위해 순 380억 위안을 투자했습니다. 배당 저변동성 ETF Huatai-Pineridge(512890)는 지난 20거래일 동안 10억 위안 이상을 유치했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5222735.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:13",
+   "ts": 1798445611,
+   "h": "美国网民质疑打击古巴行动",
+   "ko": "미국 네티즌, 쿠바 반대 조치에 의문 제기",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0278276.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:13",
+   "ts": 1798445639,
+   "h": "专家：两部门进一步明确土地使用权出让环节的契税政策 对居民购房没有影响",
+   "ko": "전문가: 두 부서는 토지 사용권 양도에 대한 증서세 정책을 더욱 명확히 했습니다. 이는 주민의 주택 구입에 영향을 미치지 않습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6125732.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:15",
+   "ts": 1798445753,
+   "h": "一名美国官员表示：“我们没有进入古巴领空。”",
+   "ko": "미국 관리는 \"우리는 쿠바 영공에 진입하지 않았다\"고 말했다. \"",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6127148.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:16",
+   "ts": 1798445769,
+   "h": "一名美国官员表示：“我们正在与古巴官员进行对话。”",
+   "ko": "미국 관리는 “쿠바 관계자들과 대화를 진행 중”이라고 말했다. \"",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5225160.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:16",
+   "ts": 1798445798,
+   "h": "两部门明确契税有关事项，是否会对企业和百姓产生影响？央视：公告针对的对象主要是房地产企业",
+   "ko": "두 부서가 증서세 관련 문제를 명확히 할 것인가, 이것이 기업과 국민에게 영향을 미칠 것인가? CCTV: 이번 발표는 주로 부동산 회사를 대상으로 합니다.",
+   "u": "https://wallstreetcn.com/livenews/3221613",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:17",
+   "ts": 1798445829,
+   "h": "US official to Fox: We are talking to Cuban officials”",
+   "ko": "미국 관리, 폭스에 “쿠바 관리들과 대화 중”",
+   "u": "https://www.financialjuice.com/News/9909007/US-official-to-Fox-We-are-talking-to-Cuban-officials.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:17",
+   "ts": 1798445844,
+   "h": "US official to Fox: We did not enter Cuban airspace",
+   "ko": "미국 관리, 폭스에 \"우리는 쿠바 영공에 진입하지 않았다\"",
+   "u": "https://www.financialjuice.com/News/9909010/US-official-to-Fox-We-did-not-enter-Cuban-airspace.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:17",
+   "ts": 1798445858,
+   "h": "寿司郎回应在上海成立公司：将承接上海及江浙地区业务",
+   "ko": "Sushilang은 상하이에 회사 설립에 응답했습니다. 상하이, 장쑤성 및 저장성 지역에서 사업을 수행할 예정입니다.",
+   "u": "https://wallstreetcn.com/livenews/3221614",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:17",
+   "ts": 1798445860,
+   "h": "自变量更新“衍进”平台，首次以MaaS向机器人厂商开放模型能力",
+   "ko": "독립변수 업데이트 '옌진' 플랫폼, MaaS 통해 로봇 제조사에 모델 역량 최초 공개",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0281319.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:19",
+   "ts": 1798445983,
+   "h": "市场监管总局发布2026年12月14日—12月20日无条件批准经营者集中案件列表。",
+   "ko": "국가시장감독관리총국은 2026년 12월 14일부터 12월 20일까지 무조건 승인된 사업 집중 사례 목록을 발표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0282943.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:20",
+   "ts": 1798446048,
+   "h": "美国为何此时对古巴发动打击？外媒分析：特朗普认为采取行动的政治机会窗口即将关闭",
+   "ko": "미국은 왜 이때 쿠바에 공격을 가했을까? 외신 분석: 트럼프는 조치를 취할 수 있는 정치적 기회의 창이 곧 닫힐 것으로 믿고 있다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4648261.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:21",
+   "ts": 1798446071,
+   "h": "芬兰总统斯图布表示，他与乌克兰总统泽连斯基通电话，谈及芬兰空军12月23日击落的俄罗斯导弹。",
+   "ko": "스텁 핀란드 대통령은 지난 12월 23일 핀란드 공군이 러시아 미사일을 격추한 것과 관련해 젤렌스키 우크라이나 대통령과 전화통화를 했다고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4648451.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:21",
+   "ts": 1798446105,
+   "h": "美联邦航空局暂时禁止美航班进入古巴空域",
+   "ko": "FAA, 미국 항공기 쿠바 영공 진입 잠정 금지",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5229620.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:21",
+   "ts": 1798446116,
+   "h": "“无人飞卡”HH-200完成500公里典型航程载物验证飞行",
+   "ko": "'무인비행카드' HH-200, 표준 항속거리 500km로 화물 검증 비행 완료",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6131986.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:22",
+   "ts": 1798446149,
+   "h": "自重返白宫以来，美国总统特朗普已下令美军在八个国家地区实施军事打击：索马里、伊拉克、也门、伊朗、叙利亚、尼日利亚、委内瑞拉和古巴。",
+   "ko": "트럼프 미국 대통령은 백악관으로 돌아온 뒤 미군에 소말리아, 이라크, 예멘, 이란, 시리아, 나이지리아, 베네수엘라, 쿠바 등 8개국에 대한 군사공격을 명령했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5230422.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:22",
+   "ts": 1798446153,
+   "h": "“无人飞卡”HH-200完成500公里典型航程载物验证飞行",
+   "ko": "'무인비행카드' HH-200, 표준 항속거리 500km로 화물 검증 비행 완료",
+   "u": "https://wallstreetcn.com/livenews/3221617",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:22",
+   "ts": 1798446159,
+   "h": "聚乳酸企业再度提价 涨价约500-1000元/吨",
+   "ko": "폴리유산 회사들은 톤당 약 500~1,000위안 정도 가격을 다시 인상합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4650005.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:22",
+   "ts": 1798446173,
+   "h": "美国为何此时对古巴发动打击？外媒分析：特朗普认为采取行动的政治机会窗口即将关闭",
+   "ko": "미국은 왜 이때 쿠바에 공격을 가했을까? 외신 분석: 트럼프는 조치를 취할 수 있는 정치적 기회의 창이 곧 닫힐 것으로 믿고 있다",
+   "u": "https://wallstreetcn.com/livenews/3221620",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:22",
+   "ts": 1798446174,
+   "h": "马来西亚表示将于周二宣布内阁改组。",
+   "ko": "말레이시아는 화요일에 내각 개편을 발표할 것이라고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0285780.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:23",
+   "ts": 1798446199,
+   "h": "恒宝股份今日跌7.30%，3家机构专用席位净买入5096.29万元",
+   "ko": "Hengbao 주가는 오늘 7.30% 하락했으며, 3개 기관이 전용 좌석을 509629만 위안 순매수했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0286124.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:23",
+   "ts": 1798446207,
+   "h": "据英国《卫报》报道，法新社驻古巴记者当天凌晨听到了6次爆炸声。（中新社）",
+   "ko": "영국 '가디언' 보도에 따르면 쿠바에 있는 AFP 기자들은 이날 이른 아침 6차례의 폭발음을 들었다. (중국 뉴스 서비스)",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0286313.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:25",
+   "ts": 1798446327,
+   "h": "大华继显：年末交投清淡，美国打击古巴对市场冲击",
+   "ko": "UOB Kay Hian: 연말에 거래가 적었고 미국의 쿠바 단속이 시장에 영향을 미쳤습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6135357.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:25",
+   "ts": 1798446335,
+   "h": "2026贺岁档总票房破16亿",
+   "ko": "2026년 설 시즌 전체 박스오피스 16억 돌파",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0288349.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:26",
+   "ts": 1798446370,
+   "h": "美国总统特朗普将于周一9:30（北京时间22:30）就古巴问题举行新闻发布会。",
+   "ko": "트럼프 미국 대통령은 24일 오전 9시 30분(베이징 시간 22시 30분) 쿠바 문제에 대한 기자회견을 갖는다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0288831.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:27",
+   "ts": 1798446432,
+   "h": "美媒：美官员称“正在与古巴官员对话”",
+   "ko": "미국 언론: 미국 관리들은 \"쿠바 관리들과 대화 중\"이라고 밝혔습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221622",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:27",
+   "ts": 1798446440,
+   "h": "地缘紧张从伊朗蔓延至古巴，油价持稳",
+   "ko": "지정학적 긴장이 이란에서 쿠바로 확산되면서 유가는 안정세를 보이고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4654257.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:28",
+   "ts": 1798446511,
+   "h": "娃哈哈下沙基地复工首日:大批员工聚集门口，称前期赔偿及后续保障尚未谈好",
+   "ko": "와하하 시아샤 기지 작업 재개 첫날: 많은 직원들이 문 앞에 모여 예비 보상과 후속 보장에 대한 협상이 아직 이루어지지 않았다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0290826.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:29",
+   "ts": 1798446569,
+   "h": "收录图书12万种 《全国总书目》重启编纂出版",
+   "ko": "12만종의 단행본을 담은 '국립종합서지' 편찬과 출판을 재개하다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0291486.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:30",
+   "ts": 1798446602,
+   "h": "新凤鸣：拟90.55万美元出售泰昆石化15%股权退出印尼项目",
+   "ko": "Xinfengming: 인도네시아 프로젝트 종료를 위해 Taikun Petrochemical 지분 15%를 US$905,500에 매각할 계획",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6138951.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:30",
+   "ts": 1798446616,
+   "h": "中国香港11月进口年率 36.9%，前值56.20%。",
+   "ko": "11월 중국 홍콩의 연간 수입률은 36.9%로 전월 56.20%보다 크게 높아졌다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0291935.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:30",
+   "ts": 1798446620,
+   "h": "在岸人民币兑美元北京时间16:30官方收报6.6842，较上一交易日官方收盘价跌2点，较上日夜盘收盘跌33点。",
+   "ko": "미국 달러 대비 역내 위안화 환율은 베이징 시간 16시 30분 6.6842에 공식적으로 마감했습니다. 이는 전 거래일 공식 종가보다 2포인트 낮고, 전일 밤 종가보다 33포인트 낮은 수치입니다.",
+   "u": "https://wallstreetcn.com/livenews/3221626",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:30",
+   "ts": 1798446627,
+   "h": "新版《生物降解塑料购物袋》国标2027年1月1日起实施",
+   "ko": "국가 표준 \"생분해성 플라스틱 쇼핑백\"의 새 버전이 2027년 1월 1일에 시행됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4656509.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:30",
+   "ts": 1798446648,
+   "h": "香港11月贸易逆差为364亿港元，预估为逆差229亿港元。",
+   "ko": "홍콩의 11월 무역적자는 364억 홍콩달러로 추산 적자 229억 홍콩달러에 비해 크게 늘었다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4656851.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:30",
+   "ts": 1798446650,
+   "h": "在岸人民币兑美元收盘报6.68425，较上一交易日下降2点。",
+   "ko": "역내 위안화는 미국 달러 대비 전 거래일보다 2포인트 하락한 6.68425로 마감했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6139614.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:31",
+   "ts": 1798446694,
+   "h": "大华继显：年底交易清淡 美国袭击古巴料对市场造成更大冲击",
+   "ko": "UOB Kay Hian: 연말 거래가 적음",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0293075.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:32",
+   "ts": 1798446720,
+   "h": "DeepSeek研究员：不能“大睡”，今年来了很多华为卡",
+   "ko": "DeepSeek 연구원: \"잠\"이 안 옵니다. 올해 화웨이 카드가 많이 나올 것입니다.",
+   "u": "https://wallstreetcn.com/livenews/3221629",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:32",
+   "ts": 1798446746,
+   "h": "国务院关税税则委员会发布关于2027年关税调整方案的公告",
+   "ko": "국무원 관세위원회는 2027년 관세 조정 계획을 발표했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4658189.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:33",
+   "ts": 1798446803,
+   "h": "明年起我国将调整部分商品关税税率税目",
+   "ko": "중국은 내년부터 일부 상품의 관세율과 세금 항목을 조정할 예정이다.",
+   "u": "https://wallstreetcn.com/livenews/3221632",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:34",
+   "ts": 1798446854,
+   "h": "美国标普500指数期货下跌0.5%，纳斯达克100指数期货下跌1.1%，道指期货下跌0.2%。",
+   "ko": "미국 S&P 500 선물은 0.5%, 나스닥 100 선물은 1.1%, 다우 선물은 0.2% 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqc4659642.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:34",
+   "ts": 1798446893,
+   "h": "意大利外长塔亚尼表示，希望古巴局势不会升级。",
+   "ko": "타자니 이탈리아 외무장관은 쿠바 상황이 악화되지 않기를 희망한다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6142873.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:37",
+   "ts": 1798447020,
+   "h": "特朗普表示，美国“不打算”再次打击古巴。",
+   "ko": "트럼프 대통령은 미국이 쿠바를 다시 공격할 계획이 없다고 말했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6144284.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:37",
+   "ts": 1798447047,
+   "h": "美国总统特朗普表示，预计不会对古巴实施进一步打击。",
+   "ko": "트럼프 미국 대통령은 쿠바에 대한 추가 공격을 기대하지 않는다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0297421.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:38",
+   "ts": 1798447127,
+   "h": "Trump: The US is not looking to strike Cuba again - WSJ",
+   "ko": "트럼프: 미국은 쿠바를 다시 공격할 생각이 없다 - WSJ",
+   "u": "https://www.financialjuice.com/News/9909028/Trump-The-US-is-not-looking-to-strike-Cuba-again---WSJ.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:39",
+   "ts": 1798447157,
+   "h": "特朗普表示，美国“不打算”再次打击古巴。（华尔街日报）",
+   "ko": "트럼프 대통령은 미국이 쿠바를 다시 공격할 계획이 없다고 말했다. (월스트리트저널)",
+   "u": "https://wallstreetcn.com/livenews/3221636",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:39",
+   "ts": 1798447174,
+   "h": "特朗普称美国 “无意” 再次打击古巴",
+   "ko": "트럼프 “미국, 쿠바 다시 공격할 생각 없다”",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4532432.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:40",
+   "ts": 1798447236,
+   "h": "美国总统特朗普警告称，如果古巴试图报复，美国的姿态可能会改变。特朗普表示：“如果出现回应，而本不该有回应。”",
+   "ko": "도널드 트럼프 미국 대통령은 쿠바가 보복을 시도하면 미국의 태도가 바뀔 수 있다고 경고했다. 트럼프 대통령은 \"대응이 있다면 대응도 있어서는 안 된다\"고 말했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5113772.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:41",
+   "ts": 1798447263,
+   "h": "明年起我国将调整部分商品关税税率税目",
+   "ko": "중국은 내년부터 일부 상품의 관세율과 세금 항목을 조정할 예정이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6016290.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:42",
+   "ts": 1798447332,
+   "h": "Trump cautioned that the US' posture could change if Cuba attempted to retaliate. If there is a response, which there shouldn't be - WSJ",
+   "ko": "트럼프 대통령은 쿠바가 보복을 시도하면 미국의 태도가 바뀔 수 있다고 경고했다. 있어서는 안되는 응답이 있다면 - WSJ",
+   "u": "https://www.financialjuice.com/News/9909029/Trump-cautioned-that-the-US-posture-could-change-if-Cuba-attempted-to-retaliate-If-there-is-a-response-which-there-shouldnt-be---WSJ.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:42",
+   "ts": 1798447356,
+   "h": "Iran's state TV cites a security official as saying that a letter from the US requesting negotiations with Iran was sent to Iran through Qatar, the UAE, and Iraq",
+   "ko": "이란 국영 TV는 보안 관계자를 인용해 미국이 이란과의 협상을 요청하는 서한을 카타르, UAE, 이라크를 거쳐 이란으로 보냈다고 전했다.",
+   "u": "https://www.financialjuice.com/News/9909030/Irans-state-TV-cites-a-security-official-as-saying-that-a-letter-from-the-US-requesting-negotiations-with-Iran-was-sent-to-Iran-through-Qatar-the-UAE-and-Iraq.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:42",
+   "ts": 1798447369,
+   "h": "古巴驻外使团谴责美国侵略行动",
+   "ko": "해외 쿠바 대표단, 미국의 침략 비난",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4535111.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:42",
+   "ts": 1798447377,
+   "h": "古巴副外长：为了祖国，不惜牺牲",
+   "ko": "쿠바 외무차관 \"조국을 위해 희생은 주저하지 않을 것\"",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5115801.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:43",
+   "ts": 1798447389,
+   "h": "伊朗国家电视台援引一名安全官员的话报道，如果伊朗提出的七项条件得到满足，谈判将启动，霍尔木兹海峡也将重新开放。",
+   "ko": "이란 국영TV는 보안 관계자의 말을 인용해 이란이 제안한 7가지 조건이 충족되면 협상이 시작되고 호르무즈 해협이 재개될 것이라고 전했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4535376.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:43",
+   "ts": 1798447396,
+   "h": "古巴副外长：为了祖国，不惜牺牲",
+   "ko": "쿠바 외무차관 \"조국을 위해 희생은 주저하지 않을 것\"",
+   "u": "https://wallstreetcn.com/livenews/3221637",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:43",
+   "ts": 1798447409,
+   "h": "Iran's state TV citing security official: Negotiations will begin, and the Strait of Hormuz will be reopened if Iran's seven conditions are met",
+   "ko": "이란 국영TV는 안보 관계자를 인용해 \"이란의 7가지 조건이 충족되면 협상이 시작되고 호르무즈 해협이 재개될 것\"이라고 말했다.",
+   "u": "https://www.financialjuice.com/News/9909031/Irans-state-TV-citing-security-official-Negotiations-will-begin-and-the-Strait-of-Hormuz-will-be-reopened-if-Irans-seven-conditions-are-met.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:44",
+   "ts": 1798447444,
+   "h": "星展银行：美国袭击古巴影响料短暂 外汇市场仍受货币政策驱动",
+   "ko": "DBS 은행: 쿠바에 대한 미국의 공격이 미치는 영향은 단기적일 것으로 예상되며 외환 시장은 여전히 통화 정책에 의해 좌우됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4536159.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:45",
+   "ts": 1798447533,
+   "h": "Virtus获得4.75亿美元融资，用于刚果矿山项目。",
+   "ko": "Virtus는 콩고 광산 프로젝트 자금 조달로 4억 7,500만 달러를 받았습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0173126.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:45",
+   "ts": 1798447546,
+   "h": "据伊朗国家电视台：一名安全官员的话报道称，如果伊朗提出的七项条件得到满足，谈判将启动，霍尔木兹海峡也将重新开放。",
+   "ko": "이란 국영TV에 따르면 한 보안 관계자는 이란이 제안한 7가지 조건이 충족되면 협상이 시작되고 호르무즈 해협이 재개될 것이라고 보도했다.",
+   "u": "https://wallstreetcn.com/livenews/3221657",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:47",
+   "ts": 1798447656,
+   "h": "美国总统特朗普表示，古巴拥有“很多鱼雷，而且都是大家伙”。",
+   "ko": "트럼프 미국 대통령은 쿠바가 \"많은 어뢰를 보유하고 있고 그것들은 크다\"고 말했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5120037.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:47",
+   "ts": 1798447662,
+   "h": "香港11月进出口货值均录得按年升幅",
+   "ko": "11월 홍콩의 수출입 금액은 모두 전년 대비 증가세를 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0175114.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:47",
+   "ts": 1798447667,
+   "h": "Trump administration expected to hold news briefing on US strike in Cuba on Monday morning from Mar-a-Lago - US official",
+   "ko": "트럼프 행정부는 월요일 아침 마라라고에서 미국의 쿠바 공습에 대한 뉴스 브리핑을 가질 것으로 예상됩니다 - 미국 관리",
+   "u": "https://www.financialjuice.com/News/9909040/Trump-administration-expected-to-hold-news-briefing-on-US-strike-in-Cuba-on-Monday-morning-from-Mar-a-Lago---US-official.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:48",
+   "ts": 1798447682,
+   "h": "美国总统特朗普表示，美国在今晚对古巴的袭击中投下了32枚精确制导炸弹。",
+   "ko": "트럼프 미국 대통령은 오늘 밤 쿠바에 대한 공격에서 미국이 정밀 유도 폭탄 32기를 투하했다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5120371.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:48",
+   "ts": 1798447684,
+   "h": "Trump tells Fox Cuba had ‘a lot of torpedoes and big ones'",
+   "ko": "트럼프, 폭스 쿠바에 '많은 어뢰와 큰 어뢰' 보유",
+   "u": "https://www.financialjuice.com/News/9909041/Trump-tells-Fox-Cuba-had-a-lot-of-torpedoes-and-big-ones.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:48",
+   "ts": 1798447709,
+   "h": "印度对华印制电路板工具征收反倾销税",
+   "ko": "인도, 중국산 인쇄회로기판 공구에 반덤핑 관세 부과",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0175771.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:48",
+   "ts": 1798447715,
+   "h": "美国总统特朗普表示，对古巴的打击不涉及地面部队。",
+   "ko": "트럼프 미국 대통령은 쿠바에 대한 공격에는 지상군이 참여하지 않을 것이라고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0175850.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:48",
+   "ts": 1798447729,
+   "h": "Trump: The strike on Cuba does not involve ground troops - NYT",
+   "ko": "트럼프 \"쿠바 공습에 지상군 개입 없어\" - NYT",
+   "u": "https://www.financialjuice.com/News/9909042/Trump-The-strike-on-Cuba-does-not-involve-ground-troops---NYT.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:48",
+   "ts": 1798447732,
+   "h": "美国国务卿鲁比奥正与古巴领导层沟通，以控制局势。",
+   "ko": "루비오 미국 국무장관은 상황 통제를 위해 쿠바 지도부와 소통하고 있다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4540479.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:49",
+   "ts": 1798447773,
+   "h": "香港11月进出口货值均录得按年升幅",
+   "ko": "11월 홍콩의 수출입 금액은 모두 전년 대비 증가세를 기록했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221642",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:49",
+   "ts": 1798447788,
+   "h": "特朗普表示，对古巴的打击不涉及地面部队。（纽约时报）",
+   "ko": "트럼프 대통령은 쿠바에 대한 공격에는 지상군이 참여하지 않을 것이라고 말했다. (뉴욕타임스)",
+   "u": "https://wallstreetcn.com/livenews/3221643",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:50",
+   "ts": 1798447852,
+   "h": "汉桑科技：2026年1-9月净利同比降30.52% 部分募投项目延期",
+   "ko": "한상기술 : 2026년 1~9월 당기순이익 전년 동기 대비 30.52% 감소, 일부 투자사업 연기",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6024886.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:50",
+   "ts": 1798447853,
+   "h": "当被问及古巴接下来可能发生什么时，特朗普表示：“在这件事上，我们认为有一些人能够胜任。但你仍然需要有人进入并治理国家。看看多年前伊拉克发生的情况，当时没有合适的人接管，问题不断恶化，最终演变成了‘伊斯兰国’。”",
+   "ko": "트럼프 대통령은 쿠바에서 다음에 무슨 일이 일어날지 묻는 질문에 \"이 문제에 있어서 일을 할 수 있는 사람이 있다고 생각한다. 하지만 여전히 들어와 나라를 운영할 사람이 필요하다\"고 말했다. \"수년 전 이라크에서 무슨 일이 일어났는지 보세요. 그 때 인수할 적합한 사람이 없었고 문제는 악화되어 결국 '이슬람 국가'로 변했습니다.\"",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5122732.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:50",
+   "ts": 1798447854,
+   "h": "以军称在加沙地带打死多名武装人员",
+   "ko": "이스라엘군, 가자지구에서 많은 무장세력 사살했다고 주장",
+   "u": "https://wallstreetcn.com/livenews/3221646",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:51",
+   "ts": 1798447918,
+   "h": "特朗普将就打击古巴开新闻发布会",
+   "ko": "트럼프, 쿠바 공격 관련 기자회견",
+   "u": "https://wallstreetcn.com/livenews/3221647",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:52",
+   "ts": 1798447924,
+   "h": "美国国务卿鲁比奥正与古巴领导层沟通，以控制局势。（福克斯新闻）",
+   "ko": "루비오 미국 국무장관은 상황 통제를 위해 쿠바 지도부와 소통하고 있다. (폭스뉴스)",
+   "u": "https://wallstreetcn.com/livenews/3221648",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:52",
+   "ts": 1798447926,
+   "h": "美国总统特朗普表示，古巴领导人“早就知道会这样”。",
+   "ko": "트럼프 미국 대통령은 쿠바 지도자들이 \"이런 일이 일어날 것을 알고 있었다\"고 말했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0178767.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:52",
+   "ts": 1798447953,
+   "h": "特朗普：美军空袭哈瓦那前数小时已通知古巴领导层",
+   "ko": "트럼프 \"미국, 하바나 공습 몇 시간 전에 쿠바 지도부에 통보\"",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5124315.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:53",
+   "ts": 1798447987,
+   "h": "当被问及古巴接下来可能发生什么时，特朗普表示：“在这种情况下，我们认为有些人会做得很好。”",
+   "ko": "트럼프 대통령은 앞으로 쿠바에서 어떤 일이 일어날지 묻는 질문에 \"이 경우 일부 사람들이 일을 잘할 것이라고 생각한다\"고 말했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0179782.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:53",
+   "ts": 1798447994,
+   "h": "汇丰控股12月24日斥资3080万港元回购25万股股票。",
+   "ko": "HSBC 홀딩스는 12월 24일 3,080만 홍콩달러를 지출해 250,000주를 재매입했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4544325.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:53",
+   "ts": 1798447996,
+   "h": "美国禁止美客机进入古巴领空",
+   "ko": "미국, 미국 여객기 쿠바 영공 진입 금지",
+   "u": "https://wallstreetcn.com/livenews/3221649",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:53",
+   "ts": 1798448020,
+   "h": "The US was in touch with Cuba leaders hours before strikes - WSJ citing phone interview with Trump",
+   "ko": "미국은 공격 몇 시간 전에 쿠바 지도자들과 접촉했다 - WSJ, 트럼프와의 전화 인터뷰 인용",
+   "u": "https://www.financialjuice.com/News/9909043/The-US-was-in-touch-with-Cuba-leaders-hours-before-strikes---WSJ-citing-phone-interview-with-Trump.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:54",
+   "ts": 1798448061,
+   "h": "华侨银行已临时加强反欺诈安全措施。",
+   "ko": "OCBC 은행은 사기 방지 보안 조치를 일시적으로 강화했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5125954.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:54",
+   "ts": 1798448065,
+   "h": "*ST华西：公司股票存在多重终止上市风险",
+   "ko": "*ST Huaxi: 해당 회사의 주식은 상장폐지의 여러 위험을 안고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5126009.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:54",
+   "ts": 1798448070,
+   "h": "福莱特：拟由间接子公司FLAT SOLAR (FZC)在阿曼杜库姆经济特区投资建设年产125万吨光伏玻璃生产基地",
+   "ko": "FLAT SOLAR(FZC)는 간접자회사 FLAT SOLAR(FZC)를 통해 오만 두쿰 경제특구에 연산 125만톤 규모의 태양광유리 생산기지 건설에 투자할 예정이다.",
+   "u": "https://wallstreetcn.com/livenews/3221653",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:55",
+   "ts": 1798448109,
+   "h": "特朗普称不打算再次打击古巴",
+   "ko": "트럼프 \"다시는 쿠바 공격하지 않을 것\"",
+   "u": "https://wallstreetcn.com/livenews/3221654",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:57",
+   "ts": 1798448251,
+   "h": "影石创新：拟使用超募资金1.05亿元投资新建“新一代影像硬件平台研发项目”，围绕可换镜头微单相机研发项目和新一代消费级手持云台相机研发项目两个方向开展研发，达到预定可使用状态时间为2028年7月。",
+   "ko": "Shadowstone Innovation: 1억 5백만 위안의 모금 자금을 사용하여 새로운 \"차세대 이미징 하드웨어 플랫폼 연구 개발 프로젝트\"에 투자할 계획입니다. 이 프로젝트는 교환식 렌즈 미러리스 카메라 연구 개발 프로젝트와 차세대 소비자급 핸드헬드 짐벌 카메라 연구 개발 프로젝트라는 두 가지 방향으로 진행됩니다. 예정된 사용 가능 상태에 도달하는 시간은 2028년 7월입니다.",
+   "u": "https://wallstreetcn.com/livenews/3221656",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:58",
+   "ts": 1798448325,
+   "h": "广期所：2027年元旦节休市期间，各品种期货合约涨跌停板幅度和交易保证金标准保持不变。请各会员单位做好对客户的风险提示工作，加强市场风险防范，确保市场平稳运行。",
+   "ko": "광저우 선물 거래소: 2027년 설 연휴 동안 다양한 선물 계약의 가격 한도 및 거래 마진 기준은 변경되지 않습니다. 모든 회원 단위는 고객에게 위험 경고를 제공하고 시장 위험 예방을 강화하며 시장의 원활한 운영을 보장하기 위해 최선을 다할 것을 요청합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5129111.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:59",
+   "ts": 1798448373,
+   "h": "特朗普称古巴“准备对话”。",
+   "ko": "트럼프 대통령은 쿠바가 \"대화할 준비가 돼 있다\"고 말했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5129512.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1798448416,
+   "h": "瑞士央行：12月25日当周国内活期存款为4347亿瑞士法郎。",
+   "ko": "스위스 국립은행: 12월 25일 주간 국내 요구불 예금은 4,347억 스위스 프랑이었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6032023.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1798448442,
+   "h": "中国央行：为保持银行体系流动性充裕，2026年12月29日，中国人民银行将以固定数量、利率招标、多重价位中标方式开展2000亿元7天期逆回购操作。",
+   "ko": "중국 중앙은행: 은행 시스템의 충분한 유동성을 유지하기 위해 2026년 12월 29일 중국인민은행은 고정 수량, 이자율 입찰, 다중 낙찰 입찰을 통해 2,000억 위안의 7일 역환매 작업을 수행합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5130298.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1798448450,
+   "h": "美股盘前：“七姐妹”普跌",
+   "ko": "미국 주식 시장 전 : '세븐 시스터즈'는 전반적으로 하락",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4549864.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1798448450,
+   "h": "美股光通信股盘前普跌",
+   "ko": "미국 광통신 주식은 시장 개장 전에 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0185435.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1798448450,
+   "h": "美股算力云相关股票盘前普跌",
+   "ko": "미국 컴퓨팅 파워 클라우드 관련 주식은 시장 개장 전에 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4549857.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1798448450,
+   "h": "美股太空概念股盘前普跌",
+   "ko": "미국 우주 개념 주식은 시장 개장 전에 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6032595.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1798448450,
+   "h": "美股存储板块盘前普跌",
+   "ko": "미국 주식 저장 부문은 개장 전에 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5130425.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1798448450,
+   "h": "美股生物科技板块盘前普涨",
+   "ko": "미국 생명공학주, 시판 전 상승세",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5130423.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1798448451,
+   "h": "克里姆林宫一名记者援引克里姆林宫一名官员的话报道，俄罗斯称美国对古巴的打击是“无端侵略行为”。",
+   "ko": "러시아는 미국의 쿠바 공격을 \"도발되지 않은 침략 행위\"라고 불렀다고 크렘린궁 기자가 크렘린궁 관계자의 말을 인용해 전했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6032621.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:01",
+   "ts": 1798448461,
+   "h": "古巴驻西班牙大使在接受Cadena SER电台采访时称，美国的打击是“彻头彻尾的犯罪行为”。",
+   "ko": "카데나 SER 라디오와의 인터뷰에서 스페인 주재 쿠바 대사는 미국의 탄압이 \"완전한 범죄 행위\"라고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6032780.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:01",
+   "ts": 1798448467,
+   "h": "工信部：前11个月电信业务收入累计完成1.57万亿元 同比下降2.8%",
+   "ko": "공업정보화부: 첫 11개월간 통신사업 수익은 1조 5700억 위안으로 전년 대비 2.8% 감소했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5130681.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:01",
+   "ts": 1798448478,
+   "h": "美国总统特朗普表示，美国准备与古巴进行对话。",
+   "ko": "트럼프 미국 대통령은 미국이 쿠바와 대화할 준비가 돼 있다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5130868.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:01",
+   "ts": 1798448482,
+   "h": "美股中概股盘前普跌，百济神州跌6%",
+   "ko": "미국 중국 컨셉주는 일반적으로 시장 개장 전에 하락했으며 BeiGene은 6% 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6033079.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:01",
+   "ts": 1798448500,
+   "h": "科伦坡全股指数收盘下跌0.4%，报20701.34点。",
+   "ko": "콜롬보 전체주 지수는 0.4% 하락한 20,701.34포인트로 마감했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5131253.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:01",
+   "ts": 1798448506,
+   "h": "特朗普称美国军事打击后 古巴“准备谈判”",
+   "ko": "트럼프 \"쿠바, 美 군사공격 이후 협상할 준비 됐다\"",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4550768.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:01",
+   "ts": 1798448515,
+   "h": "美股盘前，科技股普跌，英伟达跌超2%，SK海力士跌超3%，闪迪跌超4%。网络安全公司盘前走低，Cloudflare跌近4%，派拓网络跌近2%，飞塔信息跌超1%。",
+   "ko": "미국 주식시장 개장 전 엔비디아는 2% 이상, SK하이닉스는 3% 이상, 샌디스크는 4% 이상 하락하는 등 기술주는 전반적으로 하락했다. 네트워크 보안 기업은 시장이 열리기 전에 하락했는데, Cloudflare는 거의 4% 하락했고, Palo Alto Networks는 거의 2% 하락했으며, Fortinet Information은 1% 이상 하락했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221663",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:02",
+   "ts": 1798448566,
+   "h": "古巴通信部谴责美国的袭击。该部在社交媒体发文称，此次打击违反国际法，并要求尊重古巴主权。",
+   "ko": "쿠바 통신부는 미국의 공격을 비난했다. 외교부는 소셜미디어에 이번 공습이 국제법을 위반했으며 쿠바의 주권을 존중할 것을 촉구했다고 게시했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6034600.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:02",
+   "ts": 1798448573,
+   "h": "国务院办公厅印发《全民科学素质行动规划纲要实施方案》",
+   "ko": "국무원 총판공판부는 '국가 과학 소양 실천 계획 실시 계획 대강'을 발표했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5132547.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:03",
+   "ts": 1798448584,
+   "h": "US ready to engage in talks with Cuba - Trump tells Politico",
+   "ko": "미국은 쿠바와 대화할 준비가 되어 있다 - 트럼프는 폴리티코에 말했다",
+   "u": "https://www.financialjuice.com/News/9909051/US-ready-to-engage-in-talks-with-Cuba---Trump-tells-Politico.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:03",
+   "ts": 1798448593,
+   "h": "英国国家电网数据显示，英国Heysham 2-7核反应堆已停运。",
+   "ko": "British National Grid의 데이터에 따르면 영국의 Heysham 2-7 원자로가 폐쇄되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4552273.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:03",
+   "ts": 1798448623,
+   "h": "中国央行：2026年12月29日，中国人民银行将以固定数量、利率招标、多重价位中标方式开展2000亿元7天期逆回购操作。",
+   "ko": "중국 중앙은행: 2026년 12월 29일 중국인민은행은 고정 수량, 이자율 입찰, 다중 낙찰 입찰을 통해 2000억 위안의 7일 역환매 작업을 실시합니다.",
+   "u": "https://wallstreetcn.com/livenews/3221662",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:04",
+   "ts": 1798448644,
+   "h": "12月第4周生猪和猪肉价格总体稳定",
+   "ko": "12월 넷째주 생돼지 및 돼지고기 가격은 전반적으로 안정세를 보임",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5133712.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:04",
+   "ts": 1798448662,
+   "h": "俄罗斯提醒在古公民避开政府和军事建筑",
+   "ko": "러시아는 고대에 시민들에게 정부 및 군사 건물을 피하라고 경고했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6036141.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:04",
+   "ts": 1798448674,
+   "h": "在被问及古巴接下来可能发生什么时，特朗普称：“就此事而言，我们觉得会有一些人能够胜任。” （CCTV国际时讯）",
+   "ko": "트럼프 대통령은 쿠바에서 앞으로 어떤 일이 일어날지 묻는 질문에 \"이 문제에 관한 한 그 일을 할 수 있는 사람이 있을 것이라고 생각한다\"고 말했다. (CCTV국제뉴스)",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4553591.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:05",
+   "ts": 1798448712,
+   "h": "国务院办公厅印发《全民科学素质行动规划纲要实施方案》",
+   "ko": "국무원 총판공판부는 '국가 과학 소양 실천 계획 실시 계획 대강'을 발표했다.",
+   "u": "https://wallstreetcn.com/livenews/3221666",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:05",
+   "ts": 1798448712,
+   "h": "马来西亚KLCI指数收盘上涨0.8%，报1559.61点。",
+   "ko": "말레이시아 KLCI 지수는 0.8% 상승한 1,559.61포인트로 마감했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0189561.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:05",
+   "ts": 1798448754,
+   "h": "伊朗外交部发言人巴加埃表示，除非制裁问题得到解决，否则与美国的直接谈判毫无意义。",
+   "ko": "바가에이 이란 외무부 대변인은 제재 문제가 해결되지 않는 한 미국과의 직접 협상은 의미가 없다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6037407.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:06",
+   "ts": 1798448793,
+   "h": "特朗普称古巴领导人早知将遭袭",
+   "ko": "트럼프 \"쿠바 지도자들은 자신들이 공격받을 것이라는 걸 알고 있었다\"",
+   "u": "https://wallstreetcn.com/livenews/3221667",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:06",
+   "ts": 1798448795,
+   "h": "古巴驻西班牙大使谴责美方对古发动袭击",
+   "ko": "스페인 주재 쿠바대사, 미국의 쿠바 공격 비난",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6037988.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:06",
+   "ts": 1798448803,
+   "h": "古巴表示，美国军事打击违反国际法。",
+   "ko": "쿠바는 미국의 군사공격이 국제법을 위반했다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5135933.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:07",
+   "ts": 1798448851,
+   "h": "古巴驻西班牙大使谴责美方对古发动袭击",
+   "ko": "스페인 주재 쿠바대사, 미국의 쿠바 공격 비난",
+   "u": "https://wallstreetcn.com/livenews/3221668",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:08",
+   "ts": 1798448916,
+   "h": "俄罗斯总统普京在莫斯科会见斯洛伐克总理菲佐。",
+   "ko": "블라디미르 푸틴 러시아 대통령이 모스크바에서 피조 슬로바키아 총리를 만났다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0192199.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:08",
+   "ts": 1798448925,
+   "h": "卡洛斯·阿尔苏加赖（Carlos Alzugaray）是一名身处哈瓦那的分析人士，他表示，袭击发生时自己一直醒着，哈瓦那市内仍然保持平静。他在从古巴首都发出的消息中说：“我什么也没听到，也没有听到任何警报声，或看到巡逻车、救护车和消防车出动。”",
+   "ko": "하바나의 분석가인 카를로스 알주가라이(Carlos Alzugaray)는 공격이 일어났을 때 깨어 있었으며 하바나는 침착함을 유지했다고 말했습니다. 그는 쿠바 수도에서 보낸 메시지에서 \"아무 것도 듣지 못했고 사이렌도 듣지 못했고 순찰차, 구급차, 소방차도 보지 못했다\"고 말했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4556731.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:08",
+   "ts": 1798448939,
+   "h": "泄密、违规做求职辅导，字节跳动三季度辞退86名员工",
+   "ko": "ByteDance는 정보 유출 및 불법 구직 코칭으로 인해 3분기에 86명의 직원을 해고했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221669",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:09",
+   "ts": 1798448960,
+   "h": "克里姆林宫一名官员表示，美国对古巴的打击可能在一定程度上影响俄美关系。",
+   "ko": "크렘린궁 관계자는 미국의 쿠바 공격이 러시아-미국 관계에 영향을 미칠 수 있다고 말했다. 어느 정도 관계.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4557149.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:09",
+   "ts": 1798448993,
+   "h": "伊朗：已于三周前通过中间人收到美方信息。关于（双方）谈判暂无重大进展。（彭博）",
+   "ko": "이란: 3주 전에 중개자를 통해 미국으로부터 정보를 받았습니다. (양측 모두) 협상에 큰 진전이 없었습니다. (블룸버그)",
+   "u": "https://wallstreetcn.com/livenews/3221670",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:10",
+   "ts": 1798449001,
+   "h": "Trump: Cuba is ‘ready to talk’ following US military strikes - Politico",
+   "ko": "트럼프 \"쿠바, 美 군사공격 이후 '대화할 준비 돼 있다'\" - 폴리티코",
+   "u": "https://www.financialjuice.com/News/9909052/Trump-Cuba-is-ready-to-talk-following-US-military-strikes---Politico.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:10",
+   "ts": 1798449001,
+   "h": "保诚美股盘前跌超26%",
+   "ko": "푸르덴셜 미국 증시는 개장 전 26% 이상 하락했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4557682.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:10",
+   "ts": 1798449014,
+   "h": "消息称台积电正在构建CoPoS供应链 与多家供应商开展工艺测试",
+   "ko": "TSMC는 CoPoS 공급망을 구축하고 여러 공급업체와 공정 테스트를 진행 중인 것으로 알려졌다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0193405.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:10",
+   "ts": 1798449017,
+   "h": "Iran: No extraordinary development with regard to talks",
+   "ko": "이란: 회담과 관련하여 특별한 진전은 없습니다",
+   "u": "https://www.financialjuice.com/News/9909053/Iran-No-extraordinary-development-with-regard-to-talks.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:10",
+   "ts": 1798449032,
+   "h": "Kremlin aide: US strike on Cuba could affect Russia-US relations to some degree",
+   "ko": "크렘린 보좌관 \"쿠바에 대한 미국의 공격은 러시아-미국 관계에 어느 정도 영향을 미칠 수 있습니다\"",
+   "u": "https://www.financialjuice.com/News/9909054/Kremlin-aide-US-strike-on-Cuba-could-affect-Russia-US-relations-to-some-degree.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:11",
+   "ts": 1798449070,
+   "h": "华宏科技：股票交易异常波动 无应披露未披露重大事项",
+   "ko": "화홍테크놀로지(Huahong Technology): 비정상적인 주식 거래 변동, 공개해야 할 주요 미공개 사항 없음",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6041396.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:11",
+   "ts": 1798449075,
+   "h": "特朗普称古巴准备谈判",
+   "ko": "트럼프 \"쿠바, 협상할 준비 돼 있다\"",
+   "u": "https://wallstreetcn.com/livenews/3221658",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:12",
+   "ts": 1798449130,
+   "h": "波兰对美国与古巴之间的军事紧张局势表示担忧。",
+   "ko": "폴란드는 미국과 쿠바 사이의 군사적 긴장에 대해 우려를 표명했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0195004.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:12",
+   "ts": 1798449160,
+   "h": "美国民主党参议员称特朗普违背美国民众意愿",
+   "ko": "미국 민주당 상원의원들은 트럼프가 미국 국민의 뜻에 어긋나는 행동을 하고 있다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5140507.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:12",
+   "ts": 1798449174,
+   "h": "Anthropic美股盘前跌超2%",
+   "ko": "인류의 미국 주식은 시장이 열리기 전에 2% 이상 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0195725.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:13",
+   "ts": 1798449187,
+   "h": "【古巴谴责美国发动侵略】在美国对古巴军事设施发动打击后，古巴通讯部28日在社交媒体上发文，谴责美国发动侵略。古巴通讯部写道：“我们要求尊重古巴主权。这种侵略行径违反了国际法。”（新华社）",
+   "ko": "[쿠바, 미국의 침략 규탄] 미국이 쿠바 군사시설에 대한 공격을 감행하자 쿠바 통신부는 28일 소셜미디어에 미국의 침략을 규탄하는 글을 올렸다. 쿠바 통신부는 \"우리는 쿠바의 주권에 대한 존중을 요구한다. 이러한 공격 행위는 국제법을 위반하는 것\"이라고 썼다. (신화통신)",
+   "u": "https://wallstreetcn.com/livenews/3221672",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:14",
+   "ts": 1798449253,
+   "h": "美股芯片股盘前下跌。英伟达下跌2.8%，博通下跌1.6%，美光科技下跌3.3%，超威半导体下跌3.1%。英特尔下跌3.3%，高通下跌1.5%，万艾克半导体ETF下跌2.3%，安硕半导体ETF下跌2.5%。",
+   "ko": "미국 칩 주식은 시장이 열리기 전에 하락했습니다. 엔비디아는 2.8%, 브로드컴은 1.6%, 마이크론 테크놀로지는 3.3%, AMD는 3.1% 하락했다. 인텔은 3.3%, 퀄컴은 1.5%, Vanac Semiconductor ETF는 2.3%, iShares Semiconductor ETF는 2.5% 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5141874.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:14",
+   "ts": 1798449262,
+   "h": "美股稀土概念股盘前走强，USA Rare Earth涨12%，MP Materials涨超5%。",
+   "ko": "미국 희토류 개념 주식은 시장 개장 전에 강세를 보였으며, USA Rare Earth는 12% 상승했고 MP Materials는 5% 이상 상승했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221673",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:15",
+   "ts": 1798449343,
+   "h": "山鹰国际：股价连续17日低于1元 或触及终止上市",
+   "ko": "산잉인터내셔널: 주가가 17일 연속 1위안 미만을 기록해 상장이 중단될 수 있다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5143116.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:16",
+   "ts": 1798449400,
+   "h": "佛罗里达州众议员、古巴出生的美国政治人物卡洛斯·希门尼斯表示，他支持美国总统特朗普打击古巴的决定，并称很高兴总统今晚采取了这一行动。",
+   "ko": "쿠바 태생 미국 정치인 카를로스 히메네스 플로리다 하원의원은 트럼프 미국 대통령의 쿠바 공격 결정을 지지하며 오늘 밤 대통령이 이런 조치를 취한 것을 기쁘게 생각한다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0198935.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:17",
+   "ts": 1798449443,
+   "h": "DeepSeek研究员：今年来了很多华为卡",
+   "ko": "DeepSeek 연구원: 올해 많은 Huawei 카드가 도착했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6046591.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:17",
+   "ts": 1798449469,
+   "h": "日本首相高市早苗表示，正在收集有关美国打击古巴的信息。",
+   "ko": "다카이치 사나에 일본 총리는 미국의 쿠바 공격에 대한 정보를 수집하고 있다고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5144686.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:18",
+   "ts": 1798449482,
+   "h": "日本首相高市早苗：正在了解有关美国袭击古巴的信息。",
+   "ko": "다카이치 사나에 일본 총리: 우리는 미국의 쿠바 공격에 대해 배우고 있습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221678",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:18",
+   "ts": 1798449523,
+   "h": "俄总统助理：美国对古巴的袭击是“无端侵略”",
+   "ko": "러시아 대통령보좌관 \"미국의 쿠바 공격은 이유 없는 공격\"",
+   "u": "https://wallstreetcn.com/livenews/3221679",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:18",
+   "ts": 1798449528,
+   "h": "菲律宾央行预计，到2027年底国际收支逆差将占GDP的1.8%。",
+   "ko": "필리핀 중앙은행은 2027년 말까지 국제수지 적자가 GDP의 1.8%를 차지할 것으로 예측했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4564837.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:18",
+   "ts": 1798449535,
+   "h": "高市早苗表示，没有与美国总统特朗普通电话的计划。",
+   "ko": "사나에 다카이치는 트럼프 미국 대통령과 통화할 계획이 없다고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6047648.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:19",
+   "ts": 1798449544,
+   "h": "Japan's PM Takaichi: Gathering information about US strike on Cuba",
+   "ko": "다카이치 일본 총리: 미국의 쿠바 공격에 대한 정보 수집",
+   "u": "https://www.financialjuice.com/News/9909067/Japans-PM-Takaichi-Gathering-information-about-US-strike-on-Cuba.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:19",
+   "ts": 1798449557,
+   "h": "Japan's PM Takaichi: No plans for phone call with President Trump",
+   "ko": "다카이치 일본 총리 \"트럼프와 통화 계획 없다\"",
+   "u": "https://www.financialjuice.com/News/9909068/Japans-PM-Takaichi-No-plans-for-phone-call-with-President-Trump.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:19",
+   "ts": 1798449588,
+   "h": "李强主持中柬泰三方领导人会晤",
+   "ko": "리창(Li Qiang) 중국, 캄보디아, 태국 삼국 정상회의 주재",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4565688.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:21",
+   "ts": 1798449668,
+   "h": "新加坡海峡时报指数收盘基本持平，报4827.81点。",
+   "ko": "싱가포르 Straits Times 지수는 4,827.81포인트로 보합세로 마감했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5147469.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:21",
+   "ts": 1798449679,
+   "h": "李强主持中柬泰三方领导人会晤",
+   "ko": "리창(Li Qiang) 중국, 캄보디아, 태국 삼국 정상회의 주재",
+   "u": "https://wallstreetcn.com/livenews/3221681",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:21",
+   "ts": 1798449688,
+   "h": "英伟达美股盘前跌超3%",
+   "ko": "NVIDIA 미국 주식은 시장 개장 전 3% 이상 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0202814.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:21",
+   "ts": 1798449697,
+   "h": "俄称美打击古巴影响俄美关系",
+   "ko": "러시아는 미국의 쿠바 공격이 러시아-미국에 영향을 미친다고 말했습니다. 관계",
+   "u": "https://wallstreetcn.com/livenews/3221682",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:21",
+   "ts": 1798449717,
+   "h": "南非谴责美国对古巴的军事打击。",
+   "ko": "남아프리카공화국은 미국의 쿠바 공격을 규탄한다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6050465.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:24",
+   "ts": 1798449845,
+   "h": "上海市人民政府办公厅关于印发《上海市生物制造产业培育发展行动方案》的通知 ",
+   "ko": "\"상하이 바이오제조 산업 육성 및 발전 실행 계획\" 발표에 관한 상하이시 인민정부 사무처의 공지",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6052687.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:24",
+   "ts": 1798449868,
+   "h": "特朗普称鲁比奥与古巴领导层直谈",
+   "ko": "트럼프 “루비오, 쿠바 지도부와 직접 대화 중”",
+   "u": "https://wallstreetcn.com/livenews/3221685",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:24",
+   "ts": 1798449884,
+   "h": "上海：加快生物合成功效活性原料、香氛等产品研发产业化，引领高端日化领域发展",
+   "ko": "상하이: 생합성 활성 성분, 향료 및 기타 제품의 연구 개발 산업화를 가속화하고 고급 일일 화학 분야의 발전을 주도합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4570592.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:24",
+   "ts": 1798449891,
+   "h": "上海市人民政府办公厅关于印发《上海市生物制造产业培育发展行动方案》的通知",
+   "ko": "\"상하이 바이오제조 산업 육성 및 발전 실행 계획\" 발표에 관한 상하이시 인민정부 사무처의 공지",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5151286.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:25",
+   "ts": 1798449907,
+   "h": "上海：研制豆粕替代产品、专用饲用酶制剂等核心产品，推动新型生物饲料及添加剂产业发展",
+   "ko": "상하이: 새로운 생물학적 사료 및 첨가제 산업의 발전을 촉진하기 위해 대두박 대체품, 특수 사료 효소 제제 등 핵심 제품을 개발합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6053675.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:25",
+   "ts": 1798449921,
+   "h": "上海：优先发展生物燃料、高端生物航油等绿色低碳能源产品，前瞻探索新一代生物能源技术路径",
+   "ko": "상하이: 바이오연료, 고급 바이오제트 연료 등 녹색 및 저탄소 에너지 제품 개발에 우선순위를 두고 차세대 바이오에너지 기술 경로를 적극적으로 모색합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0206702.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:25",
+   "ts": 1798449933,
+   "h": "上海：到2029年 培育10家生物制造领域领军企业",
+   "ko": "상하이: 2029년까지 바이오 제조 분야 선도 기업 10개 육성",
+   "u": "https://wallstreetcn.com/livenews/3221690",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:25",
+   "ts": 1798449938,
+   "h": "上海：优先攻关生物制造全流程，开发核心元器件、自动化设备、智能控制系统等产品，鼓励探索下一代创新装备",
+   "ko": "상하이: 바이오 제조의 전체 프로세스에 대한 연구를 우선시하고, 핵심 부품, 자동화 장비, 지능형 제어 시스템 및 기타 제품을 개발하고, 차세대 혁신적인 장비 탐색을 장려합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0206993.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:25",
+   "ts": 1798449941,
+   "h": "梅雁吉祥：股票交易异常波动 子公司锑银矿项目存不确定性",
+   "ko": "Meiyan Jixiang: 주식 거래가 비정상적으로 변동하고 자회사의 안티몬 은광 프로젝트에 대한 불확실성이 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6054219.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:25",
+   "ts": 1798449959,
+   "h": "上海：研发一批垂类模型和智能体，赋能核酸、蛋白质和酶设计、底盘细胞改造、数字细胞构建、代谢路径优化、过程控制、产品开发和产业化验证等",
+   "ko": "상하이: 핵산, 단백질 및 효소 설계, 섀시 세포 수정, 디지털 세포 구성, 대사 경로 최적화, 공정 제어, 제품 개발 및 산업 검증 등을 가능하게 하는 일련의 수직 모델 및 지능형 에이전트를 개발합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0207324.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:26",
+   "ts": 1798449960,
+   "h": "巴西强调捍卫古巴主权",
+   "ko": "브라질, 쿠바 주권 수호 강조",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0207327.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:26",
+   "ts": 1798449981,
+   "h": "上海：鼓励国内外企业在沪设立研发中心等机构，探索布局生物制造工厂",
+   "ko": "상하이: 국내외 기업이 상하이에 R&D 센터 및 기타 기관을 설립하고 바이오제조 공장 배치를 탐색하도록 장려합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0207607.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:26",
+   "ts": 1798449993,
+   "h": "香港政府数据显示，11月香港对内地黄金总出口量为73.97公吨，10月为95.646公吨。",
+   "ko": "홍콩 정부 데이터에 따르면 11월 홍콩의 본토로의 총 금 수출은 73.97미터톤으로 10월의 95.646미터톤에 비해 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6055003.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:26",
+   "ts": 1798450002,
+   "h": "香港政府：11月对内地净黄金出口量为62.66公吨，10月为76.194公吨。",
+   "ko": "홍콩 정부: 11월 본토로의 순금 수출은 62.66미터톤으로 10월의 76.194미터톤에 비해 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5152986.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:26",
+   "ts": 1798450005,
+   "h": "上海：支持符合条件的生物制造企业上市、再融资、并购重组",
+   "ko": "상하이: 자격을 갖춘 바이오제조 기업의 상장, 재융자, 인수합병을 지원합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5153029.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:27",
+   "ts": 1798450024,
+   "h": "上海：加强对生物制造创新与产业化的资金支持",
+   "ko": "상하이: 바이오제조 혁신과 산업화를 위한 재정 지원 강화",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5153242.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:28",
+   "ts": 1798450101,
+   "h": "三六零周鸿祎预测2027年AI趋势：视频成第四种主流工作交付形式",
+   "ko": "360 Zhou Hongyi는 2027년 AI 트렌드를 예측합니다. 비디오는 업무 전달의 네 번째 주류 형식이 될 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4573517.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:29",
+   "ts": 1798450162,
+   "h": "*ST亿晶：股价连续14个交易日低于1元，存在终止上市风险",
+   "ko": "*ST 이징: 주가가 14거래일 연속 1위안 미만을 기록해 상장폐지 위험이 있다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5154737.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:30",
+   "ts": 1798450219,
+   "h": "据港交所公告，泡泡玛特12月28日斥资3880万港元回购股份。",
+   "ko": "홍콩증권거래소 발표에 따르면 버블마트는 12월 28일 자사주 매입에 3,880만 홍콩달러를 지출했다.",
+   "u": "https://wallstreetcn.com/livenews/3221695",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:31",
+   "ts": 1798450288,
+   "h": "明年1月1日起澳门所有医院出入口禁烟",
+   "ko": "내년 1월 1일부터 마카오의 모든 병원 출입구는 금연구역이 됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4575945.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:31",
+   "ts": 1798450311,
+   "h": "莱宝高科：2026年前三季度营收40.94亿元 同比降12.67%",
+   "ko": "Leybold High-tech: 2026년 첫 3분기 매출은 40억 9400만 위안으로 전년 동기 대비 12.67% 감소했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6059094.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:33",
+   "ts": 1798450403,
+   "h": "奇安信安全专家：近期金融及政企客户安全应急请求远超以往 有企业正在紧急追加预算",
+   "ko": "QiAnXin 보안 전문가: 최근 금융, 정부, 기업 고객의 보안 긴급 요청이 과거보다 훨씬 많아졌으며 일부 기업에서는 긴급하게 예산을 늘리고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0213564.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:33",
+   "ts": 1798450417,
+   "h": "巴西官员称“攻击古巴就是攻击整个拉丁美洲的主权”",
+   "ko": "브라질 관리 \"쿠바 공격은 라틴아메리카 전체 주권에 대한 공격\"",
+   "u": "https://wallstreetcn.com/livenews/3221698",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:34",
+   "ts": 1798450442,
+   "h": "巴西官员称“攻击古巴就是攻击整个拉丁美洲的主权”",
+   "ko": "브라질 관리 \"쿠바 공격은 라틴아메리카 전체 주권에 대한 공격\"",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6061373.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:35",
+   "ts": 1798450506,
+   "h": "天普股份：股票交易严重异常波动 提示相关风险",
+   "ko": "Temple Shares: 주식 거래의 심각하고 비정상적인 변동은 관련 위험을 나타냅니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5160218.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:36",
+   "ts": 1798450560,
+   "h": "法国极左翼总统候选人梅朗雄表示，法国必须诉诸联合国，以制止对古巴的袭击。",
+   "ko": "프랑스의 극좌 대선 후보인 멜랑숑은 프랑스가 쿠바에 대한 공격을 막기 위해 유엔에 의지해야 한다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0216034.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:38",
+   "ts": 1798450692,
+   "h": "中国科协有关负责人就《全民科学素质行动规划纲要实施方案》答记者问",
+   "ko": "중국과기협회 관계자가 '국가 과학 소양 실천 계획 실행 계획'에 관한 기자들의 질문에 답변했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0217763.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:38",
+   "ts": 1798450729,
+   "h": "重磅！连任不到五个月，齐鲁银行董事长郑祖刚即将掌舵恒丰银行",
+   "ko": "무거워! 재선된 지 5개월도 채 되지 않아 치루은행 정주강 회장이 헝펑은행의 경영권을 맡게 된다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4582701.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:38",
+   "ts": 1798450735,
+   "h": "中国科协有关负责人就《全民科学素质行动规划纲要实施方案》答记者问",
+   "ko": "중국과기협회 관계자가 '국가 과학 소양 실천 계획 실행 계획'에 관한 기자들의 질문에 답변했다.",
+   "u": "https://wallstreetcn.com/livenews/3221700",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:40",
+   "ts": 1798450803,
+   "h": "南向资金今日净卖出4.03亿港元",
+   "ko": "Southbound 펀드는 오늘 4억 3백만 홍콩달러 순매도했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0219183.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:41",
+   "ts": 1798450875,
+   "h": "泽连斯基：现有信息均表明芬兰防空部队击落的导弹来自俄罗斯",
+   "ko": "젤렌스키: 모든 정보에 따르면 핀란드 방공군이 격추한 미사일은 러시아에서 나온 것임",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5165270.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:44",
+   "ts": 1798451076,
+   "h": "南山铝业：拟以3亿元至6亿元回购股份用于减少注册资本",
+   "ko": "Nanshan Aluminium: 등록 자본금을 줄이기 위해 3억~6억 위안에 주식을 재매입할 계획",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0222986.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:45",
+   "ts": 1798451101,
+   "h": "俄罗斯外交部表示，美国对古巴的打击违反了国际法。",
+   "ko": "러시아 외무부는 미국의 쿠바 공격이 국제법을 위반했다고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5168294.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:45",
+   "ts": 1798451113,
+   "h": "保利发展：中期票据获准注册，注册额度85亿元",
+   "ko": "폴리 개발: 중기채 등록 승인, 등록 한도 85억 위안",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5168459.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:46",
+   "ts": 1798451166,
+   "h": "上期所：关于2027年元旦期间有关工作安排的通知",
+   "ko": "상하이 증권 거래소: 2027년 설날 관련 업무 준비에 대한 공지",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0224212.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:46",
+   "ts": 1798451184,
+   "h": "俄罗斯方面称，美国希望欧盟参与乌克兰问题谈判，但正在拖延下一轮谈判。",
+   "ko": "러시아는 미국이 EU가 우크라이나 협상에 참여하기를 희망하지만 다음 협상을 연기하고 있다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5169471.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:46",
+   "ts": 1798451202,
+   "h": "国光连锁：股票交易异常波动 无应披露未披露重大事项",
+   "ko": "국광체인: 비정상적인 주식 거래 변동, 공개 또는 비공개해야 할 주요 사항 없음",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4589211.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:46",
+   "ts": 1798451215,
+   "h": "俄罗斯外交部表示，美国显然想要摧毁古巴的政治制度。",
+   "ko": "러시아 외무부는 미국이 쿠바의 정치 체제를 파괴하기를 분명히 원한다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0224974.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:46",
+   "ts": 1798451217,
+   "h": "Entech与宁德时代签署钠电合作备忘录",
+   "ko": "엔텍과 CATL, 나트륨 발전 협력 양해각서 체결",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "18:47",
+   "ts": 1798451264,
+   "h": "Entech与宁德时代签署钠电合作备忘录",
+   "ko": "엔텍과 CATL, 나트륨 발전 협력 양해각서 체결",
+   "u": "https://wallstreetcn.com/livenews/3221703",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:48",
+   "ts": 1798451290,
+   "h": "Russian Foreign Ministry: US strike on Cuba violated international law",
+   "ko": "러시아 외무부 \"미국, 쿠바 공격은 국제법 위반\"",
+   "u": "https://www.financialjuice.com/News/9909088/Russian-Foreign-Ministry-US-strike-on-Cuba-violated-international-law.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:48",
+   "ts": 1798451298,
+   "h": "羊了个羊成被执行人 公司回应",
+   "ko": "회사는 상황에 대처했다.",
+   "u": "https://wallstreetcn.com/livenews/3221704",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:48",
+   "ts": 1798451316,
+   "h": "Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America",
+   "ko": "러시아 외무부: 미국의 공습은 무책임하며 라틴아메리카의 안정과 안보를 훼손하려는 의도였다",
+   "u": "https://www.financialjuice.com/News/9909089/Russian-Foreign-Ministry-US-strike-was-irresponsible-and-aimed-at-undermining-stability-and-security-in-Latin-America.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:48",
+   "ts": 1798451321,
+   "h": "俄罗斯外交部呼吁回归外交途径，并敦促不要进一步升级局势。",
+   "ko": "러시아 외무부는 외교채널 복귀를 촉구하며 상황을 더 이상 확대하지 말 것을 촉구했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4590748.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:48",
+   "ts": 1798451335,
+   "h": "Russia: US wants EU in Ukraine talks, stalling next round - IFX",
+   "ko": "러시아: 미국은 우크라이나 회담에서 EU를 원하고 다음 라운드는 지연됨 - IFX",
+   "u": "https://www.financialjuice.com/News/9909090/Russia-US-wants-EU-in-Ukraine-talks-stalling-next-round---IFX.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:49",
+   "ts": 1798451342,
+   "h": "俄罗斯外交部表示，莫斯科准备协助古巴寻求和平解决方案。",
+   "ko": "러시아 외무부는 모스크바가 쿠바가 평화적인 해결책을 찾는 데 도움을 줄 준비가 되어 있다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4590931.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:49",
+   "ts": 1798451346,
+   "h": "宇树科技全开源：Unitree Dex5-S 转笔与遥操新技能",
+   "ko": "Unitree 기술은 완전한 오픈 소스입니다. Unitree Dex5-S 새로운 펜 회전 및 원격 제어 기술",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6073723.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:49",
+   "ts": 1798451354,
+   "h": "Russian Foreign Ministry: It's clear the US wants to destroy Cuba's political system",
+   "ko": "러시아 외무부 \"미국이 쿠바 정치체제 파괴하려는 것이 분명해\"",
+   "u": "https://www.financialjuice.com/News/9909091/Russian-Foreign-Ministry-Its-clear-the-US-wants-to-destroy-Cubas-political-system.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:49",
+   "ts": 1798451368,
+   "h": "俄罗斯外交部呼吁美国停止对古巴进行讹诈。",
+   "ko": "러시아 외무부는 미국에 쿠바에 대한 협박을 중단하라고 촉구했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0226836.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:49",
+   "ts": 1798451374,
+   "h": "上交所：上周IPO新增受理2家上交所科创板企业",
+   "ko": "상하이 증권 거래소: 지난주 상하이 증권 거래소 과학 기술 혁신위원회의 새로운 두 회사가 IPO 승인을 받았습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6074066.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:49",
+   "ts": 1798451399,
+   "h": "特朗普称袭击前“接触”古巴领导人",
+   "ko": "트럼프 \"공격 전 쿠바 지도자들과 접촉했다\"",
+   "u": "https://wallstreetcn.com/livenews/3221706",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:50",
+   "ts": 1798451434,
+   "h": "厦门钨业：拟9.2亿元投建阳储山钨钼矿采选二期工程",
+   "ko": "샤먼 텅스텐 산업: 양추산 텅스텐 및 몰리브덴 광산 채굴 및 가공 프로젝트 2단계 건설에 9억 2천만 위안을 투자할 계획",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0227720.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:51",
+   "ts": 1798451470,
+   "h": "厦门钨业：拟9.2亿元投建阳储山钨钼矿采选二期工程",
+   "ko": "샤먼 텅스텐 산업: 양추산 텅스텐 및 몰리브덴 광산 채굴 및 가공 프로젝트 2단계 건설에 9억 2천만 위안을 투자할 계획",
+   "u": "https://wallstreetcn.com/livenews/3221707",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:53",
+   "ts": 1798451588,
+   "h": "中国地震台网正式测定：12月28日17时39分在西藏那曲市巴青县（北纬32.36度，东经94.05度）发生3.7级地震，震源深度10千米。",
+   "ko": "중국지진네트워크는 12월 28일 17시 39분경 티베트 나그취시 바칭현(북위 32.36도, 동경 94.05도)에서 진원깊이 10km 규모 3.7의 지진이 발생했다고 공식 발표했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0229788.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:55",
+   "ts": 1798451727,
+   "h": "中国电建：联合体中标成都轨道交通12号线一期工程，中标总金额约76.61亿元",
+   "ko": "중국 전력 건설: 컨소시엄이 청두 철도 12호선 1단계 입찰에서 총 입찰금액 약 76억 6100만 위안에 낙찰",
+   "u": "https://wallstreetcn.com/livenews/3221711",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:56",
+   "ts": 1798451796,
+   "h": "外交部非洲之角事务特使胡长春出席中国索马里建交66周年招待会",
+   "ko": "후창춘 외교부 아프리카 대륙 특사, 중국과 소말리아 수교 66주년 기념 리셉션에 참석",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6079596.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:59",
+   "ts": 1798451954,
+   "h": "中越边境首座矮塔斜拉桥主桥今日合龙",
+   "ko": "중국-베트남 국경에 있는 최초의 저탑 사장교의 주교가 오늘 폐쇄되었습니다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5178930.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:59",
+   "ts": 1798451970,
+   "h": "永辉超市：青岛首店试营业三日销售额近500万元",
+   "ko": "용희슈퍼마켓: 칭다오 1호점 시범운영 3일 만에 매출 500만 위안 돌파",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6081222.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:59",
+   "ts": 1798451993,
+   "h": "出口商估计，截至12月27日当周，科特迪瓦可可到货量为8.1万吨，去年同期为6万吨。自2026/27产季开始以来，科特迪瓦各港口可可到货总量已达72.15万吨。",
+   "ko": "수출업자들은 코트디부아르 코코아가 12월 27일로 끝나는 주에 81,000톤에 이르렀을 것으로 추산하는데, 이는 지난해 같은 기간의 60,000톤과 비교됩니다. 2026/27년 생산 시즌이 시작된 이래 코트디부아르의 여러 항구에 도착하는 총 코코아 양은 721,500톤에 달했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0234201.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:59",
+   "ts": 1798451997,
+   "h": "中金岭南：拟为澳大利亚佩利雅公司合计10亿元借款提供担保",
+   "ko": "CICC Lingnan: 호주 Peliya Company에 총 10억 위안 차입 보증 제공 계획",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6081407.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:00",
+   "ts": 1798452013,
+   "h": "初步调查显示黎巴嫩贝鲁特南郊爆炸由火灾引发",
+   "ko": "예비 조사 결과 레바논 베이루트 남부 교외 지역에서 발생한 폭발 사고는 화재로 인한 것으로 나타났다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0234397.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:00",
+   "ts": 1798452047,
+   "h": "南京发行Token券",
+   "ko": "난징에서 토큰쿠폰 발행",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6081944.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:00",
+   "ts": 1798452049,
+   "h": "榕基软件：网络安全相关业务收入占2026年前三季度营收比例不超过1%",
+   "ko": "Rongji Software: 네트워크 보안 관련 사업 매출은 2026년 첫 3분기 동안 매출의 1% 이하를 차지할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6081953.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:01",
+   "ts": 1798452076,
+   "h": "天赐材料：子公司与宁德时代签采购合作协议，预计供应电解液225万吨",
+   "ko": "Tianci Materials : 자회사 CATL과 조달 협력 계약 체결, 전해액 225만톤 공급 예정",
+   "u": "https://wallstreetcn.com/livenews/3221717",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:01",
+   "ts": 1798452086,
+   "h": "宇树全开源Dex5-S转笔与视觉遥操技能",
+   "ko": "Yushu의 오픈소스 Dex5-S 펜 돌리기 및 시각적 원격 제어 기술",
+   "u": "https://wallstreetcn.com/livenews/3221719",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:01",
+   "ts": 1798452098,
+   "h": "国家数据局综合司发布关于《国家数据基础设施建设行动计划（公开征求意见稿）》公开征求意见情况的通告",
+   "ko": "데이터청 총무부에서 '국가데이터 인프라 구축 추진계획(국민 의견수렴안)'에 대한 의견 수렴에 관한 고시를 발표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4599677.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:01",
+   "ts": 1798452113,
+   "h": "南京发行Token券",
+   "ko": "난징에서 토큰쿠폰 발행",
+   "u": "https://wallstreetcn.com/livenews/3221720",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:01",
+   "ts": 1798452113,
+   "h": "纳指ETF广发：因交易价格溢价 12月28日起临时停牌",
+   "ko": "나스닥 ETF 광파 : 거래가격 프리미엄으로 인해 12월 28일부터 잠정 중단",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0235421.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:01",
+   "ts": 1798452115,
+   "h": "纳指ETF易方达：因交易价格溢价将临停并提示风险",
+   "ko": "나스닥 ETF E 펀드: 거래가 프리미엄으로 인해 중단 예정이며 위험 경고",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4599868.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:01",
+   "ts": 1798452118,
+   "h": "纳指科技ETF景顺：因交易价格溢价将临停后复牌",
+   "ko": "Nasdaq Technology ETF Invesco : 거래 가격 프리미엄으로 인해 중단 후 거래가 재개됩니다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4599911.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:02",
+   "ts": 1798452125,
+   "h": "纳指ETF汇添富：因交易价格溢价 12月28日起临时停牌",
+   "ko": "나스닥 ETF 차이나 유니버셜 : 거래가격 프리미엄으로 인해 12월 28일부터 잠정 중단",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0235627.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:03",
+   "ts": 1798452203,
+   "h": "法国中右翼总统候选人法国前总理爱德华·菲利普表示，法国必须将美国对古巴的打击提交联合国安理会。",
+   "ko": "프랑스 중도우파 대선 후보이자 에두아르 필리프 전 프랑스 총리는 프랑스가 미국의 쿠바 공격을 유엔 안전보장이사회에 회부해야 한다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0236646.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:04",
+   "ts": 1798452294,
+   "h": "渣打银行新加坡：我们的网上银行和手机银行服务暂时不可用，正在努力恢复正常服务。",
+   "ko": "Standard Chartered Bank Singapore: 온라인 뱅킹 및 모바일 뱅킹 서비스를 일시적으로 사용할 수 없으며 정상적인 서비스를 복원하기 위해 노력하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4602394.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:05",
+   "ts": 1798452352,
+   "h": "渣打银行新加坡：我们的网上银行和手机银行服务暂时不可用，正在努力恢复正常服务。",
+   "ko": "Standard Chartered Bank Singapore: 온라인 뱅킹 및 모바일 뱅킹 서비스를 일시적으로 사용할 수 없으며 정상적인 서비스를 복원하기 위해 노력하고 있습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221721",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:07",
+   "ts": 1798452431,
+   "h": "比亚迪：比亚迪承诺天神之眼C终身免费。",
+   "ko": "BYD: BYD는 Eye of the God C가 평생 무료로 제공될 것을 약속합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0239766.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:07",
+   "ts": 1798452446,
+   "h": "惠科股份：科技创新债券10亿元注册获接受",
+   "ko": "Huike Co., Ltd.: 10억 위안 규모의 과학 기술 혁신 채권 등록이 승인되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6087166.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:08",
+   "ts": 1798452539,
+   "h": "先健科技：IBS可吸收药物洗脱冠脉支架系统获国家药监局正式注册批准",
+   "ko": "Lifetech: IBS 흡수성 약물 방출 관상동맥 스텐트 시스템이 국가 식품의약청에 공식 등록 및 승인되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6088413.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:09",
+   "ts": 1798452578,
+   "h": "美国出台较严苛的规定，公司芯片方面是否会受影响？东芯股份回应",
+   "ko": "미국에서 더욱 엄격한 규정이 도입되면 회사의 칩 측면이 영향을 받을까요? Dongxin 주식이 응답했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4606285.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:09",
+   "ts": 1798452590,
+   "h": "俄驻古巴使馆：不要靠近古军事和政府设施",
+   "ko": "쿠바 주재 러시아 대사관: 고대 군사 및 정부 시설에 가까이 가지 마세요",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5187042.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:10",
+   "ts": 1798452627,
+   "h": "立讯精密取得摩托车生产资质 称不会推出自有品牌电动摩托车",
+   "ko": "Luxshare Precision은 오토바이 생산 자격을 획득했으며 자체 전기 오토바이 브랜드를 출시하지 않을 것이라고 밝혔습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221728",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:10",
+   "ts": 1798452637,
+   "h": "交通运输部发布12月21日—12月27日全国物流保通保畅运行情况",
+   "ko": "교통부는 12월 21일부터 12월 27일까지 전국 물류운영 현황을 발표했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4607130.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:10",
+   "ts": 1798452652,
+   "h": "数据显示，全球基金在交易日前净卖出价值134亿卢比的印度股票。",
+   "ko": "데이터에 따르면 글로벌 펀드는 거래일 전에 134억 루피 상당의 인도 주식을 순매도한 것으로 나타났습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4607368.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:10",
+   "ts": 1798452659,
+   "h": "润丰股份：2027年度拟接受关联方担保不超95亿元",
+   "ko": "Runfeng Shares: 2027년 관련 당사자로부터 95억 위안 이하의 보증을 받을 계획입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5188027.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:11",
+   "ts": 1798452667,
+   "h": "俄驻古巴使馆：不要靠近古军事和政府设施",
+   "ko": "쿠바 주재 러시아 대사관: 고대 군사 및 정부 시설에 가까이 가지 마세요",
+   "u": "https://wallstreetcn.com/livenews/3221729",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:11",
+   "ts": 1798452669,
+   "h": "美国参议院一致通过《2026年网联汽车安全法案》对公司业绩影响有多大？华阳集团回应",
+   "ko": "미국 상원의 2026년 커넥티드 차량 안전법(Connected Vehicle Safety Act)이 만장일치로 통과되면 회사 성과에 얼마나 영향을 미칠까요? 화양그룹이 답했다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0243158.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:11",
+   "ts": 1798452691,
+   "h": "古巴国家媒体报道，哈瓦那港的设施今天凌晨遭到美国袭击。",
+   "ko": "쿠바 국영언론은 오늘 아침 일찍 미국이 하바나 항구 시설을 공격했다고 보도했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0243522.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:11",
+   "ts": 1798452697,
+   "h": "第172次中老缅泰湄公河联合巡逻执法行动圆满结束",
+   "ko": "중국-라오스-미얀마-태국 간 메콩강 제172차 합동 순찰 및 법집행 작전이 성공적으로 마무리됐다.",
+   "u": "https://wallstreetcn.com/livenews/3221730",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:11",
+   "ts": 1798452705,
+   "h": "白宫称空袭古巴前已通知国会“八人帮”",
+   "ko": "백악관은 쿠바 공습 전 '8인방'을 의회에 통보했다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0243792.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:12",
+   "ts": 1798452728,
+   "h": "古巴证实哈瓦那港遭美军袭击",
+   "ko": "쿠바, 미국의 하바나항 공격 확인",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5189124.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:12",
+   "ts": 1798452760,
+   "h": "俄坚决谴责美国",
+   "ko": "러시아는 미국을 강력히 비난했다.",
+   "u": "https://wallstreetcn.com/livenews/3221731",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:13",
+   "ts": 1798452815,
+   "h": "特朗普政府在对打击行动前已通知部分国会领导人。（华尔街日报）",
+   "ko": "트럼프 행정부는 단속을 앞두고 일부 의회 지도자들에게 이를 통보했다. (월스트리트저널)",
+   "u": "https://wallstreetcn.com/livenews/3221732",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:14",
+   "ts": 1798452859,
+   "h": "古巴外交部表示，古巴对美国或其他任何国家都不构成任何威胁，对这样一个和平而主权独立的国家采取侵略行动没有任何正当理由。",
+   "ko": "쿠바 외무부는 쿠바는 미국이나 다른 어떤 나라에도 위협을 가하지 않으며, 그러한 평화롭고 주권적이며 독립된 국가에 대해 공격적인 행동을 취할 정당성이 없다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5191237.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:14",
+   "ts": 1798452864,
+   "h": "Deputy PM Tajani: Italy says the US should cease Cuba attacks",
+   "ko": "타자니 부총리: 이탈리아는 미국이 쿠바 공격을 중단해야 한다고 말했습니다",
+   "u": "https://www.financialjuice.com/News/9909100/Deputy-PM-Tajani-Italy-says-the-US-should-cease-Cuba-attacks.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:14",
+   "ts": 1798452876,
+   "h": "中证协：积极参与债券市场法制建设 压实中介机构履职责任",
+   "ko": "중국증권협회: 채권시장의 합법적인 건설에 적극적으로 참여하고 중개인의 의무 이행 책임을 강화합니다.",
+   "u": "https://wallstreetcn.com/livenews/3221733",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:15",
+   "ts": 1798452933,
+   "h": "中央军委最近印发《关于军队出席党的二十一大代表选举工作的通知》，对军队出席党的二十一大代表选举工作作出部署。（央视）",
+   "ko": "중앙군사위는 최근 '제21차 당 대표선거에 대한 군의 대표선거 참여에 관한 통지문'을 발표해 제21차 당 대표선거에 군의 참여를 마련했다. (CCTV)",
+   "u": "https://wallstreetcn.com/livenews/3221734",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:15",
+   "ts": 1798452950,
+   "h": "古共中央机关报确认哈瓦那港遭美军袭击",
+   "ko": "쿠바 공산당 중앙기관은 아바나 항구가 미군의 공격을 받았다고 확인했다.",
+   "u": "https://wallstreetcn.com/livenews/3221736",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:15",
+   "ts": 1798452958,
+   "h": "古巴驻法国大使表示，美国发动打击后，古巴国防委员会已召开会议。",
+   "ko": "프랑스 주재 쿠바 대사는 미국의 공격 이후 쿠바 국방위원회가 회의를 열었다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5192818.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:16",
+   "ts": 1798452969,
+   "h": "英伟达重组负责测试其AI芯片的关键部门。",
+   "ko": "Nvidia는 AI 칩 테스트를 담당하는 주요 부서를 재구성합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5192965.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:16",
+   "ts": 1798453013,
+   "h": "英伟达重组AI芯片测试部门，以应对GPU设计复杂度不断提升",
+   "ko": "NVIDIA는 GPU 설계의 복잡성 증가에 대처하기 위해 AI 칩 테스트 부서를 개편했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0248596.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:17",
+   "ts": 1798453025,
+   "h": "美国股票基金单周净流入344.5亿美元，创五周新高，科技基金逆势遭抛售",
+   "ko": "미국 주식형 펀드는 한 주 동안 344억5000만 달러 순유입해 5주 만에 최고치를 기록했다. 기술 자금은 추세를 거스르고 매도되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4613177.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:17",
+   "ts": 1798453067,
+   "h": "乌克兰国家银行在12月16日的会议上一致决定维持关键利率不变。",
+   "ko": "우크라이나 국립은행은 12월 16일 회의에서 만장일치로 기준금리를 동결하기로 결정했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6096553.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:20",
+   "ts": 1798453203,
+   "h": "券商年度投资者保护检查启动 监管要求严抓销售人员合规培训、严惩误导销售",
+   "ko": "증권사에 대한 연례 투자자 보호 점검이 시작되었습니다. 감독은 영업 직원에 대한 엄격한 규정 준수 교육을 요구하고, 오해를 불러일으키는 판매에 대해서는 엄중한 처벌을 요구합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5196105.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:20",
+   "ts": 1798453225,
+   "h": "立昂微：控股子公司拟7亿元增资金瑞泓昂芯",
+   "ko": "Leon Micro: 지주 자회사가 Ruihong Oncore에 자본금을 7억 위안 증액할 계획",
+   "u": "https://wallstreetcn.com/livenews/3221740",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:21",
+   "ts": 1798453279,
+   "h": "古巴驻多国大使及使团谴责美国对古军事打击",
+   "ko": "쿠바 대사와 여러 나라 대표단은 쿠바에 대한 미국의 군사적 공격을 규탄한다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0252235.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:21",
+   "ts": 1798453302,
+   "h": "美国天然气期货跌超4.00%，现报2.242美元/百万英热。",
+   "ko": "미국 천연가스 선물은 4.00% 이상 하락했으며 현재 $2.242/백만 영국 열량 단위에 거래되고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6099834.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:22",
+   "ts": 1798453336,
+   "h": "Cuban Foreign Ministry: US attack on Cuba is an unjustified act of aggression and a flagrant violation of international law and the Charter of the United Nations",
+   "ko": "쿠바 외무부 \"미국의 쿠바 공격은 부당한 침략행위이며 국제법과 유엔헌장에 대한 명백한 위반이다\"",
+   "u": "https://www.financialjuice.com/News/9909110/Cuban-Foreign-Ministry-US-attack-on-Cuba-is-an-unjustified-act-of-aggression-and-a-flagrant-violation-of-international-law-and-the-Charter-of-the-United-Nations.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:22",
+   "ts": 1798453337,
+   "h": "阿联酋央行：2026年上半年实际GDP同比增长0.4%。",
+   "ko": "UAE 중앙은행: 2026년 상반기 실질 GDP는 전년 동기 대비 0.4% 성장할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6100355.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:22",
+   "ts": 1798453344,
+   "h": "美元兑日元上涨0.6%，至162.90日元，创五个月新高。",
+   "ko": "달러화 가치는 엔화대비 0.6% 상승한 162.90엔으로 5개월래 최고치를 기록했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5198342.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:22",
+   "ts": 1798453356,
+   "h": "古巴驻多国大使及使团谴责美国对古军事打击",
+   "ko": "쿠바 대사와 여러 나라 대표단은 쿠바에 대한 미국의 군사적 공격을 규탄한다",
+   "u": "https://wallstreetcn.com/livenews/3221741",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:23",
+   "ts": 1798453390,
+   "h": "美议员批评特朗普对古巴发动军事打击",
+   "ko": "미국 국회의원들이 트럼프의 쿠바 군사공격을 비난했다.",
+   "u": "https://wallstreetcn.com/livenews/3221742",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:23",
+   "ts": 1798453424,
+   "h": "阿联酋央行预计，2026年阿联酋实际国内生产总值将增长1.3%，2027年将增长9.4%。",
+   "ko": "UAE 중앙은행은 UAE의 실질 GDP가 2026년 1.3%, 2027년 9.4% 성장할 것으로 전망했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4619131.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:23",
+   "ts": 1798453435,
+   "h": "墨西哥呼吁立即停止在古巴的军事行动。",
+   "ko": "멕시코는 쿠바에서의 군사작전을 즉각 중단할 것을 촉구했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4619347.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:24",
+   "ts": 1798453449,
+   "h": "美元兑日元上涨0.6％，至162.90。",
+   "ko": "USD/JPY는 0.6% 상승한 162.90을 기록했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221743",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:24",
+   "ts": 1798453487,
+   "h": "莱宝高科：泰国莱宝已完成厂房的建设，将逐步进入试生产、投产阶段",
+   "ko": "Leybold High-tech: 태국 Leybold는 공장 건설을 완료했으며 점차 시험 생산 및 생산 단계에 들어갈 예정입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0255800.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:25",
+   "ts": 1798453541,
+   "h": "遭美军空袭后 古巴国防委员会召开会议",
+   "ko": "쿠바 국방위원회, 미국 공습 이후 회의 개최",
+   "u": "https://wallstreetcn.com/livenews/3221744",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:27",
+   "ts": 1798453631,
+   "h": "海汽集团：股票交易异常波动 提示相关风险",
+   "ko": "하이난 자동차 그룹: 주식 거래의 비정상적인 변동은 관련 위험을 나타냅니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6104970.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:28",
+   "ts": 1798453687,
+   "h": "美股稀土矿商盘前股价大幅上涨，MP Materials涨3.2%，USA Rare Earth涨8.8%，NioCorp涨4.9%，Critical Metals涨10.5%。",
+   "ko": "미국 희토류 채굴업체들의 주가는 개장을 앞두고 급등했다. MP 머티리얼즈는 3.2%, USA Rare Earth는 8.8%, NioCorp는 4.9%, Critical Metals는 10.5% 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0258462.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:30",
+   "ts": 1798453804,
+   "h": "高盛王亚军：AI仍是2027年投资主线",
+   "ko": "골드만삭스 왕야준 “2027년에도 AI가 주요 투자라인 될 것”",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0259640.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:30",
+   "ts": 1798453811,
+   "h": "巴基斯坦KSE-100指数初步数据显示下跌0.2%，报166,834.50点。",
+   "ko": "파키스탄 KSE-100 지수 예비 데이터는 0.2% 하락한 166,834.50포인트를 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5204725.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:30",
+   "ts": 1798453826,
+   "h": "中国国际航空：国航北京-马德里-哈瓦那航线最近一次往返航班已在罢工前完成。",
+   "ko": "에어차이나: 최근 에어차이나 베이징-마드리드-하바나 노선의 왕복 항공편이 파업 전에 완료되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5204928.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:30",
+   "ts": 1798453845,
+   "h": "印度 11 月工业生产同比增长 2.8%；预计+5.1%。",
+   "ko": "11월 인도 산업생산은 전년 동기 대비 2.8% 증가했습니다. +5.1% 예상.",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "19:31",
+   "ts": 1798453917,
+   "h": "万科：公司正积极研究境内债券整体解决方案",
+   "ko": "Vanke: 회사는 국내 채권에 대한 전반적인 솔루션을 적극적으로 연구하고 있습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221745",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:32",
+   "ts": 1798453930,
+   "h": "梅朗雄：法国应在联合国采取行动制止美国袭击古巴",
+   "ko": "멜랑숑: 프랑스는 미국의 쿠바 공격을 막기 위해 유엔에서 조치를 취해야 합니다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4625714.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:32",
+   "ts": 1798453944,
+   "h": "古巴外交部：古巴对美国不构成任何威胁。",
+   "ko": "쿠바 외무부: 쿠바는 미국에 어떤 위협도 가하지 않습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5206496.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:32",
+   "ts": 1798453947,
+   "h": "古巴外交部就美国攻击发表声明：美国的攻击是毫无道理的侵略行为。",
+   "ko": "쿠바 외무부는 미국의 공격에 대해 성명을 발표했습니다. 미국의 공격은 부당한 침략 행위입니다.",
+   "u": "https://wallstreetcn.com/livenews/3221746",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:33",
+   "ts": 1798454007,
+   "h": "海口市已对18家涉粉企业采取查封设备、断电措施",
+   "ko": "하이커우시는 18개 분말 관련 기업의 장비를 압수하고 전력을 차단하는 조치를 취했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6109530.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:33",
+   "ts": 1798454009,
+   "h": "梅朗雄：法国应在联合国采取行动制止美国袭击古巴",
+   "ko": "멜랑숑: 프랑스는 미국의 쿠바 공격을 막기 위해 유엔에서 조치를 취해야 합니다",
+   "u": "https://wallstreetcn.com/livenews/3221747",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:33",
+   "ts": 1798454016,
+   "h": "古巴称此举是对国家主权的不可接受侵犯。",
+   "ko": "쿠바는 이번 조치를 국가 주권에 대한 용납할 수 없는 침해라고 비난했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6109673.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:34",
+   "ts": 1798454073,
+   "h": "Cuba does not represent any threat to the US - Foreign Ministry",
+   "ko": "쿠바는 미국에 어떤 위협도 되지 않는다 - 외교부",
+   "u": "https://www.financialjuice.com/News/9909128/Cuba-does-not-represent-any-threat-to-the-US---Foreign-Ministry.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:34",
+   "ts": 1798454077,
+   "h": "中国人权研究会发布《中国人权事业发展报告（2026）》",
+   "ko": "중국인권학회, '중국인권발전보고서(2026)' 발표",
+   "u": "https://wallstreetcn.com/livenews/3221748",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:34",
+   "ts": 1798454082,
+   "h": "据伊朗伊斯兰革命卫队海军公共关系办公室消息，两艘不合规油轮在哈萨卜以北及霍尔木兹海峡西部海域发生爆炸。",
+   "ko": "이란 이슬람 혁명수비대 해군 홍보실에 따르면, 규정을 준수하지 않은 유조선 2척이 하사브 북쪽 해역과 호르무즈 해협 서쪽에서 폭발했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5208431.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:36",
+   "ts": 1798454162,
+   "h": "美国航空表示，周一所有24个往返古巴的航班均已取消。",
+   "ko": "아메리칸 항공은 월요일 쿠바를 오가는 24편의 항공편이 모두 취소됐다고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4628865.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:37",
+   "ts": 1798454229,
+   "h": "古巴外交部：美国袭击毫无道理 不可接受",
+   "ko": "쿠바 외무부 \"미국의 공격은 정당하지 않고 용납할 수 없다\"",
+   "u": "https://wallstreetcn.com/livenews/3221749",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:37",
+   "ts": 1798454234,
+   "h": "美国航空表示正在迅速调整航班路线。",
+   "ko": "아메리칸 항공은 신속하게 항공 노선을 조정하고 있다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5210301.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:37",
+   "ts": 1798454273,
+   "h": "招商银行：2026年半年度A股每股派现1.043元",
+   "ko": "중국초상은행 : 2026년 상반기 A주 주당 현금 배분은 1043위안",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0265935.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:38",
+   "ts": 1798454294,
+   "h": "贵研铂业：拟转让贵研黄金100%股权至贵研资源",
+   "ko": "Guiyan Platinum: Guiyan Gold의 지분 100%를 Guiyan Resources로 이전할 계획",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5211248.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:40",
+   "ts": 1798454433,
+   "h": "气象数据身份标识自明年4月1日起全面应用",
+   "ko": "기상자료 식별은 내년 4월 1일부터 전면 적용된다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4632990.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:40",
+   "ts": 1798454441,
+   "h": "ST加加：股票交易异常波动 原控股股东重整存不确定性",
+   "ko": "ST Jiajia : 주식 거래가 비정상적으로 변동하고 원래 지배 주주의 재구성에 대한 불확실성이 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5213715.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:40",
+   "ts": 1798454446,
+   "h": "中公教育：股价首次低于1元 存终止上市风险",
+   "ko": "중국 공교육: 주가가 처음으로 1위안 이하로 떨어져 상장폐지 위험이 있다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0268792.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:40",
+   "ts": 1798454457,
+   "h": "渤海租赁：控股子公司Avolon下属子公司签署协议出售5架飞机租赁资产",
+   "ko": "Bohai Leasing: 지주 자회사인 Avolon의 자회사가 항공기 임대 자산 5개를 매각하기로 계약을 체결했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221760",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:42",
+   "ts": 1798454536,
+   "h": "汉莎航空：暂停飞越哈瓦那空域是一项预防措施。",
+   "ko": "루프트한자: 하바나 영공을 비행하는 항공편을 중단하는 것은 예방 조치입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6117407.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:42",
+   "ts": 1798454579,
+   "h": "特朗普将在今晚10点半举行记者会",
+   "ko": "트럼프, 오늘 밤 10시 30분 기자회견",
+   "u": "https://wallstreetcn.com/livenews/3221763",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:43",
+   "ts": 1798454590,
+   "h": "铜陵有色：拟发行H股并在香港联交所主板上市。",
+   "ko": "Tongling Nonferrous Metals: H주를 발행하고 홍콩 증권거래소 메인보드에 상장할 계획입니다.",
+   "u": "https://wallstreetcn.com/livenews/3221764",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:43",
+   "ts": 1798454605,
+   "h": "SK海力士美股盘前跌超4%",
+   "ko": "SK하이닉스 미국 증시는 개장 전 4% 이상 하락했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4635734.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:44",
+   "ts": 1798454641,
+   "h": "气象数据身份标识自明年4月1日起全面应用",
+   "ko": "기상자료 식별은 내년 4월 1일부터 전면 적용된다.",
+   "u": "https://wallstreetcn.com/livenews/3221765",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:44",
+   "ts": 1798454648,
+   "h": "西班牙航空公司欧洲航空：我们目前保留飞往古巴的航班，但不排除根据情况做出调整。",
+   "ko": "스페인 항공사인 에어 유로파(Air Europa): 현재 쿠바행 항공편을 운항하고 있지만 상황에 따라 조정을 배제하지 않습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0271926.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:44",
+   "ts": 1798454693,
+   "h": "全球主动新兴市场基金加仓中国：近98%已持有中国资产 超配A股和港股比例创12年新高",
+   "ko": "글로벌 액티브 이머징마켓 펀드는 중국에 대한 비중을 늘렸습니다. 거의 98%가 이미 중국 자산을 보유하고 있으며, A주와 홍콩주에 대한 비중확대 비율은 12년 만에 최고치를 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4637082.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:45",
+   "ts": 1798454701,
+   "h": "ST云网：股票交易异常波动 控股股东拟增持股份",
+   "ko": "ST 클라우드 네트워크: 주식 거래의 비정상적 변동, 지배주주 지분 확대 계획",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6119913.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:45",
+   "ts": 1798454741,
+   "h": "图灵量子QuSlim 1.0正式发布",
+   "ko": "Turing Quantum QuSlim 1.0 공식 출시",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6120653.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:45",
+   "ts": 1798454746,
+   "h": "大商所发布关于加强2027年元旦节休市期间风险管理的通知",
+   "ko": "대련상품거래소는 2027년 설날 연휴 동안 위험관리 강화에 관한 공지를 발표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0273612.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:46",
+   "ts": 1798454770,
+   "h": "图灵量子QuSlim 1.0正式发布",
+   "ko": "Turing Quantum QuSlim 1.0 공식 출시",
+   "u": "https://wallstreetcn.com/livenews/3221766",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:46",
+   "ts": 1798454790,
+   "h": "俄外交部严厉谴责美国对古巴军事打击",
+   "ko": "러시아 외무부는 미국의 쿠바 공격을 강력히 규탄했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4638598.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:47",
+   "ts": 1798454854,
+   "h": "国家药监局：制定实施好破局开路的“十项措施”，将所有中药创新药注册申请全部纳入优先审评",
+   "ko": "국가식품약품감독관리국: 상황을 타파하고 미래를 개척하기 위한 '10대 조치'를 제정하고 실행하며, 모든 혁신적 전통 의약품 등록 신청을 우선 심사에 포함시킵니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5220180.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:47",
+   "ts": 1798454862,
+   "h": "美国地质调查局：希腊弗里附近发生5.0级地震，震中位于该地西北偏西37公里处。",
+   "ko": "미국 지질조사국(USGS)에 따르면 그리스 포를리 인근에서 규모 5.0의 지진이 발생했으며 진앙은 서북서쪽 37㎞ 지점에 있다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6122427.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:48",
+   "ts": 1798454892,
+   "h": "大商所发布关于加强2027年元旦节休市期间风险管理的通知",
+   "ko": "대련상품거래소는 2027년 설날 연휴 동안 위험관리 강화에 관한 공지를 발표했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221767",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:48",
+   "ts": 1798454923,
+   "h": "国家药监局：要立足脑机接口医疗器械创新发展的实际，通过实施三年行动，健全全链条服务机制",
+   "ko": "국가식품의약국: 뇌-컴퓨터 인터페이스 의료기기의 실제적인 혁신적인 개발을 기반으로 3개년 조치를 시행하여 전체 체인 서비스 메커니즘을 개선해야 합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5221141.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:48",
+   "ts": 1798454932,
+   "h": "古巴否认特朗普所称其“拥有进攻性无人机”的说法",
+   "ko": "쿠바, 트럼프의 공격용 드론 보유 주장 부인",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4640662.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:49",
+   "ts": 1798454940,
+   "h": "国家药监局：加强知识产权保护、支持罕见病治疗用药和儿童用药研发创新",
+   "ko": "국가식품의약국: 지적재산권 보호를 강화하고 희귀질환치료제 및 아동용 의약품의 R&D 및 혁신을 지원합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4640762.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:49",
+   "ts": 1798454993,
+   "h": "南华期货：控股股东一致行动人调整H股增持计划上限至4000万股",
+   "ko": "Nanhua Futures: 지배주주가 협력하여 H주 보유 증가 계획의 상한액을 4천만 주로 조정",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0277047.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:50",
+   "ts": 1798455012,
+   "h": "爱康医疗：可视化智能辅助系统于2026年12月23日获得欧盟CE认证",
+   "ko": "애강메디칼 : 시각지능 보조시스템, 2026년 12월 23일 EU CE 인증 획득",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "19:50",
+   "ts": 1798455017,
+   "h": "古巴会变成第二个委内瑞拉吗？外媒：古巴武装力量的凝聚力、纪律性显然更强",
+   "ko": "쿠바는 제2의 베네수엘라가 될 것인가? 외신: 쿠바군은 분명히 더 응집력 있고 규율이 잘 잡혀 있다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4641773.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:50",
+   "ts": 1798455018,
+   "h": "中公教育：股票收盘价首次低于1元，存在被终止上市风险",
+   "ko": "중국 공교육 : 주식종가가 처음으로 1위안 이하로 떨어져 상장폐지 우려가 있음",
+   "u": "https://wallstreetcn.com/livenews/3221768",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:52",
+   "ts": 1798455121,
+   "h": "意大利敦促美国停止对古巴袭击",
+   "ko": "이탈리아, 미국에 쿠바 공격 중단 촉구",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4643271.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:53",
+   "ts": 1798455182,
+   "h": "中央广播电视总台发布2026国内、国际十大财经新闻。（央视新闻）",
+   "ko": "중국중앙라디오TV는 2026년 국내외 10대 금융 뉴스를 발표했다.(CCTV 뉴스)",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5224694.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:54",
+   "ts": 1798455242,
+   "h": "麦当劳中国：明年持续拓展餐厅网络，进一步拓展线下消费新场景",
+   "ko": "맥도날드 중국: 내년에도 레스토랑 네트워크를 계속 확장하고 새로운 오프라인 소비 시나리오를 더욱 탐구합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswc5225461.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:54",
+   "ts": 1798455275,
+   "h": "国家药监局召开会议 审议通过了《脑机接口医疗器械创新高质量发展“聚智行动”方案》等",
+   "ko": "국가식품의약국은 뇌-컴퓨터 인터페이스 의료기기 등의 혁신적이고 고품질 개발을 위한 '지능화 실행 계획'을 검토하고 승인하기 위해 회의를 열었습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221773",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:54",
+   "ts": 1798455278,
+   "h": "安妮股份：股票交易异常波动 无应披露未披露重大事项",
+   "ko": "앤 주식 : 비정상적인 주식 거래 변동 및 공개 또는 공개해야 할 주요 사항 없음",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0280893.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:55",
+   "ts": 1798455315,
+   "h": "特朗普就美对古巴发动军事行动表态：从未对发动袭击的决定产生动摇",
+   "ko": "트럼프는 쿠바에 대한 미국의 군사 행동에 대한 입장을 표명했습니다. 그는 공격 시작 결정에 결코 흔들리지 않았습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221776",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:55",
+   "ts": 1798455335,
+   "h": "意大利敦促美国停止对古巴袭击",
+   "ko": "이탈리아, 미국에 쿠바 공격 중단 촉구",
+   "u": "https://wallstreetcn.com/livenews/3221779",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:55",
+   "ts": 1798455342,
+   "h": "市场监管总局整治内卷式竞争 全链条治理涉企乱收费",
+   "ko": "국가시장감독관리총국은 혁명적 경쟁을 시정하고 기업과 관련된 자의적 비용의 전체 사슬을 시정합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee5998092.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:56",
+   "ts": 1798455394,
+   "h": "广东宏大：中期票据及超短期融资券获准注册，注册金额合计30亿元",
+   "ko": "광동홍대: 중기채권, 초단기 융자채권 등록 승인, 총 등록액 30억 위안",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5096512.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:57",
+   "ts": 1798455424,
+   "h": "据俄罗斯媒体报道，俄罗斯内务部莫斯科总局表示，莫斯科红场将于12月31日18时至明年1月1日10时暂停对游客开放。",
+   "ko": "러시아 언론 보도에 따르면 러시아 내무부 모스크바 총국은 모스크바 붉은광장을 12월 31일 18시부터 내년 1월 1일 10시까지 관광객에게 폐쇄한다고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee5998922.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:57",
+   "ts": 1798455463,
+   "h": "瑞士外交部呼吁 “（古巴）局势降温、保持克制”，主张必须遵守国际法与《联合国宪章》，包括禁止使用武力、尊重领土完整。",
+   "ko": "스위스 외무부는 \"(쿠바에) 상황을 진정시키고 자제할 것을 촉구했다\"며 무력사용 금지, 영토보전 존중 등 국제법과 유엔헌장을 준수해야 한다고 주장했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee5999374.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:58",
+   "ts": 1798455490,
+   "h": "拓竹为涉大疆竞业纠纷员工兜底：支持维权，承担其相应经济负担",
+   "ko": "Tuozhu는 DJI 경쟁 분쟁에 연루된 직원을 변호합니다. 권리 보호를 지원하고 그에 따른 재정적 부담을 부담합니다.",
+   "u": "https://wallstreetcn.com/livenews/3221790",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:58",
+   "ts": 1798455492,
+   "h": "美国航空表示，由于古巴关闭领空，飞往、途经和离开古巴、委内瑞拉、牙买加和墨西哥的航班可能会受到影响。",
+   "ko": "아메리칸 항공은 쿠바 영공 폐쇄로 인해 쿠바, 베네수엘라, 자메이카, 멕시코를 오가는 항공편이 영향을 받을 수 있다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcx4516848.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:00",
+   "ts": 1798455606,
+   "h": "总统国家安全事务助理沃尔茨表示，特朗普总统已明确将保护美国本土作为首要任务，这也是国家安全战略的核心支柱。",
+   "ko": "왈츠 대통령 국가안보보좌관은 “트럼프 대통령은 미국 본토를 보호하는 것이 자신의 최우선 과제이자 국가 안보 전략의 핵심 축이라는 점을 분명히 했다”고 말했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6000592.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:00",
+   "ts": 1798455633,
+   "h": "总统国家安全事务助理沃尔茨表示，当天对古巴无人机和导弹设施实施的精确打击，消除了对佛罗里达州中南部关键基础设施的潜在威胁，包括两座核电站、容纳美国南方司令部、中央司令部和特种作战司令部的主要军事基地，以及近2000万美国民众的安全风险。",
+   "ko": "왈츠 대통령 국가안보보좌관은 이날 쿠바 드론과 미사일 시설에 대한 정밀 공격으로 2개의 원자력 발전소, 미국 남부 사령부, 중부 사령부, 특수작전사령부가 있는 주요 군사 기지를 포함해 플로리다 중남부의 중요 인프라에 대한 잠재적인 위협은 물론 거의 2천만 명의 미국인에 대한 보안 위험을 제거했다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5098709.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:00",
+   "ts": 1798455656,
+   "h": "俄罗斯斯塔夫罗波尔边疆区涅温诺梅斯克市政府网站发布的法令显示，该市在遭遇大规模无人机袭击后已宣布进入紧急状态。",
+   "ko": "러시아 스타브로폴 지방 네비노미스크 시 정부 웹사이트에 발표된 법령에는 대규모 드론 공격을 받은 도시가 비상사태를 선포했다고 나와 있다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcx4518473.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:01",
+   "ts": 1798455677,
+   "h": "巴基斯坦KSE-100指数收盘下跌0.3%，报166,739.30点。",
+   "ko": "파키스탄 KSE-100 지수는 0.3% 하락한 166,739.30으로 마감했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6001492.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:02",
+   "ts": 1798455751,
+   "h": "巴西外交部：以最强烈措辞谴责美国对古巴实施的军事袭击。",
+   "ko": "브라질 외무부는 미국의 쿠바 공격을 가장 강력하게 규탄한다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5100432.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:03",
+   "ts": 1798455785,
+   "h": "外交部发言人就美国对古巴发动打击答记者问",
+   "ko": "외교부 대변인, 미국의 쿠바 공격 관련 기자들의 질문에 답변",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5100899.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:03",
+   "ts": 1798455795,
+   "h": "巴西外交部：美国对古巴的袭击公然违反国际法和《联合国宪章》。",
+   "ko": "브라질 외무부: 미국의 쿠바 공격은 국제법과 유엔 헌장을 명백히 위반하는 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6003185.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:03",
+   "ts": 1798455803,
+   "h": "葡萄牙11月零售额同比增长0.5%。",
+   "ko": "포르투갈의 11월 소매판매는 전년 동기 대비 0.5% 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6003291.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:03",
+   "ts": 1798455827,
+   "h": "巴西12月工业信心指数下降0.3点，至91.1点。",
+   "ko": "브라질의 12월 산업신뢰지수는 0.3포인트 하락한 91.1포인트를 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5101478.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:03",
+   "ts": 1798455834,
+   "h": "葡萄牙11月零售额环比下降2.9%。",
+   "ko": "포르투갈의 11월 소매판매는 전월 대비 2.9% 감소했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5101571.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:03",
+   "ts": 1798455839,
+   "h": "巴西呼吁立即停止敌对行动。",
+   "ko": "브라질은 적대 행위의 즉각적인 중단을 촉구합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6003792.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:04",
+   "ts": 1798455865,
+   "h": "外交部发言人就美国对古巴发动打击答记者问",
+   "ko": "외교부 대변인, 미국의 쿠바 공격 관련 기자들의 질문에 답변",
+   "u": "https://wallstreetcn.com/livenews/3221792",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:04",
+   "ts": 1798455888,
+   "h": "安永报告：超过40%受访媒体与娱乐企业计划在未来一年开展收购",
+   "ko": "Ernst & Young 보고서: 조사 대상 미디어 및 엔터테인먼트 회사의 40% 이상이 내년에 인수를 계획하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6004430.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:04",
+   "ts": 1798455891,
+   "h": "蒙特利尔银行美股盘前涨超11%",
+   "ko": "몬트리올 은행 주가는 미국 프리마켓에서 11% 이상 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1630576.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:05",
+   "ts": 1798455902,
+   "h": "China condemns the US for attacking Cuba",
+   "ko": "중국, 미국의 쿠바 공격 비난",
+   "u": "https://www.financialjuice.com/News/9909141/China-condemns-the-US-for-attacking-Cuba.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:05",
+   "ts": 1798455919,
+   "h": "俄总统助理：美方希望拉欧洲入局是拖慢谈判的因素之一",
+   "ko": "러시아 대통령 보좌관: 유럽을 포함시키려는 미국의 욕구는 협상을 지연시키는 요인 중 하나입니다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5102607.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:05",
+   "ts": 1798455926,
+   "h": "古巴外交部将举行新闻发布会",
+   "ko": "쿠바 외무부가 기자회견을 가질 예정이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0157708.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:05",
+   "ts": 1798455932,
+   "h": "俄总统助理：美方希望拉欧洲入局是拖慢谈判的因素之一",
+   "ko": "러시아 대통령 보좌관: 유럽을 포함시키려는 미국의 욕구는 협상을 지연시키는 요인 중 하나입니다",
+   "u": "https://wallstreetcn.com/livenews/3221793",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:05",
+   "ts": 1798455944,
+   "h": "古巴国家主席迪亚斯-卡内尔：古巴革命武装力量已全面做好战斗准备，随时准备击退任何侵略行为。",
+   "ko": "디아스 카넬 쿠바 대통령: 쿠바 혁명군은 전투 준비가 완벽하게 갖춰져 있으며 어떠한 공격 행위도 격퇴할 준비가 되어 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5102941.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:05",
+   "ts": 1798455953,
+   "h": "古巴领导人迪亚斯-卡内尔表示，美国发动的袭击规模有限，造成一人受伤。",
+   "ko": "쿠바 지도자 디아스-카넬은 미국의 공격 규모가 제한적이며 한 명이 부상을 입었다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1631289.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:06",
+   "ts": 1798455960,
+   "h": "报道：英伟达重组AI芯片测试核心部门",
+   "ko": "보고서: NVIDIA는 핵심 AI 칩 테스트 부서를 재구성합니다",
+   "u": "https://wallstreetcn.com/livenews/3221794",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:06",
+   "ts": 1798456014,
+   "h": "欧洲航空安全局：在美国发动袭击后，向航空公司发布建议，要求其不要在古巴空域内运营。",
+   "ko": "유럽 ​​항공 안전국: 미국의 공격 이후 쿠바 영공에서 운항하지 말라고 항공사에 권고했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1631932.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:06",
+   "ts": 1798456019,
+   "h": "古巴国家主席迪亚斯-卡内尔：美国政府使用的借口是虚假的。",
+   "ko": "디아스 카넬 쿠바 대통령: 미국 정부가 사용하는 변명은 거짓입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0158710.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:07",
+   "ts": 1798456036,
+   "h": "Cuba's Díaz-Canel: It was a limited strike that left one person injured, and units of the Cuban fire department extinguished the small fire",
+   "ko": "쿠바 디아스카넬: 제한적인 공습으로 1명이 부상을 입었고, 쿠바 소방서 부대가 소규모 화재를 진압했다.",
+   "u": "https://www.financialjuice.com/News/9909142/Cubas-D%c3%adaz-Canel-It-was-a-limited-strike-that-left-one-person-injured-and-units-of-the-Cuban-fire-department-extinguished-the-small-fire.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:07",
+   "ts": 1798456056,
+   "h": "Cuba's Díaz-Canel: Armed forces remain ready to repel any aggression",
+   "ko": "쿠바의 디아스-카넬: 군대는 어떠한 공격도 격퇴할 준비가 되어 있습니다",
+   "u": "https://www.financialjuice.com/News/9909143/Cubas-D%c3%adaz-Canel-Armed-forces-remain-ready-to-repel-any-aggression.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:07",
+   "ts": 1798456063,
+   "h": "芬兰总统与乌克兰总统通话 讨论俄巡航导弹事件",
+   "ko": "핀란드 대통령, 우크라이나 대통령과 통화해 러시아 순항미사일 사건 논의",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0159158.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:07",
+   "ts": 1798456070,
+   "h": "外交部提醒中国公民近期暂勿前往古巴",
+   "ko": "외교부, 중국 국민에게 조만간 쿠바 여행 자제 촉구",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0159232.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:07",
+   "ts": 1798456073,
+   "h": "欧洲航空安全局：欧洲航空安全局、欧盟委员会和成员国将继续密切关注局势，以评估对欧盟航空运营商的风险。",
+   "ko": "유럽 항공 안전국: 유럽 항공 안전국, 유럽 집행위원회 및 회원국은 EU 항공 운영자에 대한 위험을 평가하기 위해 상황을 계속 면밀히 모니터링할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5104270.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:07",
+   "ts": 1798456077,
+   "h": "Cuba's Díaz-Canel: Pretext used by the US government is false",
+   "ko": "쿠바 디아스카넬: 미국 정부가 사용한 구실은 거짓이다",
+   "u": "https://www.financialjuice.com/News/9909144/Cubas-D%c3%adaz-Canel-Pretext-used-by-the-US-government-is-false.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:08",
+   "ts": 1798456080,
+   "h": "古巴总统：将依据国际法行使自卫权 对任何侵略行为作出强有力的回应",
+   "ko": "쿠바 대통령 \"국제법에 따라 자위권 행사하고 어떠한 침략행위에도 강력 대응할 것\"",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5104342.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:08",
+   "ts": 1798456096,
+   "h": "Cuba's Díaz-Canel: Cuba has neither acquired nor developed offensive weapons to attack US territory, and it will not do so in the future",
+   "ko": "쿠바의 디아스카넬: 쿠바는 미국 영토를 공격하기 위한 공격무기를 획득하거나 개발한 적이 없으며 앞으로도 그렇게 하지 않을 것입니다.",
+   "u": "https://www.financialjuice.com/News/9909145/Cubas-D%c3%adaz-Canel-Cuba-has-neither-acquired-nor-developed-offensive-weapons-to-attack-US-territory-and-it-will-not-do-so-in-the-future.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:08",
+   "ts": 1798456099,
+   "h": "古巴国家主席迪亚斯-卡内尔：古巴不会放弃捍卫自身的主权权利，也不会放弃采取一切合法措施来捍卫自身。",
+   "ko": "디아스 카넬 쿠바 대통령: 쿠바는 주권을 방어할 권리를 포기하지 않을 것이며, 자신을 방어하기 위한 모든 법적 조치를 포기하지도 않을 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1632734.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:08",
+   "ts": 1798456111,
+   "h": "芬兰总统与乌克兰总统通话 讨论俄巡航导弹事件",
+   "ko": "핀란드 대통령, 우크라이나 대통령과 통화해 러시아 순항미사일 사건 논의",
+   "u": "https://wallstreetcn.com/livenews/3221795",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:08",
+   "ts": 1798456138,
+   "h": "古巴国家主席迪亚斯-卡内尔：古巴警告美国人民，他们的政府正试图将他们拖入另一场将造成大规模生命损失的战争。",
+   "ko": "디아스 카넬 쿠바 대통령: 쿠바는 미국인들에게 그들의 정부가 막대한 인명 피해를 초래할 또 다른 전쟁으로 끌어들이려 한다고 경고하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1633061.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:09",
+   "ts": 1798456154,
+   "h": "外交部提醒中国公民近期暂勿前往古巴",
+   "ko": "외교부, 중국 국민에게 조만간 쿠바 여행 자제 촉구",
+   "u": "https://wallstreetcn.com/livenews/3221796",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:09",
+   "ts": 1798456155,
+   "h": "古巴国家主席迪亚斯-卡内尔：古巴将尽一切可能避免军事局势升级。",
+   "ko": "디아스 카넬 쿠바 대통령: 쿠바는 군사 상황의 확대를 피하기 위해 가능한 모든 조치를 취할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6007058.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:09",
+   "ts": 1798456160,
+   "h": "欧洲航空安全局：古巴周边空域存在溢出风险。",
+   "ko": "유럽항공안전청: 쿠바 주변 영공에 범람 위험이 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5104936.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:09",
+   "ts": 1798456178,
+   "h": "Cuba's Díaz-Cané: Cuba will not renounce its sovereign right to defend itself and to take all legitimate measures to do so",
+   "ko": "쿠바의 디아스카네: 쿠바는 자신을 방어할 주권을 포기하지 않을 것이며 이를 위해 모든 합법적인 조치를 취할 것입니다.",
+   "u": "https://www.financialjuice.com/News/9909146/Cubas-D%c3%adaz-Can%c3%a9-Cuba-will-not-renounce-its-sovereign-right-to-defend-itself-and-to-take-all-legitimate-measures-to-do-so.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:09",
+   "ts": 1798456180,
+   "h": "古巴国家主席迪亚斯-卡内尔：古巴呼吁联合国履行维护国际和平与安全的职责，并呼吁国际社会捍卫古巴。",
+   "ko": "디아스 카넬 쿠바 대통령: 쿠바는 유엔에 국제 평화와 안보 유지에 대한 책임을 다할 것을 촉구하고 국제 사회에 쿠바를 방어할 것을 촉구합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0160138.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:09",
+   "ts": 1798456194,
+   "h": "Cuba's Díaz-Canel: Cuba warns the American people that their government is trying to drag them into another war that will cause massive loss of life",
+   "ko": "쿠바의 디아스-카넬: 쿠바는 미국인들에게 그들의 정부가 막대한 인명 피해를 초래할 또 다른 전쟁으로 끌어들이려 한다고 경고합니다.",
+   "u": "https://www.financialjuice.com/News/9909147/Cubas-D%c3%adaz-Canel-Cuba-warns-the-American-people-that-their-government-is-trying-to-drag-them-into-another-war-that-will-cause-massive-loss-of-life.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:10",
+   "ts": 1798456227,
+   "h": "古巴外交部将举行新闻发布会",
+   "ko": "쿠바 외무부가 기자회견을 가질 예정이다.",
+   "u": "https://wallstreetcn.com/livenews/3221797",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:10",
+   "ts": 1798456241,
+   "h": "Diaz-Canel: Cuba won't renounce its right to defend itself",
+   "ko": "디아스카넬 \"쿠바는 자국 방어권 포기하지 않을 것\"",
+   "u": "https://www.financialjuice.com/News/9909148/Diaz-Canel-Cuba-wont-renounce-its-right-to-defend-itself.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:10",
+   "ts": 1798456250,
+   "h": "Cuba's Díaz-Canel: Cuba will do everything possible to avoid a military escalation",
+   "ko": "쿠바의 디아스-카넬: 쿠바는 군사적 확대를 피하기 위해 가능한 모든 조치를 취할 것입니다",
+   "u": "https://www.financialjuice.com/News/9909149/Cubas-D%c3%adaz-Canel-Cuba-will-do-everything-possible-to-avoid-a-military-escalation.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:11",
+   "ts": 1798456272,
+   "h": "Cuba's Díaz-Cané: Cuba calls on the UN to fulfill its duty to preserve international peace and security, and on the international community to defend Cuba",
+   "ko": "쿠바의 디아스카네: 쿠바는 유엔에 국제 평화와 안보를 수호할 의무를 다하고 국제사회에 쿠바를 방어할 것을 촉구했습니다.",
+   "u": "https://www.financialjuice.com/News/9909150/Cubas-D%c3%adaz-Can%c3%a9-Cuba-calls-on-the-UN-to-fulfill-its-duty-to-preserve-international-peace-and-security-and-on-the-international-community-to-defend-Cuba.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:11",
+   "ts": 1798456278,
+   "h": "古巴称美军袭击已致1人受伤 古巴武装力量处于全面战备状态",
+   "ko": "쿠바는 미군의 공격으로 1명이 부상했으며 쿠바군은 완전한 전투태세를 갖추고 있다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0161089.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:11",
+   "ts": 1798456307,
+   "h": "缝纫机成交额暴增2500%",
+   "ko": "재봉틀 매출 2,500% 급증",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6008596.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:12",
+   "ts": 1798456324,
+   "h": "伊朗称两艘油轮在霍尔木兹海峡发生爆炸",
+   "ko": "이란 \"호르무즈 해협서 유조선 2척 폭발\"",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1634868.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:12",
+   "ts": 1798456327,
+   "h": "古巴称美军袭击已致1人受伤 古巴武装力量处于全面战备状态",
+   "ko": "쿠바는 미군의 공격으로 1명이 부상했으며 쿠바군은 완전한 전투태세를 갖추고 있다고 밝혔습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221799",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:12",
+   "ts": 1798456357,
+   "h": "伊朗称两艘油轮在霍尔木兹海峡发生爆炸",
+   "ko": "이란 \"호르무즈 해협서 유조선 2척 폭발\"",
+   "u": "https://wallstreetcn.com/livenews/3221800",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:13",
+   "ts": 1798456385,
+   "h": "古巴外交部称美方打击是“无理侵略行径”",
+   "ko": "쿠바 외무부는 미국의 공습을 “불합리한 침략 행위”라고 규정했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6009360.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:13",
+   "ts": 1798456423,
+   "h": "李强会见泰国总理阿努廷",
+   "ko": "리창(Li Qiang)이 아누틴(Anutin) 태국 총리와 회담",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5107675.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:14",
+   "ts": 1798456443,
+   "h": "古巴国家主席迪亚斯-卡内尔谴责美方发动侵略",
+   "ko": "디아스 카넬 쿠바 대통령, 미국의 침략을 비난",
+   "u": "https://wallstreetcn.com/livenews/3221801",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:14",
+   "ts": 1798456489,
+   "h": "苏州天脉：董事会决定不向下修正“天脉转债”转股价格",
+   "ko": "Suzhou Tianmai: 이사회는 \"Tianmai 전환사채\"의 전환 가격을 하향 조정하지 않기로 결정했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0163278.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:15",
+   "ts": 1798456507,
+   "h": "美媒记者：美国已经越过了对古巴的红线",
+   "ko": "미국 언론 기자: 미국은 쿠바에 대해 한계선을 넘어섰습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0163378.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:16",
+   "ts": 1798456586,
+   "h": "哈瓦那居民说美军行动持续15分钟",
+   "ko": "하바나 주민들은 미군 작전이 15분 동안 지속됐다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5109176.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:16",
+   "ts": 1798456616,
+   "h": "市场监管总局整治内卷式竞争，全链条治理涉企乱收费",
+   "ko": "국가시장감독관리총국은 혁명적 경쟁을 시정하고 기업과 관련된 자의적 비용의 전체 체인을 통제합니다.",
+   "u": "https://wallstreetcn.com/livenews/3221803",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:17",
+   "ts": 1798456623,
+   "h": "古巴国家主席说将尽一切努力避免军事冲突升级",
+   "ko": "쿠바 대통령 \"군사적 갈등 고조 방지 위해 최선 다할 것\"",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1637825.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:17",
+   "ts": 1798456650,
+   "h": "伊朗海军称，周日深夜，又有三艘油轮在霍尔木兹海峡东部触雷后起火。",
+   "ko": "이란 해군은 일요일 밤 호르무즈 해협 동부의 기뢰에 충돌한 후 유조선 3척이 추가로 불이 붙었다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5109829.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:17",
+   "ts": 1798456671,
+   "h": "古巴国家主席说将尽一切努力避免军事冲突升级",
+   "ko": "쿠바 대통령 \"군사적 갈등 고조 방지 위해 최선 다할 것\"",
+   "u": "https://wallstreetcn.com/livenews/3221807",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:18",
+   "ts": 1798456722,
+   "h": "我国5G基站数已超530万个",
+   "ko": "중국 5G 기지국 수 530만개 돌파",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5110562.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:20",
+   "ts": 1798456809,
+   "h": "梅德韦杰夫：伊朗战事失利后 特朗普试图在古巴扳回一局",
+   "ko": "메드베데프: 이란이 전쟁에서 패한 후, 트럼프는 쿠바에서 호감을 되찾으려고 노력했습니다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0166351.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:20",
+   "ts": 1798456814,
+   "h": "古巴国家主席迪亚斯-卡内尔28日在社交媒体上说，古巴武装力量已做好充分战斗准备，随时准备着击退任何侵略。 （新华社）",
+   "ko": "디아스 카넬 쿠바 대통령은 28일 소셜미디어를 통해 쿠바군은 전투태세를 완벽하게 갖추고 있으며 어떠한 공격도 격퇴할 준비가 돼 있다고 밝혔다. (신화통신)",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0166398.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:20",
+   "ts": 1798456856,
+   "h": "古巴国家主席说古巴武装力量已做好充分战斗准备",
+   "ko": "쿠바 대통령 \"쿠바군은 전투 준비가 완벽히 준비돼 있다\"",
+   "u": "https://wallstreetcn.com/livenews/3221808",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:21",
+   "ts": 1798456888,
+   "h": "德国汉莎航空暂停飞越古巴及周边相关空域",
+   "ko": "루프트한자, 쿠바 및 주변 영공 비행 중단",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1640771.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:22",
+   "ts": 1798456948,
+   "h": "古巴国家主席迪亚斯-卡内尔28日在社交媒体上说，古巴没有采购或研发用于攻击美国领土的进攻性武器，今后也不会这样做。 （新华社）",
+   "ko": "디아스 카넬 쿠바 대통령은 28일 소셜미디어를 통해 쿠바는 미국 영토를 공격하기 위한 공격용 무기를 구매하거나 개발한 적이 없으며 앞으로도 그렇게 하지 않을 것이라고 밝혔다. (신화통신)",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6015510.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:23",
+   "ts": 1798456997,
+   "h": "古巴国家主席说没有采购或研发用于攻击美国领土的进攻性武器",
+   "ko": "쿠바 대통령은 미국 땅을 공격하기 위해 공격용 무기를 구입하거나 개발하지 않는다고 밝혔습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221809",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:23",
+   "ts": 1798457014,
+   "h": "德国汉莎航空暂停飞越古巴及周边相关空域",
+   "ko": "루프트한자, 쿠바 및 주변 영공 비행 중단",
+   "u": "https://wallstreetcn.com/livenews/3221810",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:24",
+   "ts": 1798457044,
+   "h": "中柬泰三方领导人会晤发表桂林共识",
+   "ko": "중국, 캄보디아, 태국 지도자들은 회의에서 계림 합의를 발표했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221811",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:24",
+   "ts": 1798457085,
+   "h": "中柬泰三方领导人会晤发表桂林共识",
+   "ko": "중국, 캄보디아, 태국 지도자들은 회의에서 계림 합의를 발표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1643751.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:25",
+   "ts": 1798457145,
+   "h": "法国对美国打击古巴表示“严重关切”。",
+   "ko": "프랑스는 미국의 쿠바 공격에 대해 “심각한 우려”를 표명했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0171283.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:25",
+   "ts": 1798457154,
+   "h": "麦当劳中国发布2027年线下消费新体验四大主张，开启新年“金品季”",
+   "ko": "McDonald's China는 2027년 새로운 오프라인 소비 경험을 위한 4가지 주요 제안을 발표하고 새해 '골든시즌'을 시작합니다.",
+   "u": "https://wallstreetcn.com/livenews/3221812",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:26",
+   "ts": 1798457164,
+   "h": "法国表示，当务之急是实现局势降温、保持克制并开展对话。",
+   "ko": "프랑스는 상황을 완화하고 자제하며 대화에 참여하는 것이 최우선 과제라고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6018678.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:26",
+   "ts": 1798457184,
+   "h": "巴西央行调查：巴西经济学家预计2026年IPCA年度通胀指数将达到5.21%，此前预估为5.20%。",
+   "ko": "브라질 중앙은행 조사: 브라질 경제학자들은 IPCA 연간 인플레이션 지수가 2026년에 5.21%에 이를 것으로 예상합니다. 이는 이전 추정치인 5.20%와 비교됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6018891.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:26",
+   "ts": 1798457189,
+   "h": "巴西央行调查：巴西经济学家预计2027年IPCA年度通胀指数将达到5.38%，此前预估为5.38%。",
+   "ko": "브라질 중앙은행 조사: 브라질 경제학자들은 IPCA 연간 인플레이션 지수가 2027년에 5.38%에 이를 것으로 예상합니다. 이는 이전 추정치인 5.38%와 비교됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5116826.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:26",
+   "ts": 1798457191,
+   "h": "古巴国家主席：此次袭击完全没有任何正当理由，美国政府所使用的借口完全是污蔑和谎言",
+   "ko": "쿠바 대통령: 이번 공격에는 전혀 명분이 없으며 미국 정부가 사용하는 변명은 완전히 비방이고 거짓말입니다.",
+   "u": "https://wallstreetcn.com/livenews/3221813",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:26",
+   "ts": 1798457204,
+   "h": "巴西央行调查：巴西经济学家预计2027年底基准利率SELIC为12.75%，此前预估为12.75%。",
+   "ko": "브라질 중앙은행 조사: 브라질 경제학자들은 기준 금리 SELIC가 2027년 말에 12.75%가 될 것으로 예상합니다. 이는 이전 추정치인 12.75%와 비교됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0172039.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:27",
+   "ts": 1798457225,
+   "h": "巴西央行调查：巴西经济学家预计2027年GDP增速为0.60%，此前预估为0.60%。",
+   "ko": "브라질 중앙은행 조사: 브라질 경제학자들은 2027년 GDP 성장률이 이전 추정치 0.60%에서 0.60%로 증가할 것으로 예상합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6019405.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:27",
+   "ts": 1798457228,
+   "h": "巴西央行调查：巴西经济学家预计2026年GDP增速为1.67%，此前预估为1.69%。",
+   "ko": "브라질 중앙은행 조사: 브라질 경제학자들은 2026년 GDP 성장률이 이전 추정치인 1.69%에 비해 1.67%가 될 것으로 예상합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0172267.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:27",
+   "ts": 1798457233,
+   "h": "巴西央行调查：巴西经济学家预计，到2026年底，巴西雷亚尔兑美元汇率将达到5.68，而此前的预估为5.68。",
+   "ko": "브라질 중앙은행 조사: 브라질 경제학자들은 브라질 헤알화가 2026년 말까지 미국 달러 대비 5.68에 도달할 것으로 예상합니다. 이전 추정치는 5.68이었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1645592.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:27",
+   "ts": 1798457239,
+   "h": "欧盟禁止欧洲航空公司飞往古巴，禁令持续至1月4日。",
+   "ko": "유럽연합(EU)은 1월 4일까지 유럽 항공사의 쿠바 취항을 금지했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5117342.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:27",
+   "ts": 1798457253,
+   "h": "巴西央行调查：巴西经济学家预计2027年底巴西雷亚尔兑美元汇率为5.55，此前预估为5.55。",
+   "ko": "브라질 중앙은행 조사: 브라질 경제학자들은 브라질 헤알이 2027년 말까지 미국 달러 대비 5.55가 될 것으로 예상합니다. 이전 추정치는 5.55였습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1645735.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:27",
+   "ts": 1798457276,
+   "h": "海关总署推出15条举措支持北京（京津冀）国际科技创新中心建设",
+   "ko": "해관총서, 베이징(베이징-텐진-허베이) 국제과학기술혁신센터 건립 지원을 위한 15개 조치 발표",
+   "u": "https://wallstreetcn.com/livenews/3221814",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:28",
+   "ts": 1798457298,
+   "h": "乌克兰媒体报道，一名24岁男子在科韦利遭无人机袭击身亡。",
+   "ko": "우크라이나 언론은 코벨에서 드론 공격으로 24세 남성이 사망했다고 보도했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1645971.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:28",
+   "ts": 1798457336,
+   "h": "欧盟禁止欧洲航空公司执飞古巴航班至1月4日。（法新社）",
+   "ko": "EU는 1월 4일까지 유럽 항공사의 쿠바 취항을 금지했다. (AFP)",
+   "u": "https://wallstreetcn.com/livenews/3221815",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:29",
+   "ts": 1798457390,
+   "h": "法国外交部：联合国安理会常任理事国的主要责任是遵守国际法。",
+   "ko": "프랑스 외무부: 유엔 안전보장이사회 상임이사국의 주된 책임은 국제법을 준수하는 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0173300.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:30",
+   "ts": 1798457433,
+   "h": "湖北省高等学校数字经济领域教学指导委员会成立",
+   "ko": "후베이성 고등교육기관 디지털 경제 교육운영위원회 설립",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0173690.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:31",
+   "ts": 1798457482,
+   "h": "印度央行报告：截至9月底，银行不良贷款总额比率为1.5%。",
+   "ko": "인도중앙은행은 9월 말 기준 은행 전체 부실대출 비율이 1.5%라고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5119262.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:32",
+   "ts": 1798457527,
+   "h": "市场消息：部分迈阿密的古巴裔美国人走上街头，热烈庆祝美国发动打击。",
+   "ko": "시장 뉴스: 마이애미의 일부 쿠바계 미국인들은 미국의 파업을 축하하기 위해 거리로 나섰습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1648062.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:32",
+   "ts": 1798457532,
+   "h": "上交所发布关于沪港通下港股通标的调整的通知 ",
+   "ko": "상하이증권거래소는 상하이-홍콩 증권거래소에 따른 홍콩 증권거래소 기준 조정에 대한 공지를 발행합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0174845.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:33",
+   "ts": 1798457595,
+   "h": "李乐成在合肥市调研时强调 做大做强先进制造业 着力提升城市发展能级",
+   "ko": "허페이(Hefei)에서의 조사에서 Li Lecheng은 첨단 제조업을 확대 및 강화하고 도시 개발 수준을 향상시키기 위해 노력해야 할 필요성을 강조했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5120442.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:34",
+   "ts": 1798457644,
+   "h": "伊朗称“美国是对国际和平与安全的迫在眉睫的威胁”",
+   "ko": "이란 \"미국은 국제평화와 안보에 임박한 위협\"",
+   "u": "https://wallstreetcn.com/livenews/3221817",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:34",
+   "ts": 1798457679,
+   "h": "伊朗称“美国是对国际和平与安全的迫在眉睫的威胁”",
+   "ko": "이란 \"미국은 국제평화와 안보에 임박한 위협\"",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0176378.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:35",
+   "ts": 1798457715,
+   "h": "古巴革命政府声明：美军凌晨袭击哈瓦那设施，古武装力量全面战备",
+   "ko": "쿠바 혁명정부 성명: 미군은 이른 아침에 하바나 시설을 공격했으며 쿠바군은 완전한 전투태세를 갖추고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5121786.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:36",
+   "ts": 1798457760,
+   "h": "古巴宣布将予以军事回应。（CCTV国际时讯）",
+   "ko": "쿠바는 군사적으로 대응하겠다고 발표했다. (CCTV국제뉴스)",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6024458.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:36",
+   "ts": 1798457808,
+   "h": "土耳其消费电子和家用电器制造公司VESTEL在伊斯坦布尔上涨9.9%，创下11月16日以来的最大涨幅。",
+   "ko": "터키 소비자 가전 및 가전제품 제조업체인 VESTEL은 이스탄불에서 9.9% 상승해 11월 16일 이후 가장 큰 상승폭을 기록했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1651079.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:36",
+   "ts": 1798457810,
+   "h": "亨通光电：调整定增方案，募资上限调减至60.52亿元",
+   "ko": "Hengtong Optoelectronics: 고정 증가 계획을 조정하고 자금 조달 한도를 60억 5200만 위안으로 낮춤",
+   "u": "https://wallstreetcn.com/livenews/3221819",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:38",
+   "ts": 1798457903,
+   "h": "古巴宣布将予以军事回应",
+   "ko": "쿠바, 군사적 대응 발표",
+   "u": "https://wallstreetcn.com/livenews/3221825",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:38",
+   "ts": 1798457919,
+   "h": "ST华谊：股价再低于1元 存终止上市风险",
+   "ko": "ST 화이: 주가가 1위안 이하로 떨어지면 상장폐지 위험이 있다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1652260.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:38",
+   "ts": 1798457937,
+   "h": "美军多架军机在哈瓦那打击行动后调整部署",
+   "ko": "하바나 공습 이후 몇몇 미군 항공기 배치 조정",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0179096.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:40",
+   "ts": 1798458051,
+   "h": "法国总统马克龙：美国对古巴采取的军事行动违反了国际法。我们对此深表遗憾，因为经验告诉我们，军事干预永远无法带来只有人民自身才能实现的变革。我们理解古巴人民对自由与繁荣的渴望，并呼吁古巴政府回应这些诉求。我们希望美国保持克制。",
+   "ko": "마크롱 프랑스 대통령: 미국이 쿠바에 대해 취한 군사적 행동은 국제법을 위반합니다. 우리는 이것을 깊이 유감스럽게 생각합니다. 경험에 따르면 군사적 개입은 결코 국민만이 가져올 수 있는 변화를 가져올 수 없기 때문입니다. 우리는 자유와 번영을 향한 쿠바 국민의 염원을 이해하며, 쿠바 정부가 이러한 염원에 부응할 것을 촉구합니다. 미국이 자제하기를 바랍니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5125444.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:41",
+   "ts": 1798458089,
+   "h": "美军搭载至少6架直升机的远征海上基地舰此前现身古巴附近",
+   "ko": "최소 6대의 헬리콥터를 태운 미군 원정 해상기지함이 쿠바 근처에 나타났다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6028148.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:41",
+   "ts": 1798458097,
+   "h": "France’s President Macron: Military action in Cuba in violation of international law",
+   "ko": "마크롱 프랑스 대통령 \"쿠바에서의 군사행동은 국제법 위반\"",
+   "u": "https://www.financialjuice.com/News/9909176/Frances-President-Macron-Military-action-in-Cuba-in-violation-of-international-law.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:41",
+   "ts": 1798458119,
+   "h": "李乐成在合肥市调研时强调 做大做强先进制造业 着力提升城市发展能级",
+   "ko": "허페이(Hefei)에서의 조사에서 Li Lecheng은 첨단 제조업을 확대 및 강화하고 도시 개발 수준을 향상시키기 위해 노력해야 할 필요성을 강조했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221826",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:42",
+   "ts": 1798458126,
+   "h": "France’s President Macron: US strikes against Cuba are a violation of international law",
+   "ko": "마크롱 프랑스 대통령 \"미국, 쿠바 공격은 국제법 위반\"",
+   "u": "https://www.financialjuice.com/News/9909177/Frances-President-Macron-US-strikes-against-Cuba-are-a-violation-of-international-law.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:43",
+   "ts": 1798458184,
+   "h": "France’s President Macron: Condemns US strikes against Cuba",
+   "ko": "마크롱 프랑스 대통령: 미국의 쿠바 공습을 규탄",
+   "u": "https://www.financialjuice.com/News/9909178/Frances-President-Macron-Condemns-US-strikes-against-Cuba.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:43",
+   "ts": 1798458226,
+   "h": "山东省纪委监委通报5起违反中央八项规定精神典型问题",
+   "ko": "산둥성 기율검사감독위원회는 8개 중앙 규정을 위반한 대표적인 5개 사례를 통보했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5127945.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:43",
+   "ts": 1798458232,
+   "h": "天津普林：2027年度日常关联交易预计金额不超过10.28亿元",
+   "ko": "천진푸린: 2027년 일일 관련 거래 예상액은 10억 2,800만 위안을 초과하지 않을 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0183011.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:44",
+   "ts": 1798458263,
+   "h": "欧洲航空安全局建议航班避开古巴空域",
+   "ko": "유럽항공안전청, 쿠바 영공 피하기 위해 비행 권고",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6030634.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:45",
+   "ts": 1798458322,
+   "h": "古巴国家主席：全军已做好战斗准备，随时击退侵略",
+   "ko": "쿠바 대통령: 전군은 언제든지 싸우고 침략을 격퇴할 준비가 되어 있습니다",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6031389.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:45",
+   "ts": 1798458336,
+   "h": "欧洲航空安全局建议航班避开古巴空域",
+   "ko": "유럽항공안전청, 쿠바 영공 피하기 위해 비행 권고",
+   "u": "https://wallstreetcn.com/livenews/3221828",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:46",
+   "ts": 1798458362,
+   "h": "多米尼加共和国和牙买加债券价格下跌至少2.6美分，此前发生针对古巴的袭击事件。",
+   "ko": "도미니카공화국과 자메이카의 채권 가격은 쿠바 공격 이후 최소 2.6센트 하락했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5129718.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:46",
+   "ts": 1798458418,
+   "h": "Mysteel：预计1月焦炭价格先稳后跌",
+   "ko": "마이스틸: 코카콜라 가격은 먼저 안정되고 1월에는 하락할 것으로 예상됩니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5130472.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:47",
+   "ts": 1798458437,
+   "h": "秦川机床：暂未直接生产销售人形机器人关节产品",
+   "ko": "Qinchuan Machine Tool: 아직 휴머노이드 로봇 조인트 제품을 직접 생산 및 판매하지 않음",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5130736.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:47",
+   "ts": 1798458445,
+   "h": "古巴政府：美国军用飞机于凌晨3点10分袭击了哈瓦那雷格拉市卡萨布兰卡的一处军事设施，造成基础设施损坏。",
+   "ko": "쿠바 정부: 미군 항공기가 오전 3시 10분경 하바나 레게라 시티 카사블랑카의 군사 시설을 공격해 기반 시설에 피해를 입혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5130851.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:50",
+   "ts": 1798458608,
+   "h": "泽连斯基：现在需要对俄罗斯施加真正且更强的压力，向乌克兰提供实质援助，促使局势真正降温，让各方为和平到来做准备。",
+   "ko": "젤렌스키: 이제 우리는 러시아에 실질적이고 더 강력한 압력을 가하고 우크라이나에 실질적인 지원을 제공하여 상황을 진정시키고 모든 당사자가 평화 도래를 준비할 수 있도록 해야 합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1661396.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:50",
+   "ts": 1798458624,
+   "h": "德国政府就古巴罢工事件表态：希望美国向其合作伙伴解释事件背景.",
+   "ko": "독일 정부는 쿠바 공습에 대한 입장을 밝혔습니다. 미국이 파트너들에게 사건의 배경을 설명하기를 바랍니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6035562.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:50",
+   "ts": 1798458630,
+   "h": "12月28日《新闻联播》主要内容",
+   "ko": "12월 28일자 '신문련보' 주요 내용",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5133500.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:50",
+   "ts": 1798458657,
+   "h": "德国政府就古巴罢工事件表示：目前尚无足够信息表明在这种情况下进行军事干预在国际法上是正当的。",
+   "ko": "쿠바 파업과 관련하여 독일 정부는 현재 이 상황에 대한 군사 개입이 국제법에 따라 정당화된다는 정보가 부족하다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6036067.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:51",
+   "ts": 1798458702,
+   "h": "德国政府就古巴遭袭事件表态：必须避免军事局势进一步升级，并应通过外交努力缓和当前形势。",
+   "ko": "독일 정부는 쿠바 공격에 대해 \"군사적 상황이 더 이상 확대되는 것을 막아야 하며 현 상황을 완화하기 위한 외교적 노력이 필요하다\"는 입장을 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5134606.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:51",
+   "ts": 1798458709,
+   "h": "欧文斯科宁美股盘前涨超13%",
+   "ko": "Owens Corning 미국 주식은 개장 전 거래에서 13% 이상 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6036884.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:53",
+   "ts": 1798458796,
+   "h": "巴西谴责美国对古巴发动军事袭击 呼吁立即停止敌对行动",
+   "ko": "브라질, 쿠바에 대한 미국의 공격을 비난하고 적대행위 즉각 중단 촉구",
+   "u": "https://wallstreetcn.com/livenews/3221832",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:53",
+   "ts": 1798458820,
+   "h": "金价暴跌重创印度黄金贷市场",
+   "ko": "금 가격 급락으로 인도 금 대출 시장에 큰 타격",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6038442.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:54",
+   "ts": 1798458871,
+   "h": "美两党多名议员批评特朗普对古巴发动袭击",
+   "ko": "양당의 많은 의원들이 트럼프가 쿠바에 공격을 감행했다고 비난했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6039107.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:54",
+   "ts": 1798458890,
+   "h": "渣打银行在亚洲多地的网上银行服务出现中断",
+   "ko": "Standard Chartered Bank의 온라인 뱅킹 서비스가 아시아 여러 지역에서 중단되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6039390.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:55",
+   "ts": 1798458901,
+   "h": "德国西部发生致命建筑倒塌事件，据KSTA报纸报道，该事件发生在高层起火后，随后发生爆炸导致倒塌。",
+   "ko": "독일 서부에서 치명적인 건물 붕괴가 발생했습니다. KSTA 신문에 따르면 이번 사건은 고층빌딩에서 화재가 발생한 뒤 폭발이 일어나 붕괴된 뒤 발생했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6039475.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:55",
+   "ts": 1798458908,
+   "h": "美军空袭古巴引发避险情绪，美元兑日元升至7月下旬以来最高水平",
+   "ko": "미국의 쿠바 공습은 위험회피 심리를 촉발했고, 달러화는 엔화 대비 7월 말 이후 최고치까지 올랐다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0192360.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:55",
+   "ts": 1798458936,
+   "h": "以色列副部长哈梅德·阿马尔已辞去议员职务。",
+   "ko": "하메드 아마르 이스라엘 부장관이 국회의원직에서 사임했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5137728.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:55",
+   "ts": 1798458953,
+   "h": "AMC在12月24日至27日期间吸引超过620万观影人次。",
+   "ko": "AMC는 12월 24일부터 27일까지 620만 명 이상의 영화 관객을 모았습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6040118.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:56",
+   "ts": 1798458964,
+   "h": "AMC院线称其在平安夜、圣诞节和圣诞节次日创下了有史以来的收入纪录。",
+   "ko": "AMC 극장은 크리스마스 이브, 크리스마스 당일, 크리스마스 다음 날에 사상 최고치 매출 기록을 세웠다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1666316.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:57",
+   "ts": 1798459042,
+   "h": "行云科技：拟以2亿元至3亿元回购股份，价格不超过31.89元/股，用于维护公司价值及股东权益，回购股份将全部用于出售。",
+   "ko": "Xingyun Technology: 회사 가치와 주주 권리를 보호하기 위해 주당 31.89위안을 초과하지 않는 가격으로 2억~3억 위안에 주식을 환매할 계획입니다. 매입한 주식은 모두 매각에 사용될 예정이다.",
+   "u": "https://wallstreetcn.com/livenews/3221835",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:57",
+   "ts": 1798459071,
+   "h": "*ST英飞：重整计划转增13.19亿股已全部转增完毕，12月29日开市起复牌",
+   "ko": "*ST인피니언 : 구조조정 계획에 따른 양도 13억 1900만주 전량 완료, 12월 29일 개장부터 거래 재개",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0194308.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:57",
+   "ts": 1798459078,
+   "h": "*ST动力：回复深交所问询函 提示退市风险",
+   "ko": "*ST Dynamics: 심천증권거래소 문의서에 회신하여 상장 폐지 위험 경고",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6041545.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:58",
+   "ts": 1798459092,
+   "h": "新城控股：中诚信国际将公司主体信用评级由AAA调整至AA+",
+   "ko": "Future Holdings: China Chengxin International은 회사의 주요 신용 등급을 AAA에서 AA+로 조정했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221836",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:58",
+   "ts": 1798459108,
+   "h": "重庆：聚焦“六区一高地”建设，突出问题导向，强化数智赋能和深化改革“双轮驱动”",
+   "ko": "충칭: '6구 1고지' 건설에 중점을 두고 문제 방향을 강조하며 디지털 지능 역량 강화 및 개혁의 '2륜 구동'을 심화합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6041856.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:59",
+   "ts": 1798459147,
+   "h": "2025年中国版权产业增加值占GDP的7.48%",
+   "ko": "2025년 중국 저작권 산업의 부가가치는 GDP의 7.48%를 차지할 것이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1668339.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:59",
+   "ts": 1798459152,
+   "h": "印度储备银行报告：应对量子计算风险将需要金融业主动采用抗量子密码技术。",
+   "ko": "인도중앙은행 보고서: 양자 컴퓨팅 위험을 해결하려면 금융 업계가 양자 저항 암호화 기술을 적극적으로 채택해야 합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5140105.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:59",
+   "ts": 1798459175,
+   "h": "德国财政部长克林贝尔：美国总统再次表明他多么不把国际法放在眼里，我们需要的是回归国际法，尊重国家主权。",
+   "ko": "클링버 독일 재무장관: 미국 대통령은 자신이 국제법에 대해 얼마나 관심이 없는지 다시 한번 보여주었습니다. 우리에게 필요한 것은 국제법으로 돌아가 국가 주권을 존중하는 것이다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5140376.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:59",
+   "ts": 1798459187,
+   "h": "印度央行报告：高企的主权债务、银行与非银金融机构日益紧密的关联性带来风险。",
+   "ko": "인도 중앙은행은 다음과 같이 보고합니다. 높은 수준의 국가 부채와 은행과 비은행 금융 기관의 상호 연결성 증가가 위험을 초래합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1668741.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:00",
+   "ts": 1798459200,
+   "h": "德国副总理兼财政部长克林拜尔表示，必须避免进一步的军事升级。",
+   "ko": "클링바이어 독일 부총리 겸 재무장관은 추가 군사적 확대를 피해야 한다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0195544.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:01",
+   "ts": 1798459263,
+   "h": "印度储备银行报告：非银行金融机构对私人信贷的风险敞口不断增加、快速的技术创新以及网络威胁所带来的脆弱性，值得密切关注。",
+   "ko": "인도중앙은행 보고서: 비은행 금융 기관의 민간 신용 노출 증가, 급속한 기술 혁신으로 인한 취약성, 사이버 위협에 세심한 주의가 필요합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1669620.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:01",
+   "ts": 1798459297,
+   "h": "强化系统思维 担当职责使命全力以赴推进现代化市场监管体系建设全国市场监管工作会议在京召开",
+   "ko": "시스템적 사고를 강화하고 책임과 사명을 짊어지며 현대적인 시장 감독 시스템 구축을 적극 추진해야 합니다. 전국 시장 감독 업무 회의가 베이징에서 개최되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6043964.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:01",
+   "ts": 1798459308,
+   "h": "谷歌C美股盘前跌超2%",
+   "ko": "Google C 미국 주식은 개장 전 2% 이상 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6044082.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:02",
+   "ts": 1798459369,
+   "h": "印度储备银行报告：非银行金融机构需要对网络安全挑战保持更高警惕，同时加强人工智能治理政策，包括人工监督。",
+   "ko": "인도중앙은행 보고서: 비은행 금융 기관은 수동 감독을 포함한 인공 지능 거버넌스 정책을 강화하는 동시에 사이버 보안 문제에 대해 더 높은 경계를 유지해야 합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0197737.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:03",
+   "ts": 1798459394,
+   "h": "马克龙：美国对古巴采取军事行动违反国际法",
+   "ko": "마크롱 “쿠바에 대한 미국의 군사행동은 국제법 위반”",
+   "u": "https://wallstreetcn.com/livenews/3221837",
+   "s": "wscn"
+  },
+  {
+   "kst": "21:03",
+   "ts": 1798459401,
+   "h": "市场监管总局： 提高公平竞争治理效能，强化竞争政策基础地位，深入整治“内卷式”竞争，加强竞争政策国际应对，促进全国统一大市场建设和“双循环”顺畅运行 ",
+   "ko": "국가 시장 규제 관리국: 공정한 경쟁 거버넌스의 효율성을 제고하고 경쟁 정책의 기본 위치를 강화하며 '혁명' 경쟁을 심층적으로 시정하고 경쟁 정책에 대한 국제적 대응을 강화하며 통일된 전국 시장 건설과 '이중 유통'의 원활한 운영을 촉진합니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6045270.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:03",
+   "ts": 1798459436,
+   "h": "马克龙：美国对古巴采取军事行动违反国际法",
+   "ko": "마크롱 “쿠바에 대한 미국의 군사행동은 국제법 위반”",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5143616.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:04",
+   "ts": 1798459444,
+   "h": "《汽车行业“十五五”技术标准体系建设方案》发布",
+   "ko": "\"자동차산업 '15차 5개년 계획' 기술표준체계 구축계획\" 발표",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6045852.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:04",
+   "ts": 1798459458,
+   "h": "欧盟航空安全局发布古巴领空警告。",
+   "ko": "유럽연합 항공안전국은 쿠바 영공에 경고를 발령했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1672118.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:04",
+   "ts": 1798459493,
+   "h": "《汽车行业“十五五”技术标准体系建设方案》发布",
+   "ko": "\"자동차산업 '15차 5개년 계획' 기술표준체계 구축계획\" 발표",
+   "u": "https://wallstreetcn.com/livenews/3221838",
+   "s": "wscn"
+  },
+  {
+   "kst": "21:06",
+   "ts": 1798459566,
+   "h": "古巴国家主席：古巴处于全面战备状态",
+   "ko": "쿠바 대통령: 쿠바는 완전한 전쟁 준비 상태에 있습니다",
+   "u": "https://wallstreetcn.com/livenews/3221839",
+   "s": "wscn"
+  },
+  {
+   "kst": "21:06",
+   "ts": 1798459593,
+   "h": "历史性突破！国产运12E飞机实现南极首飞",
+   "ko": "역사적인 돌파구! 국내 Y-12E 항공기, 남극 대륙에서 첫 비행",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0200287.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:06",
+   "ts": 1798459603,
+   "h": "欧洲航空安全局（EASA）发布的古巴空域警告有效期至1月4日。",
+   "ko": "유럽항공안전청(EASA)이 발령한 쿠바 영공 경고는 1월 4일까지 유효하다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxec0200404.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:06",
+   "ts": 1798459615,
+   "h": "古巴政府号召今日当地时间下午3点在哈瓦那举行抗议活动。",
+   "ko": "쿠바 정부는 현지 시간으로 오늘 오후 3시 아바나에서 시위를 벌일 것을 촉구했습니다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6047695.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:07",
+   "ts": 1798459627,
+   "h": "美光科技美股盘前跌超4%",
+   "ko": "마이크론 테크놀로지의 미국 주식은 개장 전 4% 이상 하락했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxee6047814.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:07",
+   "ts": 1798459654,
+   "h": "戴尔股价盘前下跌3.9%。",
+   "ko": "델 주가는 개장 전 3.9% 하락했다.",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxcz5146025.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:07",
+   "ts": 1798459667,
+   "h": "历史性突破！国产运12E飞机实现南极首飞",
+   "ko": "역사적인 돌파구! 국내 Y-12E 항공기, 남극 대륙에서 첫 비행",
+   "u": "https://wallstreetcn.com/livenews/3221841",
+   "s": "wscn"
+  },
+  {
+   "kst": "21:08",
+   "ts": 1798459698,
+   "h": "绿地控股：上海城投12月24日-12月28日增持2800万股，增持计划实施完毕",
+   "ko": "Greenland Holdings: Shanghai Urban Investment는 12월 24일부터 12월 28일까지 지분을 2,800만 주 증가시켜 지분 증가 계획을 완료했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3221842",
+   "s": "wscn"
+  },
+  {
+   "kst": "21:09",
+   "ts": 1798459748,
+   "h": "斯洛伐克总理与俄总统举行会面 反对欧俄间拉起“铁幕”",
+   "ko": "슬로바키아 총리, 러시아 대통령과 만나 유럽과 러시아 간 '철의 장막' 설치 반대",
+   "u": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsxeh1675473.d.html",
+   "s": "sina"
+  }
+ ]
+}

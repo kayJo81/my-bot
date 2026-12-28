@@ -1,0 +1,103 @@
+2026년 12월 28일 개장 전 섹터별 이슈체크
+
+2026년 12월 28일 월요일 개장 전 주요 소식입니다.
+한국 장 마감 시각(15:30)부터 21:22까지 나온 소식을 모았습니다.
+종목 등락률은 21시 20분대 프리마켓 기준입니다.
+
+[그림1]
+
+성탄 연휴 뒤 첫 거래일을 앞두고 지정학과 정책 변수가 한꺼번에 나왔습니다. 미국이 쿠바를 공습했고, 칩 수출통제법은 트럼프 대통령이 서명하지 않은 채 발효 수순에 들어갔습니다. 여기에 오픈AI 실적 부진 보도까지 더해져 기술주 선물이 약세입니다.
+
+[그림2]
+
+트럼프 대통령은 미 동부시각 새벽 2시쯤 쿠바의 공격용 드론·미사일 프로그램을 없애기 위해 아바나항의 군사시설과 해군 조선소를 타격했다고 밝혔습니다. 이후 인터뷰에서는 추가 타격 계획이 없고 쿠바가 대화를 원한다고 말했습니다. 다만 쿠바가 보복하면 태도가 달라질 수 있다고 경고했습니다.
+
+[그림3]
+
+쿠바의 디아스카넬 대통령은 공격 무기를 개발한 적이 없다며 미국의 명분을 반박했고, 1명이 다쳤다고 밝혔습니다. 확전은 피하겠다는 입장이어서 시장 충격은 아직 제한적입니다. 한국시간 23시 30분 브리핑에서 추가 조치가 나오는지가 오늘 밤 첫 관전 포인트입니다.
+
+[그림4]
+
+칩 수출통제법은 상·하원을 사실상 만장일치로 통과했습니다. 트럼프 대통령은 24일 서명하겠다고 했다가, 27일에는 법이 불필요하고 중국과의 관계를 해친다며 서명하지 않겠지만 진행은 막지 않겠다고 밝혔습니다. 대통령이 기한 안에 서명도 거부권 행사도 하지 않으면 법은 그대로 발효됩니다.
+
+[그림5]
+
+중국 외교부는 이 법이 두 정상의 합의에서 벗어났다며, 시행하면 반드시 반격하겠다고 경고했습니다. 규제 대상 첨단 AI 칩의 중국 수출이 막히고 수출 칩에 위치 확인 장치가 의무화되는 만큼, 엔비디아 등 미국 반도체 기업과 장비 업체가 영향권에 있습니다.
+
+[그림6]
+
+엔비디아는 해마다 새 GPU를 내놓는 일정에 맞춰 칩 검증 조직을 재편했습니다. 다만 오늘 주가는 칩 법안과 쿠바 변수의 영향을 더 크게 받고 있습니다. 대형 기술주 대부분이 약세인 가운데 애플만 소폭 오름세입니다.
+
+[그림7]
+
+테슬라와 우주 관련주도 위험 회피 흐름에 함께 밀리고 있습니다. 중국에서는 로봇용 AI 모델을 외부 업체에 서비스로 개방하는 움직임이 나왔고, 29일에는 지위안의 새 휴머노이드 공개가 예정돼 있습니다.
+
+[그림8]
+
+FT는 오픈AI가 4분기 내부 목표에 못 미쳤고 분기 현금 소진이 약 135억 달러에 이른다고 보도했습니다. 오픈AI에 연산 자원을 공급하는 기업들의 매출 기대에 직접 닿는 소식이라 관련주가 먼저 반응하고 있습니다. 앤트로픽은 주말 사이 나온 소식 외에 새 발표는 없었습니다.
+
+[그림9]
+
+오픈AI 보도에 칩 법안 부담까지 겹치면서 네오클라우드와 서버, 광통신주가 4~6%대로 밀리고 있습니다. 슈퍼마이크로는 발행 가능 주식 수를 늘리는 안을 내놓으면서 지분 희석 우려도 함께 받고 있습니다.
+
+[그림10]
+
+대만 경제일보는 업계 소식통을 인용해 TSMC가 2027년 첨단 공정 가격을 5~10% 올리기로 확정했다고 전했습니다. TSMC는 가격에 대해 논평하지 않는다는 입장이고, 앞서 나온 보도들과 인상 폭이 달라 확정 수치로 보기는 이릅니다.
+
+[그림11]
+
+메모리주는 칩 법안 발효 소식에 4% 안팎 밀리고 있고, 앞서 한국 증시에서도 반도체주 중심으로 코스피가 2% 넘게 내렸습니다. 유럽에서도 ASML과 ST마이크로가 약세로 출발했습니다. DIGITIMES 리서치는 새 규제로 내년 엔비디아 고급 GPU 출하 전망을 50만 개 낮췄습니다.
+
+[그림12]
+
+비트코인은 쿠바 타격 발표 직후 4만 8천 달러 아래로 내려갔다가 4만 8천 달러대에서 거래되고 있습니다. 코인베이스는 성탄절 해킹 피해 뒤 처음 열리는 장이라 부담이 더 큽니다. 반면 중국이 희토류로 맞대응할 수 있다는 관측에 미국 희토류주는 강세입니다.
+
+출처 링크 (2026-12-28 KST)
+· Trump says US launched strike against Cuba (NPR): https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
+· Trump: US military has launched a precision strike against Cuba (FinancialJuice): https://www.financialjuice.com/News/9908924/Trump-US-military-has-launched-a-precision-strike-against-Cuba.aspx?xy=rss
+· Cuba precision strike: Trump (CNBC): https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html
+· US military strikes Cuba (CBS): https://www.cbsnews.com/news/cuba-us-military-strikes/
+· Trump says not looking to strike Cuba again (WSJ) (인사이더페이퍼): https://insiderpaper.com/trump-says-not-looking-to-strike-cuba-again-wall-street-journal/
+· Trump: Cuba is 'ready to talk' (Politico) (FinancialJuice): https://www.financialjuice.com/News/9909052/Trump-Cuba-is-ready-to-talk-following-US-military-strikes---Politico.aspx?xy=rss
+· Cuba's Diaz-Canel rejects US justification for strike (로이터(인베스팅닷컴)): https://www.investing.com/news/economy-news/cubas-diazcanel-rejects-us-justification-for-strike-says-military-ready-to-respond-5104414
+· Live updates: US launches precision strike on Cuba (NBC): https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709
+· 纳斯达克指数期货跌1.01% (시나): https://finance.sina.com.cn/7x24/
+· 比特币跌破48000美元 (시나): https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5169221.d.html
+· WTI原油突破82美元/桶 (시나): https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0262313.d.html
+· Stock market today: Dow futures fall as traders weigh US strike on Cuba (CNBC): https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html
+· Trump won't sign chip export control bill (CNBC): https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html
+· Trump won't sign AI chip export bill unanimously passed by Congress (NBC): https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142
+· Congress passes Export Controls Modernization Act of 2026 (그린버그트라우리그): https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters
+· 外交部发言人毛宁主持例行记者会(12月28日) (주미 중국대사관): https://us.china-embassy.gov.cn/lcbt/wjbfyrbt/202612/t20261228_12087380.htm
+· China's Mao: US chip bills contradict understanding of Xi and Trump (FinancialJuice): https://www.financialjuice.com/News/9908927/Chinas-Mao-US-chip-bills-contradict-understanding-of-Xi-and-Trump.aspx?xy=rss
+· ASML and STMicro fall 2% at Europe's open (mlq.ai): https://mlq.ai/news/asml-and-stmicro-fall-2-at-europes-open-as-nasdaq-futures-slide-12/
+· Chip stocks fall premarket as chip bill heads to law (스톡애널리시스): https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/
+· Asian shares, US futures slip, oil prices rise (AP(ABC)): https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695
+· Nvidia is reshuffling its AI chip testing team (Business Insider) (벤징가): https://www.benzinga.com/markets/equities/26/12/64445628/nvidia-is-reshuffling-its-ai-chip-testing-team-and-expanding-liang-xues-role-as-gpu-designs-grow-more-complex-business-insider-reports
+· 英伟达重组AI芯片测试部门 (시나): https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0248596.d.html
+· 美股盘前：七姐妹普跌 (시나): https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4549864.d.html
+· Google, Amazon put AI ASICs on course to outship GPUs in 2027 (DIGITIMES): https://www.digitimes.com/news/a20261228PD203/google-2027-chips-amazon-hbm.html
+· 美股太空概念股盘前普跌 (시나): https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswh6032595.d.html
+· Tesla renames FSD as TAD in Taiwan, road tests to begin December 28 (DIGITIMES): https://www.digitimes.com/news/a20261224PD230/tesla-taiwan-2026-testing-europe.html
+· 自变量更新衍进平台 (시나): https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0281319.d.html
+· 质子汽车发布模块化机器人底盘概念平台曜灵Ⅲ (월스트리트견문): https://wallstreetcn.com/livenews/3221546
+· OpenAI suppliers plunge premarket as AI lab reportedly misses internal Q4 target (스톡트윗): https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91
+· CoreWeave stock falls as OpenAI misses Q4 targets (파이낸스피즈): https://financefeeds.com/coreweave-stock-falls-openai-misses-q4-targets/
+· Claude Desktop hidden device check (더넥스트웹): https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic
+· Chinese AI firms bar Anthropic with 'No Claude' licenses (서울경제): https://en.sedaily.com/world/2026/12/28/chinese-ai-firms-bar-anthropic-with-no-claude-licenses
+· Anthropic美股盘前跌超2% (시나): https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0195725.d.html
+· US strike on Cuba weighs on stocks; NVDA, SMCI, MSFT, SKHY in focus (스톡트윗): https://stocktwits.com/news-articles/markets/equity/us-strike-cuba-weighs-on-stocks-nvda-smci-msft-skhy-focus/cNdMk7bRa98
+· 孫正義5,000億美元AI園區融資生變 SB Energy暫緩IPO (DIGITIMES): https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000779465_JDC5FSUG5MZ8MF6Z9PYXT
+· 美股光通信股盘前普跌 (시나): https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0185435.d.html
+· AI基建續拱2027年台灣PCB產值 (DIGITIMES): https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000779533_D9D4BAQJ4A54MA2KYA7EW
+· 台积电2027年涨价方案确定 先进制程涨5-10% (월스트리트견문): https://wallstreetcn.com/livenews/3221588
+· 台積電2027年漲價 (관점망): https://guandian.hk/article/20261228/10108267.html
+· TSMC 2027 price hike plan (체인캐처): https://www.chaincatcher.com/zh-tw/article/2315889
+· SK Hynix starts HBM4E production early as Samsung gains ground (DIGITIMES): https://www.digitimes.com/news/a20261228VL208/sk-hynix-production-samsung-hbm-micron.html
+· BIS新規衝擊 2027年NVIDIA高階雲端GPU出貨量將下修 (DIGITIMES): https://www.digitimes.com.tw/tech/rpt/rpt_slideshow5.asp?cnlid=3&v=20261228-464&n=1
+· Bitcoin falls below $48K after Trump strike (야후 파이낸스): https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-48k-trump-115216072.html
+· Coinbase shares fall pre-market after theft (애스크트레이더스): https://www.asktraders.com/analysis/coinbase-shares-fall-pre-market-after-theft-as-bitcoin-slides/
+· MP, USAR, CRML rise on China (야후 파이낸스): https://finance.yahoo.com/markets/stocks/articles/mp-usar-crml-rise-china-112816405.html
+· Yahoo Finance premarket quotes (21:22 KST) (야후 파이낸스): https://finance.yahoo.com/markets/stocks/pre-market/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체(1/2), 그림11=반도체(2/2), 그림12=크립토
