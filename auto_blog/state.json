@@ -1,5 +1,5 @@
 {
- "last_ts": 1798499316,
+ "last_ts": 1798502945,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1788,6 +1788,12 @@
    "ticker": "SKHY",
    "topic": "(사용자 요청) 한경: SK하이닉스 GPU 위 D램 적층 sHBM 2027년 시제품 목표, P&T6 검증 장비, 상용화 2030년 무렵, 삼성 zHBM·마이크론 vHBM, 100층 3D D램 2031",
    "url": "https://blog.naver.com/yidiar/224534828001"
+  },
+  {
+   "date": "2026-12-29",
+   "ticker": "ANT",
+   "topic": "[업데이트] 주 AI 소송: 로이터 12/28 전·현직 연구원 7명 진술서(샤르마 오퍼스4 우려, 오픈AI agent-swarms 채널), 오픈AI \"완전한 왜곡\", 앤트로픽 \"정부 감독 필요하나 소송 주장엔 반대\"",
+   "url": "https://blog.naver.com/yidiar/224519394717"
   }
  ]
 }
