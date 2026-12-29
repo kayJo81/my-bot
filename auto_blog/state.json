@@ -1,5 +1,5 @@
 {
- "last_ts": 1798571280,
+ "last_ts": 1798574899,
  "posted": [
   {
    "date": "2026-11-22",
@@ -1842,6 +1842,12 @@
    "ticker": "COIN",
    "topic": "SDNY 스코필드 판사 12/29 가처분: CFTC 11/3 개별주식 무기한 선물 승인(코인베이스·칼시·비트노미얼) 효력 정지, 증권 기반 스와프 가능성(SEC 소관)·CFTC 입장 변경 설명 부족, 원고 CMAA(Cboe·시타델 참여), 1/5 이행 기한(일부 보도), COIN 장중 2%대 하락",
    "url": "https://blog.naver.com/yidiar/224536093208"
+  },
+  {
+   "date": "2026-12-30",
+   "ticker": "GOOGL",
+   "topic": "[업데이트] FT: FBI 구글 제미나이 해킹 조사, 알파벳 A주 장중 약 -1.5%",
+   "url": "https://blog.naver.com/yidiar/224536000561"
   }
  ]
 }
