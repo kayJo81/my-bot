@@ -1,0 +1,100 @@
+2026년 12월 29일 개장 전 섹터별 이슈체크
+
+2026년 12월 29일 화요일 개장 전 주요 소식입니다.
+한국 장 마감 시각(15:30)부터 21:22까지 나온 소식을 모았습니다.
+종목 등락률은 21시 20분대 프리마켓 기준입니다.
+
+[그림1]
+
+쿠바 공습 이튿날은 추가 군사 행동 없이 외교 공방으로 넘어갔고, 시장의 관심은 다시 금리로 옮겨 갔습니다. 미 10년물 금리가 5%를 다시 넘었고, 테슬라는 미 당국의 문 손잡이 조사가 370만 대로 넓어졌습니다. 반면 한국 증시는 전날 낙폭을 대부분 되찾았습니다.
+
+[그림2]
+
+미국 도로교통안전국(NHTSA)은 2021년식 모델Y 약 17만 대로 시작한 예비조사를 모델 S·X·3·Y와 사이버트럭 약 370만 대의 공학 분석으로 넓혔습니다. 접수된 34건 가운데 29건이 탑승자가 차 안에 갇혔다는 신고였습니다.
+
+[그림3]
+
+공학 분석은 리콜 요청으로 이어질 수 있는 단계이고, 앞서 테슬라가 이 단계까지 간 조사는 모두 리콜로 끝났다는 분석도 있습니다. 다만 아직 리콜은 아니며 테슬라의 공식 입장도 나오지 않았습니다. 1월 초 4분기 인도량 발표를 앞둔 만큼 주가에는 또 하나의 부담입니다.
+
+[그림4]
+
+전날 2년물과 5년물 입찰이 모두 예상보다 높은 금리에 낙찰되며 국채 수요가 약하다는 신호가 나왔습니다. 그 여파로 10년물은 6bp가량 올라 12월 4일 이후 처음 5%를 넘었고, 이대로면 2001년 이후 처음 5% 위에서 한 해를 마치게 됩니다.
+
+[그림5]
+
+시장은 1월 FOMC에서 금리를 한 번 더 올릴 확률을 80%대로 보고 있습니다. 오늘 밤 7년물 입찰과 31일 새벽 나오는 FOMC 의사록이 이런 전망을 굳힐지가 관건이고, 금리가 더 오르면 성장주와 반도체에 부담이 커질 수 있습니다.
+
+[그림6]
+
+뉴욕타임스는 지난주 스페이스X가 엔비디아의 최대 고객이며 다른 고객보다 많은 리베이트를 받았다고 보도했습니다. 머스크는 같은 값을 낸다고 반박했지만 리베이트나 공급 우선권에 대해서는 말하지 않았습니다. 엔비디아는 2조 파라미터 규모의 자체 모델도 준비하고 있습니다.
+
+[그림7]
+
+스페이스X와 머스크는 30일 약 400만 개의 트럼프 계좌에 주식을 넣기로 했고, xAI의 그록은 28일 밤 5시간 넘게 장애를 겪었습니다. 중국에서는 지위안이 사람을 닮은 휴머노이드 NORA를 공개했고, 정부는 내년에도 신에너지차 구매 보조를 이어 가기로 했습니다.
+
+[그림8]
+
+FT에 따르면 오픈AI는 성장 둔화를 만회하려고 브로드컴과 만든 추론 칩을 외부에 팔고, 맞춤형 모델과 광고도 늘릴 계획입니다. 칩 판매가 현실화되면 오픈AI가 엔비디아의 고객이자 경쟁자가 되는 셈입니다. 아이온큐는 S&P 미드캡 400 편입 소식에 프리마켓에서 5% 넘게 오르고 있습니다.
+
+[그림9]
+
+AI 인프라 쪽에는 새 발표가 없었습니다. 전날 오픈AI 부진 보도에 크게 밀렸던 네오클라우드는 장중 낙폭을 되찾았지만, 오늘 프리마켓에서는 금리 부담 속에 소폭 약세입니다.
+
+[그림10]
+
+미 국방부가 중국 D램 업체 CXMT를 군사기업 명단에서 뺀 조치가 29일 관보에 실렸습니다. 수출통제는 그대로지만 중국산 D램과의 경쟁 우려는 남아 있습니다. 한국 증시에서는 전날 급락 뒤 저가 매수로 SK하이닉스와 삼성전자가 반등했습니다.
+
+[그림11]
+
+DIGITIMES는 대만 팹리스가 미국의 새 통제에서 직접 받는 영향은 크지 않지만 중국의 대응이 위험 요인이라고 짚었습니다. 중국 무어스레드는 미·중 AI 연산 격차를 7배로 추정하며 새 GPU를 내놓았습니다. 전날 크게 오른 장비주는 프리마켓에서 일부 되돌리고 있습니다.
+
+[그림12]
+
+비트코인은 4만 8천 달러대에 머물고 있고, 투자 심리 지수는 '극단적 공포' 구간입니다. 스트래티지는 지난주 비트코인을 사지 않고 우선주 매입에 돈을 썼습니다. 중국 본토에서는 미국 주식 ETF의 프리미엄이 다시 커져 30일 여러 상품의 거래가 잠시 멈춥니다.
+
+출처 링크 (2026-12-29 KST)
+· US expands Tesla door handle probe to 3.7 million vehicles (로이터(야후)): https://autos.yahoo.com/safety-and-recalls/articles/us-expands-tesla-door-handle-094529689.html
+· US regulator expands Tesla door handle probe (KFGO(로이터)): https://kfgo.com/2026/12/29/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/
+· Tesla door probe hits 3.7 million EVs; 33 of 34 complaints on Model Y (일렉트릭비히클스): https://eletric-vehicles.com/tesla/tesla-door-probe-hits-3-7-million-evs-33-of-34-complaints-on-model-y/
+· NHTSA Tesla door handle investigation EA26008 (테슬란트): https://teslant.com/en/news/nhtsa-tesla-door-handle-investigation-ea26008-five-models-29-trapped-complaints-2026-12
+· Tesla door handle probe and past recalls (테크아이): https://www.techi.com/tesla-door-handle-probe-past-recalls/
+· 美国国家公路交通安全管理局对约370万辆特斯拉启动工程分析 (시나): https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvn1891538.d.html
+· Treasury yields: holiday week (CNBC): https://cnbc.com/2026/12/29/treasury-yields-holiday-week.html
+· US stock futures slip as AI trade and Cuba jitters persist, yields jump (로이터(인베스팅닷컴)): https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892
+· US 10-year yield on track to end the year above 5% (코인데스크): https://coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001
+· Two-year Treasury auction December 2026 (스톡애널리시스): https://stockanalysis.com/news/two-year-treasury-auction-december-2026/
+· What will the Fed minutes show on December 30 (칼킨): https://kalkine.com/news/general-news/what-will-the-fed-minutes-show-on-december-30-as-january-hike-odds-near-83
+· Dollar stands strong as strikes on Cuba lift safe-haven demand (로이터(인베스팅닷컴)): https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642
+· 美国国债价格延续跌势 10年期美债收益率升至5.08% (월스트리트견문): https://wallstreetcn.com/livenews/3222348
+· Elon Musk pushes back on report of Nvidia giving SpaceX special treatment (벤징가): https://www.benzinga.com/markets/tech/26/12/64470585/elon-musk-pushes-back-on-report-of-nvidia-giving-spacex-special-treatment-were-paying-the-same-price-as-everyone-else
+· Elon Musk is getting the Nvidia treatment (야후 파이낸스): https://finance.yahoo.com/technology/article/elon-musk-is-getting-the-nvidia-treatment-that-most-companies-can-only-dream-of-150348369.html
+· 马斯克回应英伟达芯片打折传闻 (월스트리트견문): https://wallstreetcn.com/livenews/3222287
+· Nvidia 2T-parameter flagship Nemotron 2027 launch (DIGITIMES): https://www.digitimes.com/news/a20261229PD224/2027-launch-flagship-efficiency.html
+· Elon Musk, SpaceX shares into Trump Accounts Dec 30 (벤징가): https://www.benzinga.com/markets/equities/26/12/64469639/elon-musk-spacex-shares-trump-accounts-dec-30-scott-bessent-amazing-gift
+· SpaceX, Musk Trump Accounts for four million kids (테슬라노스): https://teslanorth.com/2026/12/28/spacex-musk-trump-accounts-four-million-kids-december-30/
+· xAI status: Grok major outage (xAI 상태 페이지): https://status.x.ai/history?incident=cloud-agents%2Fps_c494e673ba959963
+· 马斯克旗下Grok突发重大故障 (시나): https://wallstreetcn.com/livenews/3222488
+· AgiBot debuts NORA humanoid robot (테크노드): https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/
+· AGIBOT launches hyper-humanoid robot NORA (더스탠다드): https://www.thestandard.com.hk/innovation/article/352608/AGIBOT-launches-advanced-AI-powered-hyper-humanoid-robot-NORA
+· China steps up NEV purchase subsidies for 2027 (CnEVPost): https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027/
+· China to continue consumer goods trade-in policy in 2027 (데브디스코스): https://www.devdiscourse.com/article/international/4026649-china-to-continue-consumer-goods-trade-in-policy-in-2027-state-planner-says
+· OpenAI plans to sell Jalapeno inference chips to third parties (칩디스패치): https://chipdispatch.com/articles/openai-plans-to-sell-jalapeno-inference-chips-to-third-parties
+· OpenAI plans to sell custom chips to third parties (FT) (데일리AI브리프): https://dailyaibrief.com/news/openai-plans-sell-custom-chips-third-parties-ft-abXLjylk
+· OpenAI计划卖自研芯片提高收入 (시나): https://finance.sina.cn/7x24/2026-12-29/detail-inkfvack1828162.d.html
+· Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 (인베스팅닷컴): https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351
+· IonQ stock climbs over 6% overnight (벤징가): https://www.benzinga.com/markets/equities/26/12/64469963/ionq-ionq-stock-climbs-over-6-overnight-whats-fueling-the-surge
+· US drops CXMT from Chinese military list (팁랭크스): https://www.tipranks.com/news/u-s-drops-cxmt-from-chinese-military-list-what-it-means-for-micron-and-sk-hynix
+· SK Hynix eyes 2027 prototype for DRAM stacked on AI chips (DIGITIMES): https://www.digitimes.com/news/a20261229VL206/sk-hynix-dram-2027-chips-hbm.html
+· KOSPI closes up 1.93% at 5,238.44 (서울경제): https://en.sedaily.com/market/2026/12/29/kospi-closes-up-193-percent-at-523844
+· Taiwan IC designers face limited exposure to new US chip controls (DIGITIMES): https://www.digitimes.com/news/a20261229PD218/donald-trump-ic-taiwan-2026-equipment.html
+· TSMC reportedly eyes 5-10% advanced-node price hikes in 1Q27 (트렌드포스): https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call
+· Moore Threads unveils S6000 GPU and 100,000-GPU cluster design (DIGITIMES): https://www.digitimes.com/news/a20261229VL218/moore-threads-design-gpu-revenue-training.html
+· Moore Threads estimates US-China AI compute gap at 7x (DIGITIMES): https://www.digitimes.com/news/a20261229PD229/moore-threads-gpu-2026.html
+· Strategy 8-K (Dec 28, 2026) (SEC): https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm
+· Strategy skips bitcoin purchases, spends $243 million on STRC buyback (더블록): https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923
+· Bitcoin price (코인글래스): https://www.coinglass.com/currencies/BTC
+· 纳斯达克ETF华安：因交易价格溢价 12月30日起临时停牌 (시나): https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvn1887888.d.html
+· HuaAn Nasdaq-100 ETF halt (롱브리지): https://longbridge.com/en/news/309960437
+· Yahoo Finance premarket quotes (21:23 KST) (야후 파이낸스): https://finance.yahoo.com/markets/stocks/pre-market/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체(1/2), 그림11=반도체(2/2), 그림12=크립토

@@ -1,0 +1,695 @@
+{
+ "date": "2026-12-29",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "미 NHTSA, 테슬라 문 손잡이 조사 370만 대로 확대",
+  "미 10년물 6bp 올라 5.1% 근접… 2·5년물 입찰 부진 여파",
+  "머스크 \"엔비디아 칩, 다른 고객과 같은 값\"… 특혜 보도 반박",
+  "FT \"오픈AI, 자체 추론 칩 외부 판매 추진\"",
+  "코스피 1.93% 반등, 반도체 저가 매수"
+ ],
+ "checklist": [
+  "00:00 유엔 안보리 쿠바 긴급회의",
+  "03:00 미 7년물 국채 입찰(440억 달러)",
+  "31일 04:00 FOMC 의사록(12월 회의)",
+  "테슬라의 대응과 리콜 여부",
+  "1월 1일 칩 수출통제법 발효·한국 12월 수출"
+ ],
+ "issues": [
+  {
+   "title": "테슬라 문 손잡이 조사, 370만 대로",
+   "subtitle": "[신규] NHTSA, 예비조사를 공학 분석으로 격상 · 모델 S·X·3·Y·사이버트럭 대상 · '갇힘' 신고 29건",
+   "timeline": [
+    {
+     "t": "2025년 9월",
+     "text": "[배경] 2021년식 모델Y 약 17만 4천 대 예비조사 착수"
+    },
+    {
+     "t": "28일",
+     "text": "[배경] NHTSA, 공학 분석(EA26008) 개시(미국 시각)"
+    },
+    {
+     "t": "18:45",
+     "text": "로이터 \"조사 대상 370만 대로 확대\""
+    }
+   ],
+   "metrics": [
+    {
+     "label": "조사 대상",
+     "value": "370만 대",
+     "note": "NHTSA 추정 3,702,444대",
+     "dir": ""
+    },
+    {
+     "label": "신고",
+     "value": "34건",
+     "note": "탑승자 갇힘 주장 29건",
+     "dir": ""
+    },
+    {
+     "label": "부상",
+     "value": "1건",
+     "note": "충돌·화재·사망 없음",
+     "dir": ""
+    },
+    {
+     "label": "테슬라",
+     "value": "−0.39%",
+     "note": "프리마켓 21:23",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "고전압 시스템이 꺼지면 손잡이·잠금장치가 12V 배터리로만 작동",
+    "외부에 기계식 개방 장치가 없는 전자식 손잡이",
+    "신고 34건 가운데 33건이 모델Y"
+   ],
+   "chips": [
+    {
+     "name": "테슬라",
+     "chg": "-0.39%"
+    }
+   ],
+   "checks": [
+    "테슬라 대응과 리콜 요청 여부",
+    "손잡이 설계 변경 일정",
+    "1월 초 4분기 인도량"
+   ],
+   "source": "로이터(야후), 일렉트릭비히클스, 테슬란트, 테크아이, 시나"
+  },
+  {
+   "title": "미 10년물, 다시 5% 위로",
+   "subtitle": "[신규] 10년물 6bp 올라 5.1% 근접 · 2·5년물 입찰 부진 뒤 매도 이어져 · 1월 금리 인상 확률 80%대",
+   "timeline": [
+    {
+     "t": "9일",
+     "text": "[배경] 연준, 기준금리 0.25%p 인상(4.00~4.25%)"
+    },
+    {
+     "t": "28일",
+     "text": "[배경] 2년물 4.864% 낙찰, 2024년 5월 이후 최고(미국 시각)"
+    },
+    {
+     "t": "17:18",
+     "text": "10년물 6bp 올라 5.08%"
+    },
+    {
+     "t": "30일 03:00",
+     "text": "7년물 440억 달러 입찰"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "10년물",
+     "value": "약 5.1%",
+     "note": "+6bp, 12월 4일 이후 처음 5% 위",
+     "dir": "up"
+    },
+    {
+     "label": "1월 인상 확률",
+     "value": "약 83%",
+     "note": "로이터 인용",
+     "dir": ""
+    },
+    {
+     "label": "달러지수",
+     "value": "106.38",
+     "note": "21개월 고점 부근",
+     "dir": ""
+    },
+    {
+     "label": "나스닥100 선물",
+     "value": "약보합",
+     "note": "로이터 −0.2%",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "2·5년물 입찰이 모두 예상보다 높은 금리에 낙찰되며 수요 약화 확인",
+    "끈적한 인플레이션에 1월 FOMC 인상 확률 80%대 유지",
+    "7년물 입찰과 30일 FOMC 의사록을 앞둔 경계"
+   ],
+   "chips": [
+    {
+     "name": "엔비디아",
+     "chg": "-0.48%"
+    },
+    {
+     "name": "AMD",
+     "chg": "-1.36%"
+    },
+    {
+     "name": "인텔",
+     "chg": "-1.68%"
+    }
+   ],
+   "checks": [
+    "7년물 입찰 수요",
+    "FOMC 의사록의 추가 인상 신호",
+    "10년물 연말 5% 위 마감 여부"
+   ],
+   "source": "CNBC, 로이터(인베스팅닷컴), 코인데스크, 스톡애널리시스, 월스트리트견문"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "머스크 \"우리도 다른 고객과 같은 값을 낸다\"… 엔비디아 특혜 보도 반박"
+     },
+     {
+      "label": "배경",
+      "text": "NYT(23일): 스페이스X가 엔비디아 최대 고객, 리베이트가 다른 고객 합계 넘어"
+     },
+     {
+      "label": "사실",
+      "text": "엔비디아 연구원 \"2조 파라미터 네모트론 모델 개발 중, 2027년 공개\""
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아",
+      "chg": "-0.48%"
+     }
+    ],
+    "source": "벤징가, 야후 파이낸스, DIGITIMES, 월스트리트견문"
+   },
+   {
+    "company": "빅테크 프리마켓",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "금리 상승 속 대형 기술주 약보합, MSFT만 소폭 상승"
+     },
+     {
+      "label": "체크",
+      "text": "10년물 5% 위에서 대형주 밸류에이션 부담"
+     }
+    ],
+    "chips": [
+     {
+      "name": "MSFT",
+      "chg": "+0.23%"
+     },
+     {
+      "name": "알파벳",
+      "chg": "-0.23%"
+     },
+     {
+      "name": "메타",
+      "chg": "-0.36%"
+     },
+     {
+      "name": "아마존",
+      "chg": "-0.39%"
+     }
+    ],
+    "source": "야후 파이낸스"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "스페이스X · xAI",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "베선트 \"머스크·스페이스X, 30일 트럼프 계좌 약 400만 개에 주식 입금\"(28일)"
+     },
+     {
+      "label": "배경",
+      "text": "그록, 28일 밤 5시간 13분 '주요 장애'"
+     },
+     {
+      "label": "체크",
+      "text": "30일 주식 입금 진행"
+     }
+    ],
+    "chips": [
+     {
+      "name": "스페이스X",
+      "chg": "-0.25%"
+     }
+    ],
+    "source": "벤징가, 테슬라노스, xAI 상태 페이지, 시나"
+   },
+   {
+    "company": "중국 로봇 · 전기차",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "지위안, 휴머노이드 NORA 공개… 키 1.74m, 자유도 103, 상용판은 2027년"
+     },
+     {
+      "label": "사실",
+      "text": "중국, 2027년에도 소비재 보상판매 지속… 신에너지차 구매 보조 6%"
+     },
+     {
+      "label": "사실",
+      "text": "휘발유 승용차 보상 혜택은 종료"
+     }
+    ],
+    "chips": [],
+    "source": "테크노드, 더스탠다드, CnEVPost, 데브디스코스"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "오픈AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "FT: 브로드컴과 만든 추론 칩 '할라페뇨' 외부 판매 추진"
+     },
+     {
+      "label": "사실",
+      "text": "사이버보안·퀀트·생명과학 맞춤형 모델과 광고도 확대"
+     },
+     {
+      "label": "배경",
+      "text": "FT(28일): 4분기 내부 목표 미달, 연환산 매출 500억 달러 뒤 성장 둔화"
+     }
+    ],
+    "chips": [
+     {
+      "name": "브로드컴",
+      "chg": "-0.82%"
+     },
+     {
+      "name": "오라클",
+      "chg": "-0.14%"
+     }
+    ],
+    "source": "칩디스패치, 데일리AI브리프(FT 인용), 시나"
+   },
+   {
+    "company": "아이온큐",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "S&P 미드캡 400 편입, 1월 4일 개장 전 반영"
+     },
+     {
+      "label": "사실",
+      "text": "코어브리지에 인수되는 에퀴터블 홀딩스 자리를 대체"
+     },
+     {
+      "label": "영향",
+      "text": "양자컴퓨팅주 프리마켓 동반 강세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "아이온큐",
+      "chg": "+5.44%"
+     },
+     {
+      "name": "디웨이브",
+      "chg": "+1.70%"
+     }
+    ],
+    "source": "인베스팅닷컴, 벤징가, 시나"
+   }
+  ],
+  "ai_infra": [],
+  "semis": [
+   {
+    "company": "메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "CXMT '중국 군사기업' 명단 제외, 29일 미 관보 게재… 재지정 가능, 수출통제는 유지"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: SK하이닉스, AI 칩 위에 D램 쌓는 시제품 2027년 목표"
+     },
+     {
+      "label": "영향",
+      "text": "코스피 1.93% 반등, SK하이닉스 2.03%·삼성전자 1.34% 상승"
+     }
+    ],
+    "chips": [
+     {
+      "name": "마이크론",
+      "chg": "-0.92%"
+     },
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "-0.52%"
+     },
+     {
+      "name": "샌디스크",
+      "chg": "-1.54%"
+     }
+    ],
+    "source": "팁랭크스, DIGITIMES, 서울경제"
+   },
+   {
+    "company": "TSMC · 대만 · 장비",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 대만 팹리스, 미 새 통제 영향은 제한적이나 중국 대응이 위험"
+     },
+     {
+      "label": "배경",
+      "text": "공상시보: TSMC, 1분기부터 첨단 공정 5~10% 인상 검토(회사 논평 거부)"
+     },
+     {
+      "label": "영향",
+      "text": "전날 급반등한 장비주 프리마켓 약세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "TSMC ADR",
+      "chg": "-0.47%"
+     },
+     {
+      "name": "램리서치",
+      "chg": "-1.51%"
+     },
+     {
+      "name": "AMAT",
+      "chg": "-1.42%"
+     }
+    ],
+    "source": "DIGITIMES, 트렌드포스, 야후 파이낸스"
+   },
+   {
+    "company": "중국 GPU",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "무어스레드, 새 GPU S6000과 GPU 10만 개 클러스터 설계 공개"
+     },
+     {
+      "label": "사실",
+      "text": "무어스레드 \"미·중 AI 연산 격차 약 7배\""
+     }
+    ],
+    "chips": [],
+    "source": "DIGITIMES"
+   }
+  ],
+  "others": [
+   {
+    "company": "크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "비트코인 4만 8천 달러대, 공포·탐욕 지수 '극단적 공포'"
+     },
+     {
+      "label": "배경",
+      "text": "스트래티지, 지난주 비트코인 매수 없이 우선주(STRC) 2.43억 달러 매입"
+     },
+     {
+      "label": "배경",
+      "text": "마운트곡스 지갑에서 비트코인 약 3만 4천 개 이동"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "-1.35%"
+     },
+     {
+      "name": "스트래티지",
+      "chg": "-0.81%"
+     },
+     {
+      "name": "코인베이스",
+      "chg": "-0.55%"
+     }
+    ],
+    "source": "SEC 공시, 더블록, 코인글래스, 야후 파이낸스"
+   },
+   {
+    "company": "중국 미국주식 ETF",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "나스닥 ETF 다수, 높은 프리미엄에 30일 임시 거래정지"
+     },
+     {
+      "label": "사실",
+      "text": "화안 나스닥100 ETF, 추정 가치 대비 약 16% 프리미엄"
+     }
+    ],
+    "chips": [],
+    "source": "시나, 롱브리지"
+   }
+  ]
+ },
+ "empty_notes": {
+  "ai_infra": "전날 오픈AI 부진 보도에 프리마켓 5% 밀렸던 코어위브는 1.3% 상승 마감, 서버주는 칩 법안과 희석 우려로 약세"
+ },
+ "greeting": "2026년 12월 29일 화요일 개장 전 주요 소식입니다.\n한국 장 마감 시각(15:30)부터 21:22까지 나온 소식을 모았습니다.\n종목 등락률은 21시 20분대 프리마켓 기준입니다.",
+ "commentary": {
+  "summary": "쿠바 공습 이튿날은 추가 군사 행동 없이 외교 공방으로 넘어갔고, 시장의 관심은 다시 금리로 옮겨 갔습니다. 미 10년물 금리가 5%를 다시 넘었고, 테슬라는 미 당국의 문 손잡이 조사가 370만 대로 넓어졌습니다. 반면 한국 증시는 전날 낙폭을 대부분 되찾았습니다.",
+  "issue1#1": "미국 도로교통안전국(NHTSA)은 2021년식 모델Y 약 17만 대로 시작한 예비조사를 모델 S·X·3·Y와 사이버트럭 약 370만 대의 공학 분석으로 넓혔습니다. 접수된 34건 가운데 29건이 탑승자가 차 안에 갇혔다는 신고였습니다.",
+  "issue1#2": "공학 분석은 리콜 요청으로 이어질 수 있는 단계이고, 앞서 테슬라가 이 단계까지 간 조사는 모두 리콜로 끝났다는 분석도 있습니다. 다만 아직 리콜은 아니며 테슬라의 공식 입장도 나오지 않았습니다. 1월 초 4분기 인도량 발표를 앞둔 만큼 주가에는 또 하나의 부담입니다.",
+  "issue2#1": "전날 2년물과 5년물 입찰이 모두 예상보다 높은 금리에 낙찰되며 국채 수요가 약하다는 신호가 나왔습니다. 그 여파로 10년물은 6bp가량 올라 12월 4일 이후 처음 5%를 넘었고, 이대로면 2001년 이후 처음 5% 위에서 한 해를 마치게 됩니다.",
+  "issue2#2": "시장은 1월 FOMC에서 금리를 한 번 더 올릴 확률을 80%대로 보고 있습니다. 오늘 밤 7년물 입찰과 31일 새벽 나오는 FOMC 의사록이 이런 전망을 굳힐지가 관건이고, 금리가 더 오르면 성장주와 반도체에 부담이 커질 수 있습니다.",
+  "megatech": "뉴욕타임스는 지난주 스페이스X가 엔비디아의 최대 고객이며 다른 고객보다 많은 리베이트를 받았다고 보도했습니다. 머스크는 같은 값을 낸다고 반박했지만 리베이트나 공급 우선권에 대해서는 말하지 않았습니다. 엔비디아는 2조 파라미터 규모의 자체 모델도 준비하고 있습니다.",
+  "mobility": "스페이스X와 머스크는 30일 약 400만 개의 트럼프 계좌에 주식을 넣기로 했고, xAI의 그록은 28일 밤 5시간 넘게 장애를 겪었습니다. 중국에서는 지위안이 사람을 닮은 휴머노이드 NORA를 공개했고, 정부는 내년에도 신에너지차 구매 보조를 이어 가기로 했습니다.",
+  "ai_software": "FT에 따르면 오픈AI는 성장 둔화를 만회하려고 브로드컴과 만든 추론 칩을 외부에 팔고, 맞춤형 모델과 광고도 늘릴 계획입니다. 칩 판매가 현실화되면 오픈AI가 엔비디아의 고객이자 경쟁자가 되는 셈입니다. 아이온큐는 S&P 미드캡 400 편입 소식에 프리마켓에서 5% 넘게 오르고 있습니다.",
+  "ai_infra": "AI 인프라 쪽에는 새 발표가 없었습니다. 전날 오픈AI 부진 보도에 크게 밀렸던 네오클라우드는 장중 낙폭을 되찾았지만, 오늘 프리마켓에서는 금리 부담 속에 소폭 약세입니다.",
+  "semis#1": "미 국방부가 중국 D램 업체 CXMT를 군사기업 명단에서 뺀 조치가 29일 관보에 실렸습니다. 수출통제는 그대로지만 중국산 D램과의 경쟁 우려는 남아 있습니다. 한국 증시에서는 전날 급락 뒤 저가 매수로 SK하이닉스와 삼성전자가 반등했습니다.",
+  "semis#2": "DIGITIMES는 대만 팹리스가 미국의 새 통제에서 직접 받는 영향은 크지 않지만 중국의 대응이 위험 요인이라고 짚었습니다. 중국 무어스레드는 미·중 AI 연산 격차를 7배로 추정하며 새 GPU를 내놓았습니다. 전날 크게 오른 장비주는 프리마켓에서 일부 되돌리고 있습니다.",
+  "others": "비트코인은 4만 8천 달러대에 머물고 있고, 투자 심리 지수는 '극단적 공포' 구간입니다. 스트래티지는 지난주 비트코인을 사지 않고 우선주 매입에 돈을 썼습니다. 중국 본토에서는 미국 주식 ETF의 프리미엄이 다시 커져 30일 여러 상품의 거래가 잠시 멈춥니다."
+ },
+ "sources": [
+  {
+   "title": "US expands Tesla door handle probe to 3.7 million vehicles",
+   "outlet": "로이터(야후)",
+   "url": "https://autos.yahoo.com/safety-and-recalls/articles/us-expands-tesla-door-handle-094529689.html"
+  },
+  {
+   "title": "US regulator expands Tesla door handle probe",
+   "outlet": "KFGO(로이터)",
+   "url": "https://kfgo.com/2026/12/29/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/"
+  },
+  {
+   "title": "Tesla door probe hits 3.7 million EVs; 33 of 34 complaints on Model Y",
+   "outlet": "일렉트릭비히클스",
+   "url": "https://eletric-vehicles.com/tesla/tesla-door-probe-hits-3-7-million-evs-33-of-34-complaints-on-model-y/"
+  },
+  {
+   "title": "NHTSA Tesla door handle investigation EA26008",
+   "outlet": "테슬란트",
+   "url": "https://teslant.com/en/news/nhtsa-tesla-door-handle-investigation-ea26008-five-models-29-trapped-complaints-2026-12"
+  },
+  {
+   "title": "Tesla door handle probe and past recalls",
+   "outlet": "테크아이",
+   "url": "https://www.techi.com/tesla-door-handle-probe-past-recalls/"
+  },
+  {
+   "title": "美国国家公路交通安全管理局对约370万辆特斯拉启动工程分析",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvn1891538.d.html"
+  },
+  {
+   "title": "Treasury yields: holiday week",
+   "outlet": "CNBC",
+   "url": "https://cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+  },
+  {
+   "title": "US stock futures slip as AI trade and Cuba jitters persist, yields jump",
+   "outlet": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892"
+  },
+  {
+   "title": "US 10-year yield on track to end the year above 5%",
+   "outlet": "코인데스크",
+   "url": "https://coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001"
+  },
+  {
+   "title": "Two-year Treasury auction December 2026",
+   "outlet": "스톡애널리시스",
+   "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/"
+  },
+  {
+   "title": "What will the Fed minutes show on December 30",
+   "outlet": "칼킨",
+   "url": "https://kalkine.com/news/general-news/what-will-the-fed-minutes-show-on-december-30-as-january-hike-odds-near-83"
+  },
+  {
+   "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand",
+   "outlet": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
+  },
+  {
+   "title": "美国国债价格延续跌势 10年期美债收益率升至5.08%",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3222348"
+  },
+  {
+   "title": "Elon Musk pushes back on report of Nvidia giving SpaceX special treatment",
+   "outlet": "벤징가",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64470585/elon-musk-pushes-back-on-report-of-nvidia-giving-spacex-special-treatment-were-paying-the-same-price-as-everyone-else"
+  },
+  {
+   "title": "Elon Musk is getting the Nvidia treatment",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/technology/article/elon-musk-is-getting-the-nvidia-treatment-that-most-companies-can-only-dream-of-150348369.html"
+  },
+  {
+   "title": "马斯克回应英伟达芯片打折传闻",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3222287"
+  },
+  {
+   "title": "Nvidia 2T-parameter flagship Nemotron 2027 launch",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261229PD224/2027-launch-flagship-efficiency.html"
+  },
+  {
+   "title": "Elon Musk, SpaceX shares into Trump Accounts Dec 30",
+   "outlet": "벤징가",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64469639/elon-musk-spacex-shares-trump-accounts-dec-30-scott-bessent-amazing-gift"
+  },
+  {
+   "title": "SpaceX, Musk Trump Accounts for four million kids",
+   "outlet": "테슬라노스",
+   "url": "https://teslanorth.com/2026/12/28/spacex-musk-trump-accounts-four-million-kids-december-30/"
+  },
+  {
+   "title": "xAI status: Grok major outage",
+   "outlet": "xAI 상태 페이지",
+   "url": "https://status.x.ai/history?incident=cloud-agents%2Fps_c494e673ba959963"
+  },
+  {
+   "title": "马斯克旗下Grok突发重大故障",
+   "outlet": "시나",
+   "url": "https://wallstreetcn.com/livenews/3222488"
+  },
+  {
+   "title": "AgiBot debuts NORA humanoid robot",
+   "outlet": "테크노드",
+   "url": "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/"
+  },
+  {
+   "title": "AGIBOT launches hyper-humanoid robot NORA",
+   "outlet": "더스탠다드",
+   "url": "https://www.thestandard.com.hk/innovation/article/352608/AGIBOT-launches-advanced-AI-powered-hyper-humanoid-robot-NORA"
+  },
+  {
+   "title": "China steps up NEV purchase subsidies for 2027",
+   "outlet": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027/"
+  },
+  {
+   "title": "China to continue consumer goods trade-in policy in 2027",
+   "outlet": "데브디스코스",
+   "url": "https://www.devdiscourse.com/article/international/4026649-china-to-continue-consumer-goods-trade-in-policy-in-2027-state-planner-says"
+  },
+  {
+   "title": "OpenAI plans to sell Jalapeno inference chips to third parties",
+   "outlet": "칩디스패치",
+   "url": "https://chipdispatch.com/articles/openai-plans-to-sell-jalapeno-inference-chips-to-third-parties"
+  },
+  {
+   "title": "OpenAI plans to sell custom chips to third parties (FT)",
+   "outlet": "데일리AI브리프",
+   "url": "https://dailyaibrief.com/news/openai-plans-sell-custom-chips-third-parties-ft-abXLjylk"
+  },
+  {
+   "title": "OpenAI计划卖自研芯片提高收入",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvack1828162.d.html"
+  },
+  {
+   "title": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400",
+   "outlet": "인베스팅닷컴",
+   "url": "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351"
+  },
+  {
+   "title": "IonQ stock climbs over 6% overnight",
+   "outlet": "벤징가",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64469963/ionq-ionq-stock-climbs-over-6-overnight-whats-fueling-the-surge"
+  },
+  {
+   "title": "US drops CXMT from Chinese military list",
+   "outlet": "팁랭크스",
+   "url": "https://www.tipranks.com/news/u-s-drops-cxmt-from-chinese-military-list-what-it-means-for-micron-and-sk-hynix"
+  },
+  {
+   "title": "SK Hynix eyes 2027 prototype for DRAM stacked on AI chips",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261229VL206/sk-hynix-dram-2027-chips-hbm.html"
+  },
+  {
+   "title": "KOSPI closes up 1.93% at 5,238.44",
+   "outlet": "서울경제",
+   "url": "https://en.sedaily.com/market/2026/12/29/kospi-closes-up-193-percent-at-523844"
+  },
+  {
+   "title": "Taiwan IC designers face limited exposure to new US chip controls",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261229PD218/donald-trump-ic-taiwan-2026-equipment.html"
+  },
+  {
+   "title": "TSMC reportedly eyes 5-10% advanced-node price hikes in 1Q27",
+   "outlet": "트렌드포스",
+   "url": "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call"
+  },
+  {
+   "title": "Moore Threads unveils S6000 GPU and 100,000-GPU cluster design",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261229VL218/moore-threads-design-gpu-revenue-training.html"
+  },
+  {
+   "title": "Moore Threads estimates US-China AI compute gap at 7x",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261229PD229/moore-threads-gpu-2026.html"
+  },
+  {
+   "title": "Strategy 8-K (Dec 28, 2026)",
+   "outlet": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm"
+  },
+  {
+   "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback",
+   "outlet": "더블록",
+   "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923"
+  },
+  {
+   "title": "Bitcoin price",
+   "outlet": "코인글래스",
+   "url": "https://www.coinglass.com/currencies/BTC"
+  },
+  {
+   "title": "纳斯达克ETF华安：因交易价格溢价 12月30日起临时停牌",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvn1887888.d.html"
+  },
+  {
+   "title": "HuaAn Nasdaq-100 ETF halt",
+   "outlet": "롱브리지",
+   "url": "https://longbridge.com/en/news/309960437"
+  },
+  {
+   "title": "Yahoo Finance premarket quotes (21:23 KST)",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/stocks/pre-market/"
+  }
+ ]
+}
