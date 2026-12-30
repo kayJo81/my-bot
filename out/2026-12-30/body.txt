@@ -1,0 +1,91 @@
+2026년 12월 30일 개장 전 섹터별 이슈체크
+
+2026년 12월 30일 수요일 개장 전 주요 소식입니다.
+한국 장 마감 시각(15:30)부터 21:22까지 나온 소식을 모았습니다.
+종목 등락률은 21시 20분대 프리마켓 기준입니다.
+
+[그림1]
+
+한국 증시가 한 해를 마감한 뒤 SK하이닉스의 대규모 장비 발주와 삼성SDI의 미국 배터리 공장 지분 인수 공시가 잇따랐습니다. 미국에서는 구글 해킹 여파로 보안주가 이틀째 강세이고, 이틀 연속 밀린 기술주 선물도 소폭 반등하고 있습니다. 오늘 밤 FOMC 의사록이 연말 장의 마지막 변수입니다.
+
+[그림2]
+
+SK하이닉스는 장 마감 뒤 ASML에서 9조 3천억 원 규모의 DUV 노광 장비를 사겠다고 공시했습니다. 3월 EUV 장비 11조 9천억 원 발주까지 더하면 올해 ASML 장비에만 21조 원대를 쓰는 셈입니다.
+
+[그림3]
+
+장비는 2027년부터 순차적으로 들어오고 대금도 입고 때마다 나눠 냅니다. 메모리 가격 정점 논란과 중국 CXMT 경쟁 우려로 메모리주가 밀리는 가운데, 증설 의지를 분명히 한 공시여서 장비주에는 긍정적이지만 공급 과잉 우려는 함께 짚어 볼 대목입니다.
+
+[그림4]
+
+구글은 성탄 연휴 중 해커가 직원 자격증명으로 테스트 환경에 들어가 제미나이 모델 2종의 코드를 복사해 갔다고 밝혔습니다. 선도 AI 기업의 모델 코드 도난이 공개된 첫 사례로, FBI가 수사하고 있습니다.
+
+[그림5]
+
+시장은 이를 보안 수요가 늘어날 신호로 받아들여 전날에 이어 보안주를 사고 있습니다. 다만 알파벳 자체는 아직 약보합에 머물러 있어, 후속 공시나 규제 논의가 나오는지가 관건입니다.
+
+[그림6]
+
+DIGITIMES는 구글의 AI 칩 생산이 2027년 엔비디아와 비슷한 수준까지 올라올 수 있다고 전했습니다. 엔비디아 고객들이 대안을 찾는 흐름이 이어지는 가운데, 대형 기술주는 프리마켓에서 보합권입니다. 애플은 20주년 아이폰에 삼성디스플레이의 새 OLED 소재를 쓰기로 했다는 보도가 나왔습니다.
+
+[그림7]
+
+삼성SDI는 스텔란티스가 가진 미국 합작 배터리 공장 지분 49%를 사들여 공장을 단독으로 운영하게 됩니다. 전기차 수요 둔화로 이 공장을 에너지저장장치(ESS) 배터리 생산으로 돌리는 중이라는 점이 눈에 띕니다. 테슬라 상하이 공장은 처음으로 한 해 100만 대를 생산했습니다.
+
+[그림8]
+
+앤트로픽은 전날 기기 정보 수집 논란과 보이콧 속에 2% 넘게 내렸다가 프리마켓에서 반등하고 있습니다. 1월 5일 대규모 보호예수 해제가 남아 있어 변동성은 계속 클 수 있습니다. 홍콩에서는 중국 AI 기업들이 보호예수 해제를 앞두고 급락했습니다.
+
+[그림9]
+
+브로드컴이 오라클에 오픈AI용 칩을 사는 데 쓸 자금을 최대 157억 달러까지 빌려준다는 보도가 나왔습니다. 칩을 파는 쪽이 사는 쪽의 자금까지 대는 구조라 AI 투자 재원에 대한 의문이 다시 커질 수 있습니다. 인도네시아는 엔비디아 칩을 재수출하지 않는다며 미국의 우회 수출 우려를 진화했습니다.
+
+[그림10]
+
+코스피는 마지막 거래일에 1% 넘게 내렸지만 한 해 동안 22.9% 올랐습니다. 삼성전자와 SK하이닉스의 중국 공장에 대한 미국 수출 허가가 연말에 끝나는 만큼 연장 여부도 지켜봐야 합니다. TSMC ADR은 프리마켓에서 2% 넘게 반등하고 있습니다.
+
+[그림11]
+
+비트코인은 소폭 반등했지만 4만 8천 달러대에 머물러 있고, 투자 심리 지수는 여전히 '극단적 공포'입니다. 현물 ETF에서도 소폭 순유출이 이어졌습니다.
+
+출처 링크 (2026-12-30 KST)
+· SK hynix Form 6-K (ASML DUV acquisition) (SEC): https://www.sec.gov/Archives/edgar/data/0002120882/000119312526513909/d525747d6k.htm
+· SK hynix to buy DUV scanners from ASML (이데일리): https://en.edaily.co.kr/news/eda202612305556/
+· SK hynix ASML DUV deal (비즈니스코리아): https://www.businesskorea.co.kr/news/articleView.html?idxno=285021
+· SK hynix stock rises premarket after $7B ASML order (스톡트윗): https://stocktwits.com/news-articles/markets/equity/sk-hynix-stock-rises-premarket-after-7-b-asml-order/cNdyHikRaQI
+· SK海力士将向阿斯麦购买价值65.3亿欧元的DUV设备 (월스트리트견문): https://wallstreetcn.com/livenews/3223155
+· SK Hynix moves ahead with second Yongin fab (DIGITIMES): https://www.digitimes.com/news/a20261230VL219/sk-hynix-fab-infrastructure-production-investment.html
+· Cybersecurity stocks rise premarket as AI-driven attacks escalate (인베스팅닷컴): https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244
+· Unauthorized exfiltration from testing environment (구글 블로그): https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+· Google confirms hackers stole Gemini 4 AI model code (블리핑컴퓨터): https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+· 美国网络安全公司股价盘前上涨 (시나): https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfah0823978.d.html
+· Google could match Nvidia's AI chip output in 2027 (DIGITIMES): https://www.digitimes.com/news/a20261230VL216/google-nvidia-2027-ai-chip-production.html
+· Broadcom reportedly agrees to lend Oracle up to US$15.7 billion for OpenAI chips (DIGITIMES): https://www.digitimes.com/news/a20261230VL214/broadcom-oracle-openai-chips-financing.html
+· Oracle-Broadcom loan for OpenAI Jalapeno chips (더넥스트웹): https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips
+· Apple clears Samsung Display's M17 OLED materials for 20th-anniversary iPhone (DIGITIMES): https://www.digitimes.com/news/a20261230VL205/apple-sdc-iphone-materials-lg-display.html
+· Stellantis reaches strategic agreement to sell StarPlus Energy stake to Samsung SDI (스텔란티스): https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi
+· Samsung SDI to take full ownership of US battery plant (코리아타임스): https://www.koreatimes.co.kr/business/companies/20261230/samsung-sdi-to-take-full-ownership-of-us-battery-plant
+· Samsung SDI full control of US JV (로이터(AOL)): https://www.aol.com/articles/samsung-sdi-full-control-us-075822000.html
+· Tesla Giga Shanghai rolls off 1 millionth vehicle of 2026 (CnEVPost): https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026/
+· Pony.ai PonyPilot tops 2 million registered users in China (글로브뉴스와이어): https://www.globenewswire.com/news-release/2026/12/30/3428385/0/en/pony-ai-inc-s-ponypilot-tops-2-million-registered-users-in-china.html
+· 特斯拉上海超级工厂2026年第100万辆整车下线 (시나): https://finance.sina.cn/7x24/2026-12-30/detail-inkfxmka5105046.d.html
+· Anthropic pulls hidden module from Claude Desktop (기즈모도): https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174
+· Anthropic ANT 303 million shares unlock January 5 (파이낸스피즈): https://financefeeds.com/anthropic-ant-stock-155-tuesday-303-million-shares-unlock-january-5-bull-162-bear-140/
+· Anthropic美股盘前涨超2% (시나): https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfah0849866.d.html
+· Hong Kong close: lock-up names hit (롱브리지): https://longbridge.com/en/news/310052496
+· MiniMax 披露内部 AI 攻防实践 (시나): https://finance.sina.cn/7x24/2026-12-30/detail-inkfxmkh1348737.d.html
+· Indonesia says it does not re-export Nvidia chips (로이터(NST)): https://www.nst.com.my/business/corporate/2026/12/1609174/indonesia-says-it-does-not-re-export-nvidia-chips
+· 印尼将英伟达芯片用于国内数据中心 (시나): https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuh5207581.d.html
+· 코스피 2026년 마감 (파이낸셜뉴스): https://www.fnnews.com/news/202612301607582735
+· Chip stocks slide on final trading day (서울경제): https://en.sedaily.com/market/2026/12/30/chip-stocks-slide-on-final-trading-day-samsung-sk-hynix
+· Taiwan shares close up (포커스타이완): https://focustaiwan.tw/business/202612300014
+· Samsung, SK Hynix favor NAND upgrades over expansion in 2027 (DIGITIMES): https://www.digitimes.com/news/a20261230VL207/samsung-nand-sk-hynix-2027-expansion.html
+· Memory prices may turn in 2027, consumer electronics unlikely to benefit until 2028 (DIGITIMES): https://www.digitimes.com/news/a20261230PD213/2027-2028-electronics-market-price.html
+· Bitcoin price (코인글래스): https://www.coinglass.com/currencies/BTC
+· Spot bitcoin ETFs see $12.62M net outflows on December 29 (코인포매니아): https://coinfomania.com/spot-bitcoin-etfs-see-12-62m-in-net-outflows-on-december-29/
+· Oil falls more than 2% on rising US inventories (비즈니스레코더(로이터)): https://www.brecorder.com/news/40455979/oil-falls-more-than-2-on-rising-us-inventories
+· WTI原油失守77美元 (시나): https://finance.sina.cn/7x24/2026-12-30/detail-inkfxmka5117037.d.html
+· Economic calendar: FOMC minutes 30.12.2026 (XTB): https://www.xtb.com/en/market-analysis/economic-calendar-december-fomc-meeting-minutes-in-the-spotlight-30-12-2026
+· Yahoo Finance premarket quotes (21:22 KST) (야후 파이낸스): https://finance.yahoo.com/markets/stocks/pre-market/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체, 그림11=크립토

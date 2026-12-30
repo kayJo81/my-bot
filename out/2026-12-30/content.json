@@ -1,0 +1,664 @@
+{
+ "date": "2026-12-30",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "SK하이닉스, ASML DUV 장비 9.3조 원 구매 공시",
+  "구글 AI 모델 코드 유출 여파, 보안주 프리마켓 3% 넘게 강세",
+  "삼성SDI, 스텔란티스 미국 배터리 합작사 지분 49% 인수",
+  "유가 2% 넘게 하락, 미 원유 재고 증가 추정",
+  "코스피 1.16% 하락으로 2026년 마감, 연간 22.9% 상승"
+ ],
+ "checklist": [
+  "23:45 시카고 PMI",
+  "31일 00:30 EIA 원유 재고",
+  "31일 04:00 FOMC 의사록(12월 회의)",
+  "보안주 강세 지속 여부",
+  "1월 1일 칩 수출통제법 발효·한국 12월 수출"
+ ],
+ "issues": [
+  {
+   "title": "SK하이닉스, ASML 장비 9.3조 원",
+   "subtitle": "[신규] DUV 노광 장비 65.3억 유로어치 구매 공시 · 2028년까지 순차 도입 · 3월 EUV 11.9조 원과 합치면 올해만 21조 원대",
+   "timeline": [
+    {
+     "t": "3월",
+     "text": "[배경] ASML EUV 장비 11.9조 원 구매 결정"
+    },
+    {
+     "t": "15:30",
+     "text": "[배경] SK하이닉스 2.85% 하락 마감, 코스피 1.16% 하락"
+    },
+    {
+     "t": "17:01",
+     "text": "ASML DUV 장비 65.3억 유로 구매 공시"
+    },
+    {
+     "t": "18:17",
+     "text": "DIGITIMES \"용인 2팹 추진 속도\""
+    }
+   ],
+   "metrics": [
+    {
+     "label": "구매 금액",
+     "value": "9.3조 원",
+     "note": "65.3억 유로, 설치·개조 비용 포함",
+     "dir": ""
+    },
+    {
+     "label": "자산 대비",
+     "value": "5.3%",
+     "note": "2025년 말 연결 자산총계 기준",
+     "dir": ""
+    },
+    {
+     "label": "도입 기간",
+     "value": "~2028년 말",
+     "note": "2027년부터 순차 입고",
+     "dir": ""
+    },
+    {
+     "label": "SK하이닉스 ADR",
+     "value": "+1.26%",
+     "note": "프리마켓 21:22",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "공시 목적: 메모리 반도체 생산용 DUV 장비 확보",
+    "장비 입고 때마다 대금 지급, 일정은 ASML과 협의해 바뀔 수 있음",
+    "설치 팹과 대수는 공시에 없음"
+   ],
+   "chips": [
+    {
+     "name": "SK하이닉스 ADR",
+     "chg": "+1.26%"
+    },
+    {
+     "name": "ASML ADR",
+     "chg": "+0.65%"
+    },
+    {
+     "name": "마이크론",
+     "chg": "+0.93%"
+    }
+   ],
+   "checks": [
+    "2027년 메모리 증설 규모",
+    "삼성전자 장비 발주 대응",
+    "중국 공장 수출 허가 연장 여부"
+   ],
+   "source": "SEC 6-K, 이데일리, 비즈니스코리아, DIGITIMES, 시나"
+  },
+  {
+   "title": "AI 해킹 여파, 보안주 강세",
+   "subtitle": "[신규] 구글 제미나이 코드 유출 뒤 보안주 이틀째 상승 · 크라우드스트라이크·팔로알토 프리마켓 3% 넘게 올라",
+   "timeline": [
+    {
+     "t": "24~25일",
+     "text": "[배경] 해커, 구글 테스트 환경에서 제미나이 모델 2종 코드 복사"
+    },
+    {
+     "t": "29일",
+     "text": "[배경] 구글 공시, FT \"FBI 수사\"(미국 시각)"
+    },
+    {
+     "t": "19:02",
+     "text": "보안주 프리마켓 일제히 3~4% 상승"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "크라우드스트라이크",
+     "value": "+3.07%",
+     "note": "프리마켓 21:22",
+     "dir": "up"
+    },
+    {
+     "label": "팔로알토",
+     "value": "+3.21%",
+     "note": "프리마켓 21:20",
+     "dir": "up"
+    },
+    {
+     "label": "시스코",
+     "value": "+2.33%",
+     "note": "전날 사상 최고 종가",
+     "dir": "up"
+    },
+    {
+     "label": "알파벳",
+     "value": "−0.10%",
+     "note": "프리마켓 21:22",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "구글 \"고객·학습 데이터 접근, 모델 변조 흔적 없음\"",
+    "대기업 보안 사고 공개가 잇따르며 보안 수요 기대",
+    "웰스파고, 크라우드스트라이크를 2027년 보안 최선호주로 제시"
+   ],
+   "chips": [
+    {
+     "name": "크라우드스트라이크",
+     "chg": "+3.07%"
+    },
+    {
+     "name": "팔로알토",
+     "chg": "+3.21%"
+    },
+    {
+     "name": "시스코",
+     "chg": "+2.33%"
+    }
+   ],
+   "checks": [
+    "구글 후속 공시",
+    "2월 9일 AI CEO 청문회",
+    "보안주 상승 지속 여부"
+   ],
+   "source": "인베스팅닷컴, 구글 블로그, 블리핑컴퓨터, 야후 파이낸스, 시나"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "구글 · 엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 구글 AI 칩 생산, 2027년 엔비디아와 비슷해질 수도"
+     },
+     {
+      "label": "배경",
+      "text": "로이터(29일): 엔비디아 고객들, 구글·AMD 칩을 대안으로 검토 늘어"
+     },
+     {
+      "label": "영향",
+      "text": "대형 기술주 프리마켓 보합권"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아",
+      "chg": "+0.37%"
+     },
+     {
+      "name": "브로드컴",
+      "chg": "+1.26%"
+     },
+     {
+      "name": "MSFT",
+      "chg": "+0.12%"
+     },
+     {
+      "name": "애플",
+      "chg": "-0.25%"
+     }
+    ],
+    "source": "DIGITIMES, 로이터(야후), 야후 파이낸스"
+   },
+   {
+    "company": "애플",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 애플, 20주년 아이폰에 삼성디스플레이 M17 OLED 소재 승인"
+     },
+     {
+      "label": "체크",
+      "text": "최종 패널 승인은 2027년 상반기 예상"
+     }
+    ],
+    "chips": [
+     {
+      "name": "애플",
+      "chg": "-0.25%"
+     }
+    ],
+    "source": "DIGITIMES, 9to5맥"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "삼성SDI · 스텔란티스",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "삼성SDI, 미국 합작사 스타플러스에너지 지분 49%를 8.12억 달러에 인수"
+     },
+     {
+      "label": "의미",
+      "text": "인디애나 코코모 공장 100% 확보, ESS 배터리 생산으로 전환 중"
+     },
+     {
+      "label": "체크",
+      "text": "미 에너지부 승인, 완료는 2027년 예정"
+     }
+    ],
+    "chips": [],
+    "source": "스텔란티스 보도자료, 코리아타임스, 로이터(AOL)"
+   },
+   {
+    "company": "테슬라 · 포니AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "테슬라 상하이 공장, 올해 100만 번째 차량 생산… 연간 첫 100만 대"
+     },
+     {
+      "label": "사실",
+      "text": "포니AI 로보택시 앱, 중국 가입자 200만 명 돌파"
+     },
+     {
+      "label": "배경",
+      "text": "NHTSA 문 손잡이 공학 분석(370만 대) 진행 중"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "+0.77%"
+     },
+     {
+      "name": "스페이스X",
+      "chg": "+0.50%"
+     }
+    ],
+    "source": "CnEVPost, 글로브뉴스와이어, 시나"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "전날 2.48% 하락 뒤 프리마켓 반등"
+     },
+     {
+      "label": "배경",
+      "text": "클로드 데스크톱 기기 정보 수집 모듈 제거, 일부 개발자 보이콧"
+     },
+     {
+      "label": "체크",
+      "text": "1월 5일 최대 3억 주 보호예수 해제"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽",
+      "chg": "+1.68%"
+     }
+    ],
+    "source": "기즈모도, 파이낸스피즈, 시나"
+   },
+   {
+    "company": "중국 AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "미니맥스·즈푸, 1월 보호예수 해제 앞두고 홍콩 증시서 두 자릿수 급락"
+     },
+     {
+      "label": "사실",
+      "text": "미니맥스, 내부 AI 공격·방어 경험 바탕 보안 솔루션 출시"
+     }
+    ],
+    "chips": [],
+    "source": "롱브리지, 시나"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "오라클 · 브로드컴",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "브로드컴, 오라클에 오픈AI 칩 구매용 최대 157억 달러 대출(금리 5.5%)"
+     },
+     {
+      "label": "의미",
+      "text": "칩 공급사가 고객 자금까지 대는 구조, AI 자금 조달 우려 재부각"
+     },
+     {
+      "label": "영향",
+      "text": "네오클라우드·서버주 프리마켓 소폭 반등"
+     }
+    ],
+    "chips": [
+     {
+      "name": "오라클",
+      "chg": "+0.66%"
+     },
+     {
+      "name": "코어위브",
+      "chg": "+1.13%"
+     },
+     {
+      "name": "델",
+      "chg": "+0.80%"
+     }
+    ],
+    "source": "DIGITIMES, 더넥스트웹, 야후 파이낸스"
+   },
+   {
+    "company": "인도네시아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "경제조정장관 \"엔비디아 칩은 국내 데이터센터용, 재수출 안 해\""
+     },
+     {
+      "label": "배경",
+      "text": "미국, 이달 메가스피드 인도네시아 법인을 거래 제한 명단에 올려"
+     }
+    ],
+    "chips": [],
+    "source": "로이터(NST), 시나"
+   }
+  ],
+  "semis": [
+   {
+    "company": "한국 반도체",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "코스피 1.16% 내린 5,177.80으로 2026년 마감, 연간 22.9% 상승"
+     },
+     {
+      "label": "사실",
+      "text": "삼성전자 2.76%, SK하이닉스 2.85% 하락"
+     },
+     {
+      "label": "체크",
+      "text": "연말 만료되는 중국 공장 미국 수출 허가 연장 여부"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "+1.26%"
+     }
+    ],
+    "source": "파이낸셜뉴스, 서울경제"
+   },
+   {
+    "company": "TSMC · 메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "TSMC ADR 프리마켓 2% 반등, 대만 TSMC 1.64% 상승"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 삼성·SK하이닉스, 2027년 낸드는 증설보다 공정 전환"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 메모리 가격 2027년 꺾여도 소비자 기기 수혜는 2028년"
+     }
+    ],
+    "chips": [
+     {
+      "name": "TSMC ADR",
+      "chg": "+2.03%"
+     },
+     {
+      "name": "샌디스크",
+      "chg": "+1.70%"
+     }
+    ],
+    "source": "포커스타이완, DIGITIMES"
+   }
+  ],
+  "others": [
+   {
+    "company": "크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "영향",
+      "text": "비트코인 4만 8천 달러대 소폭 반등, 공포·탐욕 지수 '극단적 공포'"
+     },
+     {
+      "label": "사실",
+      "text": "비트코인 현물 ETF, 29일 1,260만 달러 순유출"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "+1.24%"
+     },
+     {
+      "name": "스트래티지",
+      "chg": "+1.68%"
+     },
+     {
+      "name": "코인베이스",
+      "chg": "+0.98%"
+     }
+    ],
+    "source": "코인글래스, 코인포매니아, 야후 파이낸스"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 30일 수요일 개장 전 주요 소식입니다.\n한국 장 마감 시각(15:30)부터 21:22까지 나온 소식을 모았습니다.\n종목 등락률은 21시 20분대 프리마켓 기준입니다.",
+ "commentary": {
+  "summary": "한국 증시가 한 해를 마감한 뒤 SK하이닉스의 대규모 장비 발주와 삼성SDI의 미국 배터리 공장 지분 인수 공시가 잇따랐습니다. 미국에서는 구글 해킹 여파로 보안주가 이틀째 강세이고, 이틀 연속 밀린 기술주 선물도 소폭 반등하고 있습니다. 오늘 밤 FOMC 의사록이 연말 장의 마지막 변수입니다.",
+  "issue1#1": "SK하이닉스는 장 마감 뒤 ASML에서 9조 3천억 원 규모의 DUV 노광 장비를 사겠다고 공시했습니다. 3월 EUV 장비 11조 9천억 원 발주까지 더하면 올해 ASML 장비에만 21조 원대를 쓰는 셈입니다.",
+  "issue1#2": "장비는 2027년부터 순차적으로 들어오고 대금도 입고 때마다 나눠 냅니다. 메모리 가격 정점 논란과 중국 CXMT 경쟁 우려로 메모리주가 밀리는 가운데, 증설 의지를 분명히 한 공시여서 장비주에는 긍정적이지만 공급 과잉 우려는 함께 짚어 볼 대목입니다.",
+  "issue2#1": "구글은 성탄 연휴 중 해커가 직원 자격증명으로 테스트 환경에 들어가 제미나이 모델 2종의 코드를 복사해 갔다고 밝혔습니다. 선도 AI 기업의 모델 코드 도난이 공개된 첫 사례로, FBI가 수사하고 있습니다.",
+  "issue2#2": "시장은 이를 보안 수요가 늘어날 신호로 받아들여 전날에 이어 보안주를 사고 있습니다. 다만 알파벳 자체는 아직 약보합에 머물러 있어, 후속 공시나 규제 논의가 나오는지가 관건입니다.",
+  "megatech": "DIGITIMES는 구글의 AI 칩 생산이 2027년 엔비디아와 비슷한 수준까지 올라올 수 있다고 전했습니다. 엔비디아 고객들이 대안을 찾는 흐름이 이어지는 가운데, 대형 기술주는 프리마켓에서 보합권입니다. 애플은 20주년 아이폰에 삼성디스플레이의 새 OLED 소재를 쓰기로 했다는 보도가 나왔습니다.",
+  "mobility": "삼성SDI는 스텔란티스가 가진 미국 합작 배터리 공장 지분 49%를 사들여 공장을 단독으로 운영하게 됩니다. 전기차 수요 둔화로 이 공장을 에너지저장장치(ESS) 배터리 생산으로 돌리는 중이라는 점이 눈에 띕니다. 테슬라 상하이 공장은 처음으로 한 해 100만 대를 생산했습니다.",
+  "ai_software": "앤트로픽은 전날 기기 정보 수집 논란과 보이콧 속에 2% 넘게 내렸다가 프리마켓에서 반등하고 있습니다. 1월 5일 대규모 보호예수 해제가 남아 있어 변동성은 계속 클 수 있습니다. 홍콩에서는 중국 AI 기업들이 보호예수 해제를 앞두고 급락했습니다.",
+  "ai_infra": "브로드컴이 오라클에 오픈AI용 칩을 사는 데 쓸 자금을 최대 157억 달러까지 빌려준다는 보도가 나왔습니다. 칩을 파는 쪽이 사는 쪽의 자금까지 대는 구조라 AI 투자 재원에 대한 의문이 다시 커질 수 있습니다. 인도네시아는 엔비디아 칩을 재수출하지 않는다며 미국의 우회 수출 우려를 진화했습니다.",
+  "semis": "코스피는 마지막 거래일에 1% 넘게 내렸지만 한 해 동안 22.9% 올랐습니다. 삼성전자와 SK하이닉스의 중국 공장에 대한 미국 수출 허가가 연말에 끝나는 만큼 연장 여부도 지켜봐야 합니다. TSMC ADR은 프리마켓에서 2% 넘게 반등하고 있습니다.",
+  "others": "비트코인은 소폭 반등했지만 4만 8천 달러대에 머물러 있고, 투자 심리 지수는 여전히 '극단적 공포'입니다. 현물 ETF에서도 소폭 순유출이 이어졌습니다."
+ },
+ "sources": [
+  {
+   "title": "SK hynix Form 6-K (ASML DUV acquisition)",
+   "outlet": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002120882/000119312526513909/d525747d6k.htm"
+  },
+  {
+   "title": "SK hynix to buy DUV scanners from ASML",
+   "outlet": "이데일리",
+   "url": "https://en.edaily.co.kr/news/eda202612305556/"
+  },
+  {
+   "title": "SK hynix ASML DUV deal",
+   "outlet": "비즈니스코리아",
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285021"
+  },
+  {
+   "title": "SK hynix stock rises premarket after $7B ASML order",
+   "outlet": "스톡트윗",
+   "url": "https://stocktwits.com/news-articles/markets/equity/sk-hynix-stock-rises-premarket-after-7-b-asml-order/cNdyHikRaQI"
+  },
+  {
+   "title": "SK海力士将向阿斯麦购买价值65.3亿欧元的DUV设备",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3223155"
+  },
+  {
+   "title": "SK Hynix moves ahead with second Yongin fab",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261230VL219/sk-hynix-fab-infrastructure-production-investment.html"
+  },
+  {
+   "title": "Cybersecurity stocks rise premarket as AI-driven attacks escalate",
+   "outlet": "인베스팅닷컴",
+   "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244"
+  },
+  {
+   "title": "Unauthorized exfiltration from testing environment",
+   "outlet": "구글 블로그",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  },
+  {
+   "title": "Google confirms hackers stole Gemini 4 AI model code",
+   "outlet": "블리핑컴퓨터",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+  },
+  {
+   "title": "美国网络安全公司股价盘前上涨",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfah0823978.d.html"
+  },
+  {
+   "title": "Google could match Nvidia's AI chip output in 2027",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261230VL216/google-nvidia-2027-ai-chip-production.html"
+  },
+  {
+   "title": "Broadcom reportedly agrees to lend Oracle up to US$15.7 billion for OpenAI chips",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261230VL214/broadcom-oracle-openai-chips-financing.html"
+  },
+  {
+   "title": "Oracle-Broadcom loan for OpenAI Jalapeno chips",
+   "outlet": "더넥스트웹",
+   "url": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips"
+  },
+  {
+   "title": "Apple clears Samsung Display's M17 OLED materials for 20th-anniversary iPhone",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261230VL205/apple-sdc-iphone-materials-lg-display.html"
+  },
+  {
+   "title": "Stellantis reaches strategic agreement to sell StarPlus Energy stake to Samsung SDI",
+   "outlet": "스텔란티스",
+   "url": "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi"
+  },
+  {
+   "title": "Samsung SDI to take full ownership of US battery plant",
+   "outlet": "코리아타임스",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261230/samsung-sdi-to-take-full-ownership-of-us-battery-plant"
+  },
+  {
+   "title": "Samsung SDI full control of US JV",
+   "outlet": "로이터(AOL)",
+   "url": "https://www.aol.com/articles/samsung-sdi-full-control-us-075822000.html"
+  },
+  {
+   "title": "Tesla Giga Shanghai rolls off 1 millionth vehicle of 2026",
+   "outlet": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026/"
+  },
+  {
+   "title": "Pony.ai PonyPilot tops 2 million registered users in China",
+   "outlet": "글로브뉴스와이어",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428385/0/en/pony-ai-inc-s-ponypilot-tops-2-million-registered-users-in-china.html"
+  },
+  {
+   "title": "特斯拉上海超级工厂2026年第100万辆整车下线",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxmka5105046.d.html"
+  },
+  {
+   "title": "Anthropic pulls hidden module from Claude Desktop",
+   "outlet": "기즈모도",
+   "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174"
+  },
+  {
+   "title": "Anthropic ANT 303 million shares unlock January 5",
+   "outlet": "파이낸스피즈",
+   "url": "https://financefeeds.com/anthropic-ant-stock-155-tuesday-303-million-shares-unlock-january-5-bull-162-bear-140/"
+  },
+  {
+   "title": "Anthropic美股盘前涨超2%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfah0849866.d.html"
+  },
+  {
+   "title": "Hong Kong close: lock-up names hit",
+   "outlet": "롱브리지",
+   "url": "https://longbridge.com/en/news/310052496"
+  },
+  {
+   "title": "MiniMax 披露内部 AI 攻防实践",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxmkh1348737.d.html"
+  },
+  {
+   "title": "Indonesia says it does not re-export Nvidia chips",
+   "outlet": "로이터(NST)",
+   "url": "https://www.nst.com.my/business/corporate/2026/12/1609174/indonesia-says-it-does-not-re-export-nvidia-chips"
+  },
+  {
+   "title": "印尼将英伟达芯片用于国内数据中心",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuh5207581.d.html"
+  },
+  {
+   "title": "코스피 2026년 마감",
+   "outlet": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612301607582735"
+  },
+  {
+   "title": "Chip stocks slide on final trading day",
+   "outlet": "서울경제",
+   "url": "https://en.sedaily.com/market/2026/12/30/chip-stocks-slide-on-final-trading-day-samsung-sk-hynix"
+  },
+  {
+   "title": "Taiwan shares close up",
+   "outlet": "포커스타이완",
+   "url": "https://focustaiwan.tw/business/202612300014"
+  },
+  {
+   "title": "Samsung, SK Hynix favor NAND upgrades over expansion in 2027",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261230VL207/samsung-nand-sk-hynix-2027-expansion.html"
+  },
+  {
+   "title": "Memory prices may turn in 2027, consumer electronics unlikely to benefit until 2028",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261230PD213/2027-2028-electronics-market-price.html"
+  },
+  {
+   "title": "Bitcoin price",
+   "outlet": "코인글래스",
+   "url": "https://www.coinglass.com/currencies/BTC"
+  },
+  {
+   "title": "Spot bitcoin ETFs see $12.62M net outflows on December 29",
+   "outlet": "코인포매니아",
+   "url": "https://coinfomania.com/spot-bitcoin-etfs-see-12-62m-in-net-outflows-on-december-29/"
+  },
+  {
+   "title": "Oil falls more than 2% on rising US inventories",
+   "outlet": "비즈니스레코더(로이터)",
+   "url": "https://www.brecorder.com/news/40455979/oil-falls-more-than-2-on-rising-us-inventories"
+  },
+  {
+   "title": "WTI原油失守77美元",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxmka5117037.d.html"
+  },
+  {
+   "title": "Economic calendar: FOMC minutes 30.12.2026",
+   "outlet": "XTB",
+   "url": "https://www.xtb.com/en/market-analysis/economic-calendar-december-fomc-meeting-minutes-in-the-spotlight-30-12-2026"
+  },
+  {
+   "title": "Yahoo Finance premarket quotes (21:22 KST)",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/stocks/pre-market/"
+  }
+ ]
+}
