@@ -1,0 +1,700 @@
+{
+ "date": "2026-12-31",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "트럼프 이란 재공격 검토 보도에 유가 6% 급등, WTI 80달러 회복",
+  "한경 \"엔비디아, 삼성전기 FC-BGA 설비에 9조 원 투자\"",
+  "미 10년물 8bp 올라 5.14%, 나스닥100 선물 0.5% 하락",
+  "트럼프, 중국차 금지법 서명… 중국 \"단호히 반대\"",
+  "비트코인 5만 달러 회복, 스트래티지 프리마켓 6% 넘게 강세"
+ ],
+ "checklist": [
+  "22:30 신규 실업수당 청구",
+  "S&P 500, 7,344.73 넘어 4개월 연속 월간 하락 피할지",
+  "트럼프 이란 공격 결정 여부와 유가",
+  "삼성전자·SK하이닉스 중국 공장 장비 허가 갱신",
+  "1월 1일 휴장, 칩 수출통제법 발효·한국 12월 수출"
+ ],
+ "issues": [
+  {
+   "title": "이란 재공격 검토, 유가 6% 급등",
+   "subtitle": "[신규] NYT·액시오스 \"트럼프, 이란 대규모 공격 재개 진지하게 검토\" · 브렌트 89달러 · 이란 외무 \"어느 때보다 전쟁 준비돼\"",
+   "timeline": [
+    {
+     "t": "31일 새벽",
+     "text": "[배경] 트럼프, 마러라고서 이란 관련 안보팀 회의(미국 30일 저녁)"
+    },
+    {
+     "t": "15:45",
+     "text": "이란 측 \"호르무즈 동쪽서 유조선 7척 기뢰로 화재\" 주장"
+    },
+    {
+     "t": "16:52",
+     "text": "이란 외무장관 \"어느 때보다 전쟁 준비돼 있다\""
+    },
+    {
+     "t": "19:16",
+     "text": "WTI·브렌트 6% 급등"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "브렌트",
+     "value": "89달러대",
+     "note": "+6% 안팎, 올해 +47%",
+     "dir": "up"
+    },
+    {
+     "label": "WTI",
+     "value": "81달러대",
+     "note": "+6% 안팎",
+     "dir": "up"
+    },
+    {
+     "label": "미 10년물",
+     "value": "5.14%",
+     "note": "+8bp",
+     "dir": "up"
+    },
+    {
+     "label": "나스닥100 선물",
+     "value": "약 −0.5%",
+     "note": "S&P500 선물도 약 −0.5%",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "트럼프, 이란을 협상 테이블로 다시 끌어내려 대규모 공격 재개 검토(결정 없음)",
+    "이란 \"봉쇄 해제와 종전 없이는 호르무즈 재개방 없다\"",
+    "이란 측 기뢰 피격 주장은 독립 확인 안 됨"
+   ],
+   "chips": [
+    {
+     "name": "엔비디아",
+     "chg": "-0.87%"
+    },
+    {
+     "name": "MSFT",
+     "chg": "-0.57%"
+    },
+    {
+     "name": "아마존",
+     "chg": "-0.89%"
+    }
+   ],
+   "checks": [
+    "트럼프의 공격 결정 여부",
+    "항공주 약세·정유주 강세 지속",
+    "유가발 금리 상승과 1월 인상 전망"
+   ],
+   "source": "CNBC, 액시오스, CNN, 알자지라, 뉴아랍, 시나, 월스트리트견문"
+  },
+  {
+   "title": "엔비디아, 삼성전기에 9조 원",
+   "subtitle": "[신규] 한국경제 \"엔비디아, 삼성전기 FC-BGA 설비 증설 자금 9조 원 지원\" · 세종 7조·부산 2조 · 1월 계약 전망 · 회사 공식 확인은 아직",
+   "timeline": [
+    {
+     "t": "10월",
+     "text": "[배경] 엔비디아·삼성전기 전략 협력 발표"
+    },
+    {
+     "t": "11월 18일",
+     "text": "[배경] 엔비디아 추가 자금 지원 검토 소식에 삼성전기 7.43% 급등"
+    },
+    {
+     "t": "12월 18일",
+     "text": "[배경] 루빈용 FC-BGA 샘플 투입, 양산은 2027년 하반기"
+    },
+    {
+     "t": "16:39",
+     "text": "엔비디아 9조 원 투자 보도 확산"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "투자 규모",
+     "value": "약 9조 원",
+     "note": "달러 환산은 보도마다 상이",
+     "dir": ""
+    },
+    {
+     "label": "세종",
+     "value": "약 7조 원",
+     "note": "부산 약 2조 원",
+     "dir": ""
+    },
+    {
+     "label": "양산 목표",
+     "value": "2029년",
+     "note": "착공은 이르면 1분기",
+     "dir": ""
+    },
+    {
+     "label": "엔비디아",
+     "value": "−0.87%",
+     "note": "프리마켓 21:22",
+     "dir": "down"
+    }
+   ],
+   "cause": [
+    "AI 칩·네트워크 스위치용 FC-BGA 기판 물량 선확보",
+    "지분 투자가 아닌 물량 보장형 설비 자금 지원으로 보도",
+    "AMD·브로드컴 등 경쟁사의 기판 확보 부담 커질 수도"
+   ],
+   "chips": [
+    {
+     "name": "엔비디아",
+     "chg": "-0.87%"
+    },
+    {
+     "name": "브로드컴",
+     "chg": "-1.26%"
+    },
+    {
+     "name": "AMD",
+     "chg": "-1.41%"
+    }
+   ],
+   "checks": [
+    "삼성전기 공시와 계약 조건",
+    "AWS B200 요금 인상(1월 7일)",
+    "1월 CES 엔비디아 발표"
+   ],
+   "source": "한국경제, 토큰포스트, 코리아타임스, 삼성전기, 월스트리트견문"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "아마존 · 엔비디아",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "DIGITIMES: AWS, 1월 7일부터 B200 예약 요금 약 10% 인상… 다섯 번째"
+     },
+     {
+      "label": "배경",
+      "text": "골드만삭스: AWS AI 매출 2028년 약 1,369억 달러 전망(11~12월 보고서)"
+     },
+     {
+      "label": "영향",
+      "text": "유가·금리 상승에 대형 기술주 프리마켓 일제히 약세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "알파벳",
+      "chg": "-1.10%"
+     },
+     {
+      "name": "메타",
+      "chg": "-0.78%"
+     },
+     {
+      "name": "애플",
+      "chg": "-0.36%"
+     }
+    ],
+    "source": "DIGITIMES, 틱커, 야후 파이낸스"
+   },
+   {
+    "company": "엔비디아 · 슈퍼마이크로",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 슈퍼마이크로 주주 소송 \"엔비디아 직원에 대가 지급\" 주장"
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 태국, AI 칩 선적 막히자 미국과 협상 추진"
+     }
+    ],
+    "chips": [
+     {
+      "name": "슈퍼마이크로",
+      "chg": "-1.04%"
+     },
+     {
+      "name": "델",
+      "chg": "-1.04%"
+     }
+    ],
+    "source": "DIGITIMES"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "중국차 금지법",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "트럼프, '커넥티드 차량 보안법' 서명… 중국 등 적대국 차량·소프트웨어 15년 이상 금지"
+     },
+     {
+      "label": "사실",
+      "text": "중국 외교부 \"강한 불만과 단호한 반대, 정당한 권익 지킬 것\""
+     },
+     {
+      "label": "배경",
+      "text": "2025년 상무부 규정으로 중국 승용차는 이미 사실상 진입 금지"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라",
+      "chg": "-0.47%"
+     }
+    ],
+    "source": "블룸버그, DIGITIMES, 더힐, 펑파이"
+   },
+   {
+    "company": "이항 · 지위안",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "이항, 스리랑카서 중국 밖 첫 eVTOL 운항 증명 취득(미국 30일)"
+     },
+     {
+      "label": "배경",
+      "text": "지위안 휴머노이드 NORA, 주하이 창룽 테마파크서 첫 대중 공개"
+     }
+    ],
+    "chips": [],
+    "source": "이항 IR, 인베스팅닷컴, 휴머노이드가이드"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "오픈AI · 앤트로픽",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 오픈AI, 자체 팹 가능성 배제 안 해… 추론 칩 '할라페뇨'"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 스페이스X·앤트로픽 갈등에 최대 1,205억 달러 연산 계약 주목"
+     },
+     {
+      "label": "영향",
+      "text": "앤트로픽 프리마켓 약보합"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽",
+      "chg": "-0.45%"
+     },
+     {
+      "name": "스페이스X",
+      "chg": "-0.17%"
+     }
+    ],
+    "source": "DIGITIMES, 야후 파이낸스"
+   },
+   {
+    "company": "팔란티어",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "미 국방부와 AI 협력 확대 보도, 계약 규모는 공개 안 돼"
+     },
+     {
+      "label": "배경",
+      "text": "12월 11일 국방부 자율 무인기 운용 시제품 사업에 앤두릴·스페이스X와 함께 선정"
+     }
+    ],
+    "chips": [],
+    "source": "토큰포스트, 이코노타임스, 앤두릴뉴스"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "구리 · 네오클라우드",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "트럼프, 정련 구리에 1월 1일부터 15%, 2028년부터 30% 관세(미국 30일 저녁)"
+     },
+     {
+      "label": "사실",
+      "text": "상하이 구리 상한가 근접 8% 급등, LME 구리도 8% 올라"
+     },
+     {
+      "label": "영향",
+      "text": "네오클라우드·서버주 프리마켓 1% 안팎 약세"
+     }
+    ],
+    "chips": [
+     {
+      "name": "코어위브",
+      "chg": "-1.26%"
+     },
+     {
+      "name": "네비우스",
+      "chg": "-1.15%"
+     },
+     {
+      "name": "IREN",
+      "chg": "-1.38%"
+     }
+    ],
+    "source": "비즈니스레코더(로이터), 글로벌뱅킹앤파이낸스, 야후 파이낸스"
+   },
+   {
+    "company": "샤론AI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 미 수출통제 이후 9.2억 달러 규모 GPU 계약 체결"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: BIS 규정에 서버 수요 둔화, 부품 주문 1분기 이후로 밀려"
+     }
+    ],
+    "chips": [
+     {
+      "name": "오라클",
+      "chg": "-0.98%"
+     }
+    ],
+    "source": "DIGITIMES"
+   }
+  ],
+  "semis": [
+   {
+    "company": "한국 메모리",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "삼성전자·SK하이닉스 중국 공장 미국 장비 허가, 31일 만료 앞두고 갱신 소식 없음"
+     },
+     {
+      "label": "의미",
+      "text": "갱신 안 되면 1월부터 장비 반입마다 개별 허가 필요"
+     },
+     {
+      "label": "배경",
+      "text": "지난해에는 만료 하루 전 갱신"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스 ADR",
+      "chg": "-0.34%"
+     },
+     {
+      "name": "마이크론",
+      "chg": "-1.74%"
+     },
+     {
+      "name": "샌디스크",
+      "chg": "-0.75%"
+     }
+    ],
+    "source": "전자신문, JKN"
+   },
+   {
+    "company": "칩 법안 · 장비",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "칩 수출통제법 1월 1일 발효, 중국 내 기존 장비 부품·서비스도 통제"
+     },
+     {
+      "label": "사실",
+      "text": "중국, 2027년 이중용도 품목 수출입 허가 목록 발표(1월 1일 시행)"
+     },
+     {
+      "label": "영향",
+      "text": "장비주 프리마켓 1% 안팎 약세, TSMC는 강보합"
+     }
+    ],
+    "chips": [
+     {
+      "name": "램리서치",
+      "chg": "-1.05%"
+     },
+     {
+      "name": "AMAT",
+      "chg": "-0.95%"
+     },
+     {
+      "name": "TSMC ADR",
+      "chg": "+0.42%"
+     }
+    ],
+    "source": "DIGITIMES, 제몐, 야후 파이낸스"
+   }
+  ],
+  "others": [
+   {
+    "company": "크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "비트코인 5만 1천 달러대까지 반등, 공매도 약 3.5억 달러 청산"
+     },
+     {
+      "label": "사실",
+      "text": "양자 내성 업그레이드 두 진영 이견 좁혀졌다는 소식에 매수 유입"
+     },
+     {
+      "label": "배경",
+      "text": "비트코인 올해 약 42% 하락"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "+1.77%"
+     },
+     {
+      "name": "스트래티지",
+      "chg": "+6.52%"
+     },
+     {
+      "name": "코인베이스",
+      "chg": "+3.54%"
+     }
+    ],
+    "source": "인베스팅닷컴, 크립토뉴스, 인베즈, 야후 파이낸스"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2026년 12월 31일 목요일 개장 전 주요 소식입니다.\n한국 장 마감 시각(15:30)부터 21:22까지 나온 소식을 모았습니다.\n오늘은 미국 증시의 올해 마지막 거래일이며, 종목 등락률은 21시 20분대 프리마켓 기준입니다.",
+ "commentary": {
+  "summary": "올해 마지막 거래일을 앞두고 이란 변수가 다시 커졌습니다. 트럼프 대통령이 이란 공격 재개를 검토한다는 보도에 유가가 6% 뛰었고, 국채 금리도 함께 올라 기술주 선물이 밀리고 있습니다. 반면 비트코인은 5만 달러를 되찾았습니다.",
+  "issue1#1": "뉴욕타임스와 액시오스는 트럼프 대통령이 미국 시각 30일 저녁 마러라고에서 안보팀과 이란 대규모 공격 재개를 논의했다고 보도했습니다. 결정은 나오지 않았지만, 이란 외무장관은 어느 때보다 전쟁 준비가 돼 있다고 맞섰습니다.",
+  "issue1#2": "이란 측은 호르무즈 해협 동쪽에서 유조선 7척이 기뢰에 맞아 불탔다고 주장했지만 독립적으로 확인되지는 않았습니다. 브렌트유는 올해 47% 오르며 5년 만에 가장 큰 연간 상승을 앞두고 있고, 유가 상승이 금리를 다시 밀어 올리고 있다는 점이 부담입니다.",
+  "issue2#1": "한국경제는 엔비디아가 삼성전기의 AI 칩용 FC-BGA 기판 설비 증설에 약 9조 원을 대기로 했다고 보도했습니다. 세종에 약 7조 원, 부산에 약 2조 원이 들어가고, 계약은 1월에 맺어질 것으로 전해졌습니다.",
+  "issue2#2": "지분 투자가 아니라 설비 자금을 대고 물량을 먼저 확보하는 방식으로 알려졌습니다. AI 칩 생산에서 기판이 새로운 병목이 되고 있다는 신호로, 경쟁사들의 기판 확보 부담은 커질 수 있습니다. 다만 삼성전기와 엔비디아의 공식 확인은 아직 없습니다.",
+  "megatech": "AWS가 엔비디아 B200 예약 요금을 다섯 번째로 올리는 등 AI 연산 수요는 여전히 빠듯합니다. 하지만 오늘은 유가와 금리가 함께 오르면서 대형 기술주 대부분이 프리마켓에서 1% 안팎 내리고 있습니다.",
+  "mobility": "트럼프 대통령은 중국 등 적대국의 차량과 관련 소프트웨어를 15년 이상 막는 법에 서명했고, 중국은 단호히 반대한다고 밝혔습니다. 중국 승용차는 이미 사실상 들어오지 못하고 있어 당장의 영향보다는 미·중 무역 긴장을 키우는 재료입니다.",
+  "ai_software": "DIGITIMES는 오픈AI가 자체 칩 공장 가능성까지 열어 두고 있다고 전했습니다. 스페이스X와 앤트로픽의 갈등으로 두 회사 사이의 대형 연산 계약에도 관심이 쏠리고 있습니다. 팔란티어는 국방부와 AI 협력을 넓힌다는 보도가 나왔지만 계약 규모는 공개되지 않았습니다.",
+  "ai_infra": "트럼프 대통령이 정련 구리에 1월부터 15% 관세를 매기기로 하면서 구리 가격이 8% 넘게 뛰었습니다. 구리는 데이터센터와 전력망의 핵심 소재여서 AI 인프라 비용 부담으로 이어질 수 있습니다. 네오클라우드는 프리마켓에서 다시 약세입니다.",
+  "semis": "삼성전자와 SK하이닉스 중국 공장의 미국 장비 반입 허가가 오늘 끝나는데 아직 갱신 소식이 없습니다. 지난해에도 만료 하루 전에 갱신된 만큼 막판 결정이 나올지 지켜봐야 합니다. 1월 1일부터는 칩 수출통제법도 시행됩니다.",
+  "others": "비트코인은 양자 내성 업그레이드를 둘러싼 이견이 좁혀졌다는 소식과 공매도 청산이 겹치며 5만 1천 달러대까지 올랐습니다. 다만 올해 전체로는 40% 넘게 하락한 상태입니다. 스트래티지와 코인베이스가 프리마켓에서 강세입니다."
+ },
+ "sources": [
+  {
+   "title": "Oil prices jump 6% as Trump weighs Iran war",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+  },
+  {
+   "title": "Trump meets national security team on Iran",
+   "outlet": "액시오스",
+   "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+  },
+  {
+   "title": "Iran strikes meeting Trump",
+   "outlet": "CNN",
+   "url": "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump"
+  },
+  {
+   "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "outlet": "알자지라",
+   "url": "https://aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+  },
+  {
+   "title": "Iran says ready for war as Trump mulls renewed strikes",
+   "outlet": "뉴아랍",
+   "url": "https://www.newarab.com/news/iran-says-ready-war-trump-mulls-renewed-strikes"
+  },
+  {
+   "title": "伊朗称有7艘油轮在霍尔木兹海峡以东触雷起火",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzcth4776305.d.html"
+  },
+  {
+   "title": "WTI·布伦特原油日内涨幅达6%",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3224226"
+  },
+  {
+   "title": "Treasury yields rise on Iran war report",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  },
+  {
+   "title": "엔비디아, 삼성전기 기판 설비에 9조 투자",
+   "outlet": "한국경제",
+   "url": "https://www.hankyung.com/article/202612313542i"
+  },
+  {
+   "title": "Nvidia Samsung Electro-Mechanics investment",
+   "outlet": "토큰포스트",
+   "url": "https://www.tokenpost.com/news/business/84550"
+  },
+  {
+   "title": "Nvidia adds Samsung Electro-Mechanics to substrate supply chain",
+   "outlet": "코리아타임스",
+   "url": "https://www.koreatimes.co.kr/world/20261022/nvidia-adds-samsung-electro-mechanics-to-substrate-supply-chain-plans-capacity-expansion-in-s-korea"
+  },
+  {
+   "title": "삼성전기 루빈 FC-BGA 샘플 투입",
+   "outlet": "삼성전기",
+   "url": "https://m.samsungsem.com/kr/newsroom/news/view.do?id=10781"
+  },
+  {
+   "title": "英伟达拟向三星电机投资扩大基板产能",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3224353"
+  },
+  {
+   "title": "AWS raises Nvidia B200 reservation rates",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231VL220/aws-amazon-nvidia-2027-cost.html"
+  },
+  {
+   "title": "Goldman sees AWS earning about $126 billion by 2028",
+   "outlet": "틱커",
+   "url": "https://www.tikr.com/blog/goldman-sees-aws-earning-about-126-billion-by-2028-41-billion-from-ai-thats-great-news-for-amazon"
+  },
+  {
+   "title": "Supermicro shareholder suit alleges Nvidia employee was paid off",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231VL224/nvidia-supermicro-data-sales-region.html"
+  },
+  {
+   "title": "Thailand seeks US talks as AI chip shipments stall",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231VL226/shipments-data-center-chips-investment-2026.html"
+  },
+  {
+   "title": "Trump signs Chinese car ban bill",
+   "outlet": "블룸버그",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties"
+  },
+  {
+   "title": "Trump signs 15-year Chinese car ban",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231VL227/donald-trump-automotive-hardware-technology-software.html"
+  },
+  {
+   "title": "Congress bans Chinese cars",
+   "outlet": "더힐",
+   "url": "https://thehill.com/homenews/senate/6288384-congress-bans-chinese-cars/"
+  },
+  {
+   "title": "外交部回应美国禁止中国汽车",
+   "outlet": "펑파이",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34825621"
+  },
+  {
+   "title": "特朗普签署法案禁止中国汽车进入美国市场，中方回应",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0881313.d.html"
+  },
+  {
+   "title": "EHang obtains first eVTOL air operator certificate outside China",
+   "outlet": "이항 IR",
+   "url": "https://ir.ehang.com/news-releases/news-release-details/ehang-obtains-first-evtol-air-operator-certificate-outside-china"
+  },
+  {
+   "title": "AgiBot unveils NORA humanoid",
+   "outlet": "휴머노이드가이드",
+   "url": "https://humanoid.guide/agibot-unveils-nora-humanoid-for-entertainment-and-retail/"
+  },
+  {
+   "title": "OpenAI has not ruled out its own fab",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231VL214/openai-plant-2026-cost-broadcom.html"
+  },
+  {
+   "title": "SpaceX–Anthropic rift puts compute contract in focus",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231VL203/anthropic-spacex-nvidia-capacity-tesla.html"
+  },
+  {
+   "title": "Palantir expands AI work with Pentagon",
+   "outlet": "토큰포스트",
+   "url": "https://www.tokenpost.com/news/business/84597"
+  },
+  {
+   "title": "Palantir expands AI work with the US Defense Department",
+   "outlet": "이코노타임스",
+   "url": "https://econotimes.com/Palantir-Expands-AI-Work-With-the-U-S-Defense-Department-1791047"
+  },
+  {
+   "title": "Trump imposes 15% tariff on refined copper imports",
+   "outlet": "글로벌뱅킹앤파이낸스",
+   "url": "https://www.globalbankingandfinance.com/trump-imposes-15-tariff-refined-copper-imports-january-1/"
+  },
+  {
+   "title": "Copper surges over 9% on Trump tariffs",
+   "outlet": "비즈니스레코더(로이터)",
+   "url": "https://www.brecorder.com/news/40456145/copper-surges-over-9-on-trump-tariffs-wiping-out-annual-losses"
+  },
+  {
+   "title": "期货收评：美国铜关税引爆逼空行情",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzcte8941657.d.html"
+  },
+  {
+   "title": "Sharon AI signs US$920m GPU deal",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231VL230/gpu-capacity-stark.html"
+  },
+  {
+   "title": "BIS rules slow server demand",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231PD214/2027-demand-capacitor-apaq-technology-revenue.html"
+  },
+  {
+   "title": "Samsung, SK hynix await last-minute US tool license renewal",
+   "outlet": "전자신문",
+   "url": "https://en.etnews.com/20261231200006"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 중국 공장 허가",
+   "outlet": "JKN",
+   "url": "https://news.jkn.co.kr/post/1216101"
+  },
+  {
+   "title": "US curbs on spare parts and service for tools in Chinese fabs",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231VL217/chipmakers-equipment-production-expansion-2026.html"
+  },
+  {
+   "title": "商务部、海关总署公布2027年度两用物项和技术进出口许可证管理目录",
+   "outlet": "제몐",
+   "url": "https://www.jiemian.com/article/15512106.html"
+  },
+  {
+   "title": "Bitcoin tops $51,000 as quantum-security compromise fuels year-end rally",
+   "outlet": "인베스팅닷컴",
+   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-tops-51000-as-quantumsecurity-compromise-fuels-yearend-rally-5108469"
+  },
+  {
+   "title": "Bitcoin price rally: quantum upgrade, short liquidations",
+   "outlet": "크립토뉴스",
+   "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/"
+  },
+  {
+   "title": "Why Strategy, Coinbase and Robinhood stocks are soaring today",
+   "outlet": "인베즈",
+   "url": "https://invezz.com/en-ae/news/2026/12/31/why-strategy-coinbase-and-robinhood-stocks-are-soaring-today/"
+  },
+  {
+   "title": "Yahoo Finance premarket quotes (21:22 KST)",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/stocks/pre-market/"
+  }
+ ]
+}
