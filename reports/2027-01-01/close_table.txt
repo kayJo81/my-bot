@@ -1,0 +1,137 @@
+^DJI      49,520.78 (-441.73, -0.88%)  
+^GSPC     7,265.61 (-65.83, -0.90%)  
+^IXIC     24,493.17 (-236.65, -0.96%)  
+^RUT      2,621.44 (-23.74, -0.90%)  
+^SOX      9,339.92 (-151.43, -1.60%)  
+^NDX      27,264.36 (-290.82, -1.06%)  
+^VIX      17.61 (+0.79, +4.70%)  
+^TNX      5.20 (+0.14, +2.85%)  
+^FVX      5.03 (+0.16, +3.31%)  
+^TYX      5.58 (+0.11, +2.01%)  
+DX-Y.NYB  107.49 (+0.49, +0.46%)  
+CL=F      80.63 (+4.27, +5.59%)  
+BZ=F      90.16 (+3.13, +3.60%)  
+GC=F      3,584.80 (+51.20, +1.45%)  
+BTC-USD   49,240.01 (-698.19, -1.40%) 주간 -1.24%  
+ETH-USD   1,588.52 (-6.04, -0.38%) 주간 +0.04%  
+JPY=X     162.97 (+0.23, +0.14%)  
+AAPL      337.33 (-2.65, -0.78%)  Apple
+ADBE      202.20 (+0.41, +0.20%)  Adobe
+ADI       350.52 (-4.04, -1.14%)  Analog Devices
+AKAM      122.62 (-2.70, -2.15%)  Akamai
+ALAB      193.04 (-1.99, -1.02%)  
+AMAT      286.24 (-4.89, -1.68%)  Applied Materials
+AMD       466.37 (-6.68, -1.41%)  AMD
+AMZN      270.02 (-1.82, -0.67%)  Amazon
+ANET      228.02 (-5.22, -2.24%)  Arista
+APLD      10.71 (-0.23, -2.10%)  Applied Digital
+APP       493.24 (-1.90, -0.38%)  AppLovin
+ARM       171.56 (-3.84, -2.19%)  Arm
+ASML      1,354.29 (-13.38, -0.98%)  ASML
+ASTS      24.83 (-0.36, -1.43%)  AST SpaceMobile
+AVAV      127.37 (-1.30, -1.01%)  
+AVGO      386.85 (-6.84, -1.74%)  Broadcom
+BE        205.54 (-4.82, -2.29%)  Bloom Energy
+BLSH      23.86 (+0.77, +3.33%)  Bullish
+BMNR      12.71 (+0.16, +1.27%)  BitMine
+CBRS      111.16 (-3.02, -2.64%)  Cerebras
+CCJ       65.91 (+0.43, +0.66%)  Cameco
+CDNS      268.19 (-3.96, -1.46%)  Cadence
+CEG       267.20 (-3.79, -1.40%)  Constellation
+CLOU      27.29 (-0.38, -1.37%)  Global X Cloud ETF
+COHR      239.46 (-5.06, -2.07%)  Coherent
+COIN      94.46 (+1.16, +1.24%)  Coinbase
+CRCL      43.89 (+0.51, +1.18%)  Circle
+CRM       152.53 (-0.42, -0.27%)  Salesforce
+CRWD      269.57 (-2.53, -0.93%)  CrowdStrike
+CRWV      51.57 (-2.25, -4.18%)  CoreWeave
+CSCO      134.31 (-3.07, -2.23%)  Cisco
+DDOG      200.73 (-1.71, -0.84%)  Datadog
+DELL      357.60 (-1.76, -0.49%)  Dell
+ETN       324.49 (-6.65, -2.01%)  Eaton
+F         12.39 (-0.04, -0.32%)  
+FIGR      24.45 (+0.54, +2.26%)  Figure
+FRMI      1.60 (-0.14, -8.33%)  Fermi
+GEMI      1.63 (+0.05, +3.16%)  Gemini
+GEV       796.68 (-10.37, -1.28%)  GE Vernova
+GFS       37.54 (-0.46, -1.21%)  GlobalFoundries
+GLW       102.44 (-2.00, -1.91%)  Corning
+GM        90.31 (-0.32, -0.35%)  
+GOOGL     281.25 (-0.80, -0.28%)  Alphabet
+HOOD      69.96 (-0.32, -0.46%)  Robinhood
+HPE       48.69 (-0.75, -1.52%)  HPE
+HPQ       31.83 (-0.18, -0.56%)  
+HUBS      159.32 (+0.48, +0.30%)  HubSpot
+IBM       279.22 (-6.37, -2.23%)  IBM
+IGV       104.72 (-0.87, -0.82%)  iShares 소프트웨어 ETF
+INTC      55.52 (-1.05, -1.86%)  Intel
+INTU      274.99 (-0.71, -0.26%)  
+IONQ      32.49 (-1.43, -4.22%)  
+IREN      12.63 (-0.41, -3.14%)  IREN
+ITA       73.43 (-1.40, -1.87%)  iShares 항공우주·방산 ETF
+KLAC      134.24 (-3.05, -2.22%)  KLA
+KTOS      31.80 (-0.51, -1.58%)  
+LCID      2.82 (+0.13, +4.83%)  
+LEU       75.80 (-0.90, -1.17%)  Centrus
+LITE      605.44 (-14.97, -2.41%)  Lumentum
+LMT       628.87 (-5.44, -0.86%)  
+LRCX      172.29 (-3.55, -2.02%)  Lam Research
+LTBR      3.63 (-0.05, -1.36%)  Lightbridge
+LUNR      8.94 (-0.23, -2.51%)  Intuitive Machines
+MCHP      65.04 (-0.86, -1.31%)  
+MDB       281.72 (-3.65, -1.28%)  
+META      703.13 (-2.06, -0.29%)  Meta
+MRVL      155.54 (-2.42, -1.53%)  Marvell
+MSFT      457.31 (-4.86, -1.05%)  Microsoft
+MSTR      64.10 (+1.68, +2.69%)  Strategy
+MU        680.03 (-18.19, -2.61%)  Micron
+NBIS      85.94 (-2.26, -2.56%)  Nebius
+NET       410.41 (-6.60, -1.58%)  
+NFLX      62.34 (+0.06, +0.10%)  
+NNE       7.74 (+0.21, +2.79%)  Nano Nuclear
+NOW       81.63 (+0.61, +0.75%)  ServiceNow
+NVDA      134.85 (-1.82, -1.33%)  NVIDIA
+NVT       115.95 (-2.42, -2.04%)  nVent
+NVTS      6.54 (-0.17, -2.53%)  Navitas
+NXPI      261.78 (-4.52, -1.70%)  NXP
+OKLO      19.24 (-0.21, -1.08%)  Oklo
+ON        65.46 (-1.06, -1.59%)  ON Semi
+ORCL      111.04 (-2.38, -2.10%)  Oracle
+PANW      514.17 (-8.75, -1.67%)  Palo Alto Networks
+PL        11.53 (-0.11, -0.95%)  Planet Labs
+PLTR      210.54 (-2.38, -1.12%)  Palantir
+POET      3.56 (-0.04, -1.11%)  POET
+POWI      44.72 (-0.47, -1.04%)  Power Integrations
+PYPL      54.48 (-1.36, -2.44%)  
+QBTS      8.45 (-0.36, -4.09%)  
+QCOM      158.28 (-2.10, -1.31%)  Qualcomm
+RDDT      104.87 (-2.72, -2.53%)  Reddit
+RDW       5.97 (-0.10, -1.65%)  Redwire
+RIVN      12.71 (-0.02, -0.16%)  
+RKLB      51.95 (-1.51, -2.82%)  Rocket Lab
+SHOP      172.11 (-3.95, -2.24%)  
+SKHY      115.24 (-0.84, -0.72%)  SK hynix
+SMCI      25.65 (-0.42, -1.61%)  Super Micro
+SMR       2.86 (+0.01, +0.35%)  NuScale
+SNDK      83.77 (-1.78, -2.08%)  Sandisk
+SNOW      312.80 (+5.91, +1.93%)  Snowflake
+SNPS      405.27 (-6.14, -1.49%)  Synopsys
+SOFI      12.65 (-0.05, -0.39%)  
+SOXX      135.67 (-2.15, -1.56%)  iShares 반도체 ETF
+SPCX      152.34 (+1.34, +0.89%)  SpaceX
+STM       44.22 (-0.06, -0.14%)  STMicro
+STX       599.93 (-6.65, -1.10%)  Seagate
+SWKS      76.51 (-1.05, -1.35%)  Skyworks
+TEAM      127.77 (-0.04, -0.03%)  
+TSLA      389.99 (+2.45, +0.63%)  Tesla
+TSM       339.09 (-2.29, -0.67%)  TSMC
+TXN       283.62 (-3.46, -1.21%)  Texas Instruments
+UBER      58.37 (+0.10, +0.17%)  
+UFO       40.22 (-0.16, -0.40%)  Procure Space ETF
+VRT       176.13 (-4.45, -2.46%)  Vertiv
+VST       138.68 (-3.80, -2.67%)  
+WDAY      167.44 (-1.11, -0.66%)  Workday
+WDC       346.05 (-6.77, -1.92%)  Western Digital
+WULF      9.54 (-0.25, -2.55%)  TeraWulf
+XYZ       71.68 (-0.81, -1.12%)  
+ZM        88.25 (+0.07, +0.08%)  Zoom
