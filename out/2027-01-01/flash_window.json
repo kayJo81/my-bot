@@ -1,0 +1,2015 @@
+{
+ "window_start": "2027-01-01 15:30 KST",
+ "fetched_at": "2027-01-01 21:22 KST",
+ "count": 251,
+ "items": [
+  {
+   "kst": "15:30",
+   "ts": 1798785054,
+   "h": "2027元旦档新片票房破3亿",
+   "ko": "2027년 설날 신작 흥행수입 3억 돌파",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0407872.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:35",
+   "ts": 1798785334,
+   "h": "问界：2026年问界M9累计交付超80000台，全新一代M9系列成交均价超60万元。",
+   "ko": "Wenjie: 2026년 Wenjie M9의 누적 납품량은 80,000대를 초과할 것이며 차세대 M9 시리즈의 평균 거래 가격은 600,000위안을 초과할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnye4205541.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:35",
+   "ts": 1798785353,
+   "h": "AI威胁加剧，顶尖网络安全负责人薪酬暴涨50%",
+   "ko": "AI 위협이 강화됨에 따라 최고 사이버 보안 리더의 급여가 50% 급등",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnye4205836.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:36",
+   "ts": 1798785370,
+   "h": "美团黑珍珠十周年发榜在即，元旦假期黑珍珠餐厅预订量同比增长11%",
+   "ko": "메이투안 블랙펄 10주년 기념 출시를 앞두고 있으며, 설 연휴 기간 블랙펄 레스토랑 예약이 전년 대비 11% 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnym5467757.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:41",
+   "ts": 1798785676,
+   "h": "问界：2026年问界M9累计交付超80000台，全新一代M9系列成交均价超60万元。",
+   "ko": "Wenjie: 2026년 Wenjie M9의 누적 납품량은 80,000대를 초과할 것이며 차세대 M9 시리즈의 평균 거래 가격은 600,000위안을 초과할 것입니다.",
+   "u": "https://wallstreetcn.com/livenews/3224600",
+   "s": "wscn"
+  },
+  {
+   "kst": "15:46",
+   "ts": 1798786003,
+   "h": "以军空袭加沙地带北部和中部 致多人死亡",
+   "ko": "이스라엘, 가자지구 북부 및 중부 공습으로 다수 사망",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnye4213362.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:47",
+   "ts": 1798786057,
+   "h": "以军空袭加沙地带北部和中部 致多人死亡",
+   "ko": "이스라엘, 가자지구 북부 및 중부 공습으로 다수 사망",
+   "u": "https://wallstreetcn.com/livenews/3224601",
+   "s": "wscn"
+  },
+  {
+   "kst": "15:48",
+   "ts": 1798786128,
+   "h": "米吉珠单抗纳入新版医保目录",
+   "ko": "Migelizumab은 의료 보험 카탈로그의 새 버전에 포함됩니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnym5476125.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:50",
+   "ts": 1798786239,
+   "h": "据印度政府数据，印度12月商品及服务税收入为2.16万亿卢比，同比增长24%。",
+   "ko": "인도 정부 자료에 따르면, 12월 인도의 상품 및 서비스세 수입은 2조 1600억 루피로 전년 대비 24% 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0422073.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:54",
+   "ts": 1798786455,
+   "h": "瑞士银行从业者过剩：金融业失业率创历史新高",
+   "ko": "스위스 은행에는 인력 과잉이 있습니다. 금융 부문의 실업률이 사상 최고치를 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnye4217456.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:55",
+   "ts": 1798786550,
+   "h": "河北省委书记罗文在雄安新区走访慰问",
+   "ko": "허베이성 당위원회 서기 Luo Wen이 슝안신구를 방문하여 애도를 표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnym5479768.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:56",
+   "ts": 1798786564,
+   "h": "韩国12月芯片出口暴增258.5%创历史新高",
+   "ko": "12월 한국 반도체 수출 258.5% 급증, 역대 최고 기록 경신",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0424857.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "15:57",
+   "ts": 1798786661,
+   "h": "伊朗外长称已准备好应对战争",
+   "ko": "이란 외무장관 \"전쟁 준비 돼 있다\"",
+   "u": "https://wallstreetcn.com/livenews/3224602",
+   "s": "wscn"
+  },
+  {
+   "kst": "15:58",
+   "ts": 1798786731,
+   "h": "印度发布2026年电信、电视和广播服务规则。",
+   "ko": "인도는 2026년 통신, 텔레비전 및 라디오 서비스 규칙을 발표합니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0425902.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:01",
+   "ts": 1798786872,
+   "h": "以军空袭加沙城和代尔拜拉赫 已致10人死亡",
+   "ko": "이스라엘, 가자시티 공습·데이르 알바라 10명 사망",
+   "u": "https://wallstreetcn.com/livenews/3224603",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:01",
+   "ts": 1798786876,
+   "h": "OpenAI总裁格雷格：新年快乐！确保通用人工智能（AGI）造福全人类的使命比以往任何时候都更加重要。我相信，我们携手能够创造更加光明的未来，并期待在2027年继续为此努力。",
+   "ko": "OpenAI 회장 Greg: 새해 복 많이 받으세요! 인공일반지능(AGI)이 모든 인류에게 이익이 되도록 보장하는 것이 그 어느 때보다 중요합니다. 저는 우리가 함께하면 더 밝은 미래를 만들 수 있다고 믿으며 2027년에도 우리의 노력이 계속되기를 기대합니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnye4220129.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:06",
+   "ts": 1798787164,
+   "h": "胡塞武装媒体称沙特空袭也门致10人死亡",
+   "ko": "후티 반군 언론은 사우디의 공습으로 예멘에서 10명이 사망했다고 전했다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyf9848739.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:16",
+   "ts": 1798787788,
+   "h": "12月31日，全社会跨区域人员流动量20170.5万人次",
+   "ko": "12월 31일 기준 사회 전체의 지역 간 인사 이동 건수는 2억170만5천건이다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0435375.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:22",
+   "ts": 1798788150,
+   "h": "国铁集团郑州局元旦假期预计发送旅客398.7万人",
+   "ko": "중국철도그룹 정저우국은 설 연휴 동안 398만7000명의 승객을 보낼 것으로 예상한다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0438295.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:25",
+   "ts": 1798788311,
+   "h": "日照港转型升级工程东二护岸顺利合龙",
+   "ko": "일조항 개조 및 업그레이드 프로젝트 동부 제2 해안 호안 공사가 성공적으로 종료되었습니다",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0439790.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:25",
+   "ts": 1798788319,
+   "h": "美国的橱柜和浴室柜关税将提高一倍至50%",
+   "ko": "캐비닛과 욕실 세면대에 대한 미국 관세가 50%로 두 배 인상됩니다.",
+   "u": "https://wallstreetcn.com/livenews/3224604",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:25",
+   "ts": 1798788329,
+   "h": "马斯克：2027年快乐。今年将会非常精彩！",
+   "ko": "머스크: 2027년을 잘 보내세요. 올해는 흥미진진할 것 같아요!",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnym5494990.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:27",
+   "ts": 1798788466,
+   "h": "今天全社会跨区域人员流动量预计20553万人次",
+   "ko": "현재 사회의 지역간 인력 이동은 2억 553만명으로 예상된다.",
+   "u": "https://wallstreetcn.com/livenews/3224605",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:28",
+   "ts": 1798788502,
+   "h": "内塔尼亚胡：已准备好与美国共同行动，必要时先单独行动",
+   "ko": "네타냐후 “필요하다면 우선 단독으로 미국과 함께 행동할 준비가 돼 있다”",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0441863.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:28",
+   "ts": 1798788517,
+   "h": "美国的橱柜和浴室柜关税将提高一倍至50%",
+   "ko": "캐비닛과 욕실 세면대에 대한 미국 관세가 50%로 두 배 인상됩니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnym5497079.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:32",
+   "ts": 1798788739,
+   "h": "大雪、强风扰乱日本航空与铁路出行",
+   "ko": "폭설과 강풍으로 일본 항공 및 철도 여행 중단",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnye4237875.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:34",
+   "ts": 1798788894,
+   "h": "中央社会工作部副部长李君兵同时担任全国性行业协会商会党委书记",
+   "ko": "중앙사회사업부 차관인 리준빙(Li Junbing)은 전국공업협회 및 상공회의소 당위원회 서기이기도 하다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0446056.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:37",
+   "ts": 1798789068,
+   "h": "印尼中苏拉威西省洪灾已致5人死亡 约12人失踪",
+   "ko": "인도네시아 중부 술라웨시에서 홍수가 발생해 5명이 숨지고 12명이 실종됐다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnym5503046.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:38",
+   "ts": 1798789089,
+   "h": "PC 内存价格连涨八个月后停止上涨",
+   "ko": "PC 메모리 가격 8개월 연속 상승 멈췄다",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnye4241618.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:38",
+   "ts": 1798789132,
+   "h": "特朗普：美国正努力将滞留在古巴的美国公民撤离",
+   "ko": "트럼프 \"미국, 쿠바에 고립된 미국 시민 대피시키기 위해 노력 중\"",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyf9868254.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:39",
+   "ts": 1798789173,
+   "h": "英媒：英国“格拉斯哥”号护卫舰还没海试就发生进水事故，英国防部发声",
+   "ko": "영국 언론: 영국 호위함 '글래스고'가 해상 시험을 앞두고 침수 사고를 당했다. 영국 국방부가 성명을 발표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0449401.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:40",
+   "ts": 1798789209,
+   "h": "重庆江北国际机场口岸流量2026年同比增长超三成",
+   "ko": "2026년 충칭 장베이 국제공항 항만 교통량은 전년 동기 대비 30% 이상 증가할 전망",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyf9869165.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:41",
+   "ts": 1798789291,
+   "h": "新年首发 重庆中欧班列驶向欧洲",
+   "ko": "새해 첫 데뷔: 충칭 중국-유럽 철도 열차가 유럽으로 향합니다",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnym5505796.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:42",
+   "ts": 1798789355,
+   "h": "以色列国防军和以色列安全总局：击毙了两名哈马斯恐怖组织成员，其中一人在10月7日潜入以色列境内。",
+   "ko": "이스라엘 방위군과 이스라엘 총보안국: 하마스 테러 조직원 2명을 사살했으며, 그중 한 명은 10월 7일 이스라엘에 몰래 잠입했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyf9871146.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:46",
+   "ts": 1798789585,
+   "h": "特朗普称没听说伊朗多地爆炸",
+   "ko": "트럼프 “이란에서 여러 차례 폭발 사건 들은 바 없다”",
+   "u": "https://wallstreetcn.com/livenews/3224607",
+   "s": "wscn"
+  },
+  {
+   "kst": "16:51",
+   "ts": 1798789900,
+   "h": "昊铂埃安： 昊铂埃安BU 2026年全年终端销量410407辆，同比上升24.75%；12月终端销量45132辆，创年内新高，连续10个月同比正增长。",
+   "ko": "Haopiao Aian: Haobiao Aian BU의 2026년 단말기 판매량은 410,407대로 전년 대비 24.75% 증가했습니다. 12월 단말기 판매량은 45,132대로 올해 최고치를 기록했으며, 10개월 연속 전년 동기 대비 플러스 성장을 기록했습니다.",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "16:56",
+   "ts": 1798790168,
+   "h": "宁夏发布道路结冰黄色预警",
+   "ko": "닝샤(寧夏), 도로 결빙 경고 황색경보 발령",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnye4253131.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:57",
+   "ts": 1798790221,
+   "h": "印度与巴基斯坦交换囚犯名单。",
+   "ko": "인도와 파키스탄이 수감자 명단을 교환했다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyf9879759.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:57",
+   "ts": 1798790235,
+   "h": "印度公布了一份在押（巴基斯坦）人员名单，包括375名囚犯和50名渔民。",
+   "ko": "인도는 수감자 375명과 어부 50명 등 억류자(파키스탄) 명단을 공개했다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0460549.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:58",
+   "ts": 1798790289,
+   "h": "印度外交部：巴基斯坦扣押55名印度囚犯和197名渔民。",
+   "ko": "인도 외무부: 파키스탄은 인도 포로 55명과 어부 197명을 구금했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnym5515910.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "16:58",
+   "ts": 1798790300,
+   "h": "印度寻求为在巴基斯坦的16名囚犯争取领事探视权。",
+   "ko": "인도는 파키스탄에 있는 수감자 16명에 대한 영사접근권을 요구하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnye4254297.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:00",
+   "ts": 1798790450,
+   "h": "中原地产：香港二手房价格按周下跌0.2%",
+   "ko": "Centaline Properties: 홍콩 중고 주택 가격은 전주 대비 0.2% 하락했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0462550.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:04",
+   "ts": 1798790691,
+   "h": "中国机电产品进出口商会回应美方将《2026年网联汽车安全法案》签署成法：严重关切和坚决反对",
+   "ko": "중국 기계 및 전자 제품 수출입 상공회의소는 미국이 2026년 커넥티드 차량 안전법(Connected Vehicle Safety Act, 2026년 제정)에 서명한 것에 대해 심각한 우려와 확고한 반대 입장을 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyf9884733.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:07",
+   "ts": 1798790845,
+   "h": "印度和巴基斯坦交换核设施清单。",
+   "ko": "인도와 파키스탄은 핵 시설 목록을 교환합니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnym5521585.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:08",
+   "ts": 1798790923,
+   "h": "三亚机场2026年旅客吞吐量达2334万人次",
+   "ko": "2026년 싼야 공항 승객 처리량은 2,334만명에 도달",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyf9886535.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:09",
+   "ts": 1798790966,
+   "h": "中国机电产品进出口商会回应美方将《2026年网联汽车安全法案》签署成法：严重关切和坚决反对",
+   "ko": "중국 기계 및 전자 제품 수출입 상공회의소는 미국이 2026년 커넥티드 차량 안전법(Connected Vehicle Safety Act, 2026년 제정)에 서명한 것에 대해 심각한 우려와 확고한 반대 입장을 밝혔습니다.",
+   "u": "https://wallstreetcn.com/livenews/3224608",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:12",
+   "ts": 1798791150,
+   "h": "印巴交换囚犯与核设施清单",
+   "ko": "인도-파키스탄 포로 교환 및 핵시설 목록",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnym5524551.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:13",
+   "ts": 1798791222,
+   "h": "Egypt grants four gold exploration blocks to Canadian-backed Seba in latest licensing round: Mineral Resources Authority",
+   "ko": "이집트는 최근 라이센스 라운드에서 캐나다가 지원하는 Seba에 4개의 금 탐사 블록을 부여합니다: Mineral Resources Authority",
+   "u": "https://www.financialjuice.com/News/9913616/Egypt-grants-four-gold-exploration-blocks-to-Canadian-backed-Seba-in-latest-licensing-round-Mineral-Resources-Authority.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:15",
+   "ts": 1798791307,
+   "h": "欧盟委员会主席冯德莱恩：二十年前，保加利亚和罗马尼亚加入欧盟。今天，欧洲更强大、更富裕。二十年来，我们共同成长。而我们的旅程才刚刚开始。",
+   "ko": "폰데어라이엔 유럽연합 집행위원장: 20년 전 불가리아와 루마니아가 EU에 가입했습니다. 오늘날 유럽은 더욱 강하고 부유해졌습니다. 지난 20년 동안 우리는 함께 성장해왔습니다. 그리고 우리의 여행은 이제 막 시작되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0340369.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:15",
+   "ts": 1798791355,
+   "h": "Grok 5综合智能评分出炉：全球第四",
+   "ko": "Grok 5 종합 지능 점수 발표: 세계 4위",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthc9760173.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:16",
+   "ts": 1798791411,
+   "h": "岚图：2026年全年累计交付145377辆，30万以上车型占比64%。",
+   "ko": "Lantu: 2026년에는 총 145,377대의 차량이 인도될 예정이며, 그 중 300,000대를 초과하는 모델이 64%를 차지할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5396362.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:18",
+   "ts": 1798791527,
+   "h": "一油轮在阿曼苏哈尔港以北海域遭袭发生爆炸",
+   "ko": "오만 소하르 항구 북쪽 해상에서 유조선이 공격을 받아 폭발했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5397445.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:20",
+   "ts": 1798791620,
+   "h": "一油轮在阿曼苏哈尔港以北海域遭袭发生爆炸",
+   "ko": "오만 소하르 항구 북쪽 해상에서 유조선이 공격을 받아 폭발했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3224610",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:22",
+   "ts": 1798791737,
+   "h": "卢卡申科宣布2027年为白俄罗斯“爱之年”",
+   "ko": "루카셴코는 2027년을 벨라루스의 '사랑의 해'로 선포했다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0344412.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:25",
+   "ts": 1798791908,
+   "h": "2026年访港旅客超5500万人次",
+   "ko": "2026년 홍콩 방문객 5,500만명 돌파",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthc9765758.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:25",
+   "ts": 1798791918,
+   "h": "乐道汽车全系标配85度电池，2027年将推全新战略车型",
+   "ko": "레도 자동차 전 시리즈에는 85도 배터리가 기본 탑재되며, 2027년 전략 신모델 출시 예정",
+   "u": "https://wallstreetcn.com/livenews/3224611",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:25",
+   "ts": 1798791933,
+   "h": "乐道汽车全系改配85度电池，2027年将推全新战略车型",
+   "ko": "레도자동차 전 시리즈에 85도 배터리 탑재, 2027년 전략 신모델 출시 예정",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4139973.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:25",
+   "ts": 1798791945,
+   "h": "伊朗称霍尔木兹海峡以东两艘油轮起火",
+   "ko": "이란 \"호르무즈 해협 동쪽에서 유조선 2척에 불이 났다\"",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthc9766088.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:28",
+   "ts": 1798792129,
+   "h": "2026年访港旅客超5500万人次",
+   "ko": "2026년 홍콩 방문객 5,500만명 돌파",
+   "u": "https://wallstreetcn.com/livenews/3224612",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:35",
+   "ts": 1798792539,
+   "h": "泰国进口电动车消费税上调正式生效 特斯拉泰国大幅上调车型售价",
+   "ko": "태국, 수입 전기차에 대한 소비세 인상 공식 발효 Tesla 태국, 모델 가격 대폭 인상",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5408248.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:37",
+   "ts": 1798792654,
+   "h": "印度与亚洲开发银行签署2亿美元贷款协议，用于改善比哈尔邦道路连通性。",
+   "ko": "인도는 비하르의 도로 연결성을 개선하기 위해 아시아 개발 은행과 2억 달러 규모의 대출 계약을 체결했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthc9773895.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:48",
+   "ts": 1798793308,
+   "h": "Yemen’s Houthi-run Al Masirah: 11 killed, 17 wounded in Saudi strike on housing near cement factory north of Sanaa; Saudi Arabia silent",
+   "ko": "예멘 후티족이 운영하는 알 마시라(Al Masirah): 사나 북쪽 시멘트 공장 근처 주택에 대한 사우디의 공습으로 11명이 사망하고 17명이 부상했습니다. 침묵하는 사우디아라비아",
+   "u": "https://www.financialjuice.com/News/9913629/Yemens-Houthi-run-Al-Masirah-11-killed-17-wounded-in-Saudi-strike-on-housing-near-cement-factory-north-of-Sanaa-Saudi-Arabia-silent.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "17:48",
+   "ts": 1798793322,
+   "h": "也门胡塞武装控制的Al Masirah电视台称，沙特对萨那以北一家水泥厂宿舍发动空袭，造成11人死亡、17人受伤；沙特方面未予置评。",
+   "ko": "예멘 후티군이 운영하는 알 마시라 TV 방송국은 사우디아라비아가 사나 북쪽의 시멘트 공장 기숙사에 공습을 가해 11명이 사망하고 17명이 부상했다고 전했다. 사우디아라비아는 논평하지 않았다.",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "17:50",
+   "ts": 1798793407,
+   "h": "国会换届在即 美首都规划委员会赶批特朗普改建项目 ",
+   "ko": "의회가 곧 바뀌자 미국 자본계획위원회는 서둘러 트럼프의 개조 프로젝트를 승인했다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0360037.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:52",
+   "ts": 1798793548,
+   "h": "美国情报部门未认定古巴有能威胁美国的导弹",
+   "ko": "미 정보당국은 쿠바가 미국을 위협할 수 있는 미사일을 보유하고 있다고 판단하지 않았다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthc9780443.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:53",
+   "ts": 1798793634,
+   "h": "巴基斯坦外交部：印巴交换在押人员名单",
+   "ko": "파키스탄 외무부: 인도와 파키스탄, 구금자 명단 교환",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4154990.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:54",
+   "ts": 1798793671,
+   "h": "法国汽车工业协会：电动车拉动下，2026 年法国新车注册量增长 6.6%",
+   "ko": "프랑스 자동차 산업 협회: 전기 자동차로 인해 프랑스의 신차 등록은 2026년에 6.6% 증가할 것입니다",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4155233.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:54",
+   "ts": 1798793684,
+   "h": "国家海洋预报台根据《海洋灾害应急预案》发布海浪蓝色警报",
+   "ko": "국립해양예측소는 '해양재난 비상계획'에 따라 블루웨이브 경보를 발령했다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4155340.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:56",
+   "ts": 1798793782,
+   "h": "巴基斯坦外交部：印巴交换在押人员名单",
+   "ko": "파키스탄 외무부: 인도와 파키스탄, 구금자 명단 교환",
+   "u": "https://wallstreetcn.com/livenews/3224613",
+   "s": "wscn"
+  },
+  {
+   "kst": "17:57",
+   "ts": 1798793844,
+   "h": "印度与巴基斯坦互换核设施清单",
+   "ko": "인도와 파키스탄의 핵시설 목록 교환",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5417885.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "17:57",
+   "ts": 1798793871,
+   "h": "印度与巴基斯坦互换核设施清单",
+   "ko": "인도와 파키스탄의 핵시설 목록 교환",
+   "u": "https://wallstreetcn.com/livenews/3224614",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:00",
+   "ts": 1798794010,
+   "h": "尼日利亚因驻联合国代表未经授权发表涉古巴言论将其召回",
+   "ko": "나이지리아, 쿠바에 대한 승인되지 않은 발언을 한 유엔 대표 소환",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4157050.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:01",
+   "ts": 1798794076,
+   "h": "伊斯坦布尔商会：12月伊斯坦布尔消费者价格指数环比上涨2.47%。",
+   "ko": "이스탄불 상공회의소: 12월 이스탄불 소비자물가지수는 전월 대비 2.47% 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4157477.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:01",
+   "ts": 1798794084,
+   "h": "伊斯坦布尔商会：12月份伊斯坦布尔消费者价格指数同比上涨32.47%。",
+   "ko": "이스탄불 상공회의소: 12월 이스탄불 소비자물가지수는 전년 동기 대비 32.47% 상승했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5419220.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:02",
+   "ts": 1798794163,
+   "h": "马克龙回顾十年执政经历：历史终将做出评判",
+   "ko": "마크롱, 집권 10년 회고 \"결국 역사가 판단할 것\"",
+   "u": "https://wallstreetcn.com/livenews/3224615",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:03",
+   "ts": 1798794201,
+   "h": "马克龙回顾十年执政经历：历史终将做出评判",
+   "ko": "마크롱, 집권 10년 회고 \"결국 역사가 판단할 것\"",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5420019.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:09",
+   "ts": 1798794556,
+   "h": "国家医疗保障局英文官网上线",
+   "ko": "국가의료안전청 공식 영문 홈페이지가 온라인 상태입니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4160738.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:09",
+   "ts": 1798794563,
+   "h": "数十年最强厄尔尼诺或将推高 2027 年航运与食品价格",
+   "ko": "수십 년 만에 가장 강력한 엘니뇨로 인해 2027년 운송 및 식품 가격이 상승할 수 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthc9786812.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:11",
+   "ts": 1798794709,
+   "h": "新增31家 北京经开区知识产权试点优势单位持续扩容",
+   "ko": "베이징 경제기술개발구 내 31개 신규 지적재산권 시범우위 유닛이 지속적으로 확대되고 있다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0368711.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:12",
+   "ts": 1798794729,
+   "h": "巴基斯坦统计局：巴基斯坦12月消费者价格指数（CPI）同比上涨10.0%。",
+   "ko": "파키스탄 통계청: 파키스탄의 12월 소비자물가지수(CPI)는 전년 동기 대비 10.0% 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4162213.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:13",
+   "ts": 1798794789,
+   "h": "新增31家，北京经开区知识产权试点优势单位持续扩容",
+   "ko": "31개의 새로운 회사가 추가되었고 베이징 경제기술개발구 지적재산권 시범사업의 유리한 단위가 계속 확장되었습니다.",
+   "u": "https://wallstreetcn.com/livenews/3224616",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:13",
+   "ts": 1798794813,
+   "h": "Gucci母公司一年扔掉15.7万件包和鞋，宁可销毁也不打折",
+   "ko": "구찌의 모회사는 매년 157,000개의 가방과 신발을 버리고 있으며 이를 할인하기보다는 파기하고 싶어합니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0369823.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:14",
+   "ts": 1798794877,
+   "h": "比亚迪李云飞：比亚迪2026年销售超460万辆，海外年销量首次突破180万辆，同比增长76.5% 。",
+   "ko": "BYD 리윤페이: BYD는 2026년에 460만 대 이상의 차량을 판매할 예정이며, 해외 연간 판매량은 처음으로 전년 대비 76.5% 증가한 180만 대를 초과할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0370324.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:15",
+   "ts": 1798794917,
+   "h": "伊朗外交部：伊朗谈判期间两度遭袭 到底谁应感到羞愧？",
+   "ko": "이란 외무부: 이란은 협상 도중 두 차례 공격을 받았습니다. 누가 부끄러워해야 할까요?",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4163962.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:15",
+   "ts": 1798794935,
+   "h": "真主党警告称，任何在对抗抵抗力量时站在以色列一边的人，都将被视为敌对势力，并强调黎巴嫩绝不会成为以色列的实体。",
+   "ko": "헤즈볼라는 저항세력에 맞서 싸우기 위해 이스라엘 편에 선 사람은 누구나 적대적인 세력으로 간주될 것이라고 경고했으며 레바논은 결코 이스라엘 독립체가 되지 않을 것이라고 강조했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthc9790214.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:16",
+   "ts": 1798795000,
+   "h": "问界汽车：问界汽车2026大数据年鉴发布，与超126万用户同行，以127亿公里累计辅助驾驶里程。",
+   "ko": "Wenjie Auto: Wenjie Auto의 2026년 빅데이터 연감이 출시되어 126만 명 이상의 사용자가 여행하고 127억 킬로미터의 보조 주행 마일을 축적했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4164580.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:17",
+   "ts": 1798795047,
+   "h": "巴基斯坦通胀高于预期，利率承压",
+   "ko": "파키스탄의 인플레이션은 예상보다 높으며 금리는 압박을 받고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5426646.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:17",
+   "ts": 1798795071,
+   "h": "国务院安委办等三部门调度元旦假期安全防范工作",
+   "ko": "국무원 안전위보위판공실 등 3개 부처, 설 연휴 안전예방 업무 조율",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthc9791132.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:17",
+   "ts": 1798795072,
+   "h": "Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry",
+   "ko": "러시아군, 우크라이나 휴전 엄격히 준수: 인테르팍스, 러시아 국방부 인용",
+   "u": "https://www.financialjuice.com/News/9913638/Russian-army-strictly-observing-ceasefire-in-Ukraine-Interfax-cites-Russian-defence-ministry.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:17",
+   "ts": 1798795074,
+   "h": "Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry:",
+   "ko": "우크라이나는 4,007번이나 휴전을 위반했다고 Interfax는 러시아 국방부를 인용했습니다.",
+   "u": "https://www.financialjuice.com/News/9913639/Ukraine-breached-ceasefire-4007-times-Interfax-cites-Russian-defense-ministry.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "18:18",
+   "ts": 1798795092,
+   "h": "俄罗斯国防部：俄罗斯军队在乌克兰严格遵守停火协议。",
+   "ko": "러시아 국방부: 러시아군은 우크라이나의 휴전협정을 엄격히 준수하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4165260.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:18",
+   "ts": 1798795101,
+   "h": "俄罗斯国防部：乌克兰违反停火协议 4007 次。",
+   "ko": "러시아 국방부: 우크라이나는 휴전협정을 4007번 위반했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0372034.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:19",
+   "ts": 1798795140,
+   "h": "国务院安委办等三部门调度元旦假期安全防范工作",
+   "ko": "국무원 안전위보위판공실 등 3개 부처, 설 연휴 안전예방 업무 조율",
+   "u": "https://wallstreetcn.com/livenews/3224617",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:19",
+   "ts": 1798795171,
+   "h": "加沙地带多地遭以军袭击 造成15人死亡",
+   "ko": "이스라엘 가자지구 공격, 15명 사망",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0372643.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:19",
+   "ts": 1798795179,
+   "h": "俄罗斯国防部称，尽管已宣布停火，乌克兰武装部队仍在部分地区继续实施炮击。",
+   "ko": "러시아 국방부는 휴전 선언에도 불구하고 우크라이나군이 일부 지역에서 계속 포격을 감행했다고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4166008.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:19",
+   "ts": 1798795195,
+   "h": "塔塔汽车乘用车部门12月汽车销量为60,711辆。",
+   "ko": "Tata Motors의 승용차 부문은 12월에 60,711대의 차량을 판매했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0372820.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:20",
+   "ts": 1798795206,
+   "h": "塔塔汽车乘用车部门12月印度国内销量为58,689辆。",
+   "ko": "Tata Motors의 승용차 부문은 12월 인도에서 58,689대를 판매했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4166206.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:20",
+   "ts": 1798795212,
+   "h": "塔塔汽车乘用车部门12月销量增长20%。",
+   "ko": "Tata Motors의 승용차 부문 매출은 12월에 20% 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0372963.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:20",
+   "ts": 1798795231,
+   "h": "加沙地带多地遭以军袭击 造成15人死亡",
+   "ko": "이스라엘 가자지구 공격, 15명 사망",
+   "u": "https://wallstreetcn.com/livenews/3224618",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:20",
+   "ts": 1798795238,
+   "h": "#2027金价走势预测 金价2026年跌了约17%】2026年的黄金市场，在一片喧闹声中开场。 1月29日，国际金价盘中触及每盎司5626.8美元，创历史最高纪录。11月25日，国际金价盘中触及每盎司3425.2美元，跌至年内最低点。从历史最高到年内最低，价差约39%，金价年内波动率之高，历史罕见。 截至2026年12",
+   "ko": "#2027금가격동향전망 2026년 금값 약 17% 하락 예상] 2026년 금시장은 많은 소음 속에 시작될 것입니다. 1월 29일 국제 금값은 온스당 5,626.8달러로 사상 최고치를 기록했다. 11월 25일 국제 금값은 온스당 3,425.2달러를 기록하며 올해 최저치까지 떨어졌다. 역대 최고가부터 연중 최저가까지 가격 차이는 약 39%다. 연중 금 가격의 변동성은 역사상 거의 볼 수 없을 정도로 매우 높습니다. 2026년 12월 현재",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0373222.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:20",
+   "ts": 1798795247,
+   "h": "塔塔汽车乘用车业务：展望第四季度，预计需求将保持健康，尽管与高基数相比，增长率可能会有所放缓。",
+   "ko": "타타자동차 승용차 사업: 4분기에도 수요는 양호한 수준을 유지할 것으로 예상되나 성장률은 높은 기저에 비해 완만할 것으로 예상됩니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5428291.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:20",
+   "ts": 1798795249,
+   "h": "塔塔汽车乘用车部门12月出口2,022辆，上年同期为473辆。",
+   "ko": "Tata Motors의 승용차 부문은 작년 같은 기간의 473대에 비해 12월에 2,022대를 수출했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4166621.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:21",
+   "ts": 1798795262,
+   "h": "塔塔汽车乘用车业务表示，大宗商品成本上升、利率和供应端挑战仍是需要重点关注的方面。",
+   "ko": "Tata Motors의 승용차 사업부는 원자재 비용 상승, 이자율 및 공급 측면의 과제가 여전히 초점을 맞추고 있는 분야라고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0373433.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:22",
+   "ts": 1798795334,
+   "h": "俄罗斯国防部表示，俄罗斯武装力量已对乌克兰武装力量的所有违反停火行为作出适当回应。",
+   "ko": "러시아 국방부는 러시아군이 우크라이나군의 모든 휴전 위반에 대해 적절하게 대응했다고 밝혔습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0374139.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:24",
+   "ts": 1798795459,
+   "h": "秘鲁12月消费者物价指数上涨1.37%。",
+   "ko": "페루의 12월 소비자물가지수는 1.37% 상승했다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthc9794601.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:25",
+   "ts": 1798795525,
+   "h": "比亚迪李云飞：比亚迪2026年销售超460万辆",
+   "ko": "BYD Li Yunfei: BYD는 2026년에 460만 대 이상의 차량을 판매할 것입니다.",
+   "u": "https://wallstreetcn.com/livenews/3224619",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:27",
+   "ts": 1798795673,
+   "h": "今日宜休创始人王腾发布2027年七大预判",
+   "ko": "오늘 Yixiu 창립자 Wang Teng은 2027년에 대한 7가지 예측을 발표했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4170560.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:28",
+   "ts": 1798795686,
+   "h": "中共一大纪念馆单日接待观众创历史新高",
+   "ko": "중국 공산당 제1차 전국대표대회 기념관이 하루 만에 사상 최대 방문객을 맞이했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0377387.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:29",
+   "ts": 1798795758,
+   "h": "泽连斯基再批星链限速称遭背叛",
+   "ko": "젤렌스키, 스타링크 속도 제한에 배신당했다며 또 비판",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5433106.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:30",
+   "ts": 1798795843,
+   "h": "伊朗将举行地区国家外长会议",
+   "ko": "이란, 지역 국가 외무장관 회의 개최",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthc9798506.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:31",
+   "ts": 1798795861,
+   "h": "伊朗将举行地区国家外长会议",
+   "ko": "이란, 지역 국가 외무장관 회의 개최",
+   "u": "https://wallstreetcn.com/livenews/3224620",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:32",
+   "ts": 1798795934,
+   "h": "湖北省委书记关志鸥在武汉调研重大项目建设工作",
+   "ko": "후베이성 당위원회 서기 Guan Zhiou는 우한의 주요 프로젝트 건설을 조사했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4173634.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:33",
+   "ts": 1798795981,
+   "h": "2026年全国机场旅客吞吐量排名出炉",
+   "ko": "2026년 전국공항 여객처리량 순위가 발표됐다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4174252.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:33",
+   "ts": 1798795994,
+   "h": "印尼中苏拉威西省洪水致5人死亡",
+   "ko": "인도네시아 중부 술라웨시 홍수로 5명 사망",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5436107.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:35",
+   "ts": 1798796115,
+   "h": "上海市气象台2027年01月01日16时33分发布上海市低温黄色预警信号：预计明天早晨，中心城区最低气温将降至零下1℃左右，郊区零下4℃至零下6℃，请注意防寒保暖。",
+   "ko": "상하이기상대는 2027년 1월 1일 16시 33분 상하이에 저온황색경보를 발령했다. 내일 아침 최저기온은 도심부 약 영하 1℃, 교외 지역 영하 4~영하 6℃까지 떨어질 것으로 예상된다. 보온에 유의하시기 바랍니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0382682.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:39",
+   "ts": 1798796389,
+   "h": "腾讯客服回应聊天记录同步iCloud",
+   "ko": "Tencent 고객 서비스는 iCloud와의 채팅 기록 동기화에 응답합니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0386150.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:40",
+   "ts": 1798796446,
+   "h": "湖北省委书记关志鸥在武汉调研重大项目建设工作",
+   "ko": "후베이성 당위원회 서기 Guan Zhiou는 우한의 주요 프로젝트 건설을 조사했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3224621",
+   "s": "wscn"
+  },
+  {
+   "kst": "18:49",
+   "ts": 1798796980,
+   "h": "印度煤炭公司：2026-27财年12月煤炭供应量达7660万吨，同比增长16%。",
+   "ko": "석탄 인도: 2026-27 회계연도 12월 석탄 공급량은 전년 대비 16% 증가한 7,660만 톤에 달했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthc9810911.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:49",
+   "ts": 1798796987,
+   "h": "印度煤炭公司：12月电力行业供应量达605万吨，同比增长19%。",
+   "ko": "석탄 인도: 12월 전력 산업 공급량은 605만 톤에 달해 전년 대비 19% 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0391608.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:50",
+   "ts": 1798797043,
+   "h": "全球基金在交易日前净买入价值27.3亿卢比的印度股票。",
+   "ko": "글로벌 펀드는 거래일 이전에 순액 기준으로 27억 3천만 루피 상당의 인도 주식을 매입했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4185337.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:56",
+   "ts": 1798797405,
+   "h": "湖北宜来高速全线贯通",
+   "ko": "Hubei Yilai 고속도로가 완전히 연결되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5449864.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:56",
+   "ts": 1798797415,
+   "h": "古巴国家主席迪亚斯-卡内尔重申古巴捍卫祖国的决心，并表示与美国的任何对话都必须在没有先决条件、平等的基础上进行。",
+   "ko": "디아스 카넬 쿠바 대통령은 조국을 지키겠다는 쿠바의 결의를 거듭 강조하고 미국과의 모든 대화는 전제조건 없이 평등하게 이루어져야 한다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5449936.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "18:57",
+   "ts": 1798797438,
+   "h": "以太坊研究员预警：5亿美元加密隐私池面临密码学攻击风险",
+   "ko": "이더리움 연구원 경고: 5억 달러 규모의 암호화 개인정보 풀이 암호화 공격 위험에 처해 있음",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4188472.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:00",
+   "ts": 1798797630,
+   "h": "印度Sensex指数初步收盘持平于82,228.13点。",
+   "ko": "인도 Sensex 지수는 처음에 82,228.13포인트로 보합세로 마감했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthc9815806.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:00",
+   "ts": 1798797636,
+   "h": "印度Nifty指数临时收盘报25,292.80点，基本持平。",
+   "ko": "인도 Nifty 지수는 기본적으로 변동이 없는 25,292.80포인트로 잠정 마감했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4189802.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:00",
+   "ts": 1798797655,
+   "h": "截至印度标准时间下午 3:30，印度卢比 下跌 0.1%，报 93.5525 兑 1 美元；此前收盘价为 93.46。",
+   "ko": "인도 루피는 IST 오후 3시 30분 현재 달러당 93.5525로 0.1% 하락했습니다. 이전에는 93.46에 마감되었습니다.",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "19:01",
+   "ts": 1798797678,
+   "h": "阿达尼集团计划布局 AI 与算力服务，业务从数据中心向外延伸",
+   "ko": "Adani Group은 AI 및 컴퓨팅 서비스를 배포하여 데이터 센터에서 외부로 비즈니스를 확장할 계획입니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0396769.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:03",
+   "ts": 1798797802,
+   "h": "驻苏丹使馆临时代办许剑会见苏丹外交部长萨利姆",
+   "ko": "쉬젠(Xu Jian) 주수단 중국대사관 대리대사가 살림 수단 외무장관과 회담했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0397972.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:04",
+   "ts": 1798797864,
+   "h": "2026年吉利汽车集团销量超312万辆",
+   "ko": "2026년 지리자동차그룹 판매량 312만대 돌파",
+   "u": "https://wallstreetcn.com/livenews/3224622",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:09",
+   "ts": 1798798164,
+   "h": "印尼上线新出口监管系统，强化大宗商品贸易管控",
+   "ko": "인도네시아, 대량 상품 무역 통제 강화를 위해 새로운 수출 감독 시스템 출시",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0400850.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:12",
+   "ts": 1798798332,
+   "h": "刘国中在北京调研农业普查工作时强调 精心组织开展现场登记 高质量完成农业普查任务",
+   "ko": "Liu Guozhong은 베이징의 농업 인구 조사 업무를 조사하면서 현장 등록을 신중하게 조직하고 농업 인구 조사 업무를 고품질로 완료해야 한다고 강조했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5457181.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:12",
+   "ts": 1798798339,
+   "h": "韩股2026年遭史无前例的抛售攻势",
+   "ko": "2026년 한국 주식은 유례없는 매도세를 겪을 것이다",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0402289.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:13",
+   "ts": 1798798396,
+   "h": "RBI: interest rate on floating rate savings bond 2020 (taxable) for january 1, 2027 – june 30, 2027",
+   "ko": "RBI: 2027년 1월 1일~2027년 6월 30일의 2020년 변동 금리 저축 채권 이자율(과세 대상)",
+   "u": "https://www.financialjuice.com/News/9913647/RBI-interest-rate-on-floating-rate-savings-bond-2020-taxable-for-january-1-2027--june-30-2027.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:14",
+   "ts": 1798798450,
+   "h": "刘国中在北京调研农业普查工作时强调 精心组织开展现场登记 高质量完成农业普查任务",
+   "ko": "Liu Guozhong은 베이징의 농업 인구 조사 업무를 조사하면서 현장 등록을 신중하게 조직하고 농업 인구 조사 업무를 고품질로 완료해야 한다고 강조했습니다.",
+   "u": "https://wallstreetcn.com/livenews/3224624",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:14",
+   "ts": 1798798476,
+   "h": "RBI: FRSB 2020 (T) interest rate steady at 8.05% for January-June 2027, payable July 1, 2027",
+   "ko": "RBI: FRSB 2020(T) 이자율은 2027년 1월~6월 동안 8.05%로 유지되며 2027년 7월 1일에 지급됩니다.",
+   "u": "https://www.financialjuice.com/News/9913648/RBI-FRSB-2020-T-interest-rate-steady-at-805-for-January-June-2027-payable-July-1-2027.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:17",
+   "ts": 1798798666,
+   "h": "伊朗：阿巴斯港未遭袭 爆炸声实为己方开火所致",
+   "ko": "이란: 반다르 압바스 항구는 공격받은 것이 아니다. 폭발은 실제로 자체 화재로 인해 발생했다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0404778.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:20",
+   "ts": 1798798807,
+   "h": "网络安全从业者：AI攻击造成服务频繁中断，应急响应团队已经跟不上节奏",
+   "ko": "사이버 보안 실무자: AI 공격으로 인해 서비스가 자주 중단되고 비상 대응 팀이 더 이상 따라잡을 수 없습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0405969.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:25",
+   "ts": 1798799133,
+   "h": "李斌发布全员信：预计2027年Q4纯电在新车的渗透率有机会突破三分之二",
+   "ko": "Li Bin은 전 직원에게 서한을 보냈습니다. 2027년 4분기에는 순수 전기차의 신차 보급률이 3분의 2를 넘을 수 있는 기회가 있을 것으로 예상됩니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0408872.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:26",
+   "ts": 1798799172,
+   "h": "伊朗外交部：祝贺古巴政府和人民迎来解放日。伊朗坚定声援古巴反对美国军事侵略，古巴的独立、尊严和人民意志理应得到国际社会尊重。",
+   "ko": "이란 외무부: 쿠바 정부와 국민의 해방절을 축하합니다. 이란은 미국의 군사적 공격에 반대하는 쿠바를 확고히 지지한다. 쿠바의 독립과 존엄, 국민의 의지는 국제사회의 존중을 받아야 한다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhctha4202552.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:27",
+   "ts": 1798799258,
+   "h": "中国国际问题研究院世界经济与发展研究所所长王瑞彬：美方将加拿大汽车关税提高至35%是希望在加大谈判筹码和延缓产业冲击",
+   "ko": "왕루이빈 중국국제문제연구소 세계경제개발연구소 소장: 미국은 협상 칩을 늘리고 산업에 미치는 영향을 지연시키기 위해 캐나다의 자동차 관세를 35%로 인상했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5464951.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:27",
+   "ts": 1798799273,
+   "h": "李斌2027新年全员信：预计Q4纯电渗透率有望破三分之二，今年大圆柱电池量产、再建千座换电站",
+   "ko": "리빈이 전 직원에게 보낸 2027년 신년 서한: 4분기 순수 전력 보급률이 3분의 2를 넘을 것으로 예상됩니다. 올해는 대형 원통형 배터리를 양산하고 수천 개의 배터리 교환 스테이션을 구축할 예정이다.",
+   "u": "https://wallstreetcn.com/livenews/3224625",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:29",
+   "ts": 1798799360,
+   "h": "斯里兰卡央行开始发布美元兑斯里兰卡卢比即期参考汇率。",
+   "ko": "스리랑카 중앙은행은 스리랑카 루피에 대한 미국 달러의 현물 기준 환율을 발표하기 시작했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0279847.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:29",
+   "ts": 1798799390,
+   "h": "生态环境部（国家核安全局）组织开展核电驻场监督视频直报活动",
+   "ko": "생태환경부(원자력안전청)는 원자력발전소 현장감시를 위한 영상직접보고활동을 편성하였다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5335078.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:31",
+   "ts": 1798799490,
+   "h": "美加汽车贸易战为何再起？王瑞彬：美方此举是希望在加大谈判筹码和延缓产业冲击之间寻求平衡",
+   "ko": "미국-캐나다 자동차 무역 전쟁이 다시 시작되는 이유는 무엇입니까? Wang Ruibin: 미국은 협상 칩을 늘리는 것과 산업에 미치는 영향을 지연시키는 것 사이에서 균형을 찾기를 희망합니다.",
+   "u": "https://wallstreetcn.com/livenews/3224626",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:33",
+   "ts": 1798799630,
+   "h": "TVS Supply Chain完成五个业务部门的合并。",
+   "ko": "TVS Supply Chain이 5개 사업부의 합병을 완료했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0282527.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:34",
+   "ts": 1798799692,
+   "h": "EU foreign affairs spokesperson: China’s recent moves in waters east of Taiwan pose risks to regional stability and international shipping safety",
+   "ko": "EU 외교부 대변인: 중국의 최근 대만 동쪽 해역에서의 움직임은 지역 안정과 국제 해운 안전에 위험을 초래합니다",
+   "u": "https://www.financialjuice.com/News/9913654/EU-foreign-affairs-spokesperson-Chinas-recent-moves-in-waters-east-of-Taiwan-pose-risks-to-regional-stability-and-international-shipping-safety.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:34",
+   "ts": 1798799692,
+   "h": "EU foreign affairs spokesperson: peace and stability across Taiwan Strait crucial for global security and prosperity",
+   "ko": "EU 외교 대변인: 대만 해협의 평화와 안정은 글로벌 안보와 번영에 매우 중요",
+   "u": "https://www.financialjuice.com/News/9913653/EU-foreign-affairs-spokesperson-peace-and-stability-across-Taiwan-Strait-crucial-for-global-security-and-prosperity.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:34",
+   "ts": 1798799692,
+   "h": "EU foreign affairs spokesperson: freedom of navigation, overflight and maritime traffic safety must be guaranteed",
+   "ko": "EU 외교 대변인: 항행의 자유, 상공 비행, 해상 교통 안전이 보장되어야 합니다",
+   "u": "https://www.financialjuice.com/News/9913652/EU-foreign-affairs-spokesperson-freedom-of-navigation-overflight-and-maritime-traffic-safety-must-be-guaranteed.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:34",
+   "ts": 1798799693,
+   "h": "EU foreign affairs spokesperson: EU committed to one China policy, opposes unilateral change to status quo across Taiwan Strait",
+   "ko": "EU 외교 대변인: EU는 하나의 중국 정책을 약속하고 대만 해협을 넘어 일방적인 현상 유지에 반대합니다.",
+   "u": "https://www.financialjuice.com/News/9913655/EU-foreign-affairs-spokesperson-EU-committed-to-one-China-policy-opposes-unilateral-change-to-status-quo-across-Taiwan-Strait.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "19:36",
+   "ts": 1798799793,
+   "h": "泽连斯基：我感谢美国人、乌克兰人和欧洲人——所有谈判团队——以及我们在中东和圣座的伙伴。",
+   "ko": "젤렌스키: 미국, 우크라이나, 유럽 등 모든 협상팀과 중동 및 교황청의 파트너들에게 감사드립니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0284232.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:37",
+   "ts": 1798799848,
+   "h": "泽连斯基：遗憾的是，在这些停火的前一天和后一天，俄罗斯为所欲为地发动袭击，因为它不想要和平。",
+   "ko": "젤렌스키: 불행히도 휴전 전날과 다음날 러시아는 평화를 원하지 않았기 때문에 자유롭게 공격할 수 있었습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9703993.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:38",
+   "ts": 1798799898,
+   "h": "伊朗革命卫队：两艘超级油轮在加纳姆岛以北海域触雷起火，指其走私石油",
+   "ko": "이란 혁명수비대: 석유 밀수 혐의로 가남섬 북쪽 바다에서 초대형 유조선 2척이 지뢰에 부딪혀 불이 붙었습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5339988.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:38",
+   "ts": 1798799906,
+   "h": "印度已通知钢铁行业的温室气体排放强度目标。",
+   "ko": "인도는 철강산업에 온실가스 배출 집약도 목표를 통보했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0285074.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:38",
+   "ts": 1798799934,
+   "h": "国会换届在即 美首都规划委员会赶批特朗普改建项目",
+   "ko": "의회가 곧 바뀌자 미국 자본계획위원회는 서둘러 트럼프의 개조 프로젝트를 승인했다.",
+   "u": "https://wallstreetcn.com/livenews/3224627",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:40",
+   "ts": 1798800051,
+   "h": "巴基斯坦总理：我诚挚祈祷新的一年为地区和世界带来更多和平与稳定，并通过集体努力和对人类的共同承诺，创造一个所有人都能安全、有尊严和繁荣生活的未来。",
+   "ko": "파키스탄 총리: 새해가 지역과 세계에 더 많은 평화와 안정을 가져오고, 공동의 노력과 인류에 대한 공동의 헌신을 통해 모든 사람이 안전하고 존엄하며 번영하며 살아갈 수 있는 미래를 만들어 나가기를 진심으로 기도합니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9705655.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:41",
+   "ts": 1798800113,
+   "h": "泽连斯基：俄罗斯每月损失超过5万人，而动员人数超过4万人。他们处于负增长状态——军队规模并未扩大。",
+   "ko": "젤렌스키: 러시아는 매달 5만명이 넘는 사람들을 잃고 4만명이 넘는 사람들을 동원합니다. 그들은 마이너스 성장 상태에 있습니다. 군대의 규모가 성장하지 않습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0286982.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:42",
+   "ts": 1798800135,
+   "h": "泽连斯基：去年乌克兰开始生产自己的弹道导弹。当然，我们也在逐步接近建立自己的反导系统。",
+   "ko": "젤렌스키: 우크라이나는 지난해 자체 탄도미사일을 생산하기 시작했습니다. 물론 우리도 점차 독자적인 미사일 방어 시스템 구축에 접근하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9706567.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:42",
+   "ts": 1798800143,
+   "h": "印度银行：截至12月31日的总存款同比增长12.8%。",
+   "ko": "인도 은행: 12월 31일 기준 총 예금은 전년 대비 12.8% 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0287352.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:45",
+   "ts": 1798800303,
+   "h": "美国本土银行越来越难找到下一代管理层",
+   "ko": "미국 은행이 차세대 경영진을 찾는 것이 점점 더 어려워지고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9708454.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:45",
+   "ts": 1798800357,
+   "h": "寒潮影响趋于结束，还有冷空气和强降雪吗？",
+   "ko": "한파가 끝나가는데 아직도 찬바람과 폭설이 남아 있을까요?",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9709003.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:46",
+   "ts": 1798800364,
+   "h": "今日特朗普要闻",
+   "ko": "오늘의 트럼프 뉴스",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0289714.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:47",
+   "ts": 1798800427,
+   "h": "伊朗革命卫队总司令称敌方军事对抗失利，寄望于社会动荡与经济崩溃",
+   "ko": "이란 혁명수비대 총사령관은 적군이 군사적 대결에서 실패했으며 사회 불안과 경제 붕괴를 노리고 있다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9709595.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:47",
+   "ts": 1798800455,
+   "h": "上海口岸2026年出入境外籍人员增长19.5%",
+   "ko": "2026년 상하이항의 외국인 출입국 인원은 19.5% 증가할 예정이다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5345533.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:48",
+   "ts": 1798800494,
+   "h": "泽连斯基：乌克兰能给出的是经验、技术和一支强大的军队，当今欧洲无人能及。我们可以分享经验，所有军队都将达到同一水平。",
+   "ko": "Zelensky: 우크라이나가 제공할 수 있는 것은 오늘날 유럽의 어느 누구도 따라올 수 없는 경험, 기술 및 강력한 군대입니다. 우리는 경험을 공유할 수 있고 모든 군대는 같은 수준에 도달할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5345772.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:48",
+   "ts": 1798800507,
+   "h": "泽连斯基：乌克兰现在拥有与农业部门相当的国防工业，这在战前是没有的。现在我们拥有大量就业岗位——仅乌克兰就有超过500家公司，海外联合生产也有许多机会。",
+   "ko": "Zelensky: 우크라이나는 이제 전쟁 전에는 없었던 농업 부문에 필적하는 방위 산업을 보유하고 있습니다. 이제 우리는 우크라이나에만 500개가 넘는 회사를 보유하고 있으며 해외에서 공동 생산할 수 있는 기회도 많습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5345914.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:49",
+   "ts": 1798800586,
+   "h": "币安：所有支持的链上中继服务已暂停，恢复时间尚未确定。",
+   "ko": "바이낸스: 지원되는 모든 온체인 릴레이 서비스가 중단되었으며 복구 시간은 아직 결정되지 않았습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4085100.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:49",
+   "ts": 1798800590,
+   "h": "币安：我们还将受影响的合约列入黑名单，防止币安钱包用户向其授予新的批准。",
+   "ko": "바이낸스: 또한 영향을 받는 계약을 블랙리스트에 올려 바이낸스 지갑 사용자가 해당 계약에 새로운 승인을 부여하는 것을 방지하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4085164.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:49",
+   "ts": 1798800594,
+   "h": "币安：我们尚未发现任何使用币安钱包跨链桥服务的用户出现资产损失。",
+   "ko": "바이낸스: 우리는 바이낸스 지갑 크로스체인 브리지 서비스를 사용하는 사용자의 자산 손실에 대해 알지 못합니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9711261.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:49",
+   "ts": 1798800596,
+   "h": "币安：经我们调查，本次事件中损失的资金存放在 Relay 的托管合约中。",
+   "ko": "바이낸스: 조사 결과 이번 사건으로 손실된 자금은 Relay의 에스크로 계약에 보관되었습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0291959.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:50",
+   "ts": 1798800600,
+   "h": "币安：币安钱包的跨链桥接服务迅速暂停了 Relay 提供的路由。",
+   "ko": "바이낸스: 바이낸스 지갑의 크로스체인 브리징 서비스가 Relay에서 제공하는 라우팅을 신속하게 중단했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5347020.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:50",
+   "ts": 1798800656,
+   "h": "伊朗否认向古巴提供无人机和进攻性武器",
+   "ko": "이란, 쿠바에 드론·공격무기 공급 부인",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0292762.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:51",
+   "ts": 1798800691,
+   "h": "宁波空港口岸去年进出境人员超92万人次",
+   "ko": "닝보공항항구는 지난해 92만 명 이상의 인바운드 및 아웃바운드 승객을 수용했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0293141.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:53",
+   "ts": 1798800794,
+   "h": "伊朗否认向古巴提供无人机和进攻性武器",
+   "ko": "이란, 쿠바에 드론·공격무기 공급 부인",
+   "u": "https://wallstreetcn.com/livenews/3224628",
+   "s": "wscn"
+  },
+  {
+   "kst": "19:53",
+   "ts": 1798800815,
+   "h": "丰田印度2026年总销量增长1%，至391,308辆。",
+   "ko": "2026년 Toyota India의 총 판매량은 1% 증가한 391,308대였습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9713819.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:54",
+   "ts": 1798800867,
+   "h": "困难群众一次性生活补助发放元旦前已有序完成",
+   "ko": "설날을 앞두고 불우이웃 일회성 생계비 지급이 질서정연하게 완료됐습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5349938.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:59",
+   "ts": 1798801141,
+   "h": "2027年1月全国自然灾害风险形势发布",
+   "ko": "2027년 1월 전국 자연재해 위험상황 발표",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "19:59",
+   "ts": 1798801174,
+   "h": "MOIL下调部分电解二氧化锰片价格。",
+   "ko": "MOIL은 일부 전해 이산화망간 플레이크의 가격을 인하했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0297381.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "19:59",
+   "ts": 1798801187,
+   "h": "MOIL将电解二氧化锰价格每吨下调10,000卢比至170,000卢比。",
+   "ko": "MOIL은 전해 이산화망간 가격을 톤당 Rs 10,000에서 Rs 170,000으로 인하했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4090746.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:00",
+   "ts": 1798801200,
+   "h": "俄国防部：停火期间乌军违规超4000次",
+   "ko": "러시아 국방부 \"우크라이나군, 휴전 기간 동안 4000회 이상 규정 위반\"",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4090810.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:01",
+   "ts": 1798801281,
+   "h": "印度证券交易委员会：取消附加披露框架。",
+   "ko": "인도 증권거래위원회: 추가 공개 프레임워크 취소.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5353139.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:01",
+   "ts": 1798801305,
+   "h": "俄国防部：停火期间乌军违规超4000次",
+   "ko": "러시아 국방부 \"우크라이나군, 휴전 기간 동안 4000회 이상 규정 위반\"",
+   "u": "https://wallstreetcn.com/livenews/3224629",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:01",
+   "ts": 1798801319,
+   "h": "北京口岸2026年出入境人员超2347万人次 创2020年以来新高",
+   "ko": "2026년 베이징항 입출국 승객 수는 2020년 이후 최고치인 2,347만명을 넘어설 전망이다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4091845.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:02",
+   "ts": 1798801370,
+   "h": "40克大金镯暴跌26000元",
+   "ko": "40g 대형 금팔찌 26,000위안 폭락",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9718548.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:04",
+   "ts": 1798801444,
+   "h": "Maruti Suzuki 12月产量同比下降至159,199辆，上年同期为211,939辆。",
+   "ko": "마루티 스즈키의 12월 생산량은 지난해 같은 기간 211,939대에서 159,199대로 감소했다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5354760.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:06",
+   "ts": 1798801578,
+   "h": "马斯克 SpaceX 晒 2026 成绩：人类首次“双回收”、火箭复用 37 次创纪录、平均约 2.7 天发射一次",
+   "ko": "머스크의 SpaceX는 2026년 결과를 공개합니다: 인류 최초의 \"이중 복구\", 로켓 재사용 기록 37회, 평균 발사는 2.7일에 한 번",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9720150.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:08",
+   "ts": 1798801684,
+   "h": "India reduces windfall tax on diesel exports to zero from 0.5 rupees per litre effective Jan. 1 - order",
+   "ko": "인도, 1월 1일부터 디젤 수출에 대한 횡재세를 리터당 0.5루피에서 0으로 인하",
+   "u": "https://www.financialjuice.com/News/9913664/India-reduces-windfall-tax-on-diesel-exports-to-zero-from-05-rupees-per-litre-effective-Jan-1---order.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:08",
+   "ts": 1798801695,
+   "h": "根据命令，自1月1日起，印度将柴油出口暴利税从每升0.5卢比下调至零。",
+   "ko": "명령에 따르면 인도는 1월 1일부터 디젤 수출에 대한 횡재 이윤세를 리터당 0.5루피에서 0으로 인하할 예정이다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0301510.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:09",
+   "ts": 1798801746,
+   "h": "博道基金莫泰山：2027年权益投资将重回阿尔法时代",
+   "ko": "BoDao Fund Mo Taishan: 2027년 주식 투자가 알파 시대로 돌아올 것",
+   "u": "https://wallstreetcn.com/livenews/3224630",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:11",
+   "ts": 1798801868,
+   "h": "微软：2027 年将是 Windows Server 2028 大有看头的一年",
+   "ko": "Microsoft: 2027년은 Windows Server 2028의 유망한 해가 될 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9721909.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:11",
+   "ts": 1798801906,
+   "h": "韩国选票短缺风波扩大 全球选举设备供应商遭调查",
+   "ko": "한국의 투표용지 부족 위기 확대, 글로벌 선거 장비 공급업체 조사 중",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9722272.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:11",
+   "ts": 1798801911,
+   "h": "幻方招聘刷屏！百亿量化私募2026年净增近650人，追求极致人才密度、AI杠杆、研究“品味”，量化私募“抢人”策略变了",
+   "ko": "매직스퀘어 채용 화면이 떴습니다! 100억 정량 사모펀드는 2026년 약 650명 순증할 예정이다. 궁극의 인재 밀도, AI 활용, 연구 '취향'을 추구하며 정량 사모펀드 '사람 강탈' 전략이 바뀌었다.",
+   "u": "https://wallstreetcn.com/livenews/3224631",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:12",
+   "ts": 1798801922,
+   "h": "幻方招聘刷屏！百亿量化私募2026年净增近650人，追求极致人才密度、AI杠杆、研究“品味”，量化私募“抢人”策略变了",
+   "ko": "매직스퀘어 채용 화면이 떴습니다! 100억 정량 사모펀드는 2026년 약 650명 순증할 예정이다. 궁극의 인재 밀도, AI 활용, 연구 '취향'을 추구하며 정량 사모펀드 '사람 강탈' 전략이 바뀌었다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9722371.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:14",
+   "ts": 1798802092,
+   "h": "India Cenbank: banks report total forex inflows of $166.88 bln till Dec 31 through swap facility",
+   "ko": "India Cenbank: 은행들은 스왑 시설을 통해 12월 31일까지 총 외환 유입액이 1,668억 8천만 달러라고 보고했습니다.",
+   "u": "https://www.financialjuice.com/News/9913665/India-Cenbank-banks-report-total-forex-inflows-of-16688-bln-till-Dec-31-through-swap-facility.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:15",
+   "ts": 1798802147,
+   "h": "叙利亚外交部表示，外交与侨民事务部长接到约旦哈希姆王国外交大臣的电话。",
+   "ko": "시리아 외무부는 외무부 장관이 요르단 하심 왕국 외무부 장관으로부터 전화를 받았다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5359519.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:17",
+   "ts": 1798802227,
+   "h": "沃尔沃汽车韩国公司称遭黑客攻击",
+   "ko": "볼보자동차코리아, 해킹당했다고 밝혔다",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4098362.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:17",
+   "ts": 1798802244,
+   "h": "印度央行：截至12月31日，银行通过掉期工具累计筹集外汇资金1668.8亿美元。",
+   "ko": "인도중앙은행(Reserve Bank of India): 12월 31일 현재 은행들은 스왑 상품을 통해 총 1,668억 8천만 달러의 외환 자금을 조달했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5360159.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:17",
+   "ts": 1798802255,
+   "h": "印度外汇储备在12月25日当周增至7024.3亿美元。",
+   "ko": "인도의 외환보유액은 12월 25일로 끝난 주에 7,024억 3천만 달러로 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4098542.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:18",
+   "ts": 1798802315,
+   "h": "印度储备银行：截至12月25日当周，印度外汇储备 为7024.3亿美元，前一周为7008.7亿美元。",
+   "ko": "인도중앙은행(Reserve Bank of India): 인도의 외환보유고는 12월 25일로 끝난 주에 7024억3천만 달러로 전주의 7008억7천만 달러에 비해 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0305508.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:19",
+   "ts": 1798802351,
+   "h": "患者总体治疗负担降90%左右 百万“抗癌针”医保支付今起落地",
+   "ko": "환자의 전반적인 치료부담은 약 90% 감소했으며, 수백만 건의 '항암주사'에 대한 의료보험 지급이 오늘부터 시행된다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5360660.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:19",
+   "ts": 1798802359,
+   "h": "印度储备银行：截至12月25日当周，通过公开市场操作买入1亿卢比债券。",
+   "ko": "인도중앙은행: 12월 25일로 끝나는 주에 공개 시장 운영을 통해 1억 루피의 채권을 매입했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5360704.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:20",
+   "ts": 1798802457,
+   "h": "患者总体治疗负担降90%左右 百万“抗癌针”医保支付今起落地",
+   "ko": "환자의 전반적인 치료부담은 약 90% 감소했으며, 수백만 건의 '항암주사'에 대한 의료보험 지급이 오늘부터 시행된다.",
+   "u": "https://wallstreetcn.com/livenews/3224633",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:21",
+   "ts": 1798802463,
+   "h": "新浪财经整理：2026年华尔街28家机构标普500指数预测成绩单",
+   "ko": "Sina Finance 작성: 월스트리트 기관 28곳의 2026년 S&P 500 지수 예측 대본",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4099564.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:22",
+   "ts": 1798802541,
+   "h": "印度储备银行：面向欧洲清算银行和海外商业银行的互换便利将开放至1月15日。",
+   "ko": "인도중앙은행: 유럽결제은행과 해외 상업은행을 위한 스왑 시설이 1월 15일까지 개장됩니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9726216.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:24",
+   "ts": 1798802688,
+   "h": "乌克兰监察员德米特罗·卢比涅茨表示，乌克兰和俄罗斯已原则上同意于1月7日进行500对500的换俘。",
+   "ko": "우크라이나 옴부즈맨 드미트로 루비네츠는 우크라이나와 러시아가 1월 7일에 500대 500 포로 교환을 실시하기로 원칙적으로 합의했다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4101384.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:26",
+   "ts": 1798802764,
+   "h": "中老铁路2026年运送跨境人员同比增长超19%",
+   "ko": "중국-라오스 철도, 국경 간 인력 수송 2026년 전년 동기 대비 19% 이상 증가",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4101953.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:26",
+   "ts": 1798802809,
+   "h": "中指研究院：2026年中国百城新房价格累计涨1.69% 二手房价累计跌6.12%",
+   "ko": "중국지수연구소: 2026년 중국 100개 도시의 신규 주택 가격은 1.69% 상승하고 중고 주택 가격은 6.12% 하락할 것으로 예상됩니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0308951.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:28",
+   "ts": 1798802896,
+   "h": "今冬珠江枯水期补水7.6亿立方米 压制河口咸潮",
+   "ko": "이번 겨울, 건기 동안 주강에 7억 6천만 입방미터의 물을 보충하여 하구의 염수를 억제할 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5364503.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:30",
+   "ts": 1798803006,
+   "h": "巴基斯坦KSE-100指数初值上涨0.4%，至168,981.30点。",
+   "ko": "파키스탄 KSE-100 지수는 예비 판독에서 0.4% 상승한 168,981.30포인트를 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5365306.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:31",
+   "ts": 1798803075,
+   "h": "黎巴嫩军方：抗议活动中还发生针对军方人员和安全部队的袭击，袭击者使用了军用武器，包括在哈姆拉布利斯街向他们投掷手榴弹，造成24人受伤，其中两名士兵伤势危重。",
+   "ko": "레바논군: 시위 중에 군인과 보안군에 대한 공격도 발생했습니다. 공격자들은 함라블리스 거리에서 수류탄을 던지는 등 군용 무기를 사용해 중상을 입은 군인 2명을 포함해 24명이 부상을 입었습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4104319.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:31",
+   "ts": 1798803092,
+   "h": "土耳其伊斯坦布尔举行大规模集会声援巴勒斯坦",
+   "ko": "터키 이스탄불에서 팔레스타인 지지 대규모 집회 개최",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0311257.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:31",
+   "ts": 1798803097,
+   "h": "印度10年期基准国债收益率收于7.3418%；前一交易日收盘报7.3040%。",
+   "ko": "인도 10년 만기 국채 수익률은 7.3418%로 마감됐다. 전 거래일에는 7.3040%로 마감됐다.",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "20:32",
+   "ts": 1798803174,
+   "h": "土耳其伊斯坦布尔举行大规模集会声援巴勒斯坦",
+   "ko": "터키 이스탄불에서 팔레스타인 지지 대규모 집회 개최",
+   "u": "https://wallstreetcn.com/livenews/3224634",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:33",
+   "ts": 1798803193,
+   "h": "India central bank: appoints Reeny Ajith as new executive director",
+   "ko": "인도 중앙은행: Reeny Ajith를 새 전무이사로 임명",
+   "u": "https://www.financialjuice.com/News/9913673/India-central-bank-appoints-Reeny-Ajith-as-new-executive-director.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "20:33",
+   "ts": 1798803210,
+   "h": "印度央行：任命雷尼·阿吉特为新任执行董事。",
+   "ko": "인도중앙은행(Reserve Bank of India): Reni Ajit를 새로운 전무이사로 임명합니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4105909.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:33",
+   "ts": 1798803231,
+   "h": "泽连斯基：2026年乌方接回3738名被扣押人员",
+   "ko": "젤렌스키 \"우크라이나, 2026년까지 구금자 3738명 되찾을 것\"",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0312855.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:34",
+   "ts": 1798803265,
+   "h": "Anthropic空头持仓半月激增近八成",
+   "ko": "인류 공매도 포지션 반달 만에 80% 가까이 급등",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9732503.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:34",
+   "ts": 1798803277,
+   "h": "泽连斯基：2026年乌方接回3738名被扣押人员",
+   "ko": "젤렌스키 \"우크라이나, 2026년까지 구금자 3738명 되찾을 것\"",
+   "u": "https://wallstreetcn.com/livenews/3224635",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:35",
+   "ts": 1798803315,
+   "h": "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
+   "ko": "이란 \"호르무즈해협 인근에서 초대형 유조선 2척 폭발\"",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4107040.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:35",
+   "ts": 1798803332,
+   "h": "以军袭击加沙多地致15人死亡",
+   "ko": "이스라엘 가자지구 공격, 15명 사망",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4107267.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:36",
+   "ts": 1798803370,
+   "h": "伊朗：埃及外交部长将参加定于星期日在德黑兰举行的多国地区外交部长会议，与会国家包括伊朗、巴基斯坦、土耳其、埃及、沙特阿拉伯和卡塔尔。",
+   "ko": "이란: 이집트 외무장관은 일요일 테헤란에서 열릴 예정인 이란, 파키스탄, 터키, 이집트, 사우디아라비아, 카타르 등 다국적 지역 외교장관 회담에 참석할 예정입니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5369347.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:36",
+   "ts": 1798803404,
+   "h": "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
+   "ko": "이란 \"호르무즈해협 인근에서 초대형 유조선 2척 폭발\"",
+   "u": "https://wallstreetcn.com/livenews/3224636",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:41",
+   "ts": 1798803704,
+   "h": "根据欧洲天然气输送系统运营商网络（ENTSOG）数据计算，俄罗斯2026年经“土耳其溪”管道对欧洲的天然气出口量维持在2025年创纪录的180.6亿立方米水平。",
+   "ko": "유럽 천연가스 전송 시스템 운영업체 네트워크(ENTSOG)의 계산에 따르면, 2026년 '터키 스트림' 파이프라인을 통한 러시아의 유럽으로의 천연가스 수출은 2025년에도 180억 6천만 입방미터라는 기록적인 수준을 유지할 것으로 예상됩니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5372582.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:42",
+   "ts": 1798803725,
+   "h": "印度提议设立专家团队，对儿童在线内容进行审查。",
+   "ko": "인도는 어린이를 위한 온라인 콘텐츠를 검열하기 위해 전문가 팀을 구성할 것을 제안합니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5372719.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:42",
+   "ts": 1798803740,
+   "h": "高市早苗发文哀悼",
+   "ko": "사나에 다카이치가 애도 메시지를 보냈다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5372859.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:42",
+   "ts": 1798803748,
+   "h": "印度电子和信息技术部发布年龄估算文件，以限制儿童内容。",
+   "ko": "인도 전자정보기술부는 어린이용 콘텐츠를 제한하는 연령 추정 문서를 발표했습니다.",
+   "u": "https://finance.sina.com.cn/7x24/",
+   "s": "sina"
+  },
+  {
+   "kst": "20:44",
+   "ts": 1798803856,
+   "h": "印度储备银行推出四项关键数字化举措。",
+   "ko": "인도중앙은행은 4가지 주요 디지털 이니셔티브를 시작합니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0318839.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:46",
+   "ts": 1798803970,
+   "h": "伊朗称 2026 年 9 个月查获源自阿富汗毒品超 320 吨、冰毒 30 吨。",
+   "ko": "이란은 2026년 9개월 동안 아프가니스탄에서 생산된 마약 320톤 이상과 필로폰 30톤 이상을 압수했다고 밝혔다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9738806.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:47",
+   "ts": 1798804066,
+   "h": "马斯克：NLL 目前还不如 1.8T，但它的表现绝对在向更好的方向发展，最终会明显优于 1.8T。",
+   "ko": "머스크: NLL은 현재 1.8T만큼 좋지는 않지만 성능은 확실히 더 나은 방향으로 발전하고 있으며 결국 1.8T보다 훨씬 좋아질 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5375126.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:48",
+   "ts": 1798804130,
+   "h": "马斯克： Grok 5 以 BF16 精度训练，推理采用 MXFP8",
+   "ko": "Musk: Grok 5는 BF16 정확도로 훈련하고 추론을 위해 MXFP8을 사용합니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9739832.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:49",
+   "ts": 1798804146,
+   "h": "从俄气到美气：欧盟只是换了依赖而非赢得自主",
+   "ko": "Gazprom에서 American Gas까지: EU는 독립을 얻기보다는 종속을 거래했을 뿐입니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0320586.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:50",
+   "ts": 1798804203,
+   "h": "古巴领导人表示，走到今天需要许多代人作出巨大牺牲和非凡努力。",
+   "ko": "쿠바 지도자들은 이 지점에 이르기까지 여러 세대의 엄청난 희생과 특별한 노력이 필요하다고 말했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5375881.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:50",
+   "ts": 1798804221,
+   "h": "古巴领导人：古巴革命在面临最严峻威胁和风险之际迎来又一个周年纪念日。",
+   "ko": "쿠바 지도자: 쿠바 혁명은 가장 심각한 위협과 위험에 직면한 시기에 또 다른 기념일을 맞이합니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4114326.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:52",
+   "ts": 1798804350,
+   "h": "报道：内塔尼亚胡谋划推翻刚将他赶下台的以色列新政府",
+   "ko": "보고서: 네타냐후는 자신을 축출한 새로운 이스라엘 정부를 전복시키려고 계획하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9741357.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:54",
+   "ts": 1798804488,
+   "h": "珠海两大口岸客流车流创历史新高",
+   "ko": "주하이 두 주요 항구의 승객과 차량 흐름이 사상 최고치를 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9742531.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:55",
+   "ts": 1798804523,
+   "h": "巴基斯坦KSE-100指数收盘上涨0.3%，报168,812.90点。",
+   "ko": "파키스탄 KSE-100 지수는 0.3% 상승한 168,812.90으로 마감했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4116727.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:56",
+   "ts": 1798804561,
+   "h": "海底捞正式上线婚宴预订服务",
+   "ko": "Haidilao, 결혼식 연회 예약 서비스 공식 출시",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqe0323756.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:57",
+   "ts": 1798804625,
+   "h": "印度取消柴油出口关税。（彭博）",
+   "ko": "인도는 디젤 수출 관세를 철폐합니다. (블룸버그)",
+   "u": "https://wallstreetcn.com/livenews/3224637",
+   "s": "wscn"
+  },
+  {
+   "kst": "20:57",
+   "ts": 1798804674,
+   "h": "高铁宠物托运车站增至180座",
+   "ko": "고속철도 애완동물 체크인 스테이션 180개로 증가",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9744002.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:58",
+   "ts": 1798804705,
+   "h": "1月1日《新闻联播》主要内容",
+   "ko": "1월 1일자 '신문련보' 주요 내용",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5379965.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:59",
+   "ts": 1798804757,
+   "h": "数码产品开启元旦促销：有新机比前一天还便宜",
+   "ko": "디지털 제품, 설날 판매 시작: 일부 새 휴대폰은 전날보다 저렴",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9744798.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "20:59",
+   "ts": 1798804792,
+   "h": "2026年港股IPO募资超4100亿港元：31只新股首日翻倍，年末超七成破发",
+   "ko": "홍콩 주식 IPO는 2026년에 4,100억 홍콩 달러 이상을 모금할 것입니다. 31개의 신규 주식이 첫날 두 배로 늘었고, 그 중 70% 이상이 연말까지 파산했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4118963.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:00",
+   "ts": 1798804820,
+   "h": "印度2026年12月煤炭发运量增长16.46%，达到1.0495亿吨。",
+   "ko": "2026년 12월 인도의 석탄 출하량은 16.46% 증가해 1억495만톤에 달했다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5380838.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:01",
+   "ts": 1798804861,
+   "h": "Bridgepoint正考虑对EKF Diagnostics发起收购要约。",
+   "ko": "Bridgepoint는 EKF Diagnostics에 대한 인수 입찰 개시를 고려하고 있습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4119472.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:01",
+   "ts": 1798804889,
+   "h": "印度煤炭部：12月煤炭产量增长9.48%，达到1.1122亿吨。",
+   "ko": "인도 석탄부: 석탄 생산량은 12월에 9.48% 증가한 1억 1,122만 톤을 기록했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9745839.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:02",
+   "ts": 1798804951,
+   "h": "美国国会即将换届 特朗普面临“跛脚鸭”执政新局面",
+   "ko": "미국 의회가 변화를 앞두고 있고, 트럼프는 '레임덕' 거버넌스라는 새로운 국면에 직면했다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4120455.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:04",
+   "ts": 1798805043,
+   "h": "Tesla leads Norway new vehicle registrations in 2026 for sixth straight year, with 15.9% market share vs 19.1% in 2025",
+   "ko": "Tesla는 2026년 노르웨이 신차 등록에서 6년 연속 선두를 달리고 있으며, 2025년 19.1% 대비 15.9%의 시장 점유율을 기록했습니다.",
+   "u": "https://www.financialjuice.com/News/9913682/Tesla-leads-Norway-new-vehicle-registrations-in-2026-for-sixth-straight-year-with-159-market-share-vs-191-in-2025.aspx?xy=rss",
+   "s": "fj"
+  },
+  {
+   "kst": "21:04",
+   "ts": 1798805044,
+   "h": "注册数据显示，中国汽车制造商在挪威的合并市场份额从2025年的13.8%和2019年的零上升至2026年的20.1%。",
+   "ko": "등록 데이터에 따르면 중국 자동차 제조업체의 노르웨이 시장 점유율은 2025년 13.8%에서 2026년 20.1%로 증가했고 2019년에는 0%로 증가했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4121273.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:04",
+   "ts": 1798805058,
+   "h": "万亿分之一秒内实现逆转 新方法有望大幅提升电子设备运算速度",
+   "ko": "1조분의 1초 안에 역전 달성해 전자기기 연산 속도 획기적으로 향상시킬 것으로 기대",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5383066.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:04",
+   "ts": 1798805071,
+   "h": "特斯拉连续第六年位居挪威新车注册量榜首，2026年市场份额为15.9%，2025年为19.1%。",
+   "ko": "Tesla는 2026년 15.9%, 2025년 19.1%의 시장 점유율을 기록하며 6년 연속 노르웨이 신차 등록 1위를 차지했습니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9747538.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:04",
+   "ts": 1798805074,
+   "h": "登记数据显示，2026年挪威新登记的汽车中，约98.2%为纯电动汽车，2025年为95.9%。",
+   "ko": "등록 데이터에 따르면 2026년 노르웨이에 새로 등록된 자동차의 약 98.2%가 순수 전기 자동차가 될 것이며, 2025년에는 95.9%가 될 것입니다.",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9747569.d.html",
+   "s": "sina"
+  },
+  {
+   "kst": "21:04",
+   "ts": 1798805095,
+   "h": "今日特朗普行程",
+   "ko": "오늘 트럼프 일정",
+   "u": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9747690.d.html",
+   "s": "sina"
+  }
+ ]
+}

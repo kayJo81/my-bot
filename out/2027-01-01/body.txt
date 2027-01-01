@@ -1,0 +1,91 @@
+2027년 1월 1일 개장 전 섹터별 이슈체크
+
+2027년 1월 1일 금요일 개장 전 주요 소식입니다. 새해 복 많이 받으세요.
+한국 장 마감 시각(15:30)부터 21:22까지 나온 소식을 모았습니다.
+미국 증시는 신정 휴장이며 4일(월) 다시 열립니다. 종목 등락률은 12월 31일(목) 종가 기준입니다.
+
+[그림1]
+
+새해 첫날 미국 증시는 쉬지만, 오전에 나온 한국 수출 지표가 반도체 업황의 힘을 다시 보여 줬습니다. 12월 반도체 수출이 세 배 넘게 늘면서 한 해 수출이 처음으로 1조 달러를 넘었습니다. 이란 사태는 추가 공격 결정 없이 외교전으로 흘러가고 있습니다.
+
+[그림2]
+
+산업통상자원부에 따르면 12월 수출은 1,413억 달러로 1년 전보다 두 배 넘게 늘었고, 반도체 수출은 744억 5천만 달러로 258.5% 급증했습니다. 시장 예상치였던 87.9% 증가를 크게 웃돈 수치입니다.
+
+[그림3]
+
+반도체가 단일 품목으로는 처음 월 700억 달러를 넘었고 12월 수출의 절반 이상을 차지했습니다. 연간 수출도 1조 1,900억 달러로 1973년 이후 가장 큰 폭으로 늘었습니다. 다만 연말 미국 메모리주가 가격 정점 우려로 밀린 만큼, 4일 재개 장에서 이 지표가 어떻게 받아들여질지가 관건입니다.
+
+[그림4]
+
+트럼프 대통령은 이란에 대해 '임박한 조치는 없지만 잘못하고 있다'고 말했고, 미 중부사령부는 이란 곳곳의 폭발에 미군이 관여하지 않았다고 밝혔습니다. 이란은 반다르아바스 공항이 공격받지 않았다고 했지만 폭발 원인은 아직 확인되지 않았습니다.
+
+[그림5]
+
+이란은 일요일 테헤란에서 파키스탄·튀르키예·이집트·사우디·카타르 외무장관을 불러 지역 안보 회의를 열 예정입니다. 미국과의 교착을 풀기 위한 움직임으로 해석되지만, 혁명수비대는 유조선 기뢰 피격 주장을 이어 가고 있어 4일 유가와 금리의 출발이 중요합니다.
+
+[그림6]
+
+애플이 삼성전자의 모바일 D램 가격을 30%가량 올려 주기로 했다는 보도가 나왔습니다. 메모리 생산이 AI 서버용으로 쏠리면서 스마트폰 업체들의 원가 부담이 커지고 있다는 뜻입니다. 칩 수출통제법은 오늘부터 시행돼 엔비디아의 중국 판로는 법으로 막혔습니다.
+
+[그림7]
+
+테슬라는 노르웨이에서 6년 연속 판매 1위를 지켰지만 점유율은 떨어졌고, 태국에서는 수입 전기차 세금 인상으로 가격을 크게 올렸습니다. 2일 발표되는 4분기 인도량이 약 48만 대를 넘으면 연간 인도량이 2023년 기록을 넘어설 수 있습니다.
+
+[그림8]
+
+앤트로픽의 공매도 잔고는 12월 15일 기준 약 2억 주로 보름 만에 80% 가까이 늘었습니다. 31일에는 5% 넘게 내렸고, 5일 최대 3억 주의 보호예수가 풀리는 만큼 연초 변동성이 클 수 있습니다.
+
+[그림9]
+
+DIGITIMES는 AI 연산 경쟁의 다음 격전지로 GPU 사이를 잇는 네트워킹과 광통신을 꼽았습니다. 인도 아다니그룹도 데이터센터를 넘어 AI 연산 서비스로 사업을 넓히기로 했습니다.
+
+[그림10]
+
+삼성전자와 SK하이닉스 중국 공장의 미국 장비 반입 허가는 12월 31일로 끝났고, 아직 갱신 발표가 없습니다. 샤오미 사장은 올해도 메모리 가격이 오를 것으로 봤는데, 가격이 버티는지가 연초 메모리주의 방향을 정할 것입니다.
+
+[그림11]
+
+비트코인은 31일 5만 1천 달러대까지 올랐다가 밀려 4만 9천 달러대에서 새해를 맞았습니다. 지난해에는 44%가량 내려 사상 처음 2년 연속 하락했습니다.
+
+출처 링크 (2027-01-01 KST)
+· South Korea exports post best year in more than half a century on AI boom (로이터(인베스팅닷컴)): https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595
+· Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales (코리아타임스): https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales
+· South Korea exports post best year (비즈니스레코더): https://www.brecorder.com/news/40456318/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom
+· 韩国12月芯片出口暴增258.5%创历史新高 (시나): https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0424857.d.html
+· Trump Iran war major combat decision (액시오스): https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision
+· Trump says Iran 'misbehaving' but nothing imminent planned (타임스오브이스라엘): https://www.timesofisrael.com/trump-says-iran-misbehaving-but-nothing-imminent-planned-against-it/
+· 'Nothing imminent': Trump coy about renewed strikes on 'misbehaving' Iran (더내셔널): https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/
+· US denies involvement in reported explosions in Iran (JNS): https://www.jns.org/news/u-s-news/us-denies-involvement-in-reported-explosions-in-iran
+· 特朗普称没听说伊朗多地爆炸 (월스트리트견문): https://wallstreetcn.com/livenews/3224607
+· IRGC says tankers exploded near Hormuz (신화사): https://english.news.cn/20270101/0332be9c16144142898a5271e870d186/c.html
+· Iran to host regional foreign ministers (신화사): https://english.news.cn/20270101/07e25fa849df40d38f842b52c013afeb/c.html
+· 伊朗将举行地区国家外长会议 (월스트리트견문): https://wallstreetcn.com/livenews/3224620
+· Iran denies US claim it provided military aid to Cuba (뉴아랍): https://www.newarab.com/news/iran-denies-us-claim-it-provided-military-aid-cuba
+· Apple reportedly accepts Samsung memory price increase of about 30% (DIGITIMES): https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html
+· The Export Controls Modernization Act is not just a chip law (트라우트먼): https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/
+· Nvidia's China AI chip curbs harden into federal law (칩디스패치): https://chipdispatch.com/articles/nvidia-s-china-ai-chip-curbs-harden-into-federal-law
+· Norway full-year 2026: Tesla first with 30,572 cars (테슬란트): https://teslant.com/en/news/norway-full-year-2026-tesla-first-30572-cars-toyota-doubles-chinese-brands-ahead-2027-01
+· Tesla Norway registrations fall 11% in 2026 as market hits record (일렉트릭비히클스): https://eletric-vehicles.com/tesla/tesla-norway-registrations-fall-11-in-2026-as-market-hits-record/
+· 特斯拉连续第六年位居挪威新车注册量榜首 (시나): https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9747538.d.html
+· Tesla Thailand prices up after 35% tax on imported EVs (테슬란트): https://teslant.com/en/news/tesla-thailand-prices-up-45-percent-model-3-model-y-35-percent-tax-imported-electric-cars-2027-01
+· 泰国进口电动车消费税上调正式生效 特斯拉泰国大幅上调车型售价 (시나): https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5408248.d.html
+· Tesla Q4 2026 deliveries: 483,900 for a record (일렉트렉): https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/
+· SpaceX ended 2026 with 136 Falcon launches, 5 Starship flights (스타러스트): https://starlust.org/spacex-ended-2026-with-136-falcon-launches-5-starship-flights-heres-how-that-compares-to-2025/
+· 马斯克 SpaceX 晒 2026 成绩 (시나): https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9720150.d.html
+· Musk: Grok 5 trained in BF16 (토큰포스트): https://www.tokenpost.com/news/technology/85078
+· Anthropic sees significant increase in short interest (마켓비트): https://www.marketbeat.com/instant-alerts/options-anthropic-pbc-nasdaq-ant-sees-significant-increase-in-short-interest-2026-12-31/
+· Anthropic空头持仓半月激增近八成 (시나): https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9732503.d.html
+· Beyond GPUs, AI's race for computing power opens a new battleground in connectivity (DIGITIMES): https://www.digitimes.com/news/a20261231VL223/infrastructure-2026-expansion-processor-revenue.html
+· 阿达尼集团计划布局 AI 与算力服务 (시나): https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0396769.d.html
+· Samsung, SK hynix China fab license (제노스펙트럼): https://xenospectrum.com/en/samsung-sk-hynix-china-fab-license/
+· Samsung, SK hynix China fab licenses expire day before chip law starts (테크타임스): https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm
+· US chip curbs threaten to disrupt China's fab operations (DIGITIMES): https://www.digitimes.com/news/a20261231VL217/chipmakers-equipment-production-expansion-2026.html
+· Xiaomi president says industry expects memory prices to keep rising in 2027 (DIGITIMES): https://www.digitimes.com/news/a20261231PD231/xiaomi-2027-2026-chips-development.html
+· SK Hynix targets memory cheaper than DRAM, faster than NAND (DIGITIMES): https://www.digitimes.com/news/a20261231VL229/sk-hynix-dram-nand-technology-cost.html
+· Bitcoin enters 2027 near $49K (크립토타임스): https://www.cryptotimes.io/2027/01/01/bitcoin-enters-2027-near-49k-cryptoquant-projects-99k-price-with-post-quantum-caveat/
+· Bitcoin price (코인데스크): https://www.coindesk.com/price/bitcoin
+· Oil prices jump 6% as Trump weighs Iran war (CNBC): https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html
+· Yahoo Finance quotes (Dec 31 close) (야후 파이낸스): https://finance.yahoo.com/markets/
+
+그림 대응(PDF 쪽 번호): 그림1=요약, 그림2=이슈1(1/2), 그림3=이슈1(2/2), 그림4=이슈2(1/2), 그림5=이슈2(2/2), 그림6=메가테크, 그림7=모빌리티, 그림8=AI 소프트웨어, 그림9=AI 인프라, 그림10=반도체, 그림11=크립토

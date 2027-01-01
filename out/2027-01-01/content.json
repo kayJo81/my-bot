@@ -1,0 +1,617 @@
+{
+ "date": "2027-01-01",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "한국 12월 수출 1,413억 달러 사상 최대, 반도체 258.5% 급증",
+  "2026년 수출 1.19조 달러, 처음으로 1조 달러 돌파",
+  "트럼프 \"이란에 임박한 조치 없다\"… 이란, 일요일 지역 외무장관 회의",
+  "미 칩 수출통제법 발효, 삼성·SK 중국 공장 장비 허가 갱신은 미확인",
+  "테슬라, 노르웨이 6년 연속 1위… 2일 4분기 인도량 발표"
+ ],
+ "checklist": [
+  "2일(토) 테슬라 4분기 인도량",
+  "3일(일) 테헤란 지역 외무장관 회의",
+  "삼성전자·SK하이닉스 중국 공장 허가 갱신",
+  "4일(월) 미 증시 재개, ISM 제조업 지수",
+  "5일 앤트로픽 보호예수 해제·하원 쿠바 표결"
+ ],
+ "issues": [
+  {
+   "title": "한국 12월 수출, 사상 최대",
+   "subtitle": "[배경] 12월 수출 1,413억 달러 +103.3% · 반도체 744.5억 달러 +258.5% · 2026년 수출 1.19조 달러로 첫 1조 달러 돌파",
+   "timeline": [
+    {
+     "t": "12월 21일",
+     "text": "[배경] 12월 1~20일 반도체 수출 237.3% 증가"
+    },
+    {
+     "t": "12월 29일",
+     "text": "[배경] 로이터 전망치 +87.9%"
+    },
+    {
+     "t": "09:00",
+     "text": "[배경] 산업부 12월·연간 수출입 동향 발표"
+    },
+    {
+     "t": "15:56",
+     "text": "'반도체 수출 258.5% 급증, 사상 최대' 보도 확산"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "12월 수출",
+     "value": "1,413억 달러",
+     "note": "+103.3%, 월간 최대",
+     "dir": "up"
+    },
+    {
+     "label": "12월 반도체",
+     "value": "744.5억 달러",
+     "note": "+258.5%, 비중 52.7%",
+     "dir": "up"
+    },
+    {
+     "label": "12월 무역흑자",
+     "value": "615.8억 달러",
+     "note": "월간 최대",
+     "dir": "up"
+    },
+    {
+     "label": "2026년 수출",
+     "value": "1.19조 달러",
+     "note": "+68.2%, 1973년 이후 최대 증가",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "AI 서버용 메모리·SSD 수요 급증",
+    "반도체, 단일 품목으로는 처음 월 700억 달러 돌파",
+    "컴퓨터(SSD·서버) 수출도 421.9% 증가"
+   ],
+   "chips": [
+    {
+     "name": "SK하이닉스 ADR(목)",
+     "chg": "-0.72%"
+    },
+    {
+     "name": "마이크론(목)",
+     "chg": "-2.61%"
+    },
+    {
+     "name": "샌디스크(목)",
+     "chg": "-2.08%"
+    }
+   ],
+   "checks": [
+    "1월 메모리 고정가 흐름",
+    "중국 공장 장비 허가 갱신",
+    "4일 미 메모리주 반응"
+   ],
+   "source": "로이터(인베스팅닷컴), 코리아타임스, 비즈니스레코더, 시나"
+  },
+  {
+   "title": "이란 긴장, 결정은 아직",
+   "subtitle": "[신규] 트럼프 \"임박한 건 없지만 이란이 잘못하고 있다\" · 미 중부사령부 \"오늘 밤 미군 공격 없었다\" · 이란, 3일 지역 외무장관 회의",
+   "timeline": [
+    {
+     "t": "31일",
+     "text": "[배경] 트럼프, 액시오스에 \"이란 공격 아직 결정 안 해\"(미국 시각)"
+    },
+    {
+     "t": "16:46",
+     "text": "트럼프 \"이란 곳곳 폭발 소식 들은 바 없다\""
+    },
+    {
+     "t": "19:38",
+     "text": "이란 혁명수비대 \"유조선 2척 기뢰 피격\" 주장"
+    },
+    {
+     "t": "20:36",
+     "text": "이란 \"일요일 테헤란서 지역 외무장관 회의\""
+    }
+   ],
+   "metrics": [
+    {
+     "label": "브렌트(31일)",
+     "value": "90달러대",
+     "note": "하루 7% 급등, 올해 +48%",
+     "dir": "up"
+    },
+    {
+     "label": "WTI(31일)",
+     "value": "80.87달러",
+     "note": "+5.91%",
+     "dir": "up"
+    },
+    {
+     "label": "회의 참가국",
+     "value": "5개국",
+     "note": "파키스탄·튀르키예·이집트·사우디·카타르",
+     "dir": ""
+    },
+    {
+     "label": "미 증시",
+     "value": "휴장",
+     "note": "4일(월) 재개",
+     "dir": ""
+    }
+   ],
+   "cause": [
+    "이란 반다르아바스·케심 등에서 폭발 보도, 원인은 확인 안 됨",
+    "이란 \"반다르아바스 공항은 공격받지 않았다\"",
+    "이란, 쿠바에 드론 제공설은 \"완전한 거짓\"이라고 부인"
+   ],
+   "chips": [
+    {
+     "name": "엔비디아(목)",
+     "chg": "-1.33%"
+    },
+    {
+     "name": "MSFT(목)",
+     "chg": "-1.05%"
+    },
+    {
+     "name": "테슬라(목)",
+     "chg": "+0.63%"
+    }
+   ],
+   "checks": [
+    "트럼프의 공격 결정 여부",
+    "3일 지역 외무장관 회의 결과",
+    "4일 유가·금리 재개 장 반응"
+   ],
+   "source": "액시오스, 타임스오브이스라엘, 더내셔널, JNS, 신화사, 뉴아랍, 월스트리트견문"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "애플",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES(시그마인텔 인용): 애플, 삼성 모바일 D램 가격 약 30% 인상 수용"
+     },
+     {
+      "label": "의미",
+      "text": "HBM·서버로 생산이 쏠리며 모바일 D램까지 품귀"
+     },
+     {
+      "label": "체크",
+      "text": "아이폰 원가 부담과 가격 정책"
+     }
+    ],
+    "chips": [
+     {
+      "name": "애플(목)",
+      "chg": "-0.78%"
+     }
+    ],
+    "source": "DIGITIMES"
+   },
+   {
+    "company": "엔비디아",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "칩 수출통제법 1월 1일 발효… 블랙웰급 칩 중국 판매 금지, 수출 칩 위치 확인 의무"
+     },
+     {
+      "label": "배경",
+      "text": "11월 H200 중국 출하 중단, 후속 칩 허가 신청 안 해"
+     },
+     {
+      "label": "체크",
+      "text": "상무부 세부 규정과 중국 대응"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아(목)",
+      "chg": "-1.33%"
+     },
+     {
+      "name": "AMD(목)",
+      "chg": "-1.41%"
+     }
+    ],
+    "source": "트라우트먼, 칩디스패치"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "노르웨이 2026년 신차 등록 6년 연속 1위, 점유율 15.9%(전년 19.1%)"
+     },
+     {
+      "label": "사실",
+      "text": "태국 수입 전기차 소비세 10%→35%, 테슬라 전 모델 가격 인상"
+     },
+     {
+      "label": "체크",
+      "text": "2일 4분기 인도량… 회사 집계 컨센서스 약 48.2만 대"
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라(목)",
+      "chg": "+0.63%"
+     }
+    ],
+    "source": "테슬란트, 일렉트릭비히클스, 일렉트렉, 시나"
+   },
+   {
+    "company": "스페이스X · xAI",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "2026년 팰컨 136회·스타십 5회 발사, 부스터 37회 재사용 기록"
+     },
+     {
+      "label": "사실",
+      "text": "머스크 \"그록 5는 BF16으로 학습, 추론은 MXFP8\""
+     }
+    ],
+    "chips": [
+     {
+      "name": "스페이스X(목)",
+      "chg": "+0.89%"
+     }
+    ],
+    "source": "스타러스트, 토큰포스트, 시나"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "공매도 잔고 약 1.96억 주(12월 15일 기준), 보름 새 78.6% 증가"
+     },
+     {
+      "label": "배경",
+      "text": "31일 차익 실현·보호예수 부담에 5.65% 하락"
+     },
+     {
+      "label": "체크",
+      "text": "5일 최대 3억 주 보호예수 해제"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽(목)",
+      "chg": "-5.65%"
+     }
+    ],
+    "source": "마켓비트, 24/7월스트리트, 시나"
+   }
+  ],
+  "ai_infra": [
+   {
+    "company": "AI 연결성",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: GPU 다음 AI 연산 경쟁의 새 격전지는 연결성(네트워킹·광통신)"
+     },
+     {
+      "label": "사실",
+      "text": "인도 아다니그룹, 데이터센터 넘어 AI·연산 서비스로 확장 계획"
+     }
+    ],
+    "chips": [
+     {
+      "name": "코어위브(목)",
+      "chg": "-4.18%"
+     },
+     {
+      "name": "오라클(목)",
+      "chg": "-2.10%"
+     }
+    ],
+    "source": "DIGITIMES, 시나"
+   }
+  ],
+  "semis": [
+   {
+    "company": "한국 메모리 · 중국 공장",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "삼성 시안, SK하이닉스 우시·다롄 공장 미국 장비 허가 12월 31일 만료, 갱신 발표 없음"
+     },
+     {
+      "label": "의미",
+      "text": "갱신 안 되면 장비 반입마다 개별 승인… 공정 전환 지연 위험"
+     },
+     {
+      "label": "배경",
+      "text": "지난해에는 만료 하루 전 갱신"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스 ADR(목)",
+      "chg": "-0.72%"
+     }
+    ],
+    "source": "제노스펙트럼, 테크타임스, DIGITIMES"
+   },
+   {
+    "company": "메모리 가격",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "DIGITIMES: 샤오미 사장 \"업계는 2027년에도 메모리 가격 상승 예상\""
+     },
+     {
+      "label": "사실",
+      "text": "DIGITIMES: SK하이닉스, D램보다 싸고 낸드보다 빠른 메모리 개발 목표"
+     }
+    ],
+    "chips": [
+     {
+      "name": "마이크론(목)",
+      "chg": "-2.61%"
+     },
+     {
+      "name": "샌디스크(목)",
+      "chg": "-2.08%"
+     }
+    ],
+    "source": "DIGITIMES"
+   }
+  ],
+  "others": [
+   {
+    "company": "크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "비트코인 4만 9천 달러대, 31일 5만 1천 달러대까지 올랐다가 밀려"
+     },
+     {
+      "label": "배경",
+      "text": "2026년 약 44% 하락, 사상 처음 2년 연속 하락"
+     }
+    ],
+    "chips": [
+     {
+      "name": "비트코인",
+      "chg": "+0.10%"
+     },
+     {
+      "name": "코인베이스(목)",
+      "chg": "+1.24%"
+     },
+     {
+      "name": "스트래티지(목)",
+      "chg": "+2.69%"
+     }
+    ],
+    "source": "크립토타임스, 코인데스크, 야후 파이낸스"
+   }
+  ]
+ },
+ "empty_notes": {},
+ "greeting": "2027년 1월 1일 금요일 개장 전 주요 소식입니다. 새해 복 많이 받으세요.\n한국 장 마감 시각(15:30)부터 21:22까지 나온 소식을 모았습니다.\n미국 증시는 신정 휴장이며 4일(월) 다시 열립니다. 종목 등락률은 12월 31일(목) 종가 기준입니다.",
+ "commentary": {
+  "summary": "새해 첫날 미국 증시는 쉬지만, 오전에 나온 한국 수출 지표가 반도체 업황의 힘을 다시 보여 줬습니다. 12월 반도체 수출이 세 배 넘게 늘면서 한 해 수출이 처음으로 1조 달러를 넘었습니다. 이란 사태는 추가 공격 결정 없이 외교전으로 흘러가고 있습니다.",
+  "issue1#1": "산업통상자원부에 따르면 12월 수출은 1,413억 달러로 1년 전보다 두 배 넘게 늘었고, 반도체 수출은 744억 5천만 달러로 258.5% 급증했습니다. 시장 예상치였던 87.9% 증가를 크게 웃돈 수치입니다.",
+  "issue1#2": "반도체가 단일 품목으로는 처음 월 700억 달러를 넘었고 12월 수출의 절반 이상을 차지했습니다. 연간 수출도 1조 1,900억 달러로 1973년 이후 가장 큰 폭으로 늘었습니다. 다만 연말 미국 메모리주가 가격 정점 우려로 밀린 만큼, 4일 재개 장에서 이 지표가 어떻게 받아들여질지가 관건입니다.",
+  "issue2#1": "트럼프 대통령은 이란에 대해 '임박한 조치는 없지만 잘못하고 있다'고 말했고, 미 중부사령부는 이란 곳곳의 폭발에 미군이 관여하지 않았다고 밝혔습니다. 이란은 반다르아바스 공항이 공격받지 않았다고 했지만 폭발 원인은 아직 확인되지 않았습니다.",
+  "issue2#2": "이란은 일요일 테헤란에서 파키스탄·튀르키예·이집트·사우디·카타르 외무장관을 불러 지역 안보 회의를 열 예정입니다. 미국과의 교착을 풀기 위한 움직임으로 해석되지만, 혁명수비대는 유조선 기뢰 피격 주장을 이어 가고 있어 4일 유가와 금리의 출발이 중요합니다.",
+  "megatech": "애플이 삼성전자의 모바일 D램 가격을 30%가량 올려 주기로 했다는 보도가 나왔습니다. 메모리 생산이 AI 서버용으로 쏠리면서 스마트폰 업체들의 원가 부담이 커지고 있다는 뜻입니다. 칩 수출통제법은 오늘부터 시행돼 엔비디아의 중국 판로는 법으로 막혔습니다.",
+  "mobility": "테슬라는 노르웨이에서 6년 연속 판매 1위를 지켰지만 점유율은 떨어졌고, 태국에서는 수입 전기차 세금 인상으로 가격을 크게 올렸습니다. 2일 발표되는 4분기 인도량이 약 48만 대를 넘으면 연간 인도량이 2023년 기록을 넘어설 수 있습니다.",
+  "ai_software": "앤트로픽의 공매도 잔고는 12월 15일 기준 약 2억 주로 보름 만에 80% 가까이 늘었습니다. 31일에는 5% 넘게 내렸고, 5일 최대 3억 주의 보호예수가 풀리는 만큼 연초 변동성이 클 수 있습니다.",
+  "ai_infra": "DIGITIMES는 AI 연산 경쟁의 다음 격전지로 GPU 사이를 잇는 네트워킹과 광통신을 꼽았습니다. 인도 아다니그룹도 데이터센터를 넘어 AI 연산 서비스로 사업을 넓히기로 했습니다.",
+  "semis": "삼성전자와 SK하이닉스 중국 공장의 미국 장비 반입 허가는 12월 31일로 끝났고, 아직 갱신 발표가 없습니다. 샤오미 사장은 올해도 메모리 가격이 오를 것으로 봤는데, 가격이 버티는지가 연초 메모리주의 방향을 정할 것입니다.",
+  "others": "비트코인은 31일 5만 1천 달러대까지 올랐다가 밀려 4만 9천 달러대에서 새해를 맞았습니다. 지난해에는 44%가량 내려 사상 처음 2년 연속 하락했습니다."
+ },
+ "sources": [
+  {
+   "title": "South Korea exports post best year in more than half a century on AI boom",
+   "outlet": "로이터(인베스팅닷컴)",
+   "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595"
+  },
+  {
+   "title": "Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales",
+   "outlet": "코리아타임스",
+   "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+  },
+  {
+   "title": "South Korea exports post best year",
+   "outlet": "비즈니스레코더",
+   "url": "https://www.brecorder.com/news/40456318/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom"
+  },
+  {
+   "title": "韩国12月芯片出口暴增258.5%创历史新高",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcnyk0424857.d.html"
+  },
+  {
+   "title": "Trump Iran war major combat decision",
+   "outlet": "액시오스",
+   "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+  },
+  {
+   "title": "Trump says Iran 'misbehaving' but nothing imminent planned",
+   "outlet": "타임스오브이스라엘",
+   "url": "https://www.timesofisrael.com/trump-says-iran-misbehaving-but-nothing-imminent-planned-against-it/"
+  },
+  {
+   "title": "'Nothing imminent': Trump coy about renewed strikes on 'misbehaving' Iran",
+   "outlet": "더내셔널",
+   "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+  },
+  {
+   "title": "US denies involvement in reported explosions in Iran",
+   "outlet": "JNS",
+   "url": "https://www.jns.org/news/u-s-news/us-denies-involvement-in-reported-explosions-in-iran"
+  },
+  {
+   "title": "特朗普称没听说伊朗多地爆炸",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3224607"
+  },
+  {
+   "title": "IRGC says tankers exploded near Hormuz",
+   "outlet": "신화사",
+   "url": "https://english.news.cn/20270101/0332be9c16144142898a5271e870d186/c.html"
+  },
+  {
+   "title": "Iran to host regional foreign ministers",
+   "outlet": "신화사",
+   "url": "https://english.news.cn/20270101/07e25fa849df40d38f842b52c013afeb/c.html"
+  },
+  {
+   "title": "伊朗将举行地区国家外长会议",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3224620"
+  },
+  {
+   "title": "Iran denies US claim it provided military aid to Cuba",
+   "outlet": "뉴아랍",
+   "url": "https://www.newarab.com/news/iran-denies-us-claim-it-provided-military-aid-cuba"
+  },
+  {
+   "title": "Apple reportedly accepts Samsung memory price increase of about 30%",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html"
+  },
+  {
+   "title": "The Export Controls Modernization Act is not just a chip law",
+   "outlet": "트라우트먼",
+   "url": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/"
+  },
+  {
+   "title": "Nvidia's China AI chip curbs harden into federal law",
+   "outlet": "칩디스패치",
+   "url": "https://chipdispatch.com/articles/nvidia-s-china-ai-chip-curbs-harden-into-federal-law"
+  },
+  {
+   "title": "Norway full-year 2026: Tesla first with 30,572 cars",
+   "outlet": "테슬란트",
+   "url": "https://teslant.com/en/news/norway-full-year-2026-tesla-first-30572-cars-toyota-doubles-chinese-brands-ahead-2027-01"
+  },
+  {
+   "title": "Tesla Norway registrations fall 11% in 2026 as market hits record",
+   "outlet": "일렉트릭비히클스",
+   "url": "https://eletric-vehicles.com/tesla/tesla-norway-registrations-fall-11-in-2026-as-market-hits-record/"
+  },
+  {
+   "title": "特斯拉连续第六年位居挪威新车注册量榜首",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9747538.d.html"
+  },
+  {
+   "title": "Tesla Thailand prices up after 35% tax on imported EVs",
+   "outlet": "테슬란트",
+   "url": "https://teslant.com/en/news/tesla-thailand-prices-up-45-percent-model-3-model-y-35-percent-tax-imported-electric-cars-2027-01"
+  },
+  {
+   "title": "泰国进口电动车消费税上调正式生效 特斯拉泰国大幅上调车型售价",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5408248.d.html"
+  },
+  {
+   "title": "Tesla Q4 2026 deliveries: 483,900 for a record",
+   "outlet": "일렉트렉",
+   "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
+  },
+  {
+   "title": "SpaceX ended 2026 with 136 Falcon launches, 5 Starship flights",
+   "outlet": "스타러스트",
+   "url": "https://starlust.org/spacex-ended-2026-with-136-falcon-launches-5-starship-flights-heres-how-that-compares-to-2025/"
+  },
+  {
+   "title": "马斯克 SpaceX 晒 2026 成绩",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9720150.d.html"
+  },
+  {
+   "title": "Musk: Grok 5 trained in BF16",
+   "outlet": "토큰포스트",
+   "url": "https://www.tokenpost.com/news/technology/85078"
+  },
+  {
+   "title": "Anthropic sees significant increase in short interest",
+   "outlet": "마켓비트",
+   "url": "https://www.marketbeat.com/instant-alerts/options-anthropic-pbc-nasdaq-ant-sees-significant-increase-in-short-interest-2026-12-31/"
+  },
+  {
+   "title": "Anthropic空头持仓半月激增近八成",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9732503.d.html"
+  },
+  {
+   "title": "Beyond GPUs, AI's race for computing power opens a new battleground in connectivity",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231VL223/infrastructure-2026-expansion-processor-revenue.html"
+  },
+  {
+   "title": "阿达尼集团计划布局 AI 与算力服务",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0396769.d.html"
+  },
+  {
+   "title": "Samsung, SK hynix China fab license",
+   "outlet": "제노스펙트럼",
+   "url": "https://xenospectrum.com/en/samsung-sk-hynix-china-fab-license/"
+  },
+  {
+   "title": "Samsung, SK hynix China fab licenses expire day before chip law starts",
+   "outlet": "테크타임스",
+   "url": "https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm"
+  },
+  {
+   "title": "US chip curbs threaten to disrupt China's fab operations",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231VL217/chipmakers-equipment-production-expansion-2026.html"
+  },
+  {
+   "title": "Xiaomi president says industry expects memory prices to keep rising in 2027",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231PD231/xiaomi-2027-2026-chips-development.html"
+  },
+  {
+   "title": "SK Hynix targets memory cheaper than DRAM, faster than NAND",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231VL229/sk-hynix-dram-nand-technology-cost.html"
+  },
+  {
+   "title": "Bitcoin enters 2027 near $49K",
+   "outlet": "크립토타임스",
+   "url": "https://www.cryptotimes.io/2027/01/01/bitcoin-enters-2027-near-49k-cryptoquant-projects-99k-price-with-post-quantum-caveat/"
+  },
+  {
+   "title": "Bitcoin price",
+   "outlet": "코인데스크",
+   "url": "https://www.coindesk.com/price/bitcoin"
+  },
+  {
+   "title": "Oil prices jump 6% as Trump weighs Iran war",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+  },
+  {
+   "title": "Yahoo Finance quotes (Dec 31 close)",
+   "outlet": "야후 파이낸스",
+   "url": "https://finance.yahoo.com/markets/"
+  }
+ ]
+}
