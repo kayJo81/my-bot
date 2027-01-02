@@ -1,0 +1,543 @@
+{
+ "date": "2027-01-02",
+ "window": "15:30~21:22 KST",
+ "mail_to": "yidiar80k@gmail.com",
+ "summary": [
+  "미·이스라엘, 이란 공습 재개… 이스라엘 \"최고지도자도 표적\"",
+  "이란, 사우디·쿠웨이트·카타르 등 걸프 국가와 미군 기지에 반격",
+  "미군 호르무즈 통항 지원 중단, 카타르 LNG 항만 운영 중단",
+  "주말 장외 WTI 8% 가까이 급등… \"100달러 넘을 수도\"",
+  "정부 긴급 점검회의 \"1월 원유·나프타 도입은 차질 없어\""
+ ],
+ "checklist": [
+  "22:30 이란의 걸프 유조선 접안 금지 발효",
+  "23시 무렵 테슬라 4분기 인도량(예상)",
+  "3일 새 의회 개원, 전쟁권한 표결 예고",
+  "4일(월) 증시 재개, 유가 100달러 돌파 여부",
+  "삼성전자·SK하이닉스 중국 공장 허가 갱신"
+ ],
+ "issues": [
+  {
+   "title": "미·이스라엘, 이란 공습 재개",
+   "subtitle": "[배경] 트럼프, 2일 새벽 이란 공격 발표 · [신규] 이스라엘 \"최고지도자 모즈타바 하메네이도 표적, 결과 확인 중\" · 포르도 핵시설 피격",
+   "timeline": [
+    {
+     "t": "08:17",
+     "text": "[배경] 트럼프, 트루스소셜로 이란 공격 발표"
+    },
+    {
+     "t": "09:46",
+     "text": "[배경] 미 중부사령부 \"작전 진행 중\""
+    },
+    {
+     "t": "16:44",
+     "text": "IAEA \"이란, 포르도 핵시설 피격 통보… 외부 방사능 증가 없어\""
+    },
+    {
+     "t": "17:32",
+     "text": "이스라엘군 \"하메네이도 표적, 결과 확인 중\""
+    },
+    {
+     "t": "20:06",
+     "text": "이란 보건부 \"97명 사망, 389명 부상\"(이란 측 집계)"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "이스라엘 투입",
+     "value": "200대 이상",
+     "note": "전투기, 목표물 수백 곳",
+     "dir": ""
+    },
+    {
+     "label": "이란 측 사망자",
+     "value": "97명",
+     "note": "이란 보건부 집계",
+     "dir": ""
+    },
+    {
+     "label": "추가 작전",
+     "value": "최소 24시간",
+     "note": "미·이스라엘 사령관 합의",
+     "dir": ""
+    },
+    {
+     "label": "WTI(31일)",
+     "value": "80.87달러",
+     "note": "주말 장외 8% 가까이 급등",
+     "dir": "up"
+    }
+   ],
+   "cause": [
+    "트럼프 \"암살 음모·화학무기 개발 대응할 의무\"… CNN \"임박한 위협 정보는 없어\"",
+    "미군, 호르무즈 섬 혁명수비대 거점에 GBU-43 '모든 폭탄의 어머니' 투하",
+    "하메네이·바히디 혁명수비대 사령관 생사 엇갈려, 이란은 \"생존\""
+   ],
+   "chips": [
+    {
+     "name": "엔비디아(목)",
+     "chg": "-1.33%"
+    },
+    {
+     "name": "MSFT(목)",
+     "chg": "-1.05%"
+    },
+    {
+     "name": "애플(목)",
+     "chg": "-0.78%"
+    }
+   ],
+   "checks": [
+    "최고지도자 생사 확인",
+    "이란의 추가 반격 범위",
+    "미 의회 전쟁권한 표결"
+   ],
+   "source": "CNBC, NBC, 타임스오브이스라엘, VOA, CNN, 프랑스24, 시나, 월스트리트견문"
+  },
+  {
+   "title": "이란 반격, 걸프 에너지 흔들",
+   "subtitle": "[신규] 사우디·쿠웨이트·UAE서 사상자 · 미군 호르무즈 통항 지원 중단 · 카타르 LNG 항만 운영 중단 · 이란 \"걸프 유조선 접안 금지\"",
+   "timeline": [
+    {
+     "t": "16:54",
+     "text": "사우디 리야드, 요격 미사일 잔해로 12명 사망"
+    },
+    {
+     "t": "17:28",
+     "text": "블룸버그 \"미군, 해운사에 호르무즈 통항 지원 중단 통보\""
+    },
+    {
+     "t": "17:55",
+     "text": "카타르에너지, 라스라판·메사이드 항만 운영 중단"
+    },
+    {
+     "t": "18:54",
+     "text": "이라크 바스라 석유 플랫폼 선적 중단"
+    },
+    {
+     "t": "22:30",
+     "text": "이란, 걸프·오만만 터미널 유조선 접안 금지 발효(예정)"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "주말 장외 WTI",
+     "value": "+8% 안팎",
+     "note": "IG 거래 기준, 로이터",
+     "dir": "up"
+    },
+    {
+     "label": "브렌트(31일)",
+     "value": "90.33달러",
+     "note": "유라시아그룹 \"100달러 이상 갈 수도\"",
+     "dir": "up"
+    },
+    {
+     "label": "카타르 LNG",
+     "value": "세계 20%",
+     "note": "세계 LNG 수출 비중",
+     "dir": ""
+    },
+    {
+     "label": "쿠웨이트",
+     "value": "3명 사망",
+     "note": "요격 잔해, 국방부",
+     "dir": ""
+    }
+   ],
+   "cause": [
+    "혁명수비대 \"미국이 정유·석유화학 시설 공격의 문을 열었다, 반격 임박\"",
+    "바레인 미 5함대 시설 파괴 주장은 미국·바레인 모두 확인 안 해",
+    "정부 \"1월 원유 대부분 중동 해역 출항, 나프타 100% 확보\""
+   ],
+   "chips": [],
+   "checks": [
+    "4일 유가 출발과 100달러 돌파 여부",
+    "호르무즈 통항 재개 시점",
+    "정부 시장 안정 조치"
+   ],
+   "source": "걸프뉴스, 알자지라, 로이터(US뉴스), 도하뉴스, 아거스, 지디넷코리아, 이투데이, 시나"
+  }
+ ],
+ "sections": {
+  "megatech": [
+   {
+    "company": "빅테크 · 엔비디아",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "DIGITIMES 분석: AI 칩 수요가 자금 조달 병목을 만들고 있어"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 엔비디아 제품 전환기에도 대만 AI 공급망 50% 넘게 성장"
+     },
+     {
+      "label": "체크",
+      "text": "4일 재개 장에서 유가·금리 급등이 대형 기술주에 주는 부담"
+     }
+    ],
+    "chips": [
+     {
+      "name": "엔비디아(목)",
+      "chg": "-1.33%"
+     },
+     {
+      "name": "아마존(목)",
+      "chg": "-0.67%"
+     },
+     {
+      "name": "알파벳(목)",
+      "chg": "-0.28%"
+     }
+    ],
+    "source": "DIGITIMES"
+   }
+  ],
+  "mobility": [
+   {
+    "company": "테슬라",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "체크",
+      "text": "4분기 인도량 발표 예정, 작년엔 한국시간 23시 무렵 공개"
+     },
+     {
+      "label": "사실",
+      "text": "회사 집계 컨센서스 48만 1,871대, 48만 3,901대 넘으면 연간 최대"
+     },
+     {
+      "label": "사실",
+      "text": "샤오펑 \"1월 1일 확정 주문 전년보다 크게 늘어\""
+     }
+    ],
+    "chips": [
+     {
+      "name": "테슬라(목)",
+      "chg": "+0.63%"
+     }
+    ],
+    "source": "일렉트렉, 일렉트릭비히클스, 시나"
+   },
+   {
+    "company": "스페이스X AI",
+    "tag": "배경",
+    "lines": [
+     {
+      "label": "배경",
+      "text": "그록으로 경쟁 AI 모델 개발 허용하도록 약관 변경 예고, 증류는 계속 금지"
+     }
+    ],
+    "chips": [
+     {
+      "name": "스페이스X(목)",
+      "chg": "+0.89%"
+     }
+    ],
+    "source": "토큰포스트, 쿠코인"
+   }
+  ],
+  "ai_software": [
+   {
+    "company": "앤트로픽",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "1월 1일부터 캘리포니아·콜로라도·뉴욕 일부 신규 계정에 연령 확인"
+     },
+     {
+      "label": "사실",
+      "text": "이메일 평가→셀피 연령 추정→신분증 순, 실패 시 대화 중지"
+     },
+     {
+      "label": "체크",
+      "text": "5일 최대 3억 주 보호예수 해제"
+     }
+    ],
+    "chips": [
+     {
+      "name": "앤트로픽(목)",
+      "chg": "-5.65%"
+     }
+    ],
+    "source": "클로드 고객지원, IT홈, 월스트리트견문"
+   }
+  ],
+  "ai_infra": [],
+  "semis": [
+   {
+    "company": "삼성전자 · SK하이닉스",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "이재용 회장, 2일 저녁 계열사 사장단 50여 명과 신년 만찬"
+     },
+     {
+      "label": "배경",
+      "text": "중국 공장 미국 장비 허가 12월 31일 만료, 갱신 발표 아직 없어"
+     },
+     {
+      "label": "배경",
+      "text": "DIGITIMES: 삼성, 2027년 하이NA EUV 검증 계획"
+     }
+    ],
+    "chips": [
+     {
+      "name": "SK하이닉스 ADR(목)",
+      "chg": "-0.72%"
+     },
+     {
+      "name": "마이크론(목)",
+      "chg": "-2.61%"
+     }
+    ],
+    "source": "뉴시스, 아이뉴스24, DIGITIMES"
+   }
+  ],
+  "others": [
+   {
+    "company": "크립토",
+    "tag": "신규",
+    "lines": [
+     {
+      "label": "사실",
+      "text": "비트코인 4만 7천 달러 안팎, 새벽 한때 4만 6천 달러대"
+     },
+     {
+      "label": "사실",
+      "text": "24시간 청산 약 5.2억 달러, 하락분 절반 이상은 공습 보도 전"
+     }
+    ],
+    "chips": [
+     {
+      "name": "코인베이스(목)",
+      "chg": "+1.24%"
+     },
+     {
+      "name": "스트래티지(목)",
+      "chg": "+2.69%"
+     }
+    ],
+    "source": "트렌드앤티커, 크립토티커, 유캐피털"
+   }
+  ]
+ },
+ "empty_notes": {
+  "ai_infra": "31일 금리 급등에 코어위브 4.18% 등 네오클라우드가 약세로 한 해를 마감"
+ },
+ "greeting": "2027년 1월 2일 토요일 개장 전 주요 소식입니다.\n한국 장 마감 시각(15:30)부터 21:22까지 나온 소식을 모았습니다.\n미국 증시는 주말이며 4일(월) 다시 열립니다. 종목 등락률은 12월 31일(목) 종가 기준입니다.",
+ "commentary": {
+  "summary": "새해 첫 주말, 미국과 이스라엘이 이란 공습을 재개하면서 중동 전쟁이 다시 불붙었습니다. 이란은 이스라엘뿐 아니라 사우디·쿠웨이트·카타르 등 걸프 국가와 미군 기지를 겨냥해 반격했고, 호르무즈 해협과 걸프 항만이 사실상 멈춰 섰습니다. 금융시장이 닫혀 있는 주말이라, 충격은 4일 재개 장에서 한꺼번에 반영될 수 있습니다.",
+  "issue1#1": "트럼프 대통령은 한국시간 2일 오전 트루스소셜로 이란 공격을 발표했고, 이스라엘군은 200대 넘는 전투기로 미사일 기지와 방공망 수백 곳을 때렸다고 밝혔습니다. 이란은 포르도 핵시설도 공격받았다고 국제원자력기구에 알렸지만, 외부 방사능 증가는 없다고 전했습니다.",
+  "issue1#2": "이스라엘군은 최고지도자 모즈타바 하메네이도 표적이었다고 확인했지만 생사는 엇갈리고 있습니다. 트럼프 대통령은 암살 음모와 화학무기 개발을 이유로 들었지만, CNN은 임박한 위협을 보여 주는 정보는 없었다고 전했습니다. 미 의회 민주당은 3일 새 의회 개원 뒤 전쟁권한 표결을 추진하고 있습니다.",
+  "issue2#1": "이란의 미사일과 드론은 걸프 국가 곳곳에 떨어졌습니다. 사우디 리야드에서는 요격된 미사일 잔해로 12명이 숨졌고, 쿠웨이트와 UAE에서도 사망자가 나왔습니다. 미군은 해운사에 호르무즈 통항 지원을 중단한다고 알렸고, 세계 LNG 수출의 약 20%를 맡는 카타르는 주요 항만 운영을 멈췄습니다.",
+  "issue2#2": "이란 혁명수비대는 한국시간 22시 30분부터 걸프·오만만 터미널에 유조선 접안을 금지하겠다고 했습니다. 주말 장외에서 WTI는 8% 가까이 뛰었고, 유라시아그룹은 100달러 이상도 가능하다고 봤습니다. 정부는 1월 도입 물량에는 차질이 없다며 4일 개장 뒤 필요하면 즉시 대응하겠다고 밝혔습니다.",
+  "megatech": "대형 기술주에 직접 나온 새 소식은 없지만, 4일 재개 장에서는 유가와 금리가 가장 큰 변수입니다. 지난 31일에도 유가 급등과 금리 상승에 대형 기술주가 일제히 밀린 만큼, 에너지 충격이 커질수록 부담이 커질 수 있습니다.",
+  "mobility": "테슬라는 한국시간 오늘 밤 4분기 인도량을 발표할 가능성이 큽니다. 회사가 모은 전망치는 48만 1,871대로, 이를 조금만 넘으면 연간 인도량이 2023년 기록을 넘어섭니다. 중국 샤오펑은 새해 첫날 주문이 크게 늘었다고 밝혔습니다.",
+  "ai_software": "앤트로픽은 1월 1일부터 캘리포니아·콜로라도·뉴욕의 일부 신규 가입자에게 연령 확인을 요구하기 시작했습니다. 각 주의 새 규제에 맞춘 조치로, 만 18세 이상만 쓸 수 있다는 원칙 자체가 바뀐 것은 아닙니다.",
+  "ai_infra": "주말이라 AI 인프라 관련 새 발표는 없었습니다. 다만 유가 급등이 금리를 더 밀어 올리면 빚으로 데이터센터를 짓는 기업들의 부담이 다시 커질 수 있습니다.",
+  "semis": "이재용 회장은 CES 출장을 앞두고 토요일 저녁 계열사 사장단과 신년 만찬을 가졌습니다. 삼성전자·SK하이닉스 중국 공장의 미국 장비 반입 허가는 아직 갱신 발표가 없어, 연초 메모리주의 또 다른 변수로 남아 있습니다.",
+  "others": "비트코인은 공습 소식 전후로 밀려 4만 7천 달러 안팎에서 거래되고 있습니다. 하루 새 5억 달러 넘는 레버리지 포지션이 청산됐는데, 하락의 절반 이상은 공습 보도 이전에 나왔습니다."
+ },
+ "sources": [
+  {
+   "title": "US launches airstrikes against Iran",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+  },
+  {
+   "title": "Live updates: Iran, Trump, US-Israel launch attack",
+   "outlet": "NBC",
+   "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+  },
+  {
+   "title": "IDF confirms joint campaign with US against Iran",
+   "outlet": "타임스오브이스라엘",
+   "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-joint-campaign-with-us-against-iran-says-opening-strikes-targeted-military-commanders-and-missile-sites/"
+  },
+  {
+   "title": "IDF confirms it targeted Khamenei in overnight strike",
+   "outlet": "타임스오브이스라엘",
+   "url": "https://timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear"
+  },
+  {
+   "title": "US confirms 'Mother of All Bombs' strike on Iranian island",
+   "outlet": "VOA",
+   "url": "https://www.voanews.com/a/us-confirms-mother-of-all-bombs-strike-on-iranian-island-senior-officials-reportedly-killed-in-separate-attacks/8243046.html"
+  },
+  {
+   "title": "US intel: Iran chemical weapons",
+   "outlet": "CNN",
+   "url": "https://www.cnn.com/2027/01/01/politics/us-intel-iran-chemical-weapons"
+  },
+  {
+   "title": "Iran's health ministry says strikes killed 97",
+   "outlet": "타임스오브이스라엘",
+   "url": "https://www.timesofisrael.com/liveblog_entry/irans-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds/"
+  },
+  {
+   "title": "Live: US and Israel strike Iran",
+   "outlet": "프랑스24",
+   "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
+  },
+  {
+   "title": "Israel, US commanders agree to continue joint strikes on Iran",
+   "outlet": "디펜스포스트",
+   "url": "https://thedefensepost.com/2027/01/02/israel-us-commanders-agree-to-continue-joint-strikes-on-iran/"
+  },
+  {
+   "title": "国际原子能机构：伊朗证实福尔多核设施遭袭",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfc9130663.d.html"
+  },
+  {
+   "title": "美以袭击致伊朗97死389伤",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhuz9563219.d.html"
+  },
+  {
+   "title": "Saudi Arabia: 12 killed, 13 injured by falling missile debris in Riyadh",
+   "outlet": "걸프뉴스",
+   "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-12-killed-13-injured-by-falling-missile-debris-in-riyadh-1.500803526"
+  },
+  {
+   "title": "Three Egyptians killed in Kuwait following Iranian attacks",
+   "outlet": "걸프뉴스",
+   "url": "https://gulfnews.com/world/mena/three-egyptians-killed-in-kuwait-following-iranian-missile-and-drone-attacks-1.500803460"
+  },
+  {
+   "title": "Alerts issued as Iran attacks Gulf nations",
+   "outlet": "알자지라",
+   "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+  },
+  {
+   "title": "IRGC says it destroyed US Fifth Fleet infrastructure in Bahrain; no confirmation",
+   "outlet": "타임스오브이스라엘",
+   "url": "https://www.timesofisrael.com/liveblog_entry/irgc-says-it-destroyed-us-fifth-fleet-infrastructure-in-bahrain-no-confirmation/"
+  },
+  {
+   "title": "US military suspends Hormuz transit support for shipping companies",
+   "outlet": "로이터(US뉴스)",
+   "url": "https://www.usnews.com/news/world/articles/2027-01-02/us-military-suspends-hormuz-transit-support-for-shipping-companies-bloomberg-news-reports"
+  },
+  {
+   "title": "美媒称美军暂停在霍尔木兹海峡提供护航",
+   "outlet": "월스트리트견문",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfc9148929.d.html"
+  },
+  {
+   "title": "QatarEnergy suspends all port operations",
+   "outlet": "도하뉴스",
+   "url": "https://dohanews.co/qatarenergy-suspends-all-port-operations-amid-renewed-u-s-israel-war-on-iran/"
+  },
+  {
+   "title": "Oman's Sohar port tells ships to leave for international waters",
+   "outlet": "마켓스크리너(로이터)",
+   "url": "https://www.marketscreener.com/news/oman-s-sohar-port-tells-ships-to-leave-for-international-waters-after-iran-threatened-to-target-tank-ce7959d9df80f426"
+  },
+  {
+   "title": "Iraq suspends crude oil loading at platform near Basra",
+   "outlet": "이라크뉴스",
+   "url": "https://www.iraqinews.com/business/iraq-suspends-crude-oil-loading-at-platform-near-basra-oil-terminal/"
+  },
+  {
+   "title": "Iran threatens Gulf oil exports after US-Israel strikes",
+   "outlet": "아거스",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2923328-iran-threatens-gulf-oil-exports-after-us-israel-strikes"
+  },
+  {
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "outlet": "타임스라이브(로이터)",
+   "url": "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/"
+  },
+  {
+   "title": "Oil prices could top $100, analysts say",
+   "outlet": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
+  },
+  {
+   "title": "纽约原油暗盘涨超11%",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0470225.d.html"
+  },
+  {
+   "title": "산업부 자원수급 점검회의",
+   "outlet": "지디넷코리아",
+   "url": "https://zdnet.co.kr/view/?no=20270102181648"
+  },
+  {
+   "title": "긴급 경제상황점검회의",
+   "outlet": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2667636"
+  },
+  {
+   "title": "韩国产业通商资源部：伊朗战争对能源和原料供应的直接影响有限",
+   "outlet": "시나",
+   "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0587581.d.html"
+  },
+  {
+   "title": "Analysis: AI's insatiable appetite for chips is creating a financial bottleneck",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261230VL218/chips-financing-growth-2026-infrastructure.html"
+  },
+  {
+   "title": "What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261231VL209/taiwan-revenue-supply-chain-nvidia-growth.html"
+  },
+  {
+   "title": "Tesla Q4 2026 deliveries: 483,900 for a record",
+   "outlet": "일렉트렉",
+   "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
+  },
+  {
+   "title": "Tesla consensus sees 2026 deliveries about 2,600 short of record",
+   "outlet": "일렉트릭비히클스",
+   "url": "https://eletric-vehicles.com/tesla/tesla-consensus-sees-2026-deliveries-about-2600-short-of-record/"
+  },
+  {
+   "title": "SpaceX to allow Grok use for competing AI models",
+   "outlet": "토큰포스트",
+   "url": "https://www.tokenpost.com/news/technology/85264"
+  },
+  {
+   "title": "Age assurance on Claude",
+   "outlet": "클로드 고객지원",
+   "url": "https://support.claude.com/en/articles/15171100-age-assurance-on-claude"
+  },
+  {
+   "title": "Anthropic收紧Claude年龄核验",
+   "outlet": "월스트리트견문",
+   "url": "https://wallstreetcn.com/livenews/3224869"
+  },
+  {
+   "title": "이재용 신년 사장단 만찬",
+   "outlet": "뉴시스(네이트)",
+   "url": "https://m.news.nate.com/view/20270102n09039"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 중국 공장 허가",
+   "outlet": "아이뉴스24",
+   "url": "https://m.inews24.com/view/9994181"
+  },
+  {
+   "title": "Samsung plans to validate High-NA EUV in 2027",
+   "outlet": "DIGITIMES",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000779894_TPP760LULH4IOK3KI4D0S"
+  },
+  {
+   "title": "Bitcoin below $48,000 after US-Israel Iran strikes",
+   "outlet": "트렌드앤티커",
+   "url": "https://trendandticker.com/news/technology/2027-01-02/bitcoin-btc-below-48000-us-israel-iran-strikes"
+  },
+  {
+   "title": "Crypto market January 2, 2027",
+   "outlet": "크립토티커",
+   "url": "https://cryptoticker.io/en/crypto-market-january-2-2027/"
+  }
+ ]
+}
